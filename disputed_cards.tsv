@@ -210,7 +210,7 @@ COD		dashed 23 px (main); restyle 54 px (main)	2026-11-20
 COG		dashed 33 px (main); restyle 18 px (main)	2026-11-20
 COM		dashed 23 px (main); restyle 36 px (main)	2026-11-20
 CPV		dashed 107 px (main); restyle 297 px (main)	2026-11-20
-CPV.19_1		restyle 280 px (main)	2026-11-20
+CV-SS		restyle 280 px (main)	2026-11-20
 CU-14	B50 claimed/paint (main); B50 claimed (detail)		2026-11-20
 CUB	B50 claimed/paint (main)		2026-11-20
 CV-BR		restyle 280 px (main)	2026-11-20
@@ -860,7 +860,7 @@ RU-YEV		dashed 263 px (main); restyle 173 px (main)	2026-11-20
 RU-ZAB		dashed 263 px (main); restyle 173 px (main)	2026-11-20
 RU-ZAP	RU-ZAP own-claimed (main); RU-ZAP own-claimed (detail)	dashed 147 px (main); restyle 76 px (main); restyle 150 px (detail)	2026-11-20
 RUS	B89 held (main); K01 claimed (main); K02 claimed (main); K03 claimed (main); K04 claimed (main)	dashed 263 px (main); restyle 173 px (main)	2026-11-20
-RUS.43_1		dashed 263 px (main); restyle 173 px (main)	2026-11-20
+RU-MOW		dashed 263 px (main); restyle 173 px (main)	2026-11-20
 RWA		dashed 107 px (main); restyle 98 px (main)	2026-11-20
 SA-01		dashed 22 px (main); restyle 41 px (main)	2026-11-20
 SA-02		dashed 22 px (main); restyle 41 px (main)	2026-11-20
@@ -977,7 +977,7 @@ SY-RD		dashed 71 px (main); restyle 51 px (main)	2026-11-20
 SY-SU		dashed 71 px (main); restyle 51 px (main)	2026-11-20
 SY-TA		dashed 71 px (main); restyle 51 px (main)	2026-11-20
 SYR	B16 claimed/paint (main); B49 claimed/paint (main)	dashed 163 px (main); restyle 119 px (main)	2026-11-20
-SYR.5_1		dashed 71 px (main); restyle 51 px (main)	2026-11-20
+SY-DI		dashed 71 px (main); restyle 51 px (main)	2026-11-20
 TCD		dashed 48 px (main); restyle 28 px (main)	2026-11-20
 TGO		dashed 76 px (main); restyle 119 px (main)	2026-11-20
 THA		solid 15 px (main); dashed 102 px (main); restyle 176 px (main)	2026-11-20

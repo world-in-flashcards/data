@@ -279,7 +279,7 @@ CV-SD	cv-75	high	this municipality was created in 1994	web:bef99b2e1ce44eb9	read
 CV-SF	cv-82	high	Konsedju di Sanflipi	web:8a4a6a2b0e53f892	read by hand, by an agent, 2026-09-27	2026-09-27	"native heading matches, type ""municipality"" in title"
 CV-SO	cv-78	high	São Lourenço dos Órgãos municipality (Cabo Verde)	web:af763f155af45977	read by hand, by an agent, 2026-09-27	2026-09-27	title names the municipality directly
 CV-SM	cv-76	high	São Miguel municipality (Cabo Verde)	web:b6d8005a13eca9bd	read by hand, by an agent, 2026-09-27	2026-09-27	title names the municipality directly
-CPV.19_1	cv-77	high	this municipality was created in 2005	web:24863163158f6903	read by hand, by an agent, 2026-09-27	2026-09-27	date about the unit, plus direct title match
+CV-SS	cv-77	high	this municipality was created in 2005	web:24863163158f6903	read by hand, by an agent, 2026-09-27	2026-09-27	date about the unit, plus direct title match
 CV-BV	cv-51	high	Town of Sal-Rei is the seat of the municipality.	web:d75340b8753578f7	read by hand, by an agent, 2026-09-27	2026-09-27	matches capitalEng Sal Rei
 CV-SV	cv-21	high	named after its capital, Mindelo city	web:1effe162ec738624	read by hand, by an agent, 2026-09-27	2026-09-27	matches capitalEng Mindelo
 CV-TA	cv-71	high	Konsedju di Tarrafal	web:c1948e8c40141800	read by hand, by an agent, 2026-09-27	2026-09-27	"native heading matches, type ""Municipality"" in title"
@@ -800,7 +800,7 @@ LI-10	li-tb	medium	at Vaduz castle and Triesenberg	web:0bee40d6a87dc26f	read by 
 LI-11	li-vz	medium	Vaduz (Liechtenstein)	web:96e94d97cd8e7e69	read by hand, by an agent, 2026-09-27	2026-09-27	page discusses arms history (1932-1978, 1978-today) but no clear flag-adoption date or type word for the unit itself
 LI-01	li-ba	high	The official texts for the communes say that they can also use their coats of arms to make flags	web:becb7ed24331a3d7	read by hand, by an agent, 2026-09-27	2026-09-27	"""commune"" is Liechtenstein's admin type, corresponding to our category ""municipality"""
 LI-02	li-es	medium	representing the brook Esche	web:53b5b4d5e4fc3f51	read by hand, by an agent, 2026-09-27	2026-09-27	page shows no capital, type, code or explicit adoption date for the unit itself
-LIE.3_1	li-ga	high	granting a coat of arms and a flag to the commune of Gamprin, of the 30th April 1958	web:b48dfac2d9618e10	read by hand, by an agent, 2026-09-27	2026-09-27	"type (""commune"") and grant date both present"
+LI-03	li-ga	high	granting a coat of arms and a flag to the commune of Gamprin, of the 30th April 1958	web:b48dfac2d9618e10	read by hand, by an agent, 2026-09-27	2026-09-27	"type (""commune"") and grant date both present"
 LI-04	li-ma	medium	at Vaduz castle and Mauren	web:0e0773a0014e6404	read by hand, by an agent, 2026-09-27	2026-09-27	page shows no capital, type, code or date about the unit itself
 LI-05	li-pl	medium	at Vaduz castle and Planken	web:523f0a82372639fc	read by hand, by an agent, 2026-09-27	2026-09-27	page shows no capital, type, code or date about the unit itself
 LI-06	li-ru	medium	at Vaduz castle and Ruggell	web:834274a7901d43bd	read by hand, by an agent, 2026-09-27	2026-09-27	page shows no capital, type, code or date about the unit itself
@@ -1387,7 +1387,7 @@ RU-AMU	ru-28	high	Capital (Russian): Благовещенск | Blagovexensk •
 RU-MAG	ru-49	high	Capital: Магадан | Magadan	web:52ed96849ff57cfb	read by hand, by an agent, 2026-09-27	2026-09-27	agrees with the iso-crosswalk join at import
 RU-ME	ru-12	high	Capital (Russian): Йошкар-Ола | Ĭoŝkar-Ola • (English): Yoshkar-Ola	web:c5fed8de0bd2fecb	read by hand, by an agent, 2026-09-27	2026-09-27	agrees with the wikipedia-link join at import
 RU-MO	ru-13	high	Capital: Саранск | Saransk	web:4c5f27f908942d89	read by hand, by an agent, 2026-09-27	2026-09-27	agrees with the wikipedia-link join at import
-RUS.43_1	ru-mow	high	Capital (Russian): Москва | Moskva • (english): Moscow	web:be08b9b4aee2489c	read by hand, by an agent, 2026-09-27	2026-09-27	agrees with the wikipedia-link join at import; distinct from Moscow Oblast (ru-50)
+RU-MOW	ru-mow	high	Capital (Russian): Москва | Moskva • (english): Moscow	web:be08b9b4aee2489c	read by hand, by an agent, 2026-09-27	2026-09-27	agrees with the wikipedia-link join at import; distinct from Moscow Oblast (ru-50)
 RU-MOS	ru-50	high	Capital (Russian): Москва | Moskva • (English): Moscow	web:9854ab0f42ec00ab	read by hand, by an agent, 2026-09-27	2026-09-27	agrees with the iso-crosswalk join at import; distinct from Moscow City (ru-mow)
 RU-MUR	ru-51	high	Capital: Мурманск | Murmansk	web:6b193532b1969e74	read by hand, by an agent, 2026-09-27	2026-09-27	agrees with the iso-crosswalk join at import
 RU-NEN	ru-nen	high	Capital (Russian): Нарян-Мар | Narhân-Mar • (English): Naryan-Mar	web:929112ec7e6bf7b5	read by hand, by an agent, 2026-09-27	2026-09-27	agrees with the wikipedia-link join at import
@@ -1507,7 +1507,7 @@ SE-H	se-08	high	Kalmar, municipality (and county capital)	web:4615693e2906f4ec	r
 SE-G	se-07	high	Kronobergs län	web:380065a65ea689cb	read by hand, by an agent, 2026-09-27	2026-09-27	native heading matches placeOri exactly
 SY-RD	sy-rd	high	Rif Dimashq Governorate (Syria)	web:08bbc3b5a4a15c1f	read by hand, by an agent, 2026-09-27	2026-09-27	title states the type exactly; the page's own flag content is actually about Douma, a town within the governorate
 SY-HA	sy-ha	high	Muhafazah Al Hasakah	web:4b9dc5452006e841	read by hand, by an agent, 2026-09-27	2026-09-27	"heading gives the type (""Muhafazah"" = governorate) and matches the name"
-SYR.5_1	sy-di	high	Muhafazah Dimashq, Damascus Province	web:6a0b8e06b8a5fae6	read by hand, by an agent, 2026-09-27	2026-09-27	"heading gives the type (""Muhafazah"" = governorate/province) and matches the name"
+SY-DI	sy-di	high	Muhafazah Dimashq, Damascus Province	web:6a0b8e06b8a5fae6	read by hand, by an agent, 2026-09-27	2026-09-27	"heading gives the type (""Muhafazah"" = governorate/province) and matches the name"
 TD-BG	td-bg	high	Bahr el Gazel (sometimes also Barh el Gazel) is one of 23 provinces of Chad. It was created in 2008	web:653a0fe48abc3432	read by hand, by an agent, 2026-09-27	2026-09-27	
 TD-ND	td-ndj	medium	N'Djamena (Chad)	web:137190a36347a58b	read by hand, by an agent, 2026-09-27	2026-09-27	"title matches the capital city's own name (place=capital); no ""province"" type stated on the page"
 TD-BA	td-ba	high	Batha is one of 23 provinces of Chad.	web:bc89f1c32da11f67	read by hand, by an agent, 2026-09-27	2026-09-27	
@@ -1985,7 +1985,7 @@ PE-HUC	pe-h	high	Provinces Ambo Dos de Mayo Huacaybamba Huamalíes Huánuco Laur
 PE-ICA	pe-i	high	Provinces Chincha Ica Nazca Palpa Pisco	web:4e1cb033aa8545ee	read by hand, by an agent, 2026-10-22	2026-10-22	region page: its five provinces, the regional government's symbol contest; pe-ic/pe-ica are the province and district
 PE-JUN	pe-j	high	Provinces Chanchamayo Chupaca Concepción Huancayo Jauja Junín Satipo Tarma Yauli	web:4c1a8d978df61b70	read by hand, by an agent, 2026-10-22	2026-10-22	region page: its nine provinces
 PE-LIM	pe-l	high	Located in the central coast of the country, its capital is Huacho.	web:777b4e659432030c	read by hand, by an agent, 2026-10-22	2026-10-22	Lima Region (Lima Provincias), which the page says excludes Lima Province - the card's capital is Huacho
-PER.15_1	pe-li	high	In our archives there are two Lima flags, the city proper, and the Metropolitan city flag	web:2346fe58ce5e8dee	read by hand, by an agent, 2026-10-22	2026-10-22	Lima Province, governed by the Municipalidad de Lima Metropolitana (in the page's keywords); lists its districts Lima (Cercado), Independencia, Los Olivos, Pueblo Libre; pe-l is Lima Region
+PE-LMA	pe-li	high	In our archives there are two Lima flags, the city proper, and the Metropolitan city flag	web:2346fe58ce5e8dee	read by hand, by an agent, 2026-10-22	2026-10-22	Lima Province, governed by the Municipalidad de Lima Metropolitana (in the page's keywords); lists its districts Lima (Cercado), Independencia, Los Olivos, Pueblo Libre; pe-l is Lima Region
 PE-SAM	pe-o	high	Provinces Bellavista El Dorado Huallaga Lamas Mariscal Cáceres Moyobamba Picota Rioja San Martín Tocache	web:e02dad2816f6fa30	read by hand, by an agent, 2026-10-22	2026-10-22	region page: its ten provinces; pe-mt is San Martín province
 PE-PIU	pe-p	high	Provinces Ayabaca Huancabamba Las Lomas Morropón Paita Piura Sechura Sullana Talara	web:87e67a2ac881ba2f	read by hand, by an agent, 2026-10-22	2026-10-22	region page: its provinces (FOTW adds Las Lomas, a district); pe-pr is Piura province
 PE-LAM	pe-q	high	It is made of the three Provinces of Chiclayo (20 districts), Ferreñafe (6 districts) and Lambayeque (12 districts); the regional capital is the town of Chiclayo	web:37fa0462d02d5bd8	read by hand, by an agent, 2026-10-22	2026-10-22	region page; pe-lq is Lambayeque province

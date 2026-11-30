@@ -469,6 +469,7 @@ CV-SF	CPV.16_1	confirmed	the crosswalk's one-source Natural Earth key CV-SF, con
 CV-SL	CPV.11_1	agreed	the geometry crosswalk: agreed key CV-SL from geoBoundaries, Natural Earth and Overture
 CV-SM	CPV.18_1	agreed	the geometry crosswalk: agreed key CV-SM from geoBoundaries, Natural Earth and Overture
 CV-SO	CPV.17_1	confirmed	a one-source Overture key CV-SO, confirmed by a reading
+CV-SS	CPV.19_1	confirmed	geoBoundaries' and Overture's CV-SS, the same municipality on coarser ground, confirmed by a reading (code_keys.tsv)
 CV-SV	CPV.20_1	agreed	the geometry crosswalk: agreed key CV-SV from geoBoundaries, Natural Earth and Overture
 CV-TA	CPV.21_1	agreed	the geometry crosswalk: agreed key CV-TA from geoBoundaries, Natural Earth and Overture
 CV-TS	CPV.22_1	confirmed	the crosswalk's one-source Natural Earth key CV-TS, confirmed by a reading of the sources
@@ -972,6 +973,7 @@ JP-47	JPN.32_1	agreed	agreed key JP-47 from geoBoundaries and Overture, matched 
 KG-B	KGZ.1_1	agreed	the geometry crosswalk: agreed key KG-B from geoBoundaries, Natural Earth and Overture
 KG-C	KGZ.3_1	agreed	the geometry crosswalk: agreed key KG-C from geoBoundaries, Natural Earth and Overture
 KG-GB	KGZ.2_1	confirmed	the crosswalk's one-source Natural Earth key KG-GB, confirmed by a reading of the sources
+KG-GO	KGZ.6_1	confirmed	Overture's KG-GO, the same city on coarser ground, confirmed by a reading (code_keys.tsv)
 KG-J	KGZ.4_1	agreed	the geometry crosswalk: agreed key KG-J from geoBoundaries, Natural Earth and Overture
 KG-N	KGZ.5_1	agreed	the geometry crosswalk: agreed key KG-N from geoBoundaries, Natural Earth and Overture
 KG-O	KGZ.7_1	agreed	the geometry crosswalk: agreed key KG-O from geoBoundaries, Natural Earth and Overture
@@ -1086,8 +1088,10 @@ LC-07	LCA.7_1	agreed	agreed key LC-07 from geoBoundaries and Overture, matched o
 LC-08	LCA.8_1	agreed	agreed key LC-08 from geoBoundaries and Overture, matched on geometry
 LC-10	LCA.9_1	agreed	the geometry crosswalk: agreed key LC-10 from geoBoundaries, Natural Earth and Overture
 LC-11	LCA.10_1	agreed	agreed key LC-11 from geoBoundaries and Overture, matched on geometry
+LC-12	LCA.2_1	confirmed	geoBoundaries' and Overture's LC-12, the same district on coarser ground, confirmed by a reading (code_keys.tsv)
 LI-01	LIE.1_1	agreed	the geometry crosswalk: agreed key LI-01 from geoBoundaries, Natural Earth and Overture
 LI-02	LIE.2_1	confirmed	a one-source Overture key LI-02, confirmed by a reading
+LI-03	LIE.3_1	confirmed	geoBoundaries', Natural Earth's and Overture's LI-03, the same commune on coarser ground, confirmed by a reading (code_keys.tsv)
 LI-04	LIE.4_1	agreed	agreed key LI-04 from geoBoundaries and Overture, matched on geometry
 LI-05	LIE.5_1	agreed	agreed key LI-05 from geoBoundaries and Overture, matched on geometry
 LI-06	LIE.6_1	agreed	agreed key LI-06 from geoBoundaries and Overture, matched on geometry
@@ -1348,8 +1352,10 @@ MW-BA	MWI.1_1	confirmed	the crosswalk's one-source Natural Earth key MW-BA, conf
 MW-BL	MWI.2_1	confirmed	the crosswalk's one-source Natural Earth key MW-BL, confirmed by a reading of the sources
 MW-CK	MWI.3_1	confirmed	the crosswalk's one-source Natural Earth key MW-CK, confirmed by a reading of the sources
 MW-CR	MWI.4_1	confirmed	the crosswalk's one-source Natural Earth key MW-CR, confirmed by a reading of the sources
+MW-CT	MWI.5_1	confirmed	the register's code with no dataset key matching GADM's unit, confirmed by a reading (code_keys.tsv)
 MW-DE	MWI.6_1	confirmed	the crosswalk's one-source Natural Earth key MW-DE, confirmed by a reading of the sources
 MW-DO	MWI.7_1	confirmed	the crosswalk's one-source Natural Earth key MW-DO, confirmed by a reading of the sources
+MW-KR	MWI.8_1	confirmed	the register's code with no dataset key matching GADM's unit, confirmed by a reading (code_keys.tsv)
 MW-KS	MWI.9_1	confirmed	the crosswalk's one-source Natural Earth key MW-KS, confirmed by a reading of the sources
 MW-LI	MWI.11_1	confirmed	the crosswalk's one-source Natural Earth key MW-LI, confirmed by a reading of the sources
 MW-LK	MWI.10_1	confirmed	the crosswalk's one-source Natural Earth key MW-LK, confirmed by a reading of the sources
@@ -1438,9 +1444,12 @@ NR-04	NRU.4_1	confirmed	the geometry crosswalk's confirmed keys: one-source gb k
 NR-05	NRU.5_1	confirmed	the geometry crosswalk's confirmed keys: one-source gb key NR-05, confirmed by a reading
 NR-06	NRU.6_1	agreed	geometry crosswalk: agreed key NR-06 from gb ne
 NR-07	NRU.7_1	confirmed	the geometry crosswalk's confirmed keys: one-source gb key NR-07, confirmed by a reading
+NR-08	NRU.8_1	confirmed	the register's code with no dataset key matching GADM's unit, confirmed by a reading (code_keys.tsv)
 NR-09	NRU.9_1	confirmed	the geometry crosswalk's confirmed keys: one-source gb key NR-09, confirmed by a reading
 NR-10	NRU.10_1	confirmed	the geometry crosswalk's confirmed keys: one-source gb key NR-10, confirmed by a reading
 NR-11	NRU.11_1	confirmed	the geometry crosswalk's confirmed keys: one-source gb key NR-11, confirmed by a reading
+NR-12	NRU.12_1	confirmed	the register's code with no dataset key matching GADM's unit, confirmed by a reading (code_keys.tsv)
+NR-13	NRU.13_1	confirmed	the register's code with no dataset key matching GADM's unit, confirmed by a reading (code_keys.tsv)
 NR-14	NRU.14_1	agreed	geometry crosswalk: agreed key NR-14 from gb ne
 PE-AMA	PER.1_1	agreed	the geometry crosswalk: agreed key PE-AMA from geoBoundaries, Natural Earth and Overture
 PE-ANC	PER.2_1	agreed	the geometry crosswalk: agreed key PE-ANC from geoBoundaries, Natural Earth and Overture
@@ -1457,6 +1466,7 @@ PE-JUN	PER.12_1	agreed	the geometry crosswalk: agreed key PE-JUN from geoBoundar
 PE-LAL	PER.13_1	agreed	the geometry crosswalk: agreed key PE-LAL from geoBoundaries, Natural Earth and Overture
 PE-LAM	PER.14_1	agreed	the geometry crosswalk: agreed key PE-LAM from geoBoundaries, Natural Earth and Overture
 PE-LIM	PER.16_1	agreed	the geometry crosswalk: agreed key PE-LIM from geoBoundaries, Natural Earth and Overture
+PE-LMA	PER.15_1	confirmed	the register's code with no dataset key matching GADM's unit, confirmed by a reading (code_keys.tsv)
 PE-LOR	PER.17_1	agreed	the geometry crosswalk: agreed key PE-LOR from geoBoundaries, Natural Earth and Overture
 PE-MDD	PER.18_1	agreed	the geometry crosswalk: agreed key PE-MDD from geoBoundaries, Natural Earth and Overture
 PE-MOQ	PER.19_1	agreed	the geometry crosswalk: agreed key PE-MOQ from geoBoundaries, Natural Earth and Overture
@@ -1643,6 +1653,7 @@ RU-MAG	RUS.40_1	agreed	the geometry crosswalk: agreed key RU-MAG from geoBoundar
 RU-ME	RUS.41_1	agreed	the geometry crosswalk: agreed key RU-ME from geoBoundaries, Natural Earth and Overture
 RU-MO	RUS.42_1	agreed	the geometry crosswalk: agreed key RU-MO from geoBoundaries, Natural Earth and Overture
 RU-MOS	RUS.44_1	agreed	agreed key RU-MOS from geoBoundaries and Overture, matched on geometry
+RU-MOW	RUS.43_1	confirmed	geoBoundaries' and Overture's RU-MOW after the geometry repairs, confirmed by a reading (code_keys.tsv)
 RU-MUR	RUS.45_1	agreed	the geometry crosswalk: agreed key RU-MUR from geoBoundaries, Natural Earth and Overture
 RU-NEN	RUS.46_1	agreed	the geometry crosswalk: agreed key RU-NEN from geoBoundaries, Natural Earth and Overture
 RU-NGR	RUS.49_1	agreed	the geometry crosswalk: agreed key RU-NGR from geoBoundaries, Natural Earth and Overture
@@ -1855,6 +1866,7 @@ SZ-HH	SWZ.1_1	agreed	the geometry crosswalk: agreed key SZ-HH from geoBoundaries
 SZ-LU	SWZ.2_1	agreed	the geometry crosswalk: agreed key SZ-LU from geoBoundaries, Natural Earth and Overture
 SZ-MA	SWZ.3_1	agreed	the geometry crosswalk: agreed key SZ-MA from geoBoundaries, Natural Earth and Overture
 SZ-SH	SWZ.4_1	agreed	the geometry crosswalk: agreed key SZ-SH from geoBoundaries, Natural Earth and Overture
+SY-DI	SYR.5_1	confirmed	geoBoundaries', Natural Earth's and Overture's SY-DI after the geometry repairs, confirmed by a reading (code_keys.tsv)
 SY-DR	SYR.6_1	agreed	the geometry crosswalk: agreed key SY-DR from geoBoundaries, Natural Earth and Overture
 SY-DY	SYR.7_1	agreed	the geometry crosswalk: agreed key SY-DY from geoBoundaries, Natural Earth and Overture
 SY-HA	SYR.1_1	agreed	the geometry crosswalk: agreed key SY-HA from geoBoundaries, Natural Earth and Overture

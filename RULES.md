@@ -363,7 +363,8 @@ English, `placeOri` is the English name, with its type word included: Ghana's `O
 <a id="qualifiers"></a>
 ### Qualifiers
 
-Settled 2026-09-07. A qualifier is derived, not typed.
+Settled 2026-09-07. A qualifier is derived, not typed. Native fields carry none typed: the six typed into `placeOri` (US-FL, US-GA, BR-AM, VE-L, VE-T, VE-Z) were
+stripped (ruled 2026-11-29 by Jens Nordmark (@nordmarj)).
 
 - **Where two answers collide, a qualifier separates them**:
 
@@ -982,6 +983,9 @@ registry assigns to the unit itself.**
 
 - **The name and code that ISO 4217 List One lists for the entity**, with the name in English: `Swedish krona
   (SEK)` (ruled 2026-09-30 by Jens Nordmark (@nordmarj)).
+- <a id="currency-name"></a>**The English name is the currency's English Wikipedia article title**, its country
+  adjective included: `Afghan afghani (AFN)`, `Ukrainian hryvnia (UAH)`, `Tongan paʻanga (TOP)`, never List One's
+  bare name (ruled 2026-11-29 by Jens Nordmark (@nordmarj)).
 - **A dependency's own issue counts where List One gives it a code**: `Falkland Islands pound (FKP)`.
 - **Where List One gives the local issue no code of its own, the entity's listed currency is written.** The
   Jersey, Guernsey and Manx pounds are written `Pound sterling (GBP)`.
@@ -1048,6 +1052,24 @@ Ruled 2026-09-26 by Jens Nordmark (@nordmarj).
   - Every look-alike at the same level is named, in any country, with no cap on the count. This replaced *the
     groups-of-two-or-three rule*. Pairs a learner can tell apart are not named.
   - **Look-alikes are found on the rendered pixels, never the filename.**
+- <a id="composed-captions"></a>**A caption naming other cards is composed at build time** (ruled 2026-11-29 by Jens Nordmark (@nordmarj)). The table
+  stores the named cards' codes; the build writes each one's current answer, listed as `Name (Country)` and joined
+  by commas and a final `and`: `Andalusia (Spain), Comayagua Department (Honduras) and …`. The build refuses a
+  caption that names a card no longer in the deck, or one that no longer has that picture.
+  - The stored form is `{CODE}`, `{flag: CODES}` or `{emblem: CODES}`, with a slot as `CODE@flag2`.
+  - A named card in the card's own country is written without its country, since the front hides the country
+    behind "Show country" (ruled the same day).
+  - A qualifier takes the country inside it: `Cartago (province, Costa Rica)`.
+- <a id="capital-city-caption"></a>**A shared emblem never names the answer** (ruled 2026-11-29 by Jens Nordmark (@nordmarj)): where the other holder is the
+  card's own capital, the caption reads `Also used by its capital city`, not `Also used by the city of X`.
+- <a id="namesake-capitals"></a>**The capital caption (`descCapital`) tells the same city from a namesake by
+  distance** (ruled 2026-11-29 by Jens Nordmark (@nordmarj)):
+  - another card of the same level whose capital lies within 15 km of this one's `capitalCoord` has the same city:
+    `; also the capital of X` (Brussels, Chandigarh, Simferopol). Measured over the 109 pairs on 2026-11-29: the
+    same cities lie 0-4.9 km apart, the nearest namesakes (Żebbuġ on Malta and on Gozo) 28.8 km; the threshold was
+    ruled 2026-11-29 by Jens Nordmark (@nordmarj), "15 km", over the "about 30 km" first proposed;
+  - a farther one is a namesake: `; a city of the same name is the capital of X`, or `; cities of the same name are
+    the capitals of X and Y`; a distance that cannot be measured is worded as a namesake.
 
 <a id="note-field"></a>
 ### The `note` field (the note ruling)
@@ -1062,6 +1084,9 @@ Ruled 2026-09-26 by Jens Nordmark (@nordmarj); widened 2026-09-30.
   - a shared flag.
 - A first-person remark imported from geosiwk is rewritten as cited context where it carries a needed fact, and
   dropped otherwise.
+- **A note is a sentence, and ends with a full stop**, which the build adds where the cell has none (ruled 2026-11-29 by Jens Nordmark (@nordmarj)).
+- **The project's own map words stay out of learner text**: a note or caption says "territory", never "ground"
+  (ruled 2026-11-29 by Jens Nordmark (@nordmarj)).
 
 <a id="mem"></a>
 ### `mem`
@@ -1245,7 +1270,8 @@ non-commercially.**
   - **So is a flag or emblem known to exist with no usable file.** Its reason says where it was seen (Facebook
     only, a dead site, an unsourced drawing, no licence, below the crop floor).
 - <a id="emblem-is-flags-charge"></a>**An emblem that exists only as the central charge of the flag the card
-  draws is left empty, decided** (ruled 2026-10-18 by Jens Nordmark (@nordmarj)). It is not repeated.
+  draws is left empty, decided** (ruled 2026-10-18 by Jens Nordmark (@nordmarj)). It is not repeated. **So is an
+  emblem that is the flag itself in a frame** (Sri Lanka's LK-43, ruled 2026-11-29 by Jens Nordmark (@nordmarj)).
 - **A role whose only picture a ruling dropped is decided**, and its reason names the ruling. A flag whose only
   device is a dropped logo goes with it.
 - **Country blocks** (each by Jens Nordmark (@nordmarj)). The tier is written per row; these set the pattern:
@@ -1332,6 +1358,9 @@ Ruled 2026-09-26 by Jens Nordmark (@nordmarj).
 - **Initials are the name**: `РС`, `SP`, `N★C`. <a id="gpaa-cers-rule"></a>**A unit's seal may write its
   initials together with its type words** (`GPAA`, `CERS`, `PTRC`). From four letters, these count as the name
   too (ruled 2026-10-06 by Jens Nordmark (@nordmarj); *the GPAA/CERS rule*).
+- **The rest of an official long name is the name too** (PH-14's `…MUSLIM MINDANAO`, GUM.16_1's `TUMON - HARMON`),
+  **and so is a motto's word that names the place** (La Paz's `PAZ`) (ruled 2026-11-29 by Jens Nordmark (@nordmarj)). An authority's initials with its type
+  words are masked like a seal's (PH-00's `MMDA`).
 - **Another form of the name is masked only if a learner could read the answer off it**: `MNI SOTA` is masked;
   `CALPE` is not. `M.T.S.N.` is not the name (2026-09-29).
 - **Lettering in a script that no recogniser reads is still lettering.** It is masked by hand and checked by
@@ -1522,6 +1551,10 @@ Ruled 2026-10-13 by Jens Nordmark (@nordmarj). **Natural Earth's Antarctic ice s
 - <a id="held-ground"></a>**A card is framed on the ground it holds** (ruled 2026-10-22 by Jens Nordmark
   (@nordmarj)). A part of its land at least half inside an area another state holds is left out of its framing,
   but is still drawn and hatched. The exception is a card where such parts are half its land or more.
+- <a id="frame-growth"></a>**The canvas growth counts the card's own region** (ruled 2026-11-29 by Jens Nordmark
+  (@nordmarj); the cards `frame_growth_cards.tsv` lists). A canvas grows until land fills 5% of it. On the listed
+  cards the card's own region counts toward that 5%, not only the land around it, so the cards of one frame share
+  one canvas: GD-01 at 68 km instead of 445, Fiji's divisions at 673 km instead of 6,000.
 - `outlying_cards.tsv` lists the cards these rules change.
 
 <a id="panels"></a>
@@ -1542,6 +1575,13 @@ Ruled 2026-10-13 by Jens Nordmark (@nordmarj). **Natural Earth's Antarctic ice s
   - A detail frame drawn replaces the main map's ring.
   - A detail frame reaching past the main map is cut at its edge, for the cards `frame_clip_cards.tsv` lists
     (2026-11-12).
+- <a id="part-rings"></a>**Small parts the main map's mark leaves out are ringed** (ruled 2026-11-29 by Jens
+  Nordmark (@nordmarj); the cards `part_ring_cards.tsv` lists, 80 cards measured over the world).
+  - The region's land is grouped, parts within 60 px of each other in one group.
+  - A group too small to read whose centre neither the drawn detail frame nor the card's ring covers gets a ring
+    of its own, sized and capped as the card's ring: Fernando de Noronha on Brazil, the Tuamotus on French
+    Polynesia.
+  - The rings are drawn over the map, never into its base.
 - **Natural Earth's Pacific Groupings are not drawn** (2026-11-01).
 - <a id="panel-rings"></a>**The detail panel's rings** (ruled 2026-10-17 by Jens Nordmark (@nordmarj); the
   cards `panel_ring_cards.tsv` lists):
@@ -1552,6 +1592,8 @@ Ruled 2026-10-13 by Jens Nordmark (@nordmarj). **Natural Earth's Antarctic ice s
   Jens Nordmark (@nordmarj); the cards `panel_zoom.tsv` lists).
   - **The floor.** A region under 45 px takes the widest floor of 30/20/15/10/7.5/5/3/2 km that gives it about
     60 px while keeping the whole region.
+  - **The 45 px test measures the region's largest part**, not its whole span (ruled 2026-11-29 by Jens Nordmark
+    (@nordmarj)). A small island with a far islet passed on its whole span.
   - **Overture's coast.** An `overture` row draws the panel from Overture's land, divided among the units by
     their polygons. Land within 400 m of a unit is that unit's; land further from every unit is nobody's.
   - **Reefs.** A reef is the card's only where it touches the card's land and no other land. Land that is
@@ -1939,3 +1981,4 @@ field the cell is about tells you which one applies.
 | 2026-11-17 | [`#why` content-only](#dash-sentinel); [if official, it is kept](#portugal-ruling); [Ghana convention confirmed](#ghana-convention); [IPA rulings](#ipa-2026-11-17); Palestine's governorates' flags and emblems; edges between datasets accepted |
 | 2026-11-19 | [Null Island](#null-island) |
 | 2026-11-22 | [capital qualifier](#capital-qualifier-rule); [Indian English](#indian-english-ruling); [language names](#language-name-rule); [Siachen](#siachen-ruling); [Abkhazia](#abkhazia-ruling); [GADM's attribution](#gadm-credit) |
+| 2026-11-29 | [currency names](#currency-name); [composed captions](#composed-captions); [its capital city](#capital-city-caption); [namesake capitals](#namesake-capitals); notes end with a full stop; long names, mottos and initials masked; framed flag as emblem; typed native qualifiers stripped; [part rings](#part-rings); [frame growth](#frame-growth); panel zoom on the largest part; Jan Mayen shows NO-22 |
