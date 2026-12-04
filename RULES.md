@@ -1128,6 +1128,11 @@ emblem looks as it does, as a hook to remember the picture by.
   2026-12-02). A site that bars only ClaudeBot, the training crawler, may be fetched. A site that bars Claude-User
   or every agent, or whose robots.txt can't be read, is never fetched. A URL that a fetched page cites may be
   listed in `#why` without being fetched.
+  - **Only robots.txt binds** (ruled 2026-12-04 by Jens Nordmark (@nordmarj)): a `Content-Signal` header such as
+    kenyalaw.org's `ai-input=no` does not bar a Claude-User fetch that robots.txt allows. The six Kenyan county
+    Acts the run had left unread (Nyandarua, Turkana, Nakuru, Mombasa, Trans-Nzoia, Uasin Gishu) were sought the
+    same day, but kenyalaw.org's robots.txt then answered 403, which bars the fetch, and no other host serves them:
+    they are on the hand-read list, and their slots stay as they were.
 - **A saved PDF is a download** (ruled 2026-12-04 by Jens Nordmark (@nordmarj)). Where WebFetch can't read a PDF
   and saves the file instead, reading that file, or text extracted from it on this computer, counts as downloading
   it, which needs the owner's yes per file. A row that rests only on such a reading is not merged; the PDF goes on
@@ -2058,3 +2063,4 @@ field the cell is about tells you which one applies.
 | 2026-12-01 | [picture meanings](#picture-meanings): where they show, one field per slot, official first, countries first |
 | 2026-12-02 | [picture meanings](#picture-meanings): no name opener, 20-35 words; the `history` basis; a quoted official text counts |
 | 2026-12-02 | [picture meanings](#picture-meanings): a cited official text counts; robots read for Claude-User; subdivisions from SE, NO, FI, DE on; the import steps for the release |
+| 2026-12-04 | [picture meanings](#picture-meanings): a saved PDF is a download; a library's or museum's text is not the unit's own; the coextensive-capital ruling extended; the robots check read longest-rule-first, the agents' reading standing; only robots.txt binds |
