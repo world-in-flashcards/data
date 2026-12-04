@@ -209,6 +209,7 @@ only a map and a name gives one card.
 | `capitalEng`, `capitalOri` | the capital's English and native name ([Capitals](#capitals)) | in the table |
 | `placeIPA`, `capitalIPA` | the pronunciation of the native names ([IPA](#ipa)) | in the table |
 | `descFlag1..5`, `descEmblem1..2` | captions ([Captions](#captions)) | in the table; the level label is generated |
+| `flagMeaning1..5`, `emblemMeaning1..2` | why each picture looks as it does ([Picture meanings](#picture-meanings)) | in the table |
 | `flag1..5`, `emblem1..2`, `…Full` | the pictures, masked on the question side and unmasked in `…Full` | generated from files |
 | `map`, `questionMap`, `mapCredit` | the map, the map for the tap-the-region card, and its OpenStreetMap credit | generated |
 | `note` | short context the answer needs ([The note field](#note-field)) | in the table |
@@ -1088,6 +1089,75 @@ Ruled 2026-09-26 by Jens Nordmark (@nordmarj); widened 2026-09-30.
 - **The project's own map words stay out of learner text**: a note or caption says "territory", never "ground"
   (ruled 2026-11-29 by Jens Nordmark (@nordmarj)).
 
+<a id="picture-meanings"></a>
+### Picture meanings (`flagMeaning1..5`, `emblemMeaning1..2`)
+
+Proposed and ruled 2026-12-01 by Jens Nordmark (@nordmarj); details ruled 2026-12-02. A short text on why a flag or
+emblem looks as it does, as a hook to remember the picture by.
+
+- **Where it shows:** only on the answer side of that picture's own card, and on the website. It never shows on a
+  question side, because the explanation usually names the answer.
+- **One field per picture slot:** `flagMeaning1..5` and `emblemMeaning1..2`, beside `descFlag1..5` and
+  `descEmblem1..2`. Each card shows only its own picture's text.
+- **The text:**
+  - It is in the project's own words, never quoted, and is 20-35 words long.
+  - It is one or two sentences, ending with a full stop.
+  - It opens with the picture's elements, not with the place's name, which the back already shows. The name appears
+    only where the sentence needs it.
+  - A secondary slot says only what sets it apart (a naval ensign, a reverse side, the lesser arms).
+- **Official first, popular readings marked.**
+  - The text rests on the adopting law, the constitution or a government page where one exists, and otherwise on
+    Flags of the World or on Wikipedia's cited text.
+  - A reading that no official source gives is worded as such: "often read as …", "popularly said to …".
+  - Where the official definition and the common story differ, the text gives the official one.
+- **The basis of each text** is recorded in the pilot and run files, not in a note field:
+  - `official`: an official text states it;
+  - `mixed`: partly official, partly popular;
+  - `popular`: no official source gives it;
+  - `history`: a cited account of how the design came about, with no claim about what it stands for (ruled
+    2026-12-02).
+
+  Only a `popular` or `mixed` text carries the marker.
+- **An official text seen only in a quotation counts as official** where the quoting source names the law or
+  statement (ruled 2026-12-02). `#why` says, for example, "as quoted by FOTW", and links the original too where it is
+  online.
+- **A government text seen only as a citation counts as official** where a cited source, such as Wikipedia,
+  attributes the meaning to that text and the text itself can't be fetched (ruled 2026-12-02). `#why` names the
+  citing source and links the cited text.
+- **Robots:** a site's robots.txt is read for Claude-User, the agent that fetches on a user's behalf (ruled
+  2026-12-02). A site that bars only ClaudeBot, the training crawler, may be fetched. A site that bars Claude-User
+  or every agent, or whose robots.txt can't be read, is never fetched. A URL that a fetched page cites may be
+  listed in `#why` without being fetched.
+- **A saved PDF is a download** (ruled 2026-12-04 by Jens Nordmark (@nordmarj)). Where WebFetch can't read a PDF
+  and saves the file instead, reading that file, or text extracted from it on this computer, counts as downloading
+  it, which needs the owner's yes per file. A row that rests only on such a reading is not merged; the PDF goes on
+  the list of sources to read by hand.
+- **A library's or museum's text is not the unit's own** (ruled 2026-12-04 by Jens Nordmark (@nordmarj)). A
+  public body's library or museum, a prefectural library's reference answer or a state museum's page, describes
+  the symbols; it does not set them. A meaning that rests on it is `popular`, unless it quotes the official text by
+  name.
+- **The final robots check** (ruled 2026-12-04 by Jens Nordmark (@nordmarj)): `robots_check.py` may read the
+  robots.txt of every domain the merged rows cite, one request per domain, for Claude-User. It is a second look
+  after the agents' own checks; a domain it finds barred or unreadable has its rows re-sourced.
+  - **The longest rule wins** (ruled 2026-12-04 by Jens Nordmark (@nordmarj)): a robots.txt is read as RFC 9309
+    and Google read it, so the longest matching rule decides and `Allow` wins a tie; a reader that takes the first
+    rule in the file is wrong. On the 2026-12-04 check, Python's first-match parser flagged 20 read pages (Seoul,
+    Daejeon, njt.jog.gov.hu, Kabar, Nigerian Finder, Mamoudzou, Tristan da Cunha) that a longer `Allow` covers:
+    they stay.
+  - **A robots.txt the script cannot read does not undo the agents' reading** (ruled 2026-12-04 by Jens Nordmark
+    (@nordmarj)): on the 2026-12-04 check the script could not read 343 domains' robots.txt (certificate chains
+    Python does not complete, 403s and HTML pages served to a script, timeouts); the agents had read each one with
+    WebFetch before fetching, and their reading stands. The report lists the domains.
+- **Countries first, then subdivisions** (ruled 2026-12-02). The subdivisions follow country by country. In the
+  owner's words, "Subdivisions are the hard ones to remember, due to their number and lesser prominence." The first
+  batch is Sweden, Norway, Finland and Germany, and the run then keeps going, country by country (ruled 2026-12-02).
+- **Updating to the release that adds these fields** takes two import options: tick "Merge note types" and set
+  "Update notes" to "Always" (ruled 2026-12-02). Tested on a scratch collection with Anki 26.9.2's own library:
+  - With these options, every note updates and review history is kept. The next sync is a one-way full sync.
+  - With the default options, no note updates and Anki adds an empty second note type.
+  - Releases after that one update with the default options again.
+  - The release notes and the decks README give the steps.
+
 <a id="mem"></a>
 ### `mem`
 
@@ -1135,6 +1205,9 @@ geosiwk's maintainer notes there were dropped (2026-11-15).
   Mariehamn's sub-region is the town. Whether the two coincide is settled from the ground.
   - León's and Rivas's departments in Nicaragua take their capital city's arms as shared (ruled 2026-10-19 by
     Jens Nordmark (@nordmarj)), since the departments have no government of their own.
+  - **Extended to every department with no government of its own** (ruled 2026-12-04 by Jens Nordmark
+    (@nordmarj)): El Salvador's departments, and Nicaragua's other departments (among them Jinotega, Boaco,
+    Estelí, Managua, Granada and Nueva Segovia), take their capital's flag and arms where they use them.
 - <a id="capital-rule"></a>**Otherwise the capital's file is not the region's** (*the capital rule*). A file
   the region's own Wikidata item names counts as the region's. So does a filename carrying the unit type or
   the region's name. Sofia Province is still refused its city's flag.
@@ -1982,3 +2055,6 @@ field the cell is about tells you which one applies.
 | 2026-11-19 | [Null Island](#null-island) |
 | 2026-11-22 | [capital qualifier](#capital-qualifier-rule); [Indian English](#indian-english-ruling); [language names](#language-name-rule); [Siachen](#siachen-ruling); [Abkhazia](#abkhazia-ruling); [GADM's attribution](#gadm-credit) |
 | 2026-11-29 | [currency names](#currency-name); [composed captions](#composed-captions); [its capital city](#capital-city-caption); [namesake capitals](#namesake-capitals); notes end with a full stop; long names, mottos and initials masked; framed flag as emblem; typed native qualifiers stripped; [part rings](#part-rings); [frame growth](#frame-growth); panel zoom on the largest part; Jan Mayen shows NO-22 |
+| 2026-12-01 | [picture meanings](#picture-meanings): where they show, one field per slot, official first, countries first |
+| 2026-12-02 | [picture meanings](#picture-meanings): no name opener, 20-35 words; the `history` basis; a quoted official text counts |
+| 2026-12-02 | [picture meanings](#picture-meanings): a cited official text counts; robots read for Claude-User; subdivisions from SE, NO, FI, DE on; the import steps for the release |
