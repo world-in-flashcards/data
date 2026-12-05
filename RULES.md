@@ -987,6 +987,10 @@ registry assigns to the unit itself.**
 - <a id="currency-name"></a>**The English name is the currency's English Wikipedia article title**, its country
   adjective included: `Afghan afghani (AFN)`, `Ukrainian hryvnia (UAH)`, `Tongan paʻanga (TOP)`, never List One's
   bare name (ruled 2026-11-29 by Jens Nordmark (@nordmarj)).
+- **Two codes of one cell never share a name** (ruled 2026-12-06 by Jens Nordmark (@nordmarj)). Where one article
+  covers both, each takes the English Wikipedia redirect title that names it: Venezuela's `Venezuelan sovereign
+  bolívar (VES) / Venezuelan digital bolívar (VED)`, both under the article `Venezuelan bolívar`, which List One
+  names `Bolívar Soberano` twice.
 - **A dependency's own issue counts where List One gives it a code**: `Falkland Islands pound (FKP)`.
 - **Where List One gives the local issue no code of its own, the entity's listed currency is written.** The
   Jersey, Guernsey and Manx pounds are written `Pound sterling (GBP)`.
@@ -2078,3 +2082,4 @@ field the cell is about tells you which one applies.
 | 2026-12-02 | [picture meanings](#picture-meanings): a cited official text counts; robots read for Claude-User; subdivisions from SE, NO, FI, DE on; the import steps for the release |
 | 2026-12-04 | [picture meanings](#picture-meanings): a saved PDF is a download; a library's or museum's text is not the unit's own; the coextensive-capital ruling extended; the robots check read longest-rule-first, the agents' reading standing; only robots.txt binds |
 | 2026-12-05 | [Internet domain cards](#cctld): two card types appended to the Region note type, both ways, the usual place answer, in ::Regions, with the next release and its import steps |
+| 2026-12-06 | [Internet domain cards](#cctld): no note on the `place -> domain` back; [currency](#currency-name): two codes of one cell never share a name (Venezuela) |
