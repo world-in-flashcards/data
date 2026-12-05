@@ -1011,6 +1011,19 @@ registry assigns to the unit itself.**
 - **Only a domain that IANA classes as country-code**, ASCII only. Internationalised ccTLDs are skipped, so
   Russia is `.ru`, not `.ru / .рф`.
 - A domain never delegated is not written (`.xk`, `.bl`, `.eh`).
+- **Internet domain cards** (ruled 2026-12-05 by Jens Nordmark (@nordmarj)), from the filled `ccTld` cells: 245
+  domains on 2026-12-05 (244 countries and territories and Ascension's `.ac`), each held by one unit, all in IANA's
+  Root Zone Database that day:
+  - two card types of the Region note type, appended after its others so no card's ord moves: `domain -> place`
+    and `place -> domain`. A note gets them only where its `ccTld` is filled. The owner weighed a separate Basic
+    note type and chose these: the cards share the note's fields and its review history;
+  - both ways: the domain asks for the place (`.ch` -> Switzerland) and the place for the domain;
+  - the back of `domain -> place` is the usual place answer of the text and map cards; `place -> domain` names the
+    place as `place -> capital` does and answers with the domain, its mnemonic and the fold, without the place's
+    note, which is about the place and not its domain (ruled 2026-12-06 by Jens Nordmark (@nordmarj));
+  - the cards are in `World in Flashcards::Regions`, beside the note's other cards;
+  - they ship with the next release. Adding card types changes the note type, so its notes carry the import steps
+    of 2026-12-02: "Merge note types" and "Update notes: Always".
 
 <a id="registry-none"></a>
 ### No value of its own
@@ -2064,3 +2077,4 @@ field the cell is about tells you which one applies.
 | 2026-12-02 | [picture meanings](#picture-meanings): no name opener, 20-35 words; the `history` basis; a quoted official text counts |
 | 2026-12-02 | [picture meanings](#picture-meanings): a cited official text counts; robots read for Claude-User; subdivisions from SE, NO, FI, DE on; the import steps for the release |
 | 2026-12-04 | [picture meanings](#picture-meanings): a saved PDF is a download; a library's or museum's text is not the unit's own; the coextensive-capital ruling extended; the robots check read longest-rule-first, the agents' reading standing; only robots.txt binds |
+| 2026-12-05 | [Internet domain cards](#cctld): two card types appended to the Region note type, both ways, the usual place answer, in ::Regions, with the next release and its import steps |
