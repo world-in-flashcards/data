@@ -999,6 +999,13 @@ registry assigns to the unit itself.**
   `Haitian gourde (HTG) / US dollar (USD)`.
 - **List One's fund codes (IsFund) are left out** (ruled 2026-10-05 by Jens Nordmark (@nordmarj)), such as
   Bolivia's Mvdol and Switzerland's WIR.
+- **The currency card** (ruled 2026-12-06 by Jens Nordmark (@nordmarj)): one card type of the Region note type,
+  `place -> currency`, appended after the domain cards so no card's ord moves; 246 cards on 2026-12-06, one per
+  filled `currency` cell (country cards only; seven with several currencies, all written on the back).
+  - One way only: a currency is often shared (the euro by 36 country cards), so it cannot ask for one place.
+  - Built as `place -> domain`: the place named as on `place -> capital`, the cell's whole value as the answer, the
+    mnemonic and the fold, without the place's note.
+  - In `World in Flashcards::Regions`, with the next release and its import steps, as the domain cards.
 
 <a id="calling-code"></a>
 ### `callingCode`
@@ -2082,4 +2089,4 @@ field the cell is about tells you which one applies.
 | 2026-12-02 | [picture meanings](#picture-meanings): a cited official text counts; robots read for Claude-User; subdivisions from SE, NO, FI, DE on; the import steps for the release |
 | 2026-12-04 | [picture meanings](#picture-meanings): a saved PDF is a download; a library's or museum's text is not the unit's own; the coextensive-capital ruling extended; the robots check read longest-rule-first, the agents' reading standing; only robots.txt binds |
 | 2026-12-05 | [Internet domain cards](#cctld): two card types appended to the Region note type, both ways, the usual place answer, in ::Regions, with the next release and its import steps |
-| 2026-12-06 | [Internet domain cards](#cctld): no note on the `place -> domain` back; [currency](#currency-name): two codes of one cell never share a name (Venezuela) |
+| 2026-12-06 | [Internet domain cards](#cctld): no note on the `place -> domain` back; [currency](#currency-name): two codes of one cell never share a name (Venezuela); [the currency card](#currency), `place -> currency`, one way |
