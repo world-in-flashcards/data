@@ -1047,6 +1047,23 @@ registry assigns to the unit itself.**
   - **An ITU note naming the unit gives it the code**, though it shares it: Christmas Island and the Cocos Islands
     `+61` (note i), Mayotte and the French Southern Territories `+262` (note j), Norfolk Island and the Australian
     Antarctic Territory `+672` (note g). A unit no ITU text names stays `-` ([No value of its own](#registry-none)).
+- <a id="calling-code-cards"></a>**The calling code cards** (ruled 2026-12-06 by Jens Nordmark (@nordmarj)): two
+  card types of the Region note type, `calling code -> place` and `place -> calling code`, appended after the
+  currency card so no card's ord moves; one of each per filled `callingCode` cell, 242 on 2026-12-06 (four of them
+  subdivisions: Bonaire, Saba and Sint Eustatius `+599 7/4/3`, Ascension `+247`).
+  - **Both ways, a shared code included.** Twenty notes share a code with another (`+7` Russia and Kazakhstan,
+    `+61` Australia, Christmas Island and the Cocos Islands, ...). Their `calling code -> place` cards are not left
+    out or merged: a generated field, `callingCodeShared` (field 64), names the other places of the same code, and
+    the back shows it under the answer (`Also: Kazakhstan`), so the card is one-to-several with no special
+    handling. It is empty where the code is the note's alone. It is derived on every build from the whole table's
+    `callingCode`, joined on the codes (never typed, so it cannot drift); where the note has several codes, each
+    name carries the one it shares (Saint Helena: `Also: Ascension Island (+247)`). A NANP area code is its own
+    code, never shared with a bare `+1`.
+  - **The code as stored** is asked and answered, the NANP area code included (`+1 264` Anguilla).
+  - **Built as the domain cards**: `calling code -> place` answers with the place, its note and the map;
+    `place -> calling code` names the place as `place -> capital` does and answers with the cell's whole value, the
+    mnemonic and the fold, without the place's note.
+  - In `World in Flashcards::Regions`, with the next release and its import steps, as the domain cards.
 
 <a id="cctld"></a>
 ### `ccTld`
@@ -2121,4 +2138,4 @@ field the cell is about tells you which one applies.
 | 2026-12-02 | [picture meanings](#picture-meanings): a cited official text counts; robots read for Claude-User; subdivisions from SE, NO, FI, DE on; the import steps for the release |
 | 2026-12-04 | [picture meanings](#picture-meanings): a saved PDF is a download; a library's or museum's text is not the unit's own; the coextensive-capital ruling extended; the robots check read longest-rule-first, the agents' reading standing; only robots.txt binds |
 | 2026-12-05 | [Internet domain cards](#cctld): two card types appended to the Region note type, both ways, the usual place answer, in ::Regions, with the next release and its import steps |
-| 2026-12-06 | [Internet domain cards](#cctld): no note on the `place -> domain` back; [currency](#currency-name): two codes of one cell never share a name (Venezuela); [the currency card](#currency), `place -> currency`, one way; [currency recordings](#currency-audio), each button beside its own currency; [calling codes](#calling-code): a reservation by name counts (+970), bare codes outside the NANP, an ITU note naming the unit counts |
+| 2026-12-06 | [Internet domain cards](#cctld): no note on the `place -> domain` back; [currency](#currency-name): two codes of one cell never share a name (Venezuela); [the currency card](#currency), `place -> currency`, one way; [currency recordings](#currency-audio), each button beside its own currency; [calling codes](#calling-code): a reservation by name counts (+970), bare codes outside the NANP, an ITU note naming the unit counts; [the calling code cards](#calling-code-cards), both ways, a shared code naming the other places |
