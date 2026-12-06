@@ -962,6 +962,28 @@ rules of the native table apply, with these differences:
 - An MP3 original counts as its own transcode.
 - The Voice of America Pronunciation Guide's public-domain MP3s are a source, each credited to its entry page.
 
+<a id="currency-audio"></a>
+### Currency recordings (the rule of 2026-12-06)
+
+Ruled 2026-12-06 by Jens Nordmark (@nordmarj). One field, appended, holds an English recording of each currency in
+the `currency` cell, by the English rule above:
+
+- the whole English name where it is recorded (`Swedish krona`), else its unit word, the name less its country
+  word (`krona`, `rupee`);
+- it plays beside the currency on the back of `place -> currency` only, never in the fold, where Anki's autoplay
+  would play it on every back.
+- After the first measurement (130 of 155 currencies recorded), ruled the same day:
+  - **English Wiktionary's accent label on a file counts as its variety**, as its title or Wikidata does: Lingua
+    Libre's Southern England recordings rank as UK.
+  - **A recording of another word is not the currency's**, even where a dictionary heads the entry with it:
+    Uzbekistan's som (`sum`) and Zimbabwe Gold (`gold`) have none.
+  - **One button per recording**: where two currencies of a cell share a file (Venezuela's two bolívars), it plays
+    once.
+  - **Each button beside its own currency**: the build writes the answer line, the cell's currencies in its order,
+    each followed by its recording's button where it has one (`Indian rupee (INR) ▶ / Bhutanese ngultrum (BTN)`);
+    the back shows that line, the plain cell where no currency of it is recorded. A button after the whole line
+    would sit beside the wrong currency. The cell and the fold are unchanged.
+
 ---
 
 <a id="registry-fields"></a>
@@ -1015,6 +1037,16 @@ registry assigns to the unit itself.**
 - **A North American Numbering Plan member takes `+1` and the area code(s) that identify it**: `+1 264`; `+1
   809 / +1 829 / +1 849` (ruled 2026-09-30 by Jens Nordmark (@nordmarj)). The United States and Canada take
   `+1`.
+- **The rulings of 2026-12-06** (by Jens Nordmark (@nordmarj)), after the whole column was measured against the ITU
+  list:
+  - **A code the ITU reserves for the unit by name counts as its own**: Palestine `+970` (the list's code 970,
+    "Reserved for the Palestinian Authority").
+  - **The other integrated plans keep the bare code**: Russia and Kazakhstan `+7`, Curaçao and the Caribbean
+    Netherlands `+599`, Norfolk Island and the Australian Antarctic Territory `+672`. Only the NANP members take
+    their area codes; a subdivision's range of its own (Bonaire `+599 7`) is unchanged.
+  - **An ITU note naming the unit gives it the code**, though it shares it: Christmas Island and the Cocos Islands
+    `+61` (note i), Mayotte and the French Southern Territories `+262` (note j), Norfolk Island and the Australian
+    Antarctic Territory `+672` (note g). A unit no ITU text names stays `-` ([No value of its own](#registry-none)).
 
 <a id="cctld"></a>
 ### `ccTld`
@@ -2089,4 +2121,4 @@ field the cell is about tells you which one applies.
 | 2026-12-02 | [picture meanings](#picture-meanings): a cited official text counts; robots read for Claude-User; subdivisions from SE, NO, FI, DE on; the import steps for the release |
 | 2026-12-04 | [picture meanings](#picture-meanings): a saved PDF is a download; a library's or museum's text is not the unit's own; the coextensive-capital ruling extended; the robots check read longest-rule-first, the agents' reading standing; only robots.txt binds |
 | 2026-12-05 | [Internet domain cards](#cctld): two card types appended to the Region note type, both ways, the usual place answer, in ::Regions, with the next release and its import steps |
-| 2026-12-06 | [Internet domain cards](#cctld): no note on the `place -> domain` back; [currency](#currency-name): two codes of one cell never share a name (Venezuela); [the currency card](#currency), `place -> currency`, one way |
+| 2026-12-06 | [Internet domain cards](#cctld): no note on the `place -> domain` back; [currency](#currency-name): two codes of one cell never share a name (Venezuela); [the currency card](#currency), `place -> currency`, one way; [currency recordings](#currency-audio), each button beside its own currency; [calling codes](#calling-code): a reservation by name counts (+970), bare codes outside the NANP, an ITU note naming the unit counts |
