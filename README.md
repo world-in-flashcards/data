@@ -57,6 +57,7 @@ card shows).
 | `code_repairs.tsv` | decided | codes a source gets wrong and what they should be: Natural Earth's valid codes on the wrong polygon, codes the register has since replaced, a factfile's misprint |
 | `level0_units.tsv` | decided | the country-level cards with no ISO code or no plain dataset row: the Antarctic claims, the de facto states, Rockall, Null Island and the rest, each with the dataset unit it is drawn from and a point it must cover |
 | `second_level_units.tsv` | decided | the second-level subdivisions that get cards of their own (Belgium's provinces): each card's code, the dataset and level that draw it, the dataset's unit, the first-level card it lies in, its category and a point it must cover |
+| `second_level_gaps.tsv` | decided | the gaps on a second level's maps that are first-level units of their own (the Brussels-Capital Region): the country, the first-level card, the dataset's unit, and a point inside it |
 | `claimant_units.tsv` | decided | the subdivision cards a claimant state draws over ground another state's card holds, each with how its ground is drawn |
 | `reorganised_units.tsv` | decided | units a reorganisation created that no dataset draws yet, carved or cut from the units that do |
 | `held_ground.tsv` | decided | ground drawn as one card's though its dataset files it elsewhere or nowhere: disputed areas that are whole cards, exclaves, land a release dropped |

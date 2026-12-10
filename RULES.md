@@ -1114,8 +1114,8 @@ Ruled 2026-09-26 by Jens Nordmark (@nordmarj).
   a description. *The 2026-09-26 normalisation* rewrote existing captions to this form. It applied the
   convention and was not a ruling on any single picture.
 - **The level is automatic** (ruled 2026-09-26 by Jens Nordmark (@nordmarj)). Every caption opens with `Flag of
-  a country or territory`, `Flag of a subdivision` or `Flag of an area within a country` (or `Emblem of …`),
-  composed when the deck is built. A flag or emblem question must have one answer.
+  a country or territory`, `Flag of a subdivision`, `Flag of an area within a country` or `Flag of a second-level
+  subdivision` (or `Emblem of …`), composed when the deck is built. A flag or emblem question must have one answer.
 - <a id="shared-flag-ruling"></a>**The shared-flag ruling** (2026-09-17, by Jens Nordmark (@nordmarj)). A
   genuinely shared flag names its other holders: `Also flown by Dubai`. This makes the answer unique.
 - <a id="near-duplicates"></a>**Near-duplicates are named only at their own level** (ruled 2026-09-26 by Jens
@@ -1596,6 +1596,22 @@ a threshold worked out when the map is drawn.**
 - <a id="other-area"></a>**A governed unit off the tier a country is drawn at takes a third level, "an area
   within a country"** (ruled 2026-11-16 by Jens Nordmark (@nordmarj)). The West Bank and Gaza are examples. It
   is drawn without the subdivisions inside it, as a country card is.
+- <a id="second-level"></a>**A country whose second tier is region-like gets cards for that tier too, a fourth
+  level, "a second-level subdivision"** (ruled 2026-12-08 by Jens Nordmark (@nordmarj)). Region-like means a
+  statutory tier with a government or an identity of its own, under a first tier of a few large regions.
+  Belgium's ten provinces are the first.
+  - `second_level_units.tsv` lists the tier's cards, one row each: the card's ISO 3166-2 code, the dataset and
+    level that draw it, and the first-level card it lies in.
+  - The first-level cards stay beside the new ones.
+  - Ground that no unit of the tier holds is a grey gap on the tier's maps, and a tap on it is a miss. The
+    Brussels-Capital Region belongs to no province, so it stays a first-level card only.
+  - Where every unit of the tier lies in one first-level unit, the tier's maps draw the borders between
+    first-level units heavier, at three times the weight of the tier's own (ruled 2026-12-09 by Jens Nordmark
+    (@nordmarj)): on the main map, in the detail panel and on the tap card's map. The edge of a gap is heavy
+    too where the gap is a first-level unit of its own, such as the Brussels-Capital Region;
+    `second_level_gaps.tsv` lists those gaps. There is still no tint of the parent unit.
+  - Where a new card's name collides with another card's, the derived qualifiers stand: `Luxembourg (Belgium)`
+    beside `Luxembourg (country)`, `Limburg (Belgium)` beside `Limburg (Netherlands)`.
 - <a id="repairs"></a>**Repairs are keyed on the defect, never on a region.** Each is guarded by a point from an
   independent source, and stops applying once the dataset is fixed. Examples:
   - Malta's MT-61/MT-63 swapped in geoBoundaries.
@@ -1853,8 +1869,11 @@ Ruled 2026-10-29 by Jens Nordmark (@nordmarj).
 
 Each ruled by Jens Nordmark (@nordmarj). Tags are derived from the code, never hand-written per card.
 
-- **Level** (2026-11-09; third level 2026-11-16): `WiF::level::country-or-territory`, `WiF::level::subdivision`,
-  `WiF::level::other-area`.
+- **Level** (2026-11-09; third level 2026-11-16; fourth level 2026-12-08): `WiF::level::country-or-territory`,
+  `WiF::level::subdivision`, `WiF::level::other-area`, `WiF::level::second-level-subdivision`.
+- **Region** (2026-12-08): a second-level card is also tagged under its first-level unit,
+  `WiF::country::Belgium::Flemish_Region`, and that unit's own card gains the same tag, so one search finds a
+  region with its provinces.
 - **Country** (2026-11-08): the country card's name, nested, with accents folded:
   `WiF::country::Sao_Tome_and_Principe`. A dependency's subdivisions carry the sovereign's tag too. Palestine
   has none, having no sovereign (2026-11-08), nor has the Siachen Glacier (2026-11-22).
@@ -2139,3 +2158,5 @@ field the cell is about tells you which one applies.
 | 2026-12-04 | [picture meanings](#picture-meanings): a saved PDF is a download; a library's or museum's text is not the unit's own; the coextensive-capital ruling extended; the robots check read longest-rule-first, the agents' reading standing; only robots.txt binds |
 | 2026-12-05 | [Internet domain cards](#cctld): two card types appended to the Region note type, both ways, the usual place answer, in ::Regions, with the next release and its import steps |
 | 2026-12-06 | [Internet domain cards](#cctld): no note on the `place -> domain` back; [currency](#currency-name): two codes of one cell never share a name (Venezuela); [the currency card](#currency), `place -> currency`, one way; [currency recordings](#currency-audio), each button beside its own currency; [calling codes](#calling-code): a reservation by name counts (+970), bare codes outside the NANP, an ITU note naming the unit counts; [the calling code cards](#calling-code-cards), both ways, a shared code naming the other places |
+| 2026-12-08 | [second level](#second-level): cards for a region-like second tier, Belgium's provinces first; the fourth level's tag and captions; the region tag; the grey gap; first-level borders drawn like the tier's own; the qualifiers kept |
+| 2026-12-09 | [second level](#second-level): first-level borders drawn heavier on the tier's maps where the tier nests, replacing the rule of 2026-12-08 |
