@@ -32,6 +32,7 @@ circuit	circuit	prefecture	wp: Hokkaido is a do, translated circuit
 city	city	city	
 city of republican significance	city of republican significance	city	added 2026-09-20: Astana, Almaty, Shymkent against their own names. `city` is what separates them from a region; the tier is on the card already, in `category`.
 city with special status	city with special status	city	added 2026-09-20: Kyiv and Sevastopol, each against its own oblast.
+collectivity with special status	collectivity with special status	collectivity	added 2026-12-11 for the category of FR-75C (Paris, ruled 2026-12-09), ruled 2026-12-11 by Jens Nordmark (@nordmarj): `collectivity`, the noun the French overseas collectivities already take, against `department`, the dataset's word, and `city`; Paris against its own capital.
 commissary	department	department	STALE: Colombia's comisarias became departments in 1991
 commune	commune	commune	
 constituent country	constituent country	country	GBR: ISO gives England/Scotland/Wales `country` and Northern Ireland `province`
