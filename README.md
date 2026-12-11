@@ -91,6 +91,7 @@ card shows).
 | `research.tsv` | bookkeeping | rows a reader flagged for a deeper pass, or as a unit no longer current |
 | `imported.tsv` | bookkeeping | every card field an import or a rule fill wrote; the coverage report counts these as imported, not checked |
 | `status.toml` | bookkeeping | how complete each country's fields are declared to be, per field group |
+| `second_level_planned.tsv` | bookkeeping | the second-level subdivisions planned and not yet built: each unit's ISO 3166-2 code where the register codes the tier, its country, its name as the source gives it, its Wikidata item and the first-level card it lies in; no card is built from a row |
 | `pcgn_bad_rows.tsv` | bookkeeping | rows of the PCGN Toponymic Factfiles known to be wrong (an error in the factfile or in reading it), which the generator skips |
 | `unit_types.tsv` | bookkeeping | retired (2026-09-19) and frozen: the early research on what English calls each country's unit types; a card's `category` cell now decides |
 
