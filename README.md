@@ -95,6 +95,15 @@ card shows).
 | `pcgn_bad_rows.tsv` | bookkeeping | rows of the PCGN Toponymic Factfiles known to be wrong (an error in the factfile or in reading it), which the generator skips |
 | `unit_types.tsv` | bookkeeping | retired (2026-09-19) and frozen: the early research on what English calls each country's unit types; a card's `category` cell now decides |
 
+**Where the fetched files come from**
+
+| file | kind | holds |
+|---|---|---|
+| `fetch_list.tsv` | generated | every map data file a deck build reads, boundaries, coasts and waters: its address, size, SHA-256, dataset and licence, and how it is got: `url` (a download), `member` (a file inside a listed zip) or `hand` (a person downloads it from the page named) |
+| `mirrors/` | generated | the indexes of the pages, pictures and recordings the project keeps copies of: address, hash, revision and title, and why each was kept. The copies themselves are not published, nor is the index of Flags of the World's pictures. `needed` says `build` where a deck build opens the file and `cited` where a table here cites the page |
+
+The generated files are written by a generator tool and never edited by hand. They have no byte-order mark, and a mirror's addresses, titles and credits are as their source gives them.
+
 All `.tsv` files are tab-separated UTF-8 with a byte-order mark, one row per line; `status.toml` is TOML.
 
 ### Reading `#why`
