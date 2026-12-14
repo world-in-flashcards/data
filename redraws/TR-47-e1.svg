@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TR-47 Mardin, emblem1: the governorship's logo redrawn - an eight-pointed star with a round lobe looped over each notch, point to point, one woven band, white on a teal disc. "T.C. MARDIN VALILIGI" under the device is left out (it names the region); the device is centred. Constructed geometrically (batches/B0/gen/tr47.py). Teal #12695c, white. Drawn by World in Flashcards Map Renderer, CC0. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <circle cx="256" cy="256" r="252" fill="#12695c"/>
+  <g fill="none" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt">
+    <path d="M256.00 174.00 L300.39 148.83 A47.94 47.94 0 1 1 363.17 211.61 L338.00 256.00" stroke="#12695c" stroke-width="31"/>
+    <path d="M256.00 174.00 L300.39 148.83 A47.94 47.94 0 1 1 363.17 211.61 L338.00 256.00" stroke="#ffffff" stroke-width="19"/>
+    <path d="M313.98 198.02 L363.17 211.61 A47.94 47.94 0 1 1 363.17 300.39 L313.98 313.98" stroke="#12695c" stroke-width="31"/>
+    <path d="M313.98 198.02 L363.17 211.61 A47.94 47.94 0 1 1 363.17 300.39 L313.98 313.98" stroke="#ffffff" stroke-width="19"/>
+    <path d="M338.00 256.00 L363.17 300.39 A47.94 47.94 0 1 1 300.39 363.17 L256.00 338.00" stroke="#12695c" stroke-width="31"/>
+    <path d="M338.00 256.00 L363.17 300.39 A47.94 47.94 0 1 1 300.39 363.17 L256.00 338.00" stroke="#ffffff" stroke-width="19"/>
+    <path d="M313.98 313.98 L300.39 363.17 A47.94 47.94 0 1 1 211.61 363.17 L198.02 313.98" stroke="#12695c" stroke-width="31"/>
+    <path d="M313.98 313.98 L300.39 363.17 A47.94 47.94 0 1 1 211.61 363.17 L198.02 313.98" stroke="#ffffff" stroke-width="19"/>
+    <path d="M256.00 338.00 L211.61 363.17 A47.94 47.94 0 1 1 148.83 300.39 L174.00 256.00" stroke="#12695c" stroke-width="31"/>
+    <path d="M256.00 338.00 L211.61 363.17 A47.94 47.94 0 1 1 148.83 300.39 L174.00 256.00" stroke="#ffffff" stroke-width="19"/>
+    <path d="M198.02 313.98 L148.83 300.39 A47.94 47.94 0 1 1 148.83 211.61 L198.02 198.02" stroke="#12695c" stroke-width="31"/>
+    <path d="M198.02 313.98 L148.83 300.39 A47.94 47.94 0 1 1 148.83 211.61 L198.02 198.02" stroke="#ffffff" stroke-width="19"/>
+    <path d="M174.00 256.00 L148.83 211.61 A47.94 47.94 0 1 1 211.61 148.83 L256.00 174.00" stroke="#12695c" stroke-width="31"/>
+    <path d="M174.00 256.00 L148.83 211.61 A47.94 47.94 0 1 1 211.61 148.83 L256.00 174.00" stroke="#ffffff" stroke-width="19"/>
+    <path d="M198.02 198.02 L211.61 148.83 A47.94 47.94 0 1 1 300.39 148.83 L313.98 198.02" stroke="#12695c" stroke-width="31"/>
+    <path d="M198.02 198.02 L211.61 148.83 A47.94 47.94 0 1 1 300.39 148.83 L313.98 198.02" stroke="#ffffff" stroke-width="19"/>
+    <path d="M256.00 174.00 L300.39 148.83 A47.94 47.94 0 1 1 363.17 211.61 L338.00 256.00" stroke="#12695c" stroke-width="31"/>
+    <path d="M256.00 174.00 L300.39 148.83 A47.94 47.94 0 1 1 363.17 211.61 L338.00 256.00" stroke="#ffffff" stroke-width="19"/>
+  </g>
+  <circle cx="313.98" cy="198.02" r="10.0" fill="#ffffff"/>
+  <circle cx="338.00" cy="256.00" r="10.0" fill="#ffffff"/>
+  <circle cx="313.98" cy="313.98" r="10.0" fill="#ffffff"/>
+  <circle cx="256.00" cy="338.00" r="10.0" fill="#ffffff"/>
+  <circle cx="198.02" cy="313.98" r="10.0" fill="#ffffff"/>
+  <circle cx="174.00" cy="256.00" r="10.0" fill="#ffffff"/>
+  <circle cx="198.02" cy="198.02" r="10.0" fill="#ffffff"/>
+  <circle cx="256.00" cy="174.00" r="10.0" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<!-- Jahra Governorate logo: a round badge in a brown edge with a gold rope ring; its upper half the Kuwaiti
+     colours as arcs (green, white, red, with the black hoist at the top, a gold line down its middle), its lower half yellow; on a grey
+     disc the white map of the governorate, a date palm and the Red Fort in yellow, blue sea waves below.
+     Left out: the Arabic name on the yellow lower band (it names the governorate); the band left blank.
+     Simplified: the rope as a dashed band, the fort and map flat. Colours: brown #7a2e1e, gold #d9b44a,
+     yellow #f5ea78, green #0f9a4c, red #e0242c, black, grey #e3e3e6, fort #f7ee5c / #d6c25a, blue #2a8ad8.
+     Drawn by World in Flashcards Map Renderer, CC0. -->
+<defs><clipPath id="up"><rect x="0" y="0" width="600" height="300"/></clipPath><clipPath id="disc"><circle cx="300" cy="300" r="186"/></clipPath></defs>
+<circle cx="300" cy="300" r="297" fill="#7a2e1e"/>
+<circle cx="300" cy="300" r="284" fill="none" stroke="#d9b44a" stroke-width="16"/>
+<circle cx="300" cy="300" r="284" fill="none" stroke="#7a2e1e" stroke-width="3" stroke-dasharray="4 7" opacity="0.8"/>
+<circle cx="300" cy="300" r="273" fill="#f5ea78"/>
+<g clip-path="url(#up)">
+<circle cx="300" cy="300" r="273" fill="#0f9a4c"/>
+<circle cx="300" cy="300" r="232" fill="#ffffff"/>
+<circle cx="300" cy="300" r="212" fill="#e0242c"/>
+<path d="M225.0 38.5 A272 272 0 0 1 375.0 38.5 L333.0 112.9 A188 188 0 0 0 267.0 112.9 Z" fill="#1a1a1a"/>
+<path d="M300 26 L300 112" stroke="#d9b44a" stroke-width="5"/>
+</g>
+<circle cx="300" cy="300" r="188" fill="#e3e3e6" stroke="#bdbdc4" stroke-width="2"/>
+<g clip-path="url(#disc)">
+<path d="M172 372 L198 302 L228 266 L258 214 L300 182 L352 186 L402 192 L440 206 L456 226 L446 250 L426 242 L416 260 L440 280 L464 300 L470 326 L446 332 L420 316 L396 322 L376 342 L332 346 L322 376 L318 410 L240 396 Z" fill="#ffffff" stroke="#b9b9c0" stroke-width="3" stroke-linejoin="round"/>
+<path d="M226 334 L262 252 L290 252 L290 334 Z" fill="#d6c25a"/>
+<path d="M346 252 L384 252 L398 334 L346 334 Z" fill="#d6c25a"/>
+<path d="M262 252 L262 240 L270 240 L270 248 L278 248 L278 240 L286 240 L286 252 Z M350 252 L350 240 L358 240 L358 248 L366 248 L366 240 L374 240 L374 252 Z" fill="#d6c25a"/>
+<path d="M290 356 L290 222 L298 222 L298 212 L308 212 L308 222 L320 222 L320 212 L330 212 L330 222 L340 222 L340 356 Z" fill="#f7ee5c" stroke="#c9b440" stroke-width="2"/>
+<path d="M248 188 C244 248 252 298 258 346 L268 346 C262 298 256 248 256 188 Z" fill="#8a4a1e"/><path d="M250 188 Q228.7 170.1 204.7 202.0 Q226.0 185.9 250 188 Z M250 188 Q238.3 161.7 216.3 173.7 Q228.0 174.0 250 188 Z M250 188 Q250.7 160.5 236.3 156.4 Q235.6 165.9 250 188 Z M250 188 Q261.4 163.7 256.9 152.6 Q245.6 160.9 250 188 Z M250 188 Q270.3 170.3 278.3 166.3 Q258.0 160.0 250 188 Z M250 188 Q274.3 181.7 293.2 194.3 Q268.9 166.6 250 188 Z M250 188 Q267.3 193.2 287.4 220.6 Q270.1 177.4 250 188 Z M250 188 Q229.9 177.4 212.6 220.6 Q232.7 193.2 250 188 Z" fill="#0f9a4c"/>
+<path d="M90 408 Q300 396 510 408 L510 520 L90 520 Z" fill="#ffffff"/>
+<path d="M110 424 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0" fill="none" stroke="#2a8ad8" stroke-width="5"/><path d="M110 436 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0" fill="none" stroke="#2a8ad8" stroke-width="5"/><path d="M110 448 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0" fill="none" stroke="#2a8ad8" stroke-width="5"/><path d="M110 460 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0" fill="none" stroke="#2a8ad8" stroke-width="5"/><path d="M110 472 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0 q9 -7 18 0 q9 7 18 0" fill="none" stroke="#2a8ad8" stroke-width="5"/>
+</g>
+</svg>

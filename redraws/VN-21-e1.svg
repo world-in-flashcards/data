@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- VN-21 Thanh Hoa, emblem1: the province's logo redrawn - a red ring on a white disc; a red crescent
+     sweeping round the lower half; the red citadel gate of the Ho dynasty with three arched openings,
+     its centre raised; behind it a red sunburst of spikes with a yellow star; a flight of steps below.
+     The province's name across the top is left out (it names the region). Colours: red #d8262a,
+     star #fce800, white. Drawn by World in Flashcards Map Renderer, CC0. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<circle cx="256" cy="256" r="250" fill="#ffffff" stroke="#d8262a" stroke-width="12"/>
+<mask id="cres" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512"><circle cx="256" cy="255" r="222" fill="#ffffff"/><circle cx="256" cy="217" r="217" fill="#000000"/></mask>
+<path d="M0 0 H512 V512 H0 Z M176 380 H336 V512 H176 Z" fill-rule="evenodd" fill="#d8262a" mask="url(#cres)"/>
+<g fill="#d8262a" mask="url(#cres)"><rect x="176" y="430" width="160" height="7"/><rect x="176" y="442" width="160" height="7"/><rect x="176" y="454" width="160" height="7"/><rect x="176" y="466" width="160" height="7"/></g>
+<path d="M256 420 V480" stroke="#ffffff" stroke-width="6"/>
+<path d="M160 264 L128.0 264.0 L160.3 256.1 L129.7 242.9 L162.9 240.4 L134.9 222.4 L168.1 225.4 L143.4 203.1 L175.6 211.5 L155.0 185.4 L185.4 199.0 L169.3 169.8 L197.0 188.2 L186.0 156.8 L210.3 179.6 L204.6 146.8 L224.8 173.2 L224.6 139.9 L240.2 169.3 L245.4 136.4 L256.0 168.0 L266.6 136.4 L271.8 169.3 L287.4 139.9 L287.2 173.2 L307.4 146.8 L301.7 179.6 L326.0 156.8 L315.0 188.2 L342.7 169.8 L326.6 199.0 L357.0 185.4 L336.4 211.5 L368.6 203.1 L343.9 225.4 L377.1 222.4 L349.1 240.4 L382.3 242.9 L351.7 256.1 L384.0 264.0 L352 264 Z" fill="#d8262a"/>
+<circle cx="256" cy="264" r="88" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M256.0 194.0 L261.9 209.9 L278.8 210.6 L265.5 221.1 L270.1 237.4 L256.0 228.0 L241.9 237.4 L246.5 221.1 L233.2 210.6 L250.1 209.9 Z" fill="#fce800"/>
+<path d="M102 270 L182 262 V252 H210 V258 H302 V252 H330 V262 L410 270 V370 H102 Z" fill="#d8262a"/>
+<path d="M102 268 L182 262 L330 262 L410 268" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M148 372 V322 A24 24 0 0 1 196 322 V372 Z" fill="#ffffff"/>
+<path d="M159 372 V324 A13 13 0 0 1 185 324 V372" fill="none" stroke="#d8262a" stroke-width="5"/>
+<path d="M232 372 V322 A24 24 0 0 1 280 322 V372 Z" fill="#ffffff"/>
+<path d="M243 372 V324 A13 13 0 0 1 269 324 V372" fill="none" stroke="#d8262a" stroke-width="5"/>
+<path d="M316 372 V322 A24 24 0 0 1 364 322 V372 Z" fill="#ffffff"/>
+<path d="M327 372 V324 A13 13 0 0 1 353 324 V372" fill="none" stroke="#d8262a" stroke-width="5"/>
+</svg>

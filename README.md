@@ -10,10 +10,10 @@ error](#reporting-an-error)).
 
 ## The tables
 
-Each file is one of four kinds: **decided** (a value or ruling a person or a reading made, with its reason; edit it
+Each file is one of five kinds: **decided** (a value or ruling a person or a reading made, with its reason; edit it
 to change the deck), **measured** (written by a generator tool from every card's rendered map; regenerated, never
-edited by hand), **reference** (a published list kept as given) or **bookkeeping** (the state of the work, which no
-card shows).
+edited by hand), **generated** (written by a generator tool from the project's own records; never edited by hand),
+**reference** (a published list kept as given) or **bookkeeping** (the state of the work, which no card shows).
 
 **What a card says**
 
@@ -100,6 +100,8 @@ card shows).
 | file | kind | holds |
 |---|---|---|
 | `fetch_list.tsv` | generated | every map data file a deck build reads, boundaries, coasts and waters: its address, size, SHA-256, dataset and licence, and how it is got: `url` (a download), `member` (a file inside a listed zip) or `hand` (a person downloads it from the page named) |
+| `pictures.tsv` | generated | every flag and emblem the cards use: its address, size and SHA-256, the page it is from, its licence and its credit, and how it is got: `url` (a download; a Wikimedia file also has the time of the `version` used), `cut`, `cut-small`, `cut-plain` or `disc` (a piece cut out of the picture at the address) or `own` (the file is in `redraws/`) |
+| `redraws/` | generated | the pictures this project drew or put together itself, which nobody else has: most are our own redraws, under CC0; the others are cut, cleaned up or composed from free files. `pictures.tsv` gives each one's licence, credit and recipe |
 | `mirrors/` | generated | the indexes of the pages, pictures and recordings the project keeps copies of: address, hash, revision and title, and why each was kept. The copies themselves are not published, nor is the index of Flags of the World's pictures. `needed` says `build` where a deck build opens the file and `cited` where a table here cites the page |
 
 The generated files are written by a generator tool and never edited by hand. They have no byte-order mark, and a mirror's addresses, titles and credits are as their source gives them.
@@ -141,6 +143,10 @@ Not covered: quotations of pages that are not openly licensed (government sites,
 FOTW Flags Of The World's text are included as quotation, each with its source named; they are not ours to
 license. FOTW's text may be reused only unaltered and for non-commercial, non-political purposes
 (https://www.crwflags.com/fotw/flags/disclaim.html).
+
+Each picture in `redraws/` is under the licence its row in `pictures.tsv` names: CC0 for our own drawings, the source
+picture's licence for the others. The pictures `pictures.tsv` only points to are not in this repository, and each
+keeps its own terms.
 
 ## Sources and their terms
 

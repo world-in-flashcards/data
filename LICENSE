@@ -1,8 +1,6 @@
 World in Flashcards - data
 Copyright (c) 2026 Jens Nordmark
 
-DRAFT (2026-11-15), written for decision D2.1 of reports/data_licence_pass.md; not yet ruled.
-
 The database
 ------------
 The tables in this repository, taken together as a database, are made available
@@ -13,8 +11,7 @@ Any rights in individual contents of the database are licensed under the
 Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0):
 https://creativecommons.org/licenses/by-sa/4.0/
 
-The full texts of both licences are in LICENSES/ODbL-1.0.txt and
-LICENSES/CC-BY-SA-4.0.txt.
+The full text of each licence is at its address above.
 
 What this does not cover
 ------------------------
@@ -29,5 +26,9 @@ What this does not cover
    (via Overture Maps) is (c) OpenStreetMap contributors, under the ODbL.
 3. No boundary data is included. Codes of GADM units (GID_1) appear as keys
    only; GADM's data is not redistributed here.
-4. The flags, emblems, maps and recordings the deck uses are not in this
-   repository and keep their own terms, named in each note's `source`.
+4. The pictures in redraws/ are each under the licence their row in
+   pictures.tsv names: CC0 1.0 for this project's own drawings, the source
+   picture's terms for those cut, cleaned up or composed from another file.
+5. The other flags and emblems, the maps and the recordings the deck uses are
+   not in this repository and keep their own terms, named in each note's
+   `source`.

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- VN-04 Cao Bang, emblem1: the province's logo redrawn - a wide oval ring forming a letter B, red on
+     the left with a yellow star, blue on the right where it rises into the B's upper bowl; inside the
+     ring blue mountains with a waterfall of three white streams, and three ripple bars of water across
+     the foot, red at their left ends. The logo carries no lettering. Colours: red #dc1e14, blue #0a6fe6,
+     star #fce000. Transparent ground. Drawn by World in Flashcards Map Renderer, CC0. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 512" width="800" height="512">
+  <defs>
+    <!-- holes cut through everything: the B's bowl, the ring's opening, the waterfall streams, the water gaps -->
+    <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="800" height="512">
+      <rect width="800" height="512" fill="#ffffff"/>
+      <path d="M456 150 C482 140 518 134 536 148 C550 162 540 186 524 201 C496 222 466 238 436 249 Z" fill="#000000"/>
+      <g fill="none" stroke="#000000" stroke-linecap="butt">
+        <path d="M244 380 C266 388 276 420 276 456" stroke-width="12"/>
+        <path d="M262 366 C298 378 312 418 312 456" stroke-width="19"/>
+        <path d="M286 352 C340 364 362 410 364 456" stroke-width="28"/>
+      </g>
+      <rect x="0" y="455" width="800" height="57" fill="#000000"/>
+    </mask>
+    <clipPath id="left"><path d="M0 0 H490 L432 252 L380 512 H0 Z"/></clipPath>
+    <clipPath id="right"><path d="M490 0 H800 V512 H380 L432 252 Z"/></clipPath>
+    <path id="ring" d="M3 310 A394 187 0 1 0 791 310 A394 187 0 1 0 3 310 Z M145 345 A250 100 0 1 1 645 345 A250 100 0 1 1 145 345 Z" fill-rule="evenodd"/>
+  </defs>
+
+  <g mask="url(#cut)">
+    <use href="#ring" fill="#dc1e14" clip-path="url(#left)"/>
+    <use href="#ring" fill="#0a6fe6" clip-path="url(#right)"/>
+    <!-- the B's upright and upper bowl, rising out of the ring -->
+    <path d="M490 0 C586 2 656 46 666 122 C672 170 640 206 590 226 L436 250 L460 124 Z" fill="#0a6fe6"/>
+    <!-- the mountains inside the ring -->
+    <path d="M150 455 L216 374 L240 390 L356 284 L406 330 L426 322 L498 386 C560 378 618 350 646 300 L652 455 Z" fill="#0a6fe6"/>
+  </g>
+
+  <!-- the water: three ripple bars -->
+  <path d="M152 468 H640 V477 H160 Z" fill="#0a6fe6"/>
+  <path d="M152 468 H262 V477 H160 Z" fill="#dc1e14"/>
+  <path d="M206 488 H612 V496 H214 Z" fill="#0a6fe6"/>
+  <path d="M206 488 H290 V496 H214 Z" fill="#dc1e14"/>
+  <path d="M262 503 H580 V511 H270 Z" fill="#0a6fe6"/>
+
+  <!-- the star -->
+  <path d="M355 160 L361.2 178.4 L380.7 178.6 L365.1 190.2 L370.9 208.8 L355 197.5 L339.1 208.8 L344.9 190.2 L329.3 178.6 L348.8 178.4 Z" fill="#fce000" stroke="#c8a000" stroke-width="1"/>
+</svg>

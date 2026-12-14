@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TR-29 Gumushane, emblem1: the device of the governorship's logo redrawn - a grey crescent opening to the left, two old gabled houses and a minaret standing in it. Left out: the gold wordmark 'GUMUSHANE VALILIGI' (names the region) and with it the line 'TURKIYE CUMHURIYETI' above it, which would float alone. Colours: grey #c4c4c4, white window lines. Drawn by World in Flashcards Map Renderer, CC0. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="570 100 410 390" width="410" height="390">
+
+  <defs>
+    <mask id="cut"><rect x="500" y="0" width="560" height="635" fill="white"/><circle cx="737" cy="290" r="162" fill="black"/></mask>
+  </defs>
+  <circle cx="779" cy="298" r="189" fill="#c4c4c4" mask="url(#cut)"/>
+  <!-- the minaret -->
+  <path d="M852 274 L856 330 L848 330 Z M847 330 L857 330 L858 384 L846 384 Z" fill="#c4c4c4"/>
+  <rect x="843" y="356" width="18" height="7" rx="3" fill="#c4c4c4"/>
+  <!-- the old houses: two gabled timber houses -->
+  <g fill="#c4c4c4" stroke="#ffffff" stroke-width="2" stroke-linejoin="round">
+    <path d="M722 462 L722 420 L716 422 L752 376 L784 410 L784 462 Z"/>
+    <path d="M770 462 L770 410 L762 412 L806 368 L842 410 L834 412 L834 456 Z"/>
+    <path d="M728 418 L752 386 L776 416 Z" fill="none"/>
+    <path d="M776 408 L806 378 L830 406 Z" fill="none"/>
+  </g>
+  <g fill="#ffffff"><rect x="734" y="432" width="4" height="11"/><rect x="740" y="432" width="4" height="11"/><rect x="746" y="432" width="4" height="11"/><rect x="760" y="426" width="4" height="11"/><rect x="766" y="426" width="4" height="11"/><rect x="772" y="426" width="4" height="11"/><rect x="742" y="404" width="4" height="11"/><rect x="748" y="404" width="4" height="11"/><rect x="786" y="428" width="4" height="11"/><rect x="792" y="428" width="4" height="11"/><rect x="798" y="428" width="4" height="11"/><rect x="804" y="428" width="4" height="11"/><rect x="812" y="424" width="4" height="11"/><rect x="818" y="424" width="4" height="11"/><rect x="790" y="404" width="4" height="11"/><rect x="812" y="400" width="4" height="11"/><rect x="818" y="400" width="4" height="11"/></g>
+
+</svg>

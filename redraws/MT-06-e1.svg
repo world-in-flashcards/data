@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MT-06 Bormla (Cospicua), emblem1: arms from the blazon 'Or a cotton plant eradicated fructed proper' / 'Or a cotton plant Vert fructed Argent' (FOTW mt-05), the Cotoner arms; the city's mural crown above, as in the published picture. Colours: Or #f2c230, Vert #2e9a3c, Argent bolls, crown gold #d9b45a.
+     Drawn by World in Flashcards Map Renderer, CC0. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -86 300 426" width="300" height="426">
+<defs><clipPath id="sh"><path d="M8 8 H292 V188 C292 270 222 314 150 334 C78 314 8 270 8 188 Z"/></clipPath></defs>
+
+<g transform="translate(0 14)" stroke="#7a5a1e" stroke-width="2.5" stroke-linejoin="round">
+<path d="M40 -6 L260 -6 L254 -40 L46 -40 Z" fill="#d8b25a"/>
+<path d="M52 -40 V-6" fill="none" stroke-width="1.5"/>
+<path d="M84 -40 V-6" fill="none" stroke-width="1.5"/>
+<path d="M116 -40 V-6" fill="none" stroke-width="1.5"/>
+<path d="M148 -40 V-6" fill="none" stroke-width="1.5"/>
+<path d="M180 -40 V-6" fill="none" stroke-width="1.5"/>
+<path d="M212 -40 V-6" fill="none" stroke-width="1.5"/>
+<path d="M244 -40 V-6" fill="none" stroke-width="1.5"/>
+<path d="M44 -23 H256" fill="none" stroke-width="1.5"/>
+<path d="M40.0 -36 V-78 H80.0 V-36 Z" fill="#d8b25a"/>
+<path d="M37.0 -78 V-88 H47.0 V-82 H55 V-88 H65 V-82 H73.0 V-88 H83.0 V-78 Z" fill="#d8b25a"/>
+<path d="M54 -48 V-58 A6 6 0 0 1 66 -58 V-48 Z" fill="#2a2a2a" stroke="none"/>
+<path d="M130.0 -36 V-90 H170.0 V-36 Z" fill="#d8b25a"/>
+<path d="M127.0 -90 V-100 H137.0 V-94 H145 V-100 H155 V-94 H163.0 V-100 H173.0 V-90 Z" fill="#d8b25a"/>
+<path d="M144 -60 V-70 A6 6 0 0 1 156 -70 V-60 Z" fill="#2a2a2a" stroke="none"/>
+<path d="M220.0 -36 V-78 H260.0 V-36 Z" fill="#d8b25a"/>
+<path d="M217.0 -78 V-88 H227.0 V-82 H235 V-88 H245 V-82 H253.0 V-88 H263.0 V-78 Z" fill="#d8b25a"/>
+<path d="M234 -48 V-58 A6 6 0 0 1 246 -58 V-48 Z" fill="#2a2a2a" stroke="none"/>
+</g>
+<path d="M8 8 H292 V188 C292 270 222 314 150 334 C78 314 8 270 8 188 Z" fill="#f2c230"/>
+<g stroke="#155e22" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M150 292 C150 240 148 180 150 60 M150 210 C130 196 110 180 92 166 M150 210 C170 196 190 180 208 166 M150 160 C120 140 90 120 62 96 M150 160 C180 140 210 120 238 96 M150 250 C120 246 80 250 54 252 M150 250 C180 246 220 250 246 252" fill="none" stroke="#1f7a2c" stroke-width="7"/>
+<path d="M150 290 L150 304 M150 300 C140 306 126 304 112 312 M150 300 C160 306 174 304 188 312 M150 302 C146 310 138 316 130 324 M150 302 C154 310 162 316 170 324 M150 304 L150 324" fill="none" stroke="#1f7a2c" stroke-width="5"/>
+<circle cx="150.0" cy="95.8" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="164.0" cy="120.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="136.0" cy="120.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="106.0" cy="159.8" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="120.0" cy="184.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="92.0" cy="184.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="194.0" cy="159.8" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="208.0" cy="184.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="180.0" cy="184.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="66.0" cy="193.8" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="80.0" cy="218.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="52.0" cy="218.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="234.0" cy="193.8" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="248.0" cy="218.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="220.0" cy="218.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="112.0" cy="233.8" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="126.0" cy="258.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="98.0" cy="258.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="188.0" cy="233.8" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="202.0" cy="258.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="174.0" cy="258.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="150.0" cy="163.8" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="164.0" cy="188.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="136.0" cy="188.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="100.0" cy="87.8" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="114.0" cy="112.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="86.0" cy="112.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="200.0" cy="87.8" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="214.0" cy="112.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="186.0" cy="112.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="60.0" cy="123.8" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="74.0" cy="148.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="46.0" cy="148.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="240.0" cy="123.8" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="254.0" cy="148.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="226.0" cy="148.1" r="17.0" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="150.0" cy="58.0" r="20.0" fill="#ffffff" stroke="#7a7a7a" stroke-width="1.5"/>
+<path d="M128 60 C132 82 168 82 172 60 L162 68 L150 61 L138 68 Z" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="58.0" cy="92.0" r="20.0" fill="#ffffff" stroke="#7a7a7a" stroke-width="1.5"/>
+<path d="M36 94 C40 116 76 116 80 94 L70 102 L58 95 L46 102 Z" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="242.0" cy="92.0" r="20.0" fill="#ffffff" stroke="#7a7a7a" stroke-width="1.5"/>
+<path d="M220 94 C224 116 260 116 264 94 L254 102 L242 95 L230 102 Z" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="148.0" cy="238.0" r="20.0" fill="#ffffff" stroke="#7a7a7a" stroke-width="1.5"/>
+<path d="M126 240 C130 262 166 262 170 240 L160 248 L148 241 L136 248 Z" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="50.0" cy="252.0" r="20.0" fill="#ffffff" stroke="#7a7a7a" stroke-width="1.5"/>
+<path d="M28 254 C32 276 68 276 72 254 L62 262 L50 255 L38 262 Z" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+<circle cx="250.0" cy="252.0" r="20.0" fill="#ffffff" stroke="#7a7a7a" stroke-width="1.5"/>
+<path d="M228 254 C232 276 268 276 272 254 L262 262 L250 255 L238 262 Z" fill="#2e9a3c" stroke="#155e22" stroke-width="2"/>
+</g>
+<path d="M8 8 H292 V188 C292 270 222 314 150 334 C78 314 8 270 8 188 Z" fill="none" stroke="#3a3a3a" stroke-width="3"/>
+</svg>

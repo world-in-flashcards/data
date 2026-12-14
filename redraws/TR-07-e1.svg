@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TR-07 Antalya, emblem1: the governorship's logo redrawn - a navy ring open at the top, its ends rising beside the national flag; a thin navy inner ring; an orange with a white spiral, a blue and a green leaf. Left out: 'T.C. ANTALYA VALILIGI' between the rings (names the region), the band left white. Colours: navy #1d1f6b, red #e30a17, orange #f28a1e, blue #1f9fd8, green #8cc43f, white. Drawn by World in Flashcards Map Renderer, CC0. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 518 512" width="518" height="512">
+
+  <!-- the outer ring, open at the top where the flag sits, its two ends rising beside the flag -->
+  <path d="M206 14 C200 40 196 58 180 66 A220 220 0 1 0 336 66 C320 58 316 40 310 14"
+        fill="none" stroke="#1d1f6b" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- the flag -->
+  <rect x="212" y="10" width="92" height="66" fill="#e30a17"/>
+  <g transform="translate(248 43) rotate(0)" fill="#ffffff"><path d="M13.94 -8.82 A16.5 16.5 0 1 0 13.94 8.82 A13.2 13.2 0 1 1 13.94 -8.82 Z"/><polygon points="12.92,-0 18.62,-1.85 18.62,-7.85 22.15,-3 27.85,-4.85 24.32,0 27.85,4.85 22.15,3 18.62,7.85 18.62,1.85"/></g>
+  <!-- the inner ring -->
+  <circle cx="258" cy="304" r="146" fill="#ffffff" stroke="#1d1f6b" stroke-width="7"/>
+  <!-- the orange, its white spiral, its two leaves -->
+  <circle cx="256" cy="324" r="116" fill="#f28a1e"/>
+  <path d="M268 222 C204 236 182 330 232 360 C272 384 314 342 286 312 C268 292 238 304 246 328"
+        fill="none" stroke="#ffffff" stroke-width="22" stroke-linecap="round"/>
+  <path d="M244 226 C230 206 204 198 180 212 C200 232 226 236 244 226 Z" fill="#1f9fd8"/>
+  <path d="M262 214 C258 190 272 172 292 162 C298 186 286 206 262 214 Z" fill="#8cc43f"/>
+
+</svg>

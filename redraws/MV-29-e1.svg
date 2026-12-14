@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MV-29 Fuvahmulah City, emblem1: the city council logo's graphic - leaves in two greens: a tall dark green leaf drawn as
+     a curved crescent band, a yellow-green leaf outline with a leaf-shaped opening inside it, a smaller yellow-green
+     leaf outline pointing to the lower left, and a small solid dark green leaf at the foot. No lettering in this element.
+     Dark green #648f00, yellow-green #9aab0a. Drawn by World in Flashcards Map Renderer, CC0. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 544 512" width="544" height="512">
+  <!-- the tall dark green leaf: a crescent band from the left to its tip at the top right and down the right side -->
+  <path d="M172 250 C178 178 226 120 290 82 C326 60 362 38 390 12 C420 76 444 150 436 214 C430 262 414 302 392 332
+           C406 280 404 224 386 170 C376 142 366 120 354 106 C300 124 246 158 214 202 C198 222 184 238 172 250 Z" fill="#648f00"/>
+  <!-- the middle leaf: an outline with a leaf-shaped opening, its tip at the upper right -->
+  <path fill-rule="evenodd" fill="#9aab0a"
+        d="M222 408 C188 372 178 316 196 270 C220 216 278 180 334 156 C356 204 380 262 376 318 C372 378 324 418 262 432
+           C248 434 232 428 222 408 Z
+           M238 408 C266 404 312 384 326 338 C336 304 324 268 308 244 C278 258 234 284 216 318 C204 346 214 386 238 408 Z"/>
+  <!-- the small leaf outline to the lower left -->
+  <path fill-rule="evenodd" fill="#9aab0a"
+        d="M60 380 C98 360 146 350 184 358 C210 366 226 390 234 420 C232 442 210 460 180 464 C140 468 98 440 76 404 Z
+           M116 400 C140 422 170 444 196 440 C214 436 224 422 216 406 C206 388 180 378 150 384 C138 388 126 392 116 400 Z"/>
+  <!-- the small solid leaf at the foot -->
+  <path d="M246 446 C262 436 284 432 304 434 C320 448 332 470 338 494 C316 498 292 494 274 482 C260 472 252 460 246 446 Z" fill="#648f00"/>
+</svg>

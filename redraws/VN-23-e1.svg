@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- VN-23 Ha Tinh, emblem1: the province's logo redrawn - a grey ring round a disc: red sky over dark
+     maroon mountains, the great central peak tallest; below, bands of teal water; in front a grey lotus,
+     every petal edged white, its central petal holding a white flame over a white pen, and an open book
+     under the flower. The province's name in white on the water is left out (it names the region).
+     Colours: red #d8241a, maroon #4a1a1a, teal #305454, grey #868686, white.
+     Drawn by World in Flashcards Map Renderer, CC0. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <circle cx="256" cy="256" r="255" fill="#868686"/>
+  <circle cx="256" cy="256" r="243" fill="#ffffff"/>
+  <clipPath id="disc"><circle cx="256" cy="256" r="226"/></clipPath>
+  <g clip-path="url(#disc)">
+    <rect x="0" y="0" width="512" height="512" fill="#d8241a"/>
+    <!-- the mountains -->
+    <path d="M20 240 L112 146 L132 170 L178 118 L214 158 L256 77 L298 140 L332 118 L380 168 L400 146 L492 240 V304 H20 Z" fill="#4a1a1a"/>
+    <!-- the water: white and teal bands -->
+    <rect x="0" y="302" width="512" height="210" fill="#305454"/>
+    <rect x="0" y="302" width="512" height="5" fill="#ffffff"/>
+    <rect x="0" y="318" width="512" height="6" fill="#ffffff"/>
+    <rect x="0" y="333" width="512" height="8" fill="#ffffff"/>
+  </g>
+  <!-- the open book under the flower -->
+  <g fill="none" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">
+    <path d="M162 326 V362 C200 366 232 374 256 388 C280 374 312 366 350 362 V326"/>
+    <path d="M174 330 V352 C206 356 234 364 256 376 C278 364 306 356 338 352 V330"/>
+    <path d="M186 334 V342 C212 346 238 354 256 364 C274 354 300 346 326 342 V334"/>
+  </g>
+  <!-- the lotus: grey petals edged white, back pairs first -->
+  <g fill="#868686" stroke="#ffffff" stroke-width="7" stroke-linejoin="round">
+    <g id="side">
+      <path d="M92 260 C160 252 222 288 252 336 C180 334 120 304 92 260 Z"/>
+      <path d="M136 310 C182 312 222 328 252 346 C202 352 160 342 136 310 Z"/>
+      <path d="M160 186 C222 198 250 252 252 336 C200 330 162 290 160 186 Z"/>
+    </g>
+    <use href="#side" transform="translate(512 0) scale(-1 1)"/>
+    <path d="M256 144 C302 190 320 252 302 322 L256 346 L210 322 C192 252 210 190 256 144 Z"/>
+  </g>
+  <!-- the flame over the pen -->
+  <path d="M256 202 C276 226 284 250 280 268 C276 282 236 282 232 268 C228 250 236 226 256 202 Z" fill="#ffffff"/>
+  <rect x="241" y="288" width="30" height="62" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Santa Cruz (Cabo Verde) municipal emblem: a white roundel ringed navy, ten yellow stars in two arcs, three green
+     interlocking links at the top; within a red ring a sky (its gradient flattened to three blues) with a red Latin
+     cross, a banana plant on brown ground, the rising sun with rays over a blue and white wave, and a black
+     semiquaver; a blue scroll across the foot. Left out: MUNICIPIO DE SANTA CRUZ on the scroll, which names the
+     municipality (scroll kept blank). Colours: navy #1e3a8c, red #c8202a, sky #6aa4dc / #a8cdee / #e4f0fa, sun
+     #f2782a, wave #2a8ad8, scroll #4a7ac0, stars #f2c21c, links #1e9a3a. Drawn by World in Flashcards Map Renderer, CC0. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 480" width="490" height="480">
+  <defs><clipPath id="in"><circle cx="246" cy="236" r="148"/></clipPath></defs>
+  <circle cx="245" cy="245" r="232" fill="#ffffff" stroke="#1e3a8c" stroke-width="9"/>
+  <path d="M145.1 63.7 L148.8 73.6 L159.3 74.1 L151.1 80.7 L153.9 90.8 L145.1 85.0 L136.3 90.8 L139.1 80.7 L130.8 74.1 L141.4 73.6 Z" fill="#f2c21c" stroke="#b88a0a" stroke-width="1"/><path d="M344.9 63.7 L348.6 73.6 L359.2 74.1 L350.9 80.7 L353.7 90.8 L344.9 85.0 L336.1 90.8 L338.9 80.7 L330.7 74.1 L341.2 73.6 Z" fill="#f2c21c" stroke="#b88a0a" stroke-width="1"/><path d="M111.5 89.3 L115.2 99.2 L125.7 99.6 L117.5 106.2 L120.3 116.4 L111.5 110.6 L102.6 116.4 L105.5 106.2 L97.2 99.6 L107.8 99.2 Z" fill="#f2c21c" stroke="#b88a0a" stroke-width="1"/><path d="M378.5 89.3 L382.2 99.2 L392.8 99.6 L384.5 106.2 L387.4 116.4 L378.5 110.6 L369.7 116.4 L372.5 106.2 L364.3 99.6 L374.8 99.2 Z" fill="#f2c21c" stroke="#b88a0a" stroke-width="1"/><path d="M84.2 121.5 L87.9 131.4 L98.4 131.9 L90.2 138.5 L93.0 148.7 L84.2 142.8 L75.3 148.7 L78.2 138.5 L69.9 131.9 L80.5 131.4 Z" fill="#f2c21c" stroke="#b88a0a" stroke-width="1"/><path d="M405.8 121.5 L409.5 131.4 L420.1 131.9 L411.8 138.5 L414.7 148.7 L405.8 142.8 L397.0 148.7 L399.8 138.5 L391.6 131.9 L402.1 131.4 Z" fill="#f2c21c" stroke="#b88a0a" stroke-width="1"/><path d="M64.5 158.9 L68.2 168.8 L78.8 169.3 L70.5 175.8 L73.3 186.0 L64.5 180.2 L55.7 186.0 L58.5 175.8 L50.2 169.3 L60.8 168.8 Z" fill="#f2c21c" stroke="#b88a0a" stroke-width="1"/><path d="M425.5 158.9 L429.2 168.8 L439.8 169.3 L431.5 175.8 L434.3 186.0 L425.5 180.2 L416.7 186.0 L419.5 175.8 L411.2 169.3 L421.8 168.8 Z" fill="#f2c21c" stroke="#b88a0a" stroke-width="1"/><path d="M53.4 199.7 L57.1 209.6 L67.7 210.0 L59.4 216.6 L62.2 226.8 L53.4 221.0 L44.6 226.8 L47.4 216.6 L39.1 210.0 L49.7 209.6 Z" fill="#f2c21c" stroke="#b88a0a" stroke-width="1"/><path d="M436.6 199.7 L440.3 209.6 L450.9 210.0 L442.6 216.6 L445.4 226.8 L436.6 221.0 L427.8 226.8 L430.6 216.6 L422.3 210.0 L432.9 209.6 Z" fill="#f2c21c" stroke="#b88a0a" stroke-width="1"/>
+  <g fill="none" stroke="#1e9a3a" stroke-width="7">
+    <ellipse cx="220" cy="56" rx="15" ry="13"/><ellipse cx="245" cy="56" rx="15" ry="13"/><ellipse cx="270" cy="56" rx="15" ry="13"/>
+  </g>
+  <g clip-path="url(#in)">
+    <rect x="90" y="80" width="312" height="320" fill="#e4f0fa"/>
+    <rect x="90" y="80" width="312" height="96" fill="#6aa4dc"/>
+    <rect x="90" y="176" width="312" height="70" fill="#a8cdee"/>
+    <path d="M246 318 L157.4 302.4 L159.9 291.7 Z" fill="#f8e88a"/><path d="M246 318 L165.1 278.5 L170.5 269.0 Z" fill="#f8e88a"/><path d="M246 318 L179.1 257.8 L187.0 250.1 Z" fill="#f8e88a"/><path d="M246 318 L198.3 241.7 L208.0 236.4 Z" fill="#f8e88a"/><path d="M246 318 L221.2 231.5 L231.9 229.1 Z" fill="#f8e88a"/><path d="M246 318 L246.0 228.0 L257.0 228.7 Z" fill="#f8e88a"/><path d="M246 318 L270.8 231.5 L281.2 235.2 Z" fill="#f8e88a"/><path d="M246 318 L293.7 241.7 L302.6 248.1 Z" fill="#f8e88a"/><path d="M246 318 L312.9 257.8 L319.7 266.4 Z" fill="#f8e88a"/><path d="M246 318 L326.9 278.5 L331.1 288.7 Z" fill="#f8e88a"/><path d="M246 318 L334.6 302.4 L335.9 313.3 Z" fill="#f8e88a"/>
+    <path d="M200 318 A46 46 0 0 1 292 318 Z" fill="#f2782a"/>
+    <path d="M206 300 A42 42 0 0 1 286 300" stroke="#f8b03a" stroke-width="5" fill="none"/>
+    <!-- wave -->
+    <path d="M150 340 C170 320 196 318 214 330 C232 342 248 340 262 322 C272 308 290 304 300 316 C284 312 276 330 266 342 C252 358 222 360 200 348 C180 338 166 342 150 352 Z" fill="#2a8ad8"/>
+    <path d="M216 340 C236 350 254 344 268 328" stroke="#ffffff" stroke-width="5" fill="none"/>
+    <path d="M196 360 C236 358 290 354 350 340 C300 360 240 368 196 366 Z" fill="#2a8ad8"/>
+    <!-- banana plant on brown ground -->
+    <path d="M110 330 C140 322 180 324 214 330 V342 H110 Z" fill="#8a4a1a"/>
+    <path d="M146 330 C148 300 146 280 148 262 L156 262 C156 280 158 300 160 330 Z" fill="#6a8a2a"/>
+    <g fill="#3a9a2a" stroke="#1a5a1a" stroke-width="1">
+      <path d="M150 262 C134 248 116 248 104 256 C120 256 134 260 148 270 Z"/>
+      <path d="M150 262 C140 244 130 236 118 236 C130 246 138 256 146 270 Z"/>
+      <path d="M152 262 C160 244 176 238 192 240 C178 246 166 254 156 268 Z"/>
+      <path d="M152 262 C170 256 188 262 196 276 C182 270 168 268 156 270 Z"/>
+      <path d="M150 264 C138 270 130 282 130 296 C138 284 144 278 152 274 Z"/>
+    </g>
+    <path d="M160 286 C168 292 170 302 166 310 C160 304 158 296 160 286 Z" fill="#8a3a5a"/>
+    <!-- semiquaver -->
+    <ellipse cx="318" cy="292" rx="15" ry="11" transform="rotate(-22 318 292)" fill="#111"/>
+    <path d="M330 288 V236" stroke="#111" stroke-width="5"/>
+    <path d="M330 236 C344 248 356 252 354 268 C350 258 342 254 332 252 Z M330 252 C344 264 356 268 354 284 C350 274 342 270 332 268 Z" fill="#111"/>
+    <!-- red Latin cross -->
+    <path d="M238 108 H254 V140 H278 V154 H254 V206 H238 V154 H214 V140 H238 Z" fill="#c8202a"/>
+  </g>
+  <circle cx="246" cy="236" r="148" fill="none" stroke="#c8202a" stroke-width="6"/>
+  <!-- the scroll, blank -->
+  <path d="M30 262 L66 262 L84 344 L54 360 L68 330 Z" fill="#4a7ac0" stroke="#1e3a8c" stroke-width="2"/>
+  <path d="M460 262 L424 262 L406 344 L436 360 L422 330 Z" fill="#4a7ac0" stroke="#1e3a8c" stroke-width="2"/>
+  <path d="M74 334 C140 384 350 384 416 334 L402 400 C340 438 150 438 88 400 Z" fill="#4a7ac0" stroke="#1e3a8c" stroke-width="2.5"/>
+</svg>

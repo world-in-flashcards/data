@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MT-21 Kalkara, emblem1: arms from the blazon "Per fess Or and Azure in base a flame proper, bordure Vert"
+     (FOTW mt-29), the flame issuing from the line of division since 2009 (FOTW, the council's secretary).
+     The same flame as the card's flag. Or #f6cd4c, Azure #1b3d9e, Vert #33783a, flame #d9472b / #f39b2f / #fde26a.
+     Drawn by World in Flashcards Map Renderer, CC0. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="176 54 248 290" width="248" height="290">
+  <path d="M180 58 H420 V210 C420 274 364 318 300 340 C236 318 180 274 180 210 Z" fill="#33783a"/>
+  <clipPath id="shield">
+    <path d="M200 76 H400 V210 C400 262 354 300 300 320 C246 300 200 262 200 210 Z"/>
+  </clipPath>
+  <g clip-path="url(#shield)">
+    <rect x="190" y="70" width="220" height="130" fill="#f6cd4c"/>
+    <rect x="190" y="198" width="220" height="130" fill="#1b3d9e"/>
+  </g>
+  <g stroke="#5b1d0e" stroke-width="3" stroke-linejoin="round">
+    <path fill="#d9472b" d="M246 198 C238 182 236 166 246 150 C249 162 254 168 259 172 C255 152 259 133 274 116
+      C271 135 275 149 282 157 C281 132 289 108 304 92 C301 116 306 137 312 150 C316 133 325 119 340 110
+      C331 129 331 146 333 158 C339 147 348 141 360 138 C350 156 355 178 356 198 Z"/>
+    <path fill="#f39b2f" stroke-width="2" d="M264 198 C258 186 258 175 264 165 C267 174 271 178 275 181
+      C272 166 276 152 287 140 C286 156 290 168 296 175 C297 158 303 142 313 132 C311 150 315 164 320 173
+      C324 162 331 155 340 152 C333 166 337 184 338 198 Z"/>
+    <path fill="#fde26a" stroke="none" d="M282 198 C279 190 281 183 286 177 C288 183 292 186 296 188
+      C296 179 300 171 307 165 C306 177 310 185 314 190 C317 184 321 181 326 180 C322 188 323 194 323 198 Z"/>
+  </g>
+  <path d="M180 58 H420 V210 C420 274 364 318 300 340 C236 318 180 274 180 210 Z" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+</svg>

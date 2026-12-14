@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<!-- Greater Wellington Regional Council (Wellington Region) device: four koru arms turning about
+     the centre, yellow, red, teal and green, each a round head near the centre and a tapering tail
+     sweeping clockwise. Left out: the word mark 'Greater Wellington / Te Pane Matua Taiao'.
+     Colours: yellow #ffcd00, red #e63b3d, teal #00bab3, green #a8c13f.
+     Drawn by hand from the published design, not traced. Drawn by World in Flashcards Map Renderer, CC0. -->
+<path id="arm" d="M214 133 C240 94 330 88 369 160 C407 240 372 340 266 390 C350 330 374 262 347 212 C330 182 304 168 284 172 A36 36 0 1 1 214 133 Z" fill="#ffcd00"/>
+<path d="M214 133 C240 94 330 88 369 160 C407 240 372 340 266 390 C350 330 374 262 347 212 C330 182 304 168 284 172 A36 36 0 1 1 214 133 Z" fill="#e63b3d" transform="rotate(90 200 200)"/>
+<path d="M214 133 C240 94 330 88 369 160 C407 240 372 340 266 390 C350 330 374 262 347 212 C330 182 304 168 284 172 A36 36 0 1 1 214 133 Z" fill="#00bab3" transform="rotate(180 200 200)"/>
+<path d="M214 133 C240 94 330 88 369 160 C407 240 372 340 266 390 C350 330 374 262 347 212 C330 182 304 168 284 172 A36 36 0 1 1 214 133 Z" fill="#a8c13f" transform="rotate(270 200 200)"/>
+</svg>

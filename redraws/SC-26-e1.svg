@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 472 368" width="472" height="368">
+  <!-- Logo of Ile Perseverance (Seychelles), the Ministry of Local Government's logo shared by Perseverance I and II:
+       a green oval; above, a pale sky with small clouds, two tall tower blocks, a row of red-roofed houses and conifers
+       either side; below, on the green, four white figures held up in two open brown hands.
+       Left out: the island's name across the middle of the oval (the green left plain).
+       Colours: rim #3a6a3a, field #4a7a3a, sky #b8dcf0, clouds #e8f4fc, towers #e8a85a/#f0c070 with windows #fbe8c0,
+       houses #e8704a with roofs #b8402a, conifers #4a8a3a/#2f6a3a/#6aa04a, figures #ffffff, hands #7a4a2a.
+       Drawn by World in Flashcards Map Renderer, CC0. -->
+  <defs>
+    <clipPath id="o"><ellipse cx="236" cy="168" rx="206" ry="152" /></clipPath>
+    <g id="fir"><path d="M0 -84 L18 -50 L10 -50 L26 -20 L14 -20 L32 10 L-32 10 L-14 -20 L-26 -20 L-10 -50 L-18 -50 Z" /></g>
+    <g id="house">
+      <rect x="-16" y="-10" width="32" height="22" fill="#f0a080" />
+      <path d="M-20 -8 L0 -24 L20 -8 Z" fill="#b8402a" />
+      <rect x="-10" y="-4" width="7" height="7" fill="#fff4e8" /><rect x="3" y="-4" width="7" height="7" fill="#fff4e8" />
+    </g>
+  </defs>
+  <ellipse cx="236" cy="168" rx="214" ry="160" fill="#3a6a3a" />
+  <g clip-path="url(#o)">
+    <rect x="20" y="10" width="440" height="320" fill="#4a7a3a" />
+    <rect x="20" y="10" width="440" height="168" fill="#b8dcf0" />
+    <g fill="#e8f4fc">
+      <ellipse cx="176" cy="44" rx="14" ry="6" /><ellipse cx="232" cy="46" rx="16" ry="7" /><ellipse cx="282" cy="40" rx="14" ry="6" />
+      <ellipse cx="330" cy="50" rx="14" ry="6" /><ellipse cx="130" cy="58" rx="10" ry="5" />
+    </g>
+    <!-- the conifers -->
+    <g fill="#2f6a3a"><use href="#fir" transform="translate(66 170)" /><use href="#fir" transform="translate(410 166)" /></g>
+    <g fill="#6aa04a"><use href="#fir" transform="translate(96 176) scale(0.85)" /><use href="#fir" transform="translate(384 174) scale(0.9)" /></g>
+    <g fill="#4a8a3a"><use href="#fir" transform="translate(120 180) scale(0.7)" /><use href="#fir" transform="translate(360 180) scale(0.75)" /></g>
+    <!-- the tower blocks -->
+    <rect x="162" y="78" width="70" height="80" fill="#e8a85a" /><rect x="206" y="78" width="26" height="80" fill="#f0c070" />
+    <rect x="262" y="76" width="70" height="82" fill="#f0c070" /><rect x="306" y="76" width="26" height="82" fill="#e8a85a" />
+    <path d="M162 76 H232 V80 H162 Z M262 74 H332 V78 H262 Z" fill="#5a4a3a" />
+    <g fill="#fbe8c0">
+      <path d="M168 88 h10 v6 h-10 Z M184 88 h10 v6 h-10 Z M212 88 h10 v6 h-10 Z M168 102 h10 v6 h-10 Z M184 102 h10 v6 h-10 Z M212 102 h10 v6 h-10 Z
+               M168 116 h10 v6 h-10 Z M184 116 h10 v6 h-10 Z M212 116 h10 v6 h-10 Z M168 130 h10 v6 h-10 Z M184 130 h10 v6 h-10 Z M212 130 h10 v6 h-10 Z" />
+      <path d="M268 86 h10 v6 h-10 Z M284 86 h10 v6 h-10 Z M312 86 h10 v6 h-10 Z M268 100 h10 v6 h-10 Z M284 100 h10 v6 h-10 Z M312 100 h10 v6 h-10 Z
+               M268 114 h10 v6 h-10 Z M284 114 h10 v6 h-10 Z M312 114 h10 v6 h-10 Z M268 128 h10 v6 h-10 Z M284 128 h10 v6 h-10 Z M312 128 h10 v6 h-10 Z" />
+    </g>
+    <!-- the houses -->
+    <rect x="110" y="166" width="262" height="14" fill="#c85a3a" />
+    <use href="#house" transform="translate(132 160)" /><use href="#house" transform="translate(170 156)" />
+    <use href="#house" transform="translate(208 160)" /><use href="#house" transform="translate(246 154)" />
+    <use href="#house" transform="translate(284 160)" /><use href="#house" transform="translate(322 156)" />
+    <use href="#house" transform="translate(356 162)" /><use href="#house" transform="translate(152 172) scale(0.9)" />
+    <use href="#house" transform="translate(228 172) scale(0.9)" /><use href="#house" transform="translate(304 172) scale(0.9)" />
+  </g>
+  <!-- the figures -->
+  <g fill="#ffffff">
+    <circle cx="206" cy="232" r="10" /><circle cx="232" cy="228" r="12" /><circle cx="262" cy="228" r="12" /><circle cx="288" cy="234" r="10" />
+    <path d="M186 272 C186 254 194 244 206 244 C212 244 216 246 220 250 C222 244 226 242 232 242 C238 242 244 244 248 250
+             C250 244 256 242 262 242 C268 242 274 244 276 250 C280 246 284 246 288 246 C300 246 306 256 306 272 Z" />
+  </g>
+  <path d="M206 244 V268 M232 244 V272 M262 244 V272 M288 248 V268" stroke="#4a7a3a" stroke-width="2" />
+  <!-- the hands -->
+  <g fill="#7a4a2a">
+    <path d="M88 252 C96 246 106 250 108 262 L114 280 C126 290 150 292 176 290 C200 288 220 296 236 312 L236 340
+             C210 344 170 340 140 330 C112 320 96 300 88 280 C84 270 84 260 88 252 Z" />
+    <path d="M384 252 C376 246 366 250 364 262 L358 280 C346 290 322 292 296 290 C272 288 252 296 236 312 L236 340
+             C262 344 302 340 332 330 C360 320 376 300 384 280 C388 270 388 260 384 252 Z" />
+    <path d="M76 264 C70 258 72 250 80 250 L96 264 Z M68 278 C60 274 62 266 70 266 L90 280 Z M392 264 C398 258 396 250 388 250 L376 264 Z
+             M404 278 C412 274 410 266 402 266 L382 280 Z" />
+    <path d="M118 282 C126 270 138 266 150 270 L132 290 Z M354 282 C346 270 334 266 322 270 L340 290 Z" />
+  </g>
+</svg>

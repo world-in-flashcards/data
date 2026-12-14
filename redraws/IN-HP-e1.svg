@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IN-HP Himachal Pradesh, emblem1: the state seal, drawn from its description (the Lion Capital of Ashoka on a
+     blue field under snow peaks, a mountain ridge over three white bars; the work list's reading of English Wikipedia's
+     "Emblem of Himachal Pradesh"), the published seal settling placement: an arch-topped seal edged in black; snow
+     peaks shaded in blue hatching, a solid blue mountain ridge, three white bars on blue, and the Lion Capital of Ashoka
+     in gold in the centre (our own simplified drawing: three maned lions on an abacus with the wheel, a horse and a
+     bull). The Devanagari legend naming the state government is left out (its white panel kept blank); the Devanagari
+     motto Satyameva Jayate is left out (not Latin script). Blue #06578a, gold #d9892a lined #7a3e0a.
+     Drawn by World in Flashcards Map Renderer, CC0. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 721 512" width="721" height="512">
+<defs><clipPath id="c"><path d="M14 498 L14 330 C14 150 170 12 360 12 C550 12 707 150 707 330 L707 498 Z"/></clipPath><pattern id="h" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-50)"><rect width="14" height="14" fill="#fff"/><rect width="14" height="6" fill="#06578a"/></pattern></defs>
+<path d="M14 498 L14 330 C14 150 170 12 360 12 C550 12 707 150 707 330 L707 498 Z" fill="#fff"/>
+<g clip-path="url(#c)">
+<path d="M0 230 L0 120 L120 60 L200 90 L300 30 L380 70 L460 20 L560 70 L640 60 L721 120 L721 230 Z" fill="url(#h)"/>
+<path d="M40 200 C90 170 140 176 180 150 C220 130 250 160 300 140 C340 124 380 150 420 130 C470 110 520 140 560 130 C610 120 660 150 721 160 L721 240 L0 240 Z" fill="#fff"/>
+<path d="M150 180 l10 -6 l6 8 l-10 4 Z M220 150 l12 -4 l4 8 l-12 2 Z M330 120 l14 -6 l4 10 l-14 2 Z M420 160 l12 -6 l6 8 l-12 4 Z M520 120 l10 -4 l4 8 l-10 2 Z M600 170 l12 -6 l4 8 l-12 4 Z M260 190 l8 -4 l4 6 l-8 2 Z M480 200 l10 -4 l2 6 l-10 2 Z" fill="#06578a"/>
+<path d="M0 240 C60 236 100 250 150 244 C200 232 240 250 290 252 C330 252 380 246 420 236 C470 228 520 244 570 238 C620 232 680 236 721 246 L721 512 L0 512 Z" fill="#06578a"/>
+<rect y="358" width="721" height="18" fill="#fff"/><rect y="398" width="721" height="16" fill="#fff"/><rect y="436" width="721" height="16" fill="#fff"/>
+</g>
+<rect x="198" y="452" width="334" height="46" fill="#fff"/>
+<path d="M14 498 L14 330 C14 150 170 12 360 12 C550 12 707 150 707 330 L707 498 Z" fill="none" stroke="#111" stroke-width="7"/>
+<g fill="#d9892a" stroke="#7a3e0a" stroke-width="2" stroke-linejoin="round">
+<path d="M292 352 L428 352 C436 364 436 400 428 412 L292 412 C284 400 284 364 292 352 Z"/>
+<path d="M340 352 L336 284 C334 250 326 226 312 204 C302 190 290 194 286 210 C282 236 290 262 294 290 L296 352 Z"/><path d="M318 200 C306 194 292 198 284 208 L268 214 L270 224 L282 226 L274 234 L286 238 C298 242 312 236 320 226 Z"/><path d="M298 300 L300 352 L314 352 L314 300 Z"/><path d="M380 352 L384 284 C386 250 394 226 408 204 C418 190 430 194 434 210 C438 236 430 262 426 290 L424 352 Z"/><path d="M402 200 C414 194 428 198 436 208 L452 214 L450 224 L438 226 L446 234 L434 238 C422 242 408 236 400 226 Z"/><path d="M422 300 L420 352 L406 352 L406 300 Z"/>
+<path d="M326 352 L328 270 C328 236 340 214 360 210 C380 214 392 236 392 270 L394 352 Z"/>
+<path d="M338 352 L338 300 L352 300 L352 352 Z M368 352 L368 300 L382 300 L382 352 Z"/>
+<path d="M340 214 C338 196 346 182 360 180 C374 182 382 196 380 214 C376 228 368 236 360 236 C352 236 344 228 340 214 Z"/>
+<path d="M342 188 L338 178 L348 182 Z M378 188 L382 178 L372 182 Z"/>
+</g>
+<path d="M329 244 q5 6 10 0 M341 244 q5 6 10 0 M353 244 q5 6 10 0 M365 244 q5 6 10 0 M377 244 q5 6 10 0 M335 255 q5 6 10 0 M347 255 q5 6 10 0 M359 255 q5 6 10 0 M371 255 q5 6 10 0 M329 266 q5 6 10 0 M341 266 q5 6 10 0 M353 266 q5 6 10 0 M365 266 q5 6 10 0 M377 266 q5 6 10 0 M335 277 q5 6 10 0 M347 277 q5 6 10 0 M359 277 q5 6 10 0 M371 277 q5 6 10 0 M329 288 q5 6 10 0 M341 288 q5 6 10 0 M353 288 q5 6 10 0 M365 288 q5 6 10 0 M377 288 q5 6 10 0 M335 299 q5 6 10 0 M347 299 q5 6 10 0 M359 299 q5 6 10 0 M371 299 q5 6 10 0 M296 222 q4 5 8 0 M308 222 q4 5 8 0 M302 234 q4 5 8 0 M314 234 q4 5 8 0 M296 246 q4 5 8 0 M308 246 q4 5 8 0 M302 258 q4 5 8 0 M314 258 q4 5 8 0 M296 270 q4 5 8 0 M308 270 q4 5 8 0 M302 282 q4 5 8 0 M314 282 q4 5 8 0 M416 222 q4 5 8 0 M404 222 q4 5 8 0 M410 234 q4 5 8 0 M398 234 q4 5 8 0 M416 246 q4 5 8 0 M404 246 q4 5 8 0 M410 258 q4 5 8 0 M398 258 q4 5 8 0 M416 270 q4 5 8 0 M404 270 q4 5 8 0 M410 282 q4 5 8 0 M398 282 q4 5 8 0" fill="none" stroke="#7a3e0a" stroke-width="1.6"/>
+<path d="M350 202 L354 204 M366 204 L370 202 M356 214 L364 214 L360 220 Z M352 226 C356 230 364 230 368 226" fill="none" stroke="#7a3e0a" stroke-width="2"/>
+<path d="M354 224 L366 224 L364 230 L356 230 Z" fill="#7a2a0a"/>
+<circle cx="298" cy="208" r="2.5" fill="#7a3e0a"/><path d="M272 222 L284 224" stroke="#7a2a0a" stroke-width="3"/>
+<circle cx="422" cy="208" r="2.5" fill="#7a3e0a"/><path d="M448 222 L436 224" stroke="#7a2a0a" stroke-width="3"/>
+<path d="M300 344 L420 344" stroke="#7a3e0a" stroke-width="2"/>
+<circle cx="360" cy="382" r="19" fill="#f2c27a" stroke="#7a3e0a" stroke-width="2.5"/><circle cx="360" cy="382" r="4" fill="#7a3e0a"/>
+<path d="M364.0 382.0 L378.0 382.0 M363.9 383.0 L377.4 386.7 M363.5 384.0 L375.6 391.0 M362.8 384.8 L372.7 394.7 M362.0 385.5 L369.0 397.6 M361.0 385.9 L364.7 399.4 M360.0 386.0 L360.0 400.0 M359.0 385.9 L355.3 399.4 M358.0 385.5 L351.0 397.6 M357.2 384.8 L347.3 394.7 M356.5 384.0 L344.4 391.0 M356.1 383.0 L342.6 386.7 M356.0 382.0 L342.0 382.0 M356.1 381.0 L342.6 377.3 M356.5 380.0 L344.4 373.0 M357.2 379.2 L347.3 369.3 M358.0 378.5 L351.0 366.4 M359.0 378.1 L355.3 364.6 M360.0 378.0 L360.0 364.0 M361.0 378.1 L364.7 364.6 M362.0 378.5 L369.0 366.4 M362.8 379.2 L372.7 369.3 M363.5 380.0 L375.6 373.0 M363.9 381.0 L377.4 377.3" stroke="#7a3e0a" stroke-width="1.2"/>
+<path d="M386 396 L388 378 C392 370 404 368 410 372 L418 364 L422 368 L414 378 L414 396 L410 396 L408 384 L394 384 L392 396 Z" fill="#f2c27a" stroke="#7a3e0a" stroke-width="1.5"/>
+<path d="M334 396 L332 380 C328 372 316 372 310 376 L304 370 L300 374 L306 382 L306 396 L310 396 L312 386 L326 386 L328 396 Z" fill="#f2c27a" stroke="#7a3e0a" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- VN-18 Ninh Binh, emblem1: the province's logo redrawn - a red ring holding two towers flanking a
+     gate building, stepped walls and a road leading in. The province's name set along the foot of the
+     ring is left out (it names the region). One colour, red #c8161d, on white.
+     Drawn by World in Flashcards Map Renderer, CC0. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <circle cx="256" cy="256" r="246" fill="#ffffff"/>
+  <circle cx="256" cy="256" r="232" fill="none" stroke="#c8161d" stroke-width="24"/>
+  <clipPath id="inner"><circle cx="256" cy="256" r="220"/></clipPath>
+  <defs>
+    <!-- the left half; the right is its mirror -->
+    <g id="half" fill="#c8161d">
+      <!-- finial and spire -->
+      <path d="M172 78 C166 84 168 92 176 92 C172 98 172 104 178 106 L186 106 C190 100 188 94 184 92 C190 88 188 80 180 80 Z"/>
+      <rect x="172" y="106" width="16" height="20"/>
+      <path d="M162 126 H198 L192 140 H168 Z"/>
+      <rect x="168" y="140" width="24" height="26"/>
+      <path d="M156 166 H204 L198 178 H162 Z"/>
+      <rect x="160" y="178" width="40" height="34"/>
+      <path d="M146 212 H214 L206 226 H154 Z"/>
+      <!-- shaft -->
+      <rect x="156" y="226" width="48" height="98"/>
+      <!-- stepped wall falling outward -->
+      <path d="M156 262 L60 340 L60 358 H72 V346 H86 V334 H100 V322 H114 V310 H128 V298 H142 V286 H156 Z"/>
+      <!-- platform and the wing reaching down to the ring -->
+      <path d="M56 346 H204 V370 H84 V396 H214 L238 360 V324 H204 V346 Z" />
+      <path d="M90 408 H220 L250 366 H256 V376 L232 412 L150 470 L90 430 Z"/>
+      <!-- gate pillar -->
+      <rect x="214" y="312" width="12" height="44"/>
+      <rect x="210" y="306" width="20" height="8"/>
+      <!-- the gate building's half -->
+      <path d="M212 258 H256 V302 H212 Z"/>
+      <path d="M206 258 L230 242 H256 V252 H232 L218 262 Z"/>
+      <rect x="244" y="232" width="12" height="12"/>
+      <!-- the road's half -->
+      <path d="M244 336 H256 V346 H248 L232 368 L226 362 Z"/>
+    </g>
+  </defs>
+  <g clip-path="url(#inner)">
+    <use href="#half"/>
+    <use href="#half" transform="translate(512 0) scale(-1 1)"/>
+    <!-- the gate's arch -->
+    <path d="M238 324 H274 V340 H238 Z" fill="#c8161d"/>
+  </g>
+</svg>

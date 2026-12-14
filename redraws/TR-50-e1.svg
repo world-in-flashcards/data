@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TR-50 Nevsehir, emblem1: the governorship's logo redrawn - a gold calligraphic brush stroke (a zigzag rising from the left into a loop, a stem falling from the loop into a swash to the right) on a maroon disc in a gold ring; gradients flattened to two golds. Left out: the wordmark 'T.C. NEVSEHIR VALILIGI' in the lower half (names the region), the disc left plain. Colours: maroon #74211d, golds #d7aa48 / #b4842a / #ecc86e. Drawn by World in Flashcards Map Renderer, CC0. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+
+  <circle cx="256" cy="256" r="254" fill="#d7aa48"/>
+  <circle cx="256" cy="256" r="246" fill="none" stroke="#ecc86e" stroke-width="3"/>
+  <circle cx="256" cy="256" r="236" fill="#74211d"/>
+  <circle cx="256" cy="256" r="228" fill="none" stroke="#d7aa48" stroke-width="2.5"/>
+  <g transform="translate(60 80) scale(0.5)">
+    <!-- the zigzag rising from the left -->
+    <path d="M20 332 L184 202 C200 190 216 196 214 214 L212 274 L252 214 C260 204 274 206 277 218 L290 246 L338 176
+             L352 110 L380 118 L356 192 L304 270 C296 282 282 282 278 270 L264 244 L226 302 C214 318 194 312 194 296
+             L192 232 Z" fill="#b4842a"/>
+    <!-- the loop -->
+    <path d="M405 38 C440 38 470 58 468 86 C466 112 446 126 420 122 L392 124 C380 126 362 120 352 110 C344 100 346 76 360 58
+             C372 44 388 38 405 38 Z M405 62 C388 62 378 76 380 92 C382 106 398 112 412 108 C428 104 432 90 430 80
+             C428 68 418 62 405 62 Z" fill="#ecc86e" fill-rule="evenodd"/>
+    <!-- the stem and the swash to the right -->
+    <path d="M410 110 L442 112 C436 170 436 250 446 300 C452 322 470 326 500 312 C580 280 680 280 746 254
+             C690 292 600 322 520 346 C480 358 440 362 426 340 C410 310 404 240 410 160 Z" fill="#ecc86e"/>
+  </g>
+
+</svg>

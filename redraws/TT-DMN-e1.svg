@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 10 290 316" width="290" height="316">
+<!-- Diego Martin Borough Corporation shield (TT-DMN emblem1, 2023): a navy-bordered shield, inside green mountains with
+     a white arch at the end of a wooden jetty, a fisherman with his rod, a red tractor on a green field, two golden
+     hummingbirds, two red fish facing over waves, and a white scroll. Left out: the scroll's lettering (the borough's
+     name), the scroll kept blank. Colours: border #1a2550, ground #d6ebf7, mountains #2a9a7a, field #2fae7e,
+     jetty #c89a6a, tractor #d42a2a, fish #e03a2a, birds #e8a030, waves #2aa0b0.
+     Drawn by World in Flashcards Map Renderer, CC0 (licence phase 2): our own drawing, not traced. -->
+<defs><clipPath id="in"><path d="M165 16 L222 44 L286 46 C296 60 300 74 292 86 C302 140 300 220 270 262 C240 296 200 306 165 320 C130 306 90 296 60 262 C30 220 28 140 38 86 C30 74 34 60 44 46 L108 44 Z" transform="translate(165 168) scale(0.92) translate(-165 -168)" /></clipPath></defs>
+<path d="M165 16 L222 44 L286 46 C296 60 300 74 292 86 C302 140 300 220 270 262 C240 296 200 306 165 320 C130 306 90 296 60 262 C30 220 28 140 38 86 C30 74 34 60 44 46 L108 44 Z" fill="#1a2550" />
+<path d="M165 16 L222 44 L286 46 C296 60 300 74 292 86 C302 140 300 220 270 262 C240 296 200 306 165 320 C130 306 90 296 60 262 C30 220 28 140 38 86 C30 74 34 60 44 46 L108 44 Z" transform="translate(165 168) scale(0.935) translate(-165 -168)" fill="#ffffff" />
+<path d="M165 16 L222 44 L286 46 C296 60 300 74 292 86 C302 140 300 220 270 262 C240 296 200 306 165 320 C130 306 90 296 60 262 C30 220 28 140 38 86 C30 74 34 60 44 46 L108 44 Z" transform="translate(165 168) scale(0.92) translate(-165 -168)" fill="#d6ebf7" />
+<g clip-path="url(#in)">
+<path d="M72 132 L120 82 L150 58 L170 78 L190 98 L208 82 L238 108 L264 132 L264 150 H72 Z" fill="#2a9a7a" stroke="#1a5a50" stroke-width="2.5" stroke-linejoin="round" />
+<path d="M150 58 L160 96 L140 120 M208 82 L214 112 L200 130 M120 82 L132 112" stroke="#1a5a50" stroke-width="2" fill="none" />
+<path d="M150 58 L162 72 L156 74 Z M208 82 L218 92 L212 94 Z" fill="#e8f4f0" />
+<path d="M200 128 C230 122 254 128 268 140 L268 186 C240 190 214 186 196 180 Z" fill="#2fae7e" />
+<path d="M70 146 C96 140 124 142 142 148 L140 192 C114 194 88 190 74 184 Z" fill="#a8c8e8" />
+<path d="M74 160 C90 156 106 160 120 158 M78 174 C94 170 110 174 126 172" stroke="#ffffff" stroke-width="2" fill="none" />
+<path d="M135 146 V118 A30 30 0 0 1 195 118 V146 H185 V120 A20 20 0 0 0 145 120 V146 Z" fill="#ffffff" stroke="#2a3a5a" stroke-width="1.8" />
+<path d="M150 124 L165 106 L180 124 M158 116 L165 104 L172 116" stroke="#9ab6d0" stroke-width="1.4" fill="none" />
+<path d="M155 146 H175 L208 200 H122 Z" fill="#c89a6a" stroke="#6a4a2a" stroke-width="1.5" />
+<path d="M151.33 152 H178.67" stroke="#7a5a3a" stroke-width="1.2" />
+<path d="M147.67 158 H182.33" stroke="#7a5a3a" stroke-width="1.2" />
+<path d="M144 164 H186" stroke="#7a5a3a" stroke-width="1.2" />
+<path d="M140.33 170 H189.67" stroke="#7a5a3a" stroke-width="1.2" />
+<path d="M136.67 176 H193.33" stroke="#7a5a3a" stroke-width="1.2" />
+<path d="M133 182 H197" stroke="#7a5a3a" stroke-width="1.2" />
+<path d="M129.33 188 H200.67" stroke="#7a5a3a" stroke-width="1.2" />
+<path d="M125.67 194 H204.33" stroke="#7a5a3a" stroke-width="1.2" />
+<path d="M136 196 L138 172 L134 170 L136 154 C136 148 142 146 146 150 L148 158 L146 172 L148 196 H143 L142 178 L140 196 Z" fill="#1a2550" />
+<circle cx="142" cy="144" r="5" fill="#1a2550" />
+<path d="M144 160 L100 146" stroke="#1a2550" stroke-width="1.6" /><path d="M100 146 L96 170" stroke="#1a2550" stroke-width="0.8" />
+<path d="M216 140 H236 V128 H250 L254 140 H258 V156 H216 Z" fill="#d42a2a" />
+<path d="M238 131 H248 V139 H238 Z" fill="#d6ebf7" />
+<circle cx="246" cy="158" r="10" fill="#d42a2a" stroke="#4a1010" stroke-width="2" /><circle cx="246" cy="158" r="4" fill="#4a1010" />
+<circle cx="222" cy="160" r="6" fill="#d42a2a" stroke="#4a1010" stroke-width="2" />
+<g transform="translate(165 0) scale(1 1) translate(-165 0) rotate(70 144 220)"><path d="M128 212 C134 202 152 202 160 210 C156 216 154 224 160 232 C152 236 144 232 140 228 L132 236 L130 224 C126 220 126 216 128 212 Z" fill="#e03a2a" /><circle cx="136" cy="212" r="2" fill="#ffffff" /><path d="M142 210 C146 216 146 222 142 228" stroke="#a01a10" stroke-width="1.4" fill="none" /></g>
+<g transform="translate(165 0) scale(-1 1) translate(-165 0) rotate(70 144 220)"><path d="M128 212 C134 202 152 202 160 210 C156 216 154 224 160 232 C152 236 144 232 140 228 L132 236 L130 224 C126 220 126 216 128 212 Z" fill="#e03a2a" /><circle cx="136" cy="212" r="2" fill="#ffffff" /><path d="M142 210 C146 216 146 222 142 228" stroke="#a01a10" stroke-width="1.4" fill="none" /></g>
+<path d="M116 238 q8 -5 16 0 t16 0 t16 0 t16 0 t16 0 t16 0" stroke="#2aa0b0" stroke-width="2" fill="none" />
+<path d="M116 244 q8 -5 16 0 t16 0 t16 0 t16 0 t16 0 t16 0" stroke="#2aa0b0" stroke-width="2" fill="none" />
+<path d="M116 250 q8 -5 16 0 t16 0 t16 0 t16 0 t16 0 t16 0" stroke="#2aa0b0" stroke-width="2" fill="none" />
+</g>
+<g transform="translate(165 0) scale(1 1) translate(-165 0)"><path d="M76 54 C84 44 98 46 104 54 C96 56 88 58 84 64 Z" fill="#f2b94a" /><path d="M84 76 C86 66 96 60 106 62 C112 64 114 70 110 76 C104 86 96 92 88 98 L82 112 L80 100 L72 108 L78 94 C80 88 82 82 84 76 Z" fill="#e8a030" /><circle cx="108" cy="64" r="6" fill="#e8a030" /><path d="M112 62 L130 56" stroke="#7a4a10" stroke-width="2" stroke-linecap="round" /><circle cx="109" cy="63" r="1.4" fill="#3a2a10" /><path d="M96 66 C90 50 80 38 70 34 C78 48 84 60 92 70 Z" fill="#d48a20" /></g>
+<g transform="translate(165 0) scale(-1 1) translate(-165 0)"><path d="M76 54 C84 44 98 46 104 54 C96 56 88 58 84 64 Z" fill="#f2b94a" /><path d="M84 76 C86 66 96 60 106 62 C112 64 114 70 110 76 C104 86 96 92 88 98 L82 112 L80 100 L72 108 L78 94 C80 88 82 82 84 76 Z" fill="#e8a030" /><circle cx="108" cy="64" r="6" fill="#e8a030" /><path d="M112 62 L130 56" stroke="#7a4a10" stroke-width="2" stroke-linecap="round" /><circle cx="109" cy="63" r="1.4" fill="#3a2a10" /><path d="M96 66 C90 50 80 38 70 34 C78 48 84 60 92 70 Z" fill="#d48a20" /></g>
+<path d="M60 188 L80 186 L84 206 C110 238 140 250 165 252 C190 250 220 238 246 206 L250 186 L270 188 L262 198 L272 210 L252 214 C230 252 196 272 165 274 C134 272 100 252 78 214 L58 210 L68 198 Z" fill="#ffffff" stroke="#1a2550" stroke-width="3" stroke-linejoin="round" />
+<path d="M80 186 L78 214 M250 186 L252 214" stroke="#1a2550" stroke-width="2" />
+</svg>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 403 433" width="403" height="433">
+<!-- Shire of Cocos (Keeling) Islands logo device (CCK emblem1, adopted 28 March 2007): an olive palm, a jukong
+     whose banded sail runs from yellow at the top to dark red over a dark hull, a light-blue curling wave, and a
+     blue turtle drawn in a few sweeping strokes. No lettering in the device; nothing left out.
+     Colours: palm #a0a432, sail #e8b040/#e08030/#d03028/#a02020, hull #6a1408, wave #14b0e8, turtle #1a64a8.
+     Drawn by World in Flashcards Map Renderer, CC0 (licence phase 2): our own drawing, not traced. -->
+<path d="M92 200 C88 130 130 84 174 54 L182 60 C142 92 108 134 110 200 Z" fill="#a0a432" />
+<path d="M182 54 Q186.42 30.64 163 8 Q162.38 40.56 182 54 Z" fill="#a0a432" />
+<path d="M182 54 Q203.68 53.38 216 27 Q187.52 33.02 182 54 Z" fill="#a0a432" />
+<path d="M182 54 Q208.63 68.19 250 57 Q209.77 42.21 182 54 Z" fill="#a0a432" />
+<path d="M182 54 Q191.18 85.49 230 112 Q211.22 68.91 182 54 Z" fill="#a0a432" />
+<path d="M182 54 Q167.42 81.67 178 125 Q193.38 83.13 182 54 Z" fill="#a0a432" />
+<path d="M182 54 Q153.1 69.02 135 112 Q173.3 85.38 182 54 Z" fill="#a0a432" />
+<path d="M182 54 Q156.81 40.21 118 52 Q155.99 66.19 182 54 Z" fill="#a0a432" />
+<path d="M262 2 C280 20 292 40 293 58 L285 60 C270 40 260 20 262 2 Z" fill="#e8b040" />
+<path d="M285 63 L322 85 L310 88 C298 80 290 72 285 63 Z" fill="#ecb048" />
+<path d="M255 57 L300 82 L298 105 C275 96 258 82 255 57 Z" fill="#e08030" />
+<path d="M303 98 L340 98 L330 112 L305 108 Z" fill="#e08a30" />
+<path d="M238 88 L300 120 L297 141 C265 133 245 116 238 88 Z" fill="#d03028" />
+<path d="M306 125 L356 119 L351 138 L310 138 Z" fill="#d03028" />
+<path d="M216 112 L291 160 L286 178 C250 168 222 146 216 112 Z" fill="#a02020" />
+<path d="M305 151 L363 143 L358 162 L310 161 Z" fill="#a02020" />
+<path d="M198 162 C260 180 330 180 352 166 L364 166 C372 178 362 190 330 191 C280 193 230 181 198 162 Z" fill="#6a1408" />
+<path d="M122 196 C200 178 320 178 400 205 L402 216 C370 198 320 194 280 196 C220 198 170 196 122 196 Z" fill="#14b0e8" />
+<path d="M250 205 C280 207 309 219 305 242 C289 240 293 224 275 218 C280 217 264 213 250 205 Z" fill="#14b0e8" />
+<path d="M300 200 C330 202 374 214 370 236 C354 234 358 218 340 212 C330 212 314 208 300 200 Z" fill="#14b0e8" />
+<path d="M350 196 C380 198 402 210 398 220 C382 218 386 202 368 196 C380 208 364 204 350 196 Z" fill="#14b0e8" />
+<path d="M0 253 C40 225 120 195 210 193 L246 202 C170 203 80 226 0 253 Z" fill="#1a64a8" />
+<path d="M75 222 C170 210 262 232 297 282 C250 264 200 252 182 250 C150 246 110 240 75 222 Z" fill="#1a64a8" />
+<path d="M72 323 C100 274 152 250 236 248 C168 274 118 294 72 323 Z" fill="#1a64a8" />
+<path d="M278 320 C300 302 292 286 312 283 C336 282 352 300 350 318 L342 312 C320 312 300 318 278 320 Z" fill="#1a64a8" />
+<path d="M88 328 C150 340 220 340 272 326 C232 358 152 362 96 348 Z" fill="#1a64a8" />
+<path d="M100 342 C70 348 22 360 8 370 C20 386 70 388 104 368 Z" fill="#1a64a8" />
+<path d="M270 330 C252 370 222 392 196 410 L110 433 C150 400 200 376 246 356 Z" fill="#1a64a8" />
+</svg>

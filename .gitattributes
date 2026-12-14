@@ -1,2 +1,4 @@
 # Every table is stored and checked out with LF line endings, on every platform.
 * text eol=lf
+# Our own pictures are kept to the byte: `pictures.tsv` gives their hashes.
+redraws/** -text

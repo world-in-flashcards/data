@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MT-24 Hal Lija, emblem1: arms from the blazon 'Argent an orange branch with three oranges all proper a canton Gules and a canton sinister Azure' (FOTW mt-32). Placement (branch hanging from the chief between the cantons, two oranges above, one below) from the published picture; its shading flattened. Colours: Argent, Gules #e0302a, Azure #1f4fa8, orange #f2952b, leaves #3c9a3e.
+     Drawn by World in Flashcards Map Renderer, CC0. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 340" width="300" height="340">
+<defs><clipPath id="sh"><path d="M8 8 H292 V188 C292 270 222 314 150 334 C78 314 8 270 8 188 Z"/></clipPath></defs>
+
+<path d="M8 8 H292 V188 C292 270 222 314 150 334 C78 314 8 270 8 188 Z" fill="#ffffff"/>
+<g clip-path="url(#sh)">
+<rect x="0" y="0" width="108" height="100" fill="#e0302a"/>
+<rect x="192" y="0" width="108" height="100" fill="#1f4fa8"/>
+</g>
+<g stroke="#1d5e22" stroke-width="2" stroke-linejoin="round">
+<path d="M150 16 C156 60 148 110 150 150 C152 180 156 210 160 242 M150 150 C126 170 100 190 80 192 M152 162 C180 168 214 170 234 168 M150 112 C140 126 132 140 124 152" fill="none" stroke="#3c9a3e" stroke-width="8" stroke-linecap="round"/>
+<path d="M148 132 Q101.2 100.2 52 128 Q98.8 159.8 148 132 Z" fill="#3c9a3e"/>
+<path d="M152 120 Q196.4 160.0 252 138 Q207.6 98.0 152 120 Z" fill="#3c9a3e"/>
+<path d="M150 138 Q118.1 151.5 116 186 Q147.9 172.5 150 138 Z" fill="#3c9a3e"/>
+</g>
+<circle cx="76.0" cy="226.0" r="40.0" fill="#f2952b" stroke="#a24d0e" stroke-width="2.5"/>
+<path d="M54.0 216.0 A24.0 24.0 0 0 1 74.0 200.0" fill="none" stroke="#f9c06a" stroke-width="5" stroke-linecap="round"/>
+<circle cx="234.0" cy="204.0" r="40.0" fill="#f2952b" stroke="#a24d0e" stroke-width="2.5"/>
+<path d="M212.0 194.0 A24.0 24.0 0 0 1 232.0 178.0" fill="none" stroke="#f9c06a" stroke-width="5" stroke-linecap="round"/>
+<circle cx="160.0" cy="282.0" r="40.0" fill="#f2952b" stroke="#a24d0e" stroke-width="2.5"/>
+<path d="M138.0 272.0 A24.0 24.0 0 0 1 158.0 256.0" fill="none" stroke="#f9c06a" stroke-width="5" stroke-linecap="round"/>
+<path d="M8 8 H292 V188 C292 270 222 314 150 334 C78 314 8 270 8 188 Z" fill="none" stroke="#3a3a3a" stroke-width="3"/>
+</svg>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- VN-49 Vinh Long, emblem1: the province's logo redrawn - a white disc in a thick green ring; a green
+     bird in flight made of three slanted shapes (a broad stroke, a long bar and a small wing) forming a V
+     that dips into a green horizon line, the line breaking round its tip; below a white band, the green
+     foot of the disc holds the white gate of the Van Thanh temple. The province's name in white under
+     the gate is left out (it names the region). Colours: green #00903c, white.
+     Drawn by World in Flashcards Map Renderer, CC0. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <circle cx="256" cy="256" r="251" fill="#00903c"/>
+  <circle cx="256" cy="256" r="232" fill="#ffffff"/>
+  <clipPath id="in"><circle cx="256" cy="256" r="232"/></clipPath>
+  <g fill="#00903c" clip-path="url(#in)">
+    <!-- the bird: left stroke, long bar, small right wing -->
+    <path d="M86 118 L212 168 L252 214 L212 270 Z"/>
+    <path d="M359 98 L411 136 L265 335 L210 302 Z"/>
+    <path d="M345 253 L420 252 L366 272 L296 320 Z"/>
+    <!-- the horizon line, broken round the bar's tip -->
+    <path d="M0 323 H168 L216 334 L196 341 H0 Z"/>
+    <path d="M512 323 H346 L300 334 L320 341 H512 Z"/>
+    <!-- the foot of the disc -->
+    <rect x="0" y="355" width="512" height="160"/>
+  </g>
+  <!-- the temple gate -->
+  <g fill="#ffffff">
+    <path d="M244 368 H268 L272 376 H240 Z"/>
+    <path d="M222 378 H290 L300 384 C296 384 294 386 292 388 H220 C218 386 216 384 212 384 Z"/>
+    <path d="M206 390 H306 L318 398 C312 398 308 399 306 400 H206 C204 399 200 398 194 398 Z"/>
+    <path d="M210 401 H302 V428 H210 Z"/>
+  </g>
+  <g fill="#00903c">
+    <path d="M244 428 V414 C244 404 270 404 270 414 V428 Z"/>
+    <path d="M216 428 V418 C216 410 228 410 228 418 V428 Z"/>
+    <path d="M284 428 V418 C284 410 296 410 296 418 V428 Z"/>
+    <rect x="234" y="404" width="4" height="24"/>
+    <rect x="276" y="404" width="4" height="24"/>
+  </g>
+</svg>

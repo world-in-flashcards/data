@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- VN-09 Lang Son, emblem1: the province's logo redrawn - a white disc in a green ring; fans of green
+     arcs down both sides; a red peak with a yellow star between two dark purple mountains; a white road
+     winding across dark purple land at the foot; in front, an eight-petalled green flower edged white.
+     The province's name across the top of the disc is left out (it names the region).
+     Colours: green #00552a, purple #2a1a4c, red #d8261a, star #fcee00, white.
+     Drawn by World in Flashcards Map Renderer, CC0. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<circle cx="256" cy="256" r="252" fill="#00552a"/>
+<circle cx="256" cy="256" r="236" fill="#ffffff"/>
+<path d="M70.7 363.0 A214 214 0 1 1 441.3 363.0 C421.0 375.9 427.0 318.2 417.6 197.2 A172 172 0 0 0 94.4 197.2 C85.0 318.2 91.0 375.9 70.7 363.0 Z" fill="#00552a"/>
+<path d="M100.8 159.0 A183 183 0 0 0 104.3 358.3 M411.2 159.0 A183 183 0 0 1 407.7 358.3 M92.3 153.7 A193 193 0 0 0 96.0 363.9 M419.7 153.7 A193 193 0 0 1 416.0 363.9 M83.8 148.4 A203 203 0 0 0 87.7 369.5 M428.2 148.4 A203 203 0 0 1 424.3 369.5" fill="none" stroke="#ffffff" stroke-width="3.5"/>
+<clipPath id="inner"><circle cx="256" cy="256" r="230"/></clipPath>
+<g clip-path="url(#inner)">
+<path d="M262 116 L334 262 H190 Z" fill="#d8261a"/>
+<path d="M258.0 174.0 L263.3 188.7 L278.9 189.2 L266.6 198.8 L270.9 213.8 L258.0 205.0 L245.1 213.8 L249.4 198.8 L237.1 189.2 L252.7 188.7 Z" fill="#fcee00"/>
+<path d="M66 300 L104 296 L160 206 L214 286 L250 300 L300 296 L346 216 L420 336 L446 372 C390 370 336 362 290 344 C240 324 160 298 66 300 Z" fill="#2a1a4c"/>
+<path d="M40 326 C130 322 214 342 280 366 C340 388 400 398 460 394 L470 520 H40 Z" fill="#2a1a4c"/>
+</g>
+<path d="M0 0 C30 -20 26 -60 0 -88 C-26 -60 -30 -20 0 0 Z" transform="translate(256 330) rotate(0) translate(0 -18)" fill="#00552a" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+<path d="M0 0 C30 -20 26 -60 0 -88 C-26 -60 -30 -20 0 0 Z" transform="translate(256 330) rotate(45) translate(0 -18)" fill="#00552a" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+<path d="M0 0 C30 -20 26 -60 0 -88 C-26 -60 -30 -20 0 0 Z" transform="translate(256 330) rotate(90) translate(0 -18)" fill="#00552a" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+<path d="M0 0 C30 -20 26 -60 0 -88 C-26 -60 -30 -20 0 0 Z" transform="translate(256 330) rotate(135) translate(0 -18)" fill="#00552a" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+<path d="M0 0 C30 -20 26 -60 0 -88 C-26 -60 -30 -20 0 0 Z" transform="translate(256 330) rotate(180) translate(0 -18)" fill="#00552a" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+<path d="M0 0 C30 -20 26 -60 0 -88 C-26 -60 -30 -20 0 0 Z" transform="translate(256 330) rotate(225) translate(0 -18)" fill="#00552a" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+<path d="M0 0 C30 -20 26 -60 0 -88 C-26 -60 -30 -20 0 0 Z" transform="translate(256 330) rotate(270) translate(0 -18)" fill="#00552a" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+<path d="M0 0 C30 -20 26 -60 0 -88 C-26 -60 -30 -20 0 0 Z" transform="translate(256 330) rotate(315) translate(0 -18)" fill="#00552a" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="256" cy="330" r="16" fill="#00552a" stroke="#ffffff" stroke-width="5"/>
+</svg>
