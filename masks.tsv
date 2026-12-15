@@ -29284,3 +29284,37 @@ db9ef7933a4e8b11	assets/media/VNM-f3.svg	band 0.504 0.766 0.036 0.557 0.757 0.04
 26ae038e5a2d12e9	data/reconstructed/MT-62-e1.png	0.1570 0.6328 0.8710 0.6328 0.8710 0.8320 0.1570 0.8320		0.00	detected	no	detected 2026-12-14; not read as lettering
 8f44e45c7c5569ed	assets/media/PL-06-f2.svg	0.5788 0.1230 0.7467 0.1562 0.7378 0.2402 0.5685 0.2070	w	0.32	detected	no	detected 2026-12-14; not read as lettering
 8f44e45c7c5569ed	assets/media/PL-06-f2.svg	0.4345 0.2461 0.5199 0.2832 0.5052 0.3438 0.4197 0.3066	女	0.15	detected	no	detected 2026-12-14; not read as lettering
+1e0686239d17e917	data/commons/BA-05-f1.svg	0.4141 0.2695 0.4941 0.2695 0.4941 0.7324 0.4141 0.7324		0.00	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+1e0686239d17e917	data/commons/BA-05-f1.svg	0.5029 0.2676 0.6455 0.2812 0.6318 0.8223 0.4902 0.8086		0.00	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+2538a623fb741792	data/commons/BA-01-e1.svg	0.0842 0.1172 0.8611 0.0840 0.8779 0.3867 0.1011 0.4199	***	0.97	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+2538a623fb741792	data/commons/BA-01-e1.svg	0.1179 0.3301 0.8926 0.3477 0.8863 0.5625 0.1137 0.5469		0.00	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+28f6b7a79b8ba26a	data/commons/BA-07-f1.svg	0.4754 0.3262 0.5246 0.3262 0.5246 0.4121 0.4754 0.4121	?	0.32	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+28f6b7a79b8ba26a	data/commons/BA-07-f1.svg	0.4215 0.4922 0.5597 0.4590 0.5761 0.6406 0.4368 0.6758	3	0.44	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+3d6ff9f3192a0fa3	data/commons/BA-09-e1.svg				none	no	detected 2026-12-15: no text
+41245dd8d52aa941	data/commons/BA-08-e1.svg	0.2526 0.0312 0.7432 0.0312 0.7432 0.1543 0.2526 0.1543	GEEG	0.51	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+4d491bf30dc6e797	data/commons/BA-04-f1.svg	0.4414 0.2773 0.5664 0.2832 0.5645 0.4238 0.4395 0.4180	coby	0.54	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+4d491bf30dc6e797	data/commons/BA-04-f1.svg	0.4609 0.4375 0.5469 0.4375 0.5469 0.4590 0.4609 0.4590	TmmuU	0.31	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+5ce04049de69b8ea	data/commons/BA-03-e1.svg	0.0000 0.4395 0.3021 0.0000 0.5400 0.0801 0.2014 0.5605		0.00	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+62a4dade34a5ea9c	data/commons/BA-02-f1.svg	0.5430 0.4434 0.5850 0.4434 0.5850 0.4961 0.5430 0.4961	2S	0.53	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+62a4dade34a5ea9c	data/commons/BA-02-f1.svg	0.5566 0.4941 0.5713 0.4941 0.5713 0.5293 0.5566 0.5293	↑	0.35	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+62a4dade34a5ea9c	data/commons/BA-02-f1.svg	0.4160 0.5801 0.4590 0.5801 0.4590 0.6270 0.4160 0.6270	25	0.88	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+62a4dade34a5ea9c	data/commons/BA-02-f1.svg	0.4297 0.6270 0.4473 0.6270 0.4473 0.6660 0.4297 0.6660	↑	0.75	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+62a4dade34a5ea9c	data/commons/BA-02-f1.svg	0.5098 0.6602 0.5820 0.5723 0.6084 0.6602 0.5361 0.7480	中	0.14	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+68b986b9b1da1d57	data/commons/BA-07-e1.svg	0.4236 0.1172 0.5764 0.1133 0.5816 0.2812 0.4271 0.2871	*	0.54	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+68b986b9b1da1d57	data/commons/BA-07-e1.svg	0.1354 0.3809 0.8576 0.3770 0.8594 0.8965 0.1372 0.9023	W	0.29	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+78b481807bbc0de0	data/commons/BA-09-f1.svg	0.4977 0.4629 0.5679 0.4863 0.5445 0.6738 0.4742 0.6504	米	0.11	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+78b481807bbc0de0	data/commons/BA-09-f1.svg	0.4813 0.6191 0.4965 0.6191 0.4965 0.6406 0.4813 0.6406	衣	0.46	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+9045c59451c020f6	data/commons/BA-01-f1.svg	0.2246 0.2520 0.3760 0.2520 0.3760 0.3770 0.2246 0.3770	***	0.82	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+930bee62b2b48cea	data/commons/BA-02-e1.svg	0.6226 0.4355 0.7310 0.4414 0.7267 0.4961 0.6182 0.4902	25	0.66	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+930bee62b2b48cea	data/commons/BA-02-e1.svg	0.6594 0.4980 0.6963 0.4980 0.6963 0.5332 0.6594 0.5332	↑	0.55	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+930bee62b2b48cea	data/commons/BA-02-e1.svg	0.2711 0.5996 0.3796 0.6035 0.3753 0.6602 0.2690 0.6543	2S	0.67	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+930bee62b2b48cea	data/commons/BA-02-e1.svg	0.2560 0.7305 0.8568 0.5352 0.9501 0.7559 0.3471 0.9531		0.00	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+9b71a9a7b8ee6c31	data/commons/BA-06-f1.svg	0.2568 0.3594 0.3164 0.3594 0.3164 0.4004 0.2568 0.4004	***	0.62	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+9b71a9a7b8ee6c31	data/commons/BA-06-f1.svg	0.2129 0.5215 0.2549 0.6055 0.2275 0.6582 0.1865 0.5742	以	0.11	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+9d5c536e7a063476	data/commons/BA-05-e1.svg	0.4974 0.1836 0.9427 0.1973 0.9036 0.8848 0.4583 0.8711		0.00	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+9d5c536e7a063476	data/commons/BA-05-e1.svg	0.2318 0.2344 0.5026 0.2344 0.5026 0.7773 0.2318 0.7773		0.00	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+9d5c536e7a063476	data/commons/BA-05-e1.svg	0.1276 0.3906 0.2188 0.4082 0.1979 0.4746 0.1042 0.4570	O	0.48	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+c8bea992e193a02b	data/commons/BA-08-f1.svg	0.4365 0.2617 0.5615 0.2617 0.5615 0.3320 0.4365 0.3320	CELG	0.64	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not the name (other): a motto, a type word or other lettering, `CELG`; read every way as `A`, as `CELG`; left unpainted - under the rule that masks cover the name, ruled 2026-09-26 by Jens Nordmark (@nordmarj)
+d3a654e8facefa5a	data/commons/BA-04-e1.svg	0.1569 0.0820 0.8337 0.0820 0.8337 0.4023 0.1569 0.4023	coby	0.46	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering
+df8f5eada00ba73c	data/commons/BA-03-f1.svg				none	no	detected 2026-12-15: no text
+e77196e9d54cdc98	data/commons/BA-06-e1.svg	0.2784 0.5605 0.4811 0.7559 0.3108 0.8477 0.1081 0.6523		0.00	detected	no	detected 2026-12-15; read by cyrillic_PP-OCRv5_rec_mobile; not read as lettering

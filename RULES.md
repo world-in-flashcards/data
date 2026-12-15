@@ -1612,6 +1612,14 @@ a threshold worked out when the map is drawn.**
     `second_level_gaps.tsv` lists those gaps. There is still no tint of the parent unit.
   - Where a new card's name collides with another card's, the derived qualifiers stand: `Luxembourg (Belgium)`
     beside `Luxembourg (country)`, `Limburg (Belgium)` beside `Limburg (Netherlands)`.
+  - Bosnia and Herzegovina's tier is the ten cantons of the Federation (ruled 2026-12-14 by Jens Nordmark
+    (@nordmarj)). They are keyed `BA-01` to `BA-10`, the codes ISO 3166-2 gave them from 2007 to 2015, whose numbers
+    are the cantons' official ones. Republika Srpska and the Brčko District hold no canton and are grey gaps.
+  - A canton's native name is written in two forms, in the order of its own law's languages:
+    `Tuzlanski kanton / Tuzlanska županija`. Canton 10's is its own name, `Hercegbosanska županija / Кантон 10`,
+    though a court struck the name down; its note says so (ruled 2026-12-14 by Jens Nordmark (@nordmarj)).
+  - West Herzegovina and Canton 10 show the flag and arms they use, though a court found both unconstitutional in
+    1998; each card's note says so (ruled 2026-12-14 by Jens Nordmark (@nordmarj)).
 - <a id="repairs"></a>**Repairs are keyed on the defect, never on a region.** Each is guarded by a point from an
   independent source, and stops applying once the dataset is fixed. Examples:
   - Malta's MT-61/MT-63 swapped in geoBoundaries.
@@ -2160,3 +2168,4 @@ field the cell is about tells you which one applies.
 | 2026-12-06 | [Internet domain cards](#cctld): no note on the `place -> domain` back; [currency](#currency-name): two codes of one cell never share a name (Venezuela); [the currency card](#currency), `place -> currency`, one way; [currency recordings](#currency-audio), each button beside its own currency; [calling codes](#calling-code): a reservation by name counts (+970), bare codes outside the NANP, an ITU note naming the unit counts; [the calling code cards](#calling-code-cards), both ways, a shared code naming the other places |
 | 2026-12-08 | [second level](#second-level): cards for a region-like second tier, Belgium's provinces first; the fourth level's tag and captions; the region tag; the grey gap; first-level borders drawn like the tier's own; the qualifiers kept |
 | 2026-12-09 | [second level](#second-level): first-level borders drawn heavier on the tier's maps where the tier nests, replacing the rule of 2026-12-08 |
+| 2026-12-14 | [second level](#second-level): Bosnia and Herzegovina's ten cantons; the two-form native names; the symbols in use |
