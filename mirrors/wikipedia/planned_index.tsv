@@ -863,36 +863,36 @@ Q1778860	SLE	Q1778860	en	Koinadugu District	7172000	1389533867	en/7172000.json	e
 Q1781849	SLE	Q1781849	en	Kono District	7093743	1389353647	en/7093743.json	english + native:English=en (parent row language)	
 Q1784863	GRC	Q1784863	el	Περιφερειακή Ενότητα Πειραιώς	213682	11838374	el/213682.json	native:Greek=el (country row language)	
 Q1784863	GRC	Q1784863	en	Piraeus (regional unit)	30724473	1375871459	en/30724473.json	english	
-Q18248	BIH	Q18248	bs	Unsko-sanski kanton	1039	3916684	bs/1039.json	native:Bosnian=bs (country row language)	
-Q18248	BIH	Q18248	en	Una-Sana Canton	845743	1384643666	en/845743.json	english	
+Q18248	BIH	Q18248	bs	Unsko-sanski kanton	1039	3916684	bs/1039.json	native:Bosnian=bs (country row language)	cited
+Q18248	BIH	Q18248	en	Una-Sana Canton	845743	1384643666	en/845743.json	english	cited
 Q18248	BIH	Q18248	sr	Унско-сански кантон	34947	30640300	sr/34947.json	native:Serbian=sr (country row language)	
-Q18249	BIH	Q18249	bs	Posavski kanton	5915	3941899	bs/5915.json	native:Bosnian=bs (country row language)	
-Q18249	BIH	Q18249	en	Posavina Canton	494007	1386767760	en/494007.json	english	
+Q18249	BIH	Q18249	bs	Posavski kanton	5915	3941899	bs/5915.json	native:Bosnian=bs (country row language)	cited
+Q18249	BIH	Q18249	en	Posavina Canton	494007	1386767760	en/494007.json	english	cited
 Q18249	BIH	Q18249	sr	Посавски кантон	34942	31522043	sr/34942.json	native:Serbian=sr (country row language)	
-Q18250	BIH	Q18250	bs	Tuzlanski kanton	1475	3944979	bs/1475.json	native:Bosnian=bs (country row language)	
-Q18250	BIH	Q18250	en	Tuzla Canton	524669	1388857960	en/524669.json	english	
+Q18250	BIH	Q18250	bs	Tuzlanski kanton	1475	3944979	bs/1475.json	native:Bosnian=bs (country row language)	cited
+Q18250	BIH	Q18250	en	Tuzla Canton	524669	1388857960	en/524669.json	english	cited
 Q18250	BIH	Q18250	sr	Тузлански кантон	34945	31940876	sr/34945.json	native:Serbian=sr (country row language)	
-Q18253	BIH	Q18253	bs	Zeničko-dobojski kanton	9455	3916708	bs/9455.json	native:Bosnian=bs (country row language)	
-Q18253	BIH	Q18253	en	Zenica-Doboj Canton	548738	1388054711	en/548738.json	english	
+Q18253	BIH	Q18253	bs	Zeničko-dobojski kanton	9455	3916708	bs/9455.json	native:Bosnian=bs (country row language)	cited
+Q18253	BIH	Q18253	en	Zenica-Doboj Canton	548738	1388054711	en/548738.json	english	cited
 Q18253	BIH	Q18253	sr	Зеничко-добојски кантон	34941	30364541	sr/34941.json	native:Serbian=sr (country row language)	
-Q18256	BIH	Q18256	bs	Bosansko-podrinjski kanton Goražde	3090	3944977	bs/3090.json	native:Bosnian=bs (country row language)	
-Q18256	BIH	Q18256	en	Bosnian-Podrinje Canton Goražde	845752	1388857047	en/845752.json	english	
+Q18256	BIH	Q18256	bs	Bosansko-podrinjski kanton Goražde	3090	3944977	bs/3090.json	native:Bosnian=bs (country row language)	cited
+Q18256	BIH	Q18256	en	Bosnian-Podrinje Canton Goražde	845752	1388857047	en/845752.json	english	cited
 Q18256	BIH	Q18256	sr	Босанско-подрињски кантон Горажде	34938	30364535	sr/34938.json	native:Serbian=sr (country row language)	
-Q18262	BIH	Q18262	bs	Srednjobosanski kanton	4438	3917319	bs/4438.json	native:Bosnian=bs (country row language)	
-Q18262	BIH	Q18262	en	Central Bosnia Canton	845756	1384646242	en/845756.json	english	
+Q18262	BIH	Q18262	bs	Srednjobosanski kanton	4438	3917319	bs/4438.json	native:Bosnian=bs (country row language)	cited
+Q18262	BIH	Q18262	en	Central Bosnia Canton	845756	1384646242	en/845756.json	english	cited
 Q18262	BIH	Q18262	sr	Средњобосански кантон	34944	31852004	sr/34944.json	native:Serbian=sr (country row language)	
-Q18273	BIH	Q18273	bs	Hercegovačko-neretvanski kanton	5254	3941143	bs/5254.json	native:Bosnian=bs (country row language)	
-Q18273	BIH	Q18273	en	Herzegovina-Neretva Canton	355148	1390461459	en/355148.json	english	
+Q18273	BIH	Q18273	bs	Hercegovačko-neretvanski kanton	5254	3941143	bs/5254.json	native:Bosnian=bs (country row language)	cited
+Q18273	BIH	Q18273	en	Herzegovina-Neretva Canton	355148	1390461459	en/355148.json	english	cited
 Q18273	BIH	Q18273	sr	Херцеговачко-неретвански кантон	34946	30364554	sr/34946.json	native:Serbian=sr (country row language)	
-Q18275	BIH	Q18275	bs	Zapadnohercegovački kanton	5255	3940436	bs/5255.json	native:Bosnian=bs (country row language)	
-Q18275	BIH	Q18275	en	West Herzegovina Canton	845769	1386768750	en/845769.json	english	
+Q18275	BIH	Q18275	bs	Zapadnohercegovački kanton	5255	3940436	bs/5255.json	native:Bosnian=bs (country row language)	cited
+Q18275	BIH	Q18275	en	West Herzegovina Canton	845769	1386768750	en/845769.json	english	cited
 Q18275	BIH	Q18275	sr	Западнохерцеговачки кантон	34940	31329929	sr/34940.json	native:Serbian=sr (country row language)	
 Q18276	BIH	Q18276	bs	Kanton Sarajevo	8482	3945373	bs/8482.json	native:Bosnian=bs (country row language)	
-Q18276	BIH	Q18276	en	Sarajevo Canton	843434	1378603138	en/843434.json	english	
+Q18276	BIH	Q18276	en	Sarajevo Canton	843434	1378603138	en/843434.json	english	cited
 Q18276	BIH	Q18276	sr	Кантон Сарајево	34943	31351713	sr/34943.json	native:Serbian=sr (country row language)	
-Q18277	BIH	Q18277	bs	Kanton 10	1046	3938740	bs/1046.json	native:Bosnian=bs (country row language)	
-Q18277	BIH	Q18277	en	Canton 10	526517	1386769359	en/526517.json	english	
-Q18277	BIH	Q18277	sr	Кантон 10	34939	31351655	sr/34939.json	native:Serbian=sr (country row language)	
+Q18277	BIH	Q18277	bs	Kanton 10	1046	3938740	bs/1046.json	native:Bosnian=bs (country row language)	cited
+Q18277	BIH	Q18277	en	Canton 10	526517	1386769359	en/526517.json	english	cited
+Q18277	BIH	Q18277	sr	Кантон 10	34939	31351655	sr/34939.json	native:Serbian=sr (country row language)	cited
 Q1852020	SLE	Q1852020	en	Tonkolili District	5724602	1389358918	en/5724602.json	english + native:English=en (parent row language)	
 Q1852034	SLE	Q1852034	en	Port Loko District	7171992	1389356888	en/7171992.json	english + native:English=en (parent row language)	
 Q18564295	GRC	Q18564295	el	Περιφερειακή Ενότητα Χαλκιδικής	20137	11755361	el/20137.json	native:Greek=el (country row language)	

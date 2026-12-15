@@ -483,6 +483,36 @@ AZ-ZAR	AZE	Q249293	az	Zərdab rayonu	2562	9168541	az/2562.json	native:Azerbaijan
 AZ-ZAR	AZE	Q249293	en	Zardab District	884904	1378915340	en/884904.json	english	cited
 AZE	AZE	Q227	az	Azərbaycan	1088	9232732	az/1088.json	native:Azerbaijani=az (row language)	
 AZE	AZE	Q227	en	Azerbaijan	746	1390534921	en/746.json	english	cited
+BA-01	BIH	Q18248	bs	Unsko-sanski kanton	1039	3916684	bs/1039.json	native:Bosnian=bs (row language)	cited
+BA-01	BIH	Q18248	en	Una-Sana Canton	845743	1384643666	en/845743.json	english	cited
+BA-01	BIH	Q18248	hr	Unsko-sanska županija	26478	7643058	hr/26478.json	native:Croatian=hr (row language)	cited
+BA-02	BIH	Q18249	bs	Posavski kanton	5915	3941899	bs/5915.json	native:Bosnian=bs (row language)	cited
+BA-02	BIH	Q18249	en	Posavina Canton	494007	1386767760	en/494007.json	english	cited
+BA-02	BIH	Q18249	hr	Županija Posavska	23095	7643059	hr/23095.json	native:Croatian=hr (row language)	cited
+BA-03	BIH	Q18250	bs	Tuzlanski kanton	1475	3944979	bs/1475.json	native:Bosnian=bs (row language)	cited
+BA-03	BIH	Q18250	en	Tuzla Canton	524669	1388857960	en/524669.json	english	cited
+BA-03	BIH	Q18250	hr	Tuzlanska županija	20703	7643057	hr/20703.json	native:Croatian=hr (row language)	cited
+BA-04	BIH	Q18253	bs	Zeničko-dobojski kanton	9455	3916708	bs/9455.json	native:Bosnian=bs (row language)	cited
+BA-04	BIH	Q18253	en	Zenica-Doboj Canton	548738	1388054711	en/548738.json	english	cited
+BA-04	BIH	Q18253	hr	Zeničko-dobojska županija	30003	7643060	hr/30003.json	native:Croatian=hr (row language)	cited
+BA-05	BIH	Q18256	bs	Bosansko-podrinjski kanton Goražde	3090	3947560	bs/3090.json	native:Bosnian=bs (row language)	cited
+BA-05	BIH	Q18256	en	Bosnian-Podrinje Canton Goražde	845752	1388857047	en/845752.json	english	cited
+BA-05	BIH	Q18256	hr	Bosansko-podrinjska županija Goražde	25759	7651944	hr/25759.json	native:Croatian=hr (row language)	cited
+BA-06	BIH	Q18262	bs	Srednjobosanski kanton	4438	3917319	bs/4438.json	native:Bosnian=bs (row language)	cited
+BA-06	BIH	Q18262	en	Central Bosnia Canton	845756	1384646242	en/845756.json	english	cited
+BA-06	BIH	Q18262	hr	Županija Središnja Bosna	12907	7643062	hr/12907.json	native:Croatian=hr (row language)	cited
+BA-07	BIH	Q18273	bs	Hercegovačko-neretvanski kanton	5254	3941143	bs/5254.json	native:Bosnian=bs (row language)	cited
+BA-07	BIH	Q18273	en	Herzegovina-Neretva Canton	355148	1390461459	en/355148.json	english	cited
+BA-07	BIH	Q18273	hr	Hercegovačko-neretvanska županija	18714	7643066	hr/18714.json	native:Croatian=hr (row language)	cited
+BA-08	BIH	Q18275	bs	Zapadnohercegovački kanton	5255	3940436	bs/5255.json	native:Bosnian=bs (row language)	cited
+BA-08	BIH	Q18275	en	West Herzegovina Canton	845769	1386768750	en/845769.json	english	cited
+BA-08	BIH	Q18275	hr	Županija Zapadnohercegovačka	10998	7643067	hr/10998.json	native:Croatian=hr (row language)	cited
+BA-09	BIH	Q18276	bs	Kanton Sarajevo	8482	3945373	bs/8482.json	native:Bosnian=bs (row language)	
+BA-09	BIH	Q18276	en	Sarajevo Canton	843434	1378603138	en/843434.json	english	cited
+BA-09	BIH	Q18276	hr	Sarajevska županija	29972	7643069	hr/29972.json	native:Croatian=hr (row language)	
+BA-10	BIH	Q18277	en	Canton 10	526517	1386769359	en/526517.json	english	cited
+BA-10	BIH	Q18277	hr	Hercegbosanska županija	119718	7643072	hr/119718.json	native:Croatian=hr (row language)	cited
+BA-10	BIH	Q18277	sr	Кантон 10	34939	31351655	sr/34939.json	native:Serbian=sr (row language)	cited
 BA-BIH	BIH	Q11198	bs	Federacija Bosne i Hercegovine	3219	3944253	bs/3219.json	native:Bosnian=bs (row language)	cited
 BA-BIH	BIH	Q11198	en	Federation of Bosnia and Herzegovina	383916	1389912728	en/383916.json	english	cited
 BA-BIH	BIH	Q11198	hr	Federacija Bosne i Hercegovine	21746	7491687	hr/21746.json	native:Croatian=hr (row language)	
