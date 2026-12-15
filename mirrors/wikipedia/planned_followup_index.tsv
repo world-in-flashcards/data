@@ -4,9 +4,9 @@ BD-01	capital	en	Bandarban	7189499	1381844424	en/7189499.json	sitelink of Q80626
 BD-02	capital	bn	বরগুনা	798974	9167856	bn/798974.json	sitelink of Q4078104: capital (P36) of Q808172	stored	
 BD-02	capital	en	Barguna	6838589	1374984190	en/6838589.json	sitelink of Q4078104: capital (P36) of Q808172	stored	
 BD-03	capital	bn	বগুড়া	2524	9309040	bn/2524.json	sitelink of Q1918837: capital (P36) of Q2039066	stored	
-BD-03	capital	en	Bogra	2247892	1388614491	en/2247892.json	sitelink of Q1918837: capital (P36) of Q2039066	stored	
+BD-03	capital	en	Bogra	2247892	1391498758	en/2247892.json	sitelink of Q1918837: capital (P36) of Q2039066	stored	
 BD-04	capital	bn	ব্রাহ্মণবাড়িয়া	785928	9161447	bn/785928.json	sitelink of Q897320: capital (P36) of Q897330	stored	
-BD-04	capital	en	Brahmanbaria	44760175	1389791739	en/44760175.json	sitelink of Q897320: capital (P36) of Q897330	stored	
+BD-04	capital	en	Brahmanbaria	44760175	1391006923	en/44760175.json	sitelink of Q897320: capital (P36) of Q897330	stored	
 BD-05	capital	bn	বাগেরহাট সদর উপজেলা	3597	8853486	bn/3597.json	sitelink of Q2605671: capital (P36) of Q2344861	stored	
 BD-05	capital	en	Bagerhat Sadar Upazila	9511036	1377927266	en/9511036.json	sitelink of Q2605671: capital (P36) of Q2344861	stored	
 BD-06	capital	bn	বরিশাল	8840	9204877	bn/8840.json	sitelink of Q747840: capital (P36) of Q1763301	reused	cited
@@ -14,17 +14,17 @@ BD-06	capital	en	Barisal	2645683	1381895540	en/2645683.json	sitelink of Q747840:
 BD-07	capital	bn	ভোলা	78721	8993375	bn/78721.json	sitelink of Q21748569: capital (P36) of Q855042	stored	
 BD-07	capital	en	Bhola (town)	6635981	1374139309	en/6635981.json	sitelink of Q21748569: capital (P36) of Q855042	stored	
 BD-08	capital	bn	কুমিল্লা	2523	9247907	bn/2523.json	sitelink of Q1006296: capital (P36) of Q1480778	stored	
-BD-08	capital	en	Comilla	11754022	1389971249	en/11754022.json	sitelink of Q1006296: capital (P36) of Q1480778	stored	
+BD-08	capital	en	Comilla	11754022	1391008633	en/11754022.json	sitelink of Q1006296: capital (P36) of Q1480778	stored	
 BD-09	capital	bn	চাঁদপুর	784220	9078849	bn/784220.json	sitelink of Q16257679: capital (P36) of Q1429697	stored	
 BD-09	capital	en	Chandpur, Bangladesh	61607998	1381409666	en/61607998.json	sitelink of Q16257679: capital (P36) of Q1429697	stored	
 BD-10	capital	bn	চট্টগ্রাম	1100	9319205	bn/1100.json	sitelink of Q376749: capital (P36) of Q1074991	reused	cited
-BD-10	capital	en	Chittagong	380451	1390669894	en/380451.json	sitelink of Q376749: capital (P36) of Q1074991	reused	cited
+BD-10	capital	en	Chittagong	380451	1391515482	en/380451.json	sitelink of Q376749: capital (P36) of Q1074991	stored	cited
 BD-11	capital	bn	কক্সবাজার	3059	9188615	bn/3059.json	sitelink of Q949746: capital (P36) of Q1122278	stored	
 BD-11	capital	en	Cox's Bazar	2271204	1388676470	en/2271204.json	sitelink of Q949746: capital (P36) of Q1122278	stored	
 BD-12	capital	bn	চুয়াডাঙ্গা	784602	9108127	bn/784602.json	sitelink of Q2061316: capital (P36) of Q2094570	stored	
 BD-12	capital	en	Chuadanga	2247869	1373554108	en/2247869.json	sitelink of Q2061316: capital (P36) of Q2094570	stored	
 BD-13	capital	bn	ঢাকা	1099	9282328	bn/1099.json	sitelink of Q1354: capital (P36) of Q1850485	reused	cited
-BD-13	capital	en	Dhaka	56656	1389652976	en/56656.json	sitelink of Q1354: capital (P36) of Q1850485	reused	cited
+BD-13	capital	en	Dhaka	56656	1391415185	en/56656.json	sitelink of Q1354: capital (P36) of Q1850485	stored	cited
 BD-14	capital	bn	দিনাজপুর	6082	9164879	bn/6082.json	sitelink of Q4161769: capital (P36) of Q1985120	stored	
 BD-14	capital	en	Dinajpur	2548695	1377598254	en/2548695.json	sitelink of Q4161769: capital (P36) of Q1985120	stored	
 BD-15	capital	bn	ফরিদপুর	784933	9318383	bn/784933.json	sitelink of Q2561181: capital (P36) of Q2093552	stored	
@@ -85,7 +85,7 @@ BD-45	capital	bn	চাঁপাইনবাবগঞ্জ	787341	9078850	bn/78
 BD-45	capital	en	Chapai Nawabganj	13257817	1373553552	en/13257817.json	sitelink of Q7223092: capital (P36) of Q46043	stored	
 BD-46	capital	bn	নীলফামারী	788373	8947862	bn/788373.json	sitelink of Q3916335: capital (P36) of Q2188627	stored	
 BD-46	capital	en	Nilphamari	73940008	1378115354	en/73940008.json	sitelink of Q3916335: capital (P36) of Q2188627	stored	
-BD-47	capital	bn	মাইজদী	625821	9148690	bn/625821.json	sitelink of Q4321798: capital (P36) of Q68585	stored	
+BD-47	capital	bn	মাইজদী	625821	9326191	bn/625821.json	sitelink of Q4321798: capital (P36) of Q68585	stored	
 BD-47	capital	en	Maijdee Court	44119108	1376444404	en/44119108.json	sitelink of Q4321798: capital (P36) of Q68585	stored	
 BD-48	capital	bn	নওগাঁ	328860	9078857	bn/328860.json	sitelink of Q4312927: capital (P36) of Q2094277	stored	
 BD-48	capital	en	Naogaon	2468667	1390058200	en/2468667.json	sitelink of Q4312927: capital (P36) of Q2094277	stored	
@@ -94,7 +94,7 @@ BD-49	capital	en	Pabna	2425741	1377336078	en/2425741.json	sitelink of Q1004048: 
 BD-50	capital	bn	পিরোজপুর	354441	9261317	bn/354441.json	sitelink of Q4363407: capital (P36) of Q609190	stored	
 BD-50	capital	en	Pirojpur	16592374	1386774806	en/16592374.json	sitelink of Q4363407: capital (P36) of Q609190	stored	
 BD-51	capital	bn	পটুয়াখালী	346515	9076924	bn/346515.json	sitelink of Q4347123: capital (P36) of Q1429761	stored	
-BD-51	capital	en	Patuakhali	2492588	1390650826	en/2492588.json	sitelink of Q4347123: capital (P36) of Q1429761	stored	
+BD-51	capital	en	Patuakhali	2492588	1390860162	en/2492588.json	sitelink of Q4347123: capital (P36) of Q1429761	stored	
 BD-52	capital	bn	পঞ্চগড়	260950	9078258	bn/260950.json	sitelink of Q21746051: capital (P36) of Q2367822	stored	
 BD-52	capital	en	Panchagarh	16592341	1377545162	en/16592341.json	sitelink of Q21746051: capital (P36) of Q2367822	stored	
 BD-53	capital	bn	রাজবাড়ী	518389	9276604	bn/518389.json	sitelink of Q12146576: capital (P36) of Q2348762	stored	
@@ -109,7 +109,7 @@ BD-57	capital	bn	শেরপুর	790355	9318343	bn/790355.json	sitelink of Q4
 BD-57	capital	en	Sherpur, Bangladesh	76512571	1376854289	en/76512571.json	sitelink of Q4523190: capital (P36) of Q2039314	stored	
 BD-58	capital	bn	সাতক্ষীরা	787886	9129512	bn/787886.json	sitelink of Q478066: capital (P36) of Q1233680	stored	
 BD-58	capital	en	Satkhira	18087354	1378604764	en/18087354.json	sitelink of Q478066: capital (P36) of Q1233680	stored	
-BD-59	capital	bn	সিরাজগঞ্জ	10756	9227329	bn/10756.json	sitelink of Q2579193: capital (P36) of Q2429432	stored	
+BD-59	capital	bn	সিরাজগঞ্জ	10756	9323155	bn/10756.json	sitelink of Q2579193: capital (P36) of Q2429432	stored	
 BD-59	capital	en	Sirajganj	2981073	1376865947	en/2981073.json	sitelink of Q2579193: capital (P36) of Q2429432	stored	
 BD-60	capital	bn	সিলেট	2379	9181913	bn/2379.json	sitelink of Q466221: capital (P36) of Q2093352	reused	cited
 BD-60	capital	en	Sylhet	593295	1384433216	en/593295.json	sitelink of Q466221: capital (P36) of Q2093352	reused	cited
@@ -222,27 +222,27 @@ FJ-08	capital	hi	सिन्गातोका	789232	4802987	hi/789232.json	si
 FJ-11	capital	en	Vaileka	3322985	1377971828	en/3322985.json	sitelink of Q2705079: capital (P36) of Q1208350	stored	
 IT-AL	capital	en	Alessandria	453172	1390176202	en/453172.json	sitelink of Q6088: capital (P36) of Q15097	stored	
 IT-AL	capital	it	Alessandria (Italia)	2504741	153509183	it/2504741.json	sitelink of Q6088: capital (P36) of Q15097	stored	
-IT-AN	capital	en	Ancona	52612	1381664434	en/52612.json	sitelink of Q3415: capital (P36) of Q16114	reused	cited
-IT-AN	capital	it	Ancona	386	153304485	it/386.json	sitelink of Q3415: capital (P36) of Q16114	reused	cited
+IT-AN	capital	en	Ancona	52612	1391278630	en/52612.json	sitelink of Q3415: capital (P36) of Q16114	stored	cited
+IT-AN	capital	it	Ancona	386	153820605	it/386.json	sitelink of Q3415: capital (P36) of Q16114	stored	cited
 IT-AP	capital	en	Ascoli Piceno	317541	1382700173	en/317541.json	sitelink of Q6624: capital (P36) of Q16117	stored	
-IT-AP	capital	it	Ascoli Piceno	8474	153756215	it/8474.json	sitelink of Q6624: capital (P36) of Q16117	stored	
+IT-AP	capital	it	Ascoli Piceno	8474	153824600	it/8474.json	sitelink of Q6624: capital (P36) of Q16117	stored	
 IT-AQ	capital	en	L'Aquila	505955	1388366214	en/505955.json	sitelink of Q3476: capital (P36) of Q16189	reused	cited
 IT-AQ	capital	it	L'Aquila	2419919	153609134	it/2419919.json	sitelink of Q3476: capital (P36) of Q16189	reused	cited
-IT-AR	capital	en	Arezzo	99189	1385249832	en/99189.json	sitelink of Q13378: capital (P36) of Q16115	stored	
+IT-AR	capital	en	Arezzo	99189	1391482176	en/99189.json	sitelink of Q13378: capital (P36) of Q16115	stored	
 IT-AR	capital	it	Arezzo	2561055	153635057	it/2561055.json	sitelink of Q13378: capital (P36) of Q16115	stored	
 IT-AT	capital	en	Asti	45743	1382137109	en/45743.json	sitelink of Q6122: capital (P36) of Q15099	stored	
 IT-AT	capital	it	Asti	2588376	153159623	it/2588376.json	sitelink of Q6122: capital (P36) of Q15099	stored	
 IT-AV	capital	en	Avellino	1023181	1390257715	en/1023181.json	sitelink of Q13433: capital (P36) of Q16120	stored	
 IT-AV	capital	it	Avellino	2799857	153612001	it/2799857.json	sitelink of Q13433: capital (P36) of Q16120	stored	
 IT-BA	capital	en	Bari	44784	1378543451	en/44784.json	sitelink of Q3519: capital (P36) of Q18241854	reused	cited
-IT-BA	capital	it	Bari	1861131	153583211	it/1861131.json	sitelink of Q3519: capital (P36) of Q18241854	reused	cited
-IT-BG	capital	en	Bergamo	239064	1390486763	en/239064.json	sitelink of Q628: capital (P36) of Q16137	stored	
+IT-BA	capital	it	Bari	1861131	153821753	it/1861131.json	sitelink of Q3519: capital (P36) of Q18241854	stored	cited
+IT-BG	capital	en	Bergamo	239064	1391549178	en/239064.json	sitelink of Q628: capital (P36) of Q16137	stored	
 IT-BG	capital	it	Bergamo	2495945	152898636	it/2495945.json	sitelink of Q628: capital (P36) of Q16137	stored	
 IT-BI	capital	en	Biella	1065432	1385670371	en/1065432.json	sitelink of Q18021: capital (P36) of Q15094	stored	
 IT-BI	capital	it	Biella	784	153394314	it/784.json	sitelink of Q18021: capital (P36) of Q15094	stored	
 IT-BL	capital	en	Belluno	1663191	1379785216	en/1663191.json	sitelink of Q6558: capital (P36) of Q16126	stored	
 IT-BL	capital	it	Belluno	2586064	153694190	it/2586064.json	sitelink of Q6558: capital (P36) of Q16126	stored	
-IT-BN	capital	en	Benevento	73336	1380368115	en/73336.json	sitelink of Q13437: capital (P36) of Q16134	stored	
+IT-BN	capital	en	Benevento	73336	1391163425	en/73336.json	sitelink of Q13437: capital (P36) of Q16134	stored	
 IT-BN	capital	it	Benevento	1460826	153428103	it/1460826.json	sitelink of Q13437: capital (P36) of Q16134	stored	
 IT-BO	capital	en	Bologna	21069333	1388197918	en/21069333.json	sitelink of Q1891: capital (P36) of Q18288145	reused	cited
 IT-BO	capital	it	Bologna	2084359	153720683	it/2084359.json	sitelink of Q1891: capital (P36) of Q18288145	reused	cited
@@ -264,11 +264,11 @@ IT-CA	capital	it	Cagliari	2531459	153571568	it/2531459.json	sitelink of Q1897: c
 IT-CB	capital	en	Campobasso	79461	1379292799	en/79461.json	sitelink of Q3497: capital (P36) of Q16151	reused	cited
 IT-CB	capital	it	Campobasso	108073	153550500	it/108073.json	sitelink of Q3497: capital (P36) of Q16151	reused	cited
 IT-CE	capital	en	Caserta	2861948	1381131433	en/2861948.json	sitelink of Q1906: capital (P36) of Q16153	stored	
-IT-CE	capital	it	Caserta	2690302	153734361	it/2690302.json	sitelink of Q1906: capital (P36) of Q16153	stored	
+IT-CE	capital	it	Caserta	2690302	153807739	it/2690302.json	sitelink of Q1906: capital (P36) of Q16153	stored	
 IT-CH	capital	en	Chieti	2025111	1389791486	en/2025111.json	sitelink of Q13138: capital (P36) of Q16160	stored	
 IT-CH	capital	it	Chieti	1094119	153754115	it/1094119.json	sitelink of Q13138: capital (P36) of Q16160	stored	
 IT-CL	capital	en	Caltanissetta	923123	1374931991	en/923123.json	sitelink of Q13680: capital (P36) of Q26160410	stored	
-IT-CL	capital	it	Caltanissetta	1611306	153762693	it/1611306.json	sitelink of Q13680: capital (P36) of Q26160410	stored	
+IT-CL	capital	it	Caltanissetta	1611306	153787794	it/1611306.json	sitelink of Q13680: capital (P36) of Q26160410	stored	
 IT-CN	capital	en	Cuneo	961045	1390320135	en/961045.json	sitelink of Q5968: capital (P36) of Q15091	stored	
 IT-CN	capital	it	Cuneo	1607293	153332842	it/1607293.json	sitelink of Q5968: capital (P36) of Q15091	stored	
 IT-CO	capital	en	Como	60679	1388669485	en/60679.json	sitelink of Q1308: capital (P36) of Q16161	stored	
@@ -278,9 +278,9 @@ IT-CR	capital	it	Cremona	8494	153652051	it/8494.json	sitelink of Q6231: capital 
 IT-CS	capital	en	Cosenza	1054497	1374299795	en/1054497.json	sitelink of Q13619: capital (P36) of Q16162	stored	
 IT-CS	capital	it	Cosenza	8458	153744870	it/8458.json	sitelink of Q13619: capital (P36) of Q16162	stored	
 IT-CT	capital	en	Catania	44776	1390403244	en/44776.json	sitelink of Q1903: capital (P36) of Q20991246	stored	
-IT-CT	capital	it	Catania	849	153611643	it/849.json	sitelink of Q1903: capital (P36) of Q20991246	stored	
+IT-CT	capital	it	Catania	849	153829444	it/849.json	sitelink of Q1903: capital (P36) of Q20991246	stored	
 IT-CZ	capital	en	Catanzaro	1106712	1387937981	en/1106712.json	sitelink of Q3883: capital (P36) of Q16159	reused	cited
-IT-CZ	capital	it	Catanzaro	1618766	153490104	it/1618766.json	sitelink of Q3883: capital (P36) of Q16159	reused	cited
+IT-CZ	capital	it	Catanzaro	1618766	153804403	it/1618766.json	sitelink of Q3883: capital (P36) of Q16159	stored	cited
 IT-EN	capital	en	Enna	923091	1374410283	en/923091.json	sitelink of Q13687: capital (P36) of Q26160408	stored	
 IT-EN	capital	it	Enna	1712	153245353	it/1712.json	sitelink of Q13687: capital (P36) of Q26160408	stored	
 IT-FC	capital	en	Cesena	183898	1380184426	en/183898.json	sitelink of Q6662: capital (P36) of Q16180	stored	
@@ -289,15 +289,15 @@ IT-FC	capital	it	Cesena	1890751	153509851	it/1890751.json	sitelink of Q6662: cap
 IT-FC	capital	it	Forlì	2716791	153757726	it/2716791.json	sitelink of Q13367: capital (P36) of Q16180	stored	
 IT-FE	capital	en	Ferrara	45846	1380107678	en/45846.json	sitelink of Q13362: capital (P36) of Q16168	stored	
 IT-FE	capital	it	Ferrara	1854	153144345	it/1854.json	sitelink of Q13362: capital (P36) of Q16168	stored	
-IT-FG	capital	en	Foggia	2358151	1387626735	en/2358151.json	sitelink of Q13464: capital (P36) of Q15129	stored	
+IT-FG	capital	en	Foggia	2358151	1390870013	en/2358151.json	sitelink of Q13464: capital (P36) of Q15129	stored	
 IT-FG	capital	it	Foggia	2357803	153459595	it/2357803.json	sitelink of Q13464: capital (P36) of Q15129	stored	
-IT-FI	capital	en	Florence	11525	1390583313	en/11525.json	sitelink of Q2044: capital (P36) of Q18288148	reused	cited
+IT-FI	capital	en	Florence	11525	1390925214	en/11525.json	sitelink of Q2044: capital (P36) of Q18288148	stored	cited
 IT-FI	capital	it	Firenze	2758266	153599575	it/2758266.json	sitelink of Q2044: capital (P36) of Q18288148	reused	cited
 IT-FM	capital	en	Fermo	2920742	1377131715	en/2920742.json	sitelink of Q13139: capital (P36) of Q16167	stored	
 IT-FM	capital	it	Fermo (Italia)	2397242	153120602	it/2397242.json	sitelink of Q13139: capital (P36) of Q16167	stored	
 IT-FR	capital	en	Frosinone	982612	1384323378	en/982612.json	sitelink of Q13413: capital (P36) of Q16181	stored	
 IT-FR	capital	it	Frosinone	2571263	153702447	it/2571263.json	sitelink of Q13413: capital (P36) of Q16181	stored	
-IT-GE	capital	en	Genoa	47332321	1390011799	en/47332321.json	sitelink of Q1449: capital (P36) of Q18288152	reused	cited
+IT-GE	capital	en	Genoa	47332321	1391515866	en/47332321.json	sitelink of Q1449: capital (P36) of Q18288152	stored	cited
 IT-GE	capital	it	Genova	2547618	153710738	it/2547618.json	sitelink of Q1449: capital (P36) of Q18288152	reused	cited
 IT-GR	capital	en	Grosseto	1054770	1387397114	en/1054770.json	sitelink of Q6716: capital (P36) of Q16185	stored	
 IT-GR	capital	it	Grosseto	199237	153511550	it/199237.json	sitelink of Q6716: capital (P36) of Q16185	stored	
@@ -308,15 +308,15 @@ IT-IS	capital	it	Isernia	2789394	153358358	it/2789394.json	sitelink of Q13450: c
 IT-KR	capital	en	Crotone	81177	1390094839	en/81177.json	sitelink of Q6681: capital (P36) of Q16165	stored	
 IT-KR	capital	it	Crotone	281270	153619522	it/281270.json	sitelink of Q6681: capital (P36) of Q16165	stored	
 IT-LC	capital	en	Lecco	249828	1374529282	en/249828.json	sitelink of Q6237: capital (P36) of Q16199	stored	
-IT-LC	capital	it	Lecco	8495	153682937	it/8495.json	sitelink of Q6237: capital (P36) of Q16199	stored	
+IT-LC	capital	it	Lecco	8495	153823659	it/8495.json	sitelink of Q6237: capital (P36) of Q16199	stored	
 IT-LE	capital	en	Lecce	751632	1387815511	en/751632.json	sitelink of Q13386: capital (P36) of Q16197	stored	
 IT-LE	capital	it	Lecce	2843386	153756266	it/2843386.json	sitelink of Q13386: capital (P36) of Q16197	stored	
 IT-LI	capital	en	Livorno	246305	1385245275	en/246305.json	sitelink of Q6761: capital (P36) of Q16200	stored	
 IT-LI	capital	it	Livorno	8466	153706613	it/8466.json	sitelink of Q6761: capital (P36) of Q16200	stored	
 IT-LO	capital	en	Lodi, Lombardy	64996	1380353471	en/64996.json	sitelink of Q6244: capital (P36) of Q16201	stored	
-IT-LO	capital	it	Lodi	8505	153614072	it/8505.json	sitelink of Q6244: capital (P36) of Q16201	stored	
+IT-LO	capital	it	Lodi	8505	153801921	it/8505.json	sitelink of Q6244: capital (P36) of Q16201	stored	
 IT-LT	capital	en	Latina, Lazio	2072707	1376462111	en/2072707.json	sitelink of Q13410: capital (P36) of Q16196	stored	
-IT-LT	capital	it	Latina	590193	153620418	it/590193.json	sitelink of Q13410: capital (P36) of Q16196	stored	
+IT-LT	capital	it	Latina	590193	153802709	it/590193.json	sitelink of Q13410: capital (P36) of Q16196	stored	
 IT-LU	capital	en	Lucca	46169	1390427967	en/46169.json	sitelink of Q13373: capital (P36) of Q16202	stored	
 IT-LU	capital	it	Lucca	1358360	153322433	it/1358360.json	sitelink of Q13373: capital (P36) of Q16202	stored	
 IT-MB	capital	en	Monza	65143	1386000152	en/65143.json	sitelink of Q6252: capital (P36) of Q16210	stored	
@@ -324,9 +324,9 @@ IT-MB	capital	it	Monza	2420176	153338893	it/2420176.json	sitelink of Q6252: capi
 IT-MC	capital	en	Macerata	1351182	1375144321	en/1351182.json	sitelink of Q13135: capital (P36) of Q16203	stored	
 IT-MC	capital	it	Macerata	110198	153105199	it/110198.json	sitelink of Q13135: capital (P36) of Q16203	stored	
 IT-ME	capital	en	Messina	59705	1390221438	en/59705.json	sitelink of Q13666: capital (P36) of Q20991250	stored	
-IT-ME	capital	it	Messina	2866894	153552948	it/2866894.json	sitelink of Q13666: capital (P36) of Q20991250	stored	
-IT-MI	capital	en	Milan	36511	1388211143	en/36511.json	sitelink of Q490: capital (P36) of Q18288155	reused	cited
-IT-MI	capital	it	Milano	1241244	153576459	it/1241244.json	sitelink of Q490: capital (P36) of Q18288155	reused	cited
+IT-ME	capital	it	Messina	2866894	153830484	it/2866894.json	sitelink of Q13666: capital (P36) of Q20991250	stored	
+IT-MI	capital	en	Milan	36511	1391018688	en/36511.json	sitelink of Q490: capital (P36) of Q18288155	stored	cited
+IT-MI	capital	it	Milano	1241244	153820672	it/1241244.json	sitelink of Q490: capital (P36) of Q18288155	stored	cited
 IT-MN	capital	en	Mantua	50187	1388988464	en/50187.json	sitelink of Q6247: capital (P36) of Q16204	stored	
 IT-MN	capital	it	Mantova	2743	153765655	it/2743.json	sitelink of Q6247: capital (P36) of Q16204	stored	
 IT-MO	capital	en	Modena	62418	1375611089	en/62418.json	sitelink of Q279: capital (P36) of Q16209	stored	
@@ -336,7 +336,7 @@ IT-MS	capital	it	Massa (Italia)	875754	153737175	it/875754.json	sitelink of Q133
 IT-MT	capital	en	Matera	60040	1386278737	en/60040.json	sitelink of Q13616: capital (P36) of Q16206	stored	
 IT-MT	capital	it	Matera	2815	153590282	it/2815.json	sitelink of Q13616: capital (P36) of Q16206	stored	
 IT-NA	capital	en	Naples	55880	1390200558	en/55880.json	sitelink of Q2634: capital (P36) of Q18241891	reused	
-IT-NA	capital	it	Napoli	2986	153720605	it/2986.json	sitelink of Q2634: capital (P36) of Q18241891	reused	cited
+IT-NA	capital	it	Napoli	2986	153801433	it/2986.json	sitelink of Q2634: capital (P36) of Q18241891	stored	cited
 IT-NO	capital	en	Novara	5141756	1390094577	en/5141756.json	sitelink of Q6046: capital (P36) of Q16216	stored	
 IT-NO	capital	it	Novara	3028	153389064	it/3028.json	sitelink of Q6046: capital (P36) of Q16216	stored	
 IT-NU	capital	en	Nuoro	22120	1386401320	en/22120.json	sitelink of Q13649: capital (P36) of Q16220	stored	
@@ -354,10 +354,10 @@ IT-PE	capital	it	Pescara	8463	153662108	it/8463.json	sitelink of Q2704: capital 
 IT-PG	capital	en	Perugia	51594	1390650970	en/51594.json	sitelink of Q3437: capital (P36) of Q16240	reused	cited
 IT-PG	capital	it	Perugia	3467	153548852	it/3467.json	sitelink of Q3437: capital (P36) of Q16240	reused	cited
 IT-PI	capital	en	Pisa	24636	1390213234	en/24636.json	sitelink of Q13375: capital (P36) of Q16244	stored	
-IT-PI	capital	it	Pisa	3549	153680580	it/3549.json	sitelink of Q13375: capital (P36) of Q16244	stored	
+IT-PI	capital	it	Pisa	3549	153809458	it/3549.json	sitelink of Q13375: capital (P36) of Q16244	stored	
 IT-PO	capital	en	Prato	1821975	1385995762	en/1821975.json	sitelink of Q13377: capital (P36) of Q16250	stored	
 IT-PO	capital	it	Prato (Italia)	2000968	153706880	it/2000968.json	sitelink of Q13377: capital (P36) of Q16250	stored	
-IT-PR	capital	en	Parma	24231	1387754492	en/24231.json	sitelink of Q2683: capital (P36) of Q16228	stored	
+IT-PR	capital	en	Parma	24231	1391235199	en/24231.json	sitelink of Q2683: capital (P36) of Q16228	stored	
 IT-PR	capital	it	Parma	2508155	153706373	it/2508155.json	sitelink of Q2683: capital (P36) of Q16228	stored	
 IT-PT	capital	en	Pistoia	183875	1390508790	en/183875.json	sitelink of Q13376: capital (P36) of Q16245	stored	
 IT-PT	capital	it	Pistoia	365562	153750806	it/365562.json	sitelink of Q13376: capital (P36) of Q16245	stored	
@@ -377,14 +377,14 @@ IT-RE	capital	en	Reggio Emilia	644189	1387819351	en/644189.json	sitelink of Q133
 IT-RE	capital	it	Reggio Emilia	17781	153689489	it/17781.json	sitelink of Q13360: capital (P36) of Q16254	stored	
 IT-RI	capital	en	Rieti	2824456	1389975112	en/2824456.json	sitelink of Q13396: capital (P36) of Q16267	stored	
 IT-RI	capital	it	Rieti	2623301	153718114	it/2623301.json	sitelink of Q13396: capital (P36) of Q16267	stored	
-IT-RM	capital	en	Rome	25458	1389003787	en/25458.json	sitelink of Q220: capital (P36) of Q18288160	reused	cited
+IT-RM	capital	en	Rome	25458	1391270322	en/25458.json	sitelink of Q220: capital (P36) of Q18288160	stored	cited
 IT-RM	capital	it	Roma	2318427	153754320	it/2318427.json	sitelink of Q220: capital (P36) of Q18288160	reused	cited
 IT-RN	capital	en	Rimini	80351	1389655206	en/80351.json	sitelink of Q13369: capital (P36) of Q16268	stored	
 IT-RN	capital	it	Rimini	1284799	153721867	it/1284799.json	sitelink of Q13369: capital (P36) of Q16268	stored	
 IT-RO	capital	en	Rovigo	925342	1381156323	en/925342.json	sitelink of Q6572: capital (P36) of Q16270	stored	
 IT-RO	capital	it	Rovigo	8480	153760463	it/8480.json	sitelink of Q6572: capital (P36) of Q16270	stored	
-IT-SA	capital	en	Salerno	62415	1390583230	en/62415.json	sitelink of Q1083: capital (P36) of Q16271	stored	
-IT-SA	capital	it	Salerno	2608540	153540279	it/2608540.json	sitelink of Q1083: capital (P36) of Q16271	stored	
+IT-SA	capital	en	Salerno	62415	1391544392	en/62415.json	sitelink of Q1083: capital (P36) of Q16271	stored	
+IT-SA	capital	it	Salerno	2608540	153787188	it/2608540.json	sitelink of Q1083: capital (P36) of Q16271	stored	
 IT-SI	capital	en	Siena	27856145	1388288413	en/27856145.json	sitelink of Q2751: capital (P36) of Q16275	stored	
 IT-SI	capital	it	Siena	8472	153739949	it/8472.json	sitelink of Q2751: capital (P36) of Q16275	stored	
 IT-SO	capital	en	Sondrio	198132	1386927029	en/198132.json	sitelink of Q6274: capital (P36) of Q16282	stored	
@@ -392,24 +392,24 @@ IT-SO	capital	it	Sondrio	2633721	153385212	it/2633721.json	sitelink of Q6274: ca
 IT-SP	capital	en	La Spezia	161618	1390095077	en/161618.json	sitelink of Q8611: capital (P36) of Q16188	stored	
 IT-SP	capital	it	La Spezia	8493	153554119	it/8493.json	sitelink of Q8611: capital (P36) of Q16188	stored	
 IT-SR	capital	en	Syracuse, Sicily	28441	1389897966	en/28441.json	sitelink of Q13670: capital (P36) of Q25510290	stored	
-IT-SR	capital	it	Siracusa	258746	153465620	it/258746.json	sitelink of Q13670: capital (P36) of Q25510290	stored	
+IT-SR	capital	it	Siracusa	258746	153772993	it/258746.json	sitelink of Q13670: capital (P36) of Q25510290	stored	
 IT-SV	capital	en	Savona	745321	1374930672	en/745321.json	sitelink of Q13320: capital (P36) of Q16274	stored	
-IT-SV	capital	it	Savona	8492	153262699	it/8492.json	sitelink of Q13320: capital (P36) of Q16274	stored	
+IT-SV	capital	it	Savona	8492	153820403	it/8492.json	sitelink of Q13320: capital (P36) of Q16274	stored	
 IT-TA	capital	en	Taranto	56148	1390654412	en/56148.json	sitelink of Q13498: capital (P36) of Q16283	stored	
 IT-TA	capital	it	Taranto	2430321	153743762	it/2430321.json	sitelink of Q13498: capital (P36) of Q16283	stored	
 IT-TE	capital	en	Teramo	1086522	1389924789	en/1086522.json	sitelink of Q13137: capital (P36) of Q16284	stored	
 IT-TE	capital	it	Teramo	149376	153377311	it/149376.json	sitelink of Q13137: capital (P36) of Q16284	stored	
 IT-TN	capital	de	Trient	102777	265776896	de/102777.json	sitelink of Q3376: capital (P36) of Q16289	reused	
-IT-TN	capital	en	Trento	45882	1388893507	en/45882.json	sitelink of Q3376: capital (P36) of Q16289	reused	cited
-IT-TN	capital	it	Trento	100137	153676371	it/100137.json	sitelink of Q3376: capital (P36) of Q16289	reused	
+IT-TN	capital	en	Trento	45882	1391472739	en/45882.json	sitelink of Q3376: capital (P36) of Q16289	stored	cited
+IT-TN	capital	it	Trento	100137	153829671	it/100137.json	sitelink of Q3376: capital (P36) of Q16289	stored	
 IT-TO	capital	en	Turin	19450529	1390426649	en/19450529.json	sitelink of Q495: capital (P36) of Q18288162	reused	cited
-IT-TO	capital	it	Torino	2588349	153546565	it/2588349.json	sitelink of Q495: capital (P36) of Q18288162	reused	cited
+IT-TO	capital	it	Torino	2588349	153794109	it/2588349.json	sitelink of Q495: capital (P36) of Q18288162	stored	cited
 IT-TP	capital	en	Trapani	44778	1380608083	en/44778.json	sitelink of Q13664: capital (P36) of Q26160403	stored	
-IT-TP	capital	it	Trapani	4173	153380791	it/4173.json	sitelink of Q13664: capital (P36) of Q26160403	stored	
+IT-TP	capital	it	Trapani	4173	153828913	it/4173.json	sitelink of Q13664: capital (P36) of Q26160403	stored	
 IT-TR	capital	en	Terni	54168	1381373683	en/54168.json	sitelink of Q8621: capital (P36) of Q16286	stored	
 IT-TR	capital	it	Terni	2533949	153432647	it/2533949.json	sitelink of Q8621: capital (P36) of Q16286	stored	
 IT-TV	capital	en	Treviso	925340	1390428814	en/925340.json	sitelink of Q5475: capital (P36) of Q16292	stored	
-IT-TV	capital	it	Treviso	2872429	153677062	it/2872429.json	sitelink of Q5475: capital (P36) of Q16292	stored	
+IT-TV	capital	it	Treviso	2872429	153821206	it/2872429.json	sitelink of Q5475: capital (P36) of Q16292	stored	
 IT-VA	capital	en	Varese	60663	1377639661	en/60663.json	sitelink of Q6285: capital (P36) of Q16299	stored	
 IT-VA	capital	it	Varese	2142885	153418367	it/2142885.json	sitelink of Q6285: capital (P36) of Q16299	stored	
 IT-VB	capital	en	Verbania	2651855	1375471689	en/2651855.json	sitelink of Q3639: capital (P36) of Q16312	stored	
@@ -423,19 +423,19 @@ IT-VI	capital	it	Vicenza	1010452	153241795	it/1010452.json	sitelink of Q6537: ca
 IT-VR	capital	en	Verona	263991	1387994419	en/263991.json	sitelink of Q2028: capital (P36) of Q16314	stored	
 IT-VR	capital	it	Verona	2951758	153735998	it/2951758.json	sitelink of Q2028: capital (P36) of Q16314	stored	
 IT-VT	capital	en	Viterbo	92898	1375478047	en/92898.json	sitelink of Q13395: capital (P36) of Q16318	stored	
-IT-VT	capital	it	Viterbo	4466	153130552	it/4466.json	sitelink of Q13395: capital (P36) of Q16318	stored	
+IT-VT	capital	it	Viterbo	4466	153794433	it/4466.json	sitelink of Q13395: capital (P36) of Q16318	stored	
 IT-VV	capital	en	Vibo Valentia	1741414	1375472222	en/1741414.json	sitelink of Q13625: capital (P36) of Q16315	stored	
 IT-VV	capital	it	Vibo Valentia	2291823	153124666	it/2291823.json	sitelink of Q13625: capital (P36) of Q16315	stored	
 MA-AGD	capital	ar	أكادير	703830	77645577	ar/703830.json	sitelink of Q170525: capital (P36) of Q389976	reused	
-MA-AGD	capital	en	Agadir	273591	1390558932	en/273591.json	sitelink of Q170525: capital (P36) of Q389976	reused	cited
-MA-AOU	capital	ar	أوسرد	2832716	72336004	ar/2832716.json	sitelink of Q2026640: capital (P36) of Q972665	stored	
+MA-AGD	capital	en	Agadir	273591	1391189086	en/273591.json	sitelink of Q170525: capital (P36) of Q389976	stored	cited
+MA-AOU	capital	ar	أوسرد	2832716	78563728	ar/2832716.json	sitelink of Q2026640: capital (P36) of Q972665	stored	
 MA-AOU	capital	en	Aousserd	23727454	1376981084	en/23727454.json	sitelink of Q2026640: capital (P36) of Q972665	stored	
 MA-ASZ	capital	ar	آسا (مدينة)	3926129	73075849	ar/3926129.json	sitelink of Q685870: capital (P36) of Q180994	stored	
 MA-ASZ	capital	en	Assa, Morocco	21080989	1378201987	en/21080989.json	sitelink of Q685870: capital (P36) of Q180994	stored	
 MA-AZI	capital	ar	أزيلال	58971	74050450	ar/58971.json	sitelink of Q1934167: capital (P36) of Q793763	stored	
 MA-AZI	capital	en	Azilal	3877139	1390222796	en/3877139.json	sitelink of Q1934167: capital (P36) of Q793763	stored	
 MA-BEM	capital	ar	بني ملال	51590	72099197	ar/51590.json	sitelink of Q817279: capital (P36) of Q1019461	reused	
-MA-BEM	capital	en	Beni Mellal	2709374	1388829566	en/2709374.json	sitelink of Q817279: capital (P36) of Q1019461	reused	cited
+MA-BEM	capital	en	Beni Mellal	2709374	1391007142	en/2709374.json	sitelink of Q817279: capital (P36) of Q1019461	stored	cited
 MA-BER	capital	ar	بركان (مدينة)	58972	76370020	ar/58972.json	sitelink of Q820813: capital (P36) of Q820802	stored	
 MA-BER	capital	en	Berkane	2384471	1382852938	en/2384471.json	sitelink of Q820813: capital (P36) of Q820802	stored	
 MA-BES	capital	ar	بنسليمان	543469	76087435	ar/543469.json	sitelink of Q1970952: capital (P36) of Q15198365	stored	
@@ -446,8 +446,8 @@ MA-BOM	capital	ar	ميسور	108782	77159732	ar/108782.json	sitelink of Q2540367
 MA-BOM	capital	en	Missour	25494327	1379008026	en/25494327.json	sitelink of Q2540367: capital (P36) of Q895063	stored	
 MA-BRR	capital	ar	برشيد	65753	75702496	ar/65753.json	sitelink of Q2191860: capital (P36) of Q2395317	stored	
 MA-BRR	capital	en	Berrechid	23836651	1389561942	en/23836651.json	sitelink of Q2191860: capital (P36) of Q2395317	stored	
-MA-CAS	capital	ar	الدار البيضاء	12482	78514211	ar/12482.json	sitelink of Q7903: capital (P36) of Q649078	reused	
-MA-CAS	capital	en	Casablanca	7301	1390189285	en/7301.json	sitelink of Q7903: capital (P36) of Q649078	reused	cited
+MA-CAS	capital	ar	الدار البيضاء	12482	78549892	ar/12482.json	sitelink of Q7903: capital (P36) of Q649078	stored	
+MA-CAS	capital	en	Casablanca	7301	1391581020	en/7301.json	sitelink of Q7903: capital (P36) of Q649078	stored	cited
 MA-CHE	capital	ar	شفشاون	54175	77082804	ar/54175.json	sitelink of Q676778: capital (P36) of Q2354922	stored	
 MA-CHE	capital	en	Chefchaouen	2014809	1386237152	en/2014809.json	sitelink of Q676778: capital (P36) of Q2354922	stored	
 MA-CHI	capital	ar	شيشاوة	185567	71994378	ar/185567.json	sitelink of Q2218997: capital (P36) of Q1072085	stored	
@@ -459,19 +459,19 @@ MA-DRI	capital	en	Driouch	26069720	1377766240	en/26069720.json	sitelink of Q1259
 MA-ERR	capital	ar	الرشيدية (المغرب)	51737	74409845	ar/51737.json	sitelink of Q1980885: capital (P36) of Q2024447	reused	
 MA-ERR	capital	en	Errachidia	3879935	1389287185	en/3879935.json	sitelink of Q1980885: capital (P36) of Q2024447	reused	cited
 MA-ESI	capital	ar	الصويرة	447085	77000002	ar/447085.json	sitelink of Q216939: capital (P36) of Q1368543	stored	
-MA-ESI	capital	en	Essaouira	398027	1390088465	en/398027.json	sitelink of Q216939: capital (P36) of Q1368543	stored	
+MA-ESI	capital	en	Essaouira	398027	1390787973	en/398027.json	sitelink of Q216939: capital (P36) of Q1368543	stored	
 MA-ESM	capital	ar	السمارة (مدينة)	3347	76572763	ar/3347.json	sitelink of Q842810: capital (P36) of Q1366420	stored	
-MA-ESM	capital	en	Smara	402076	1386702918	en/402076.json	sitelink of Q842810: capital (P36) of Q1366420	stored	cited
+MA-ESM	capital	en	Smara	402076	1391028241	en/402076.json	sitelink of Q842810: capital (P36) of Q1366420	stored	cited
 MA-FAH	capital	ar	أنجرة	2143733	77715634	ar/2143733.json	sitelink of Q8200021: capital (P36) of Q2013946	stored	
 MA-FAH	capital	en	Anjra	38571864	1380261834	en/38571864.json	sitelink of Q8200021: capital (P36) of Q2013946	stored	
 MA-FES	capital	ar	فاس	15304	77990115	ar/15304.json	sitelink of Q80985: capital (P36) of Q1479285	reused	
-MA-FES	capital	en	Fez, Morocco	39760328	1390414562	en/39760328.json	sitelink of Q80985: capital (P36) of Q1479285	reused	cited
+MA-FES	capital	en	Fez, Morocco	39760328	1391434179	en/39760328.json	sitelink of Q80985: capital (P36) of Q1479285	stored	cited
 MA-FIG	capital	ar	بوعرفة (المغرب)	99313	72732875	ar/99313.json	sitelink of Q2293231: capital (P36) of Q1412034	stored	
-MA-FIG	capital	en	Bouarfa, Morocco	32692682	1390503524	en/32692682.json	sitelink of Q2293231: capital (P36) of Q1412034	stored	
+MA-FIG	capital	en	Bouarfa, Morocco	32692682	1391582406	en/32692682.json	sitelink of Q2293231: capital (P36) of Q1412034	stored	
 MA-FQH	capital	ar	الفقيه بن صالح	167226	72506502	ar/167226.json	sitelink of Q2895854: capital (P36) of Q3408359	stored	
 MA-FQH	capital	en	Fquih Ben Salah	26066418	1376612653	en/26066418.json	sitelink of Q2895854: capital (P36) of Q3408359	stored	
 MA-GUE	capital	ar	كلميم	58980	78111280	ar/58980.json	sitelink of Q842806: capital (P36) of Q923219	reused	
-MA-GUE	capital	en	Guelmim	2459713	1389289002	en/2459713.json	sitelink of Q842806: capital (P36) of Q923219	reused	cited
+MA-GUE	capital	en	Guelmim	2459713	1391015232	en/2459713.json	sitelink of Q842806: capital (P36) of Q923219	stored	cited
 MA-GUF	capital	ar	جرسيف	293358	74696648	ar/293358.json	sitelink of Q2330467: capital (P36) of Q3408363	stored	
 MA-GUF	capital	en	Guercif	25472398	1390563834	en/25472398.json	sitelink of Q2330467: capital (P36) of Q3408363	stored	
 MA-HAJ	capital	ar	الحاجب (مدينة مغربية)	51013	70935788	ar/51013.json	sitelink of Q2606723: capital (P36) of Q2540509	stored	
@@ -481,36 +481,36 @@ MA-HAO	capital	en	Tahannaout	25494699	1379008274	en/25494699.json	sitelink of Q2
 MA-HOC	capital	ar	الحسيمة	51029	76751289	ar/51029.json	sitelink of Q310350: capital (P36) of Q1969619	stored	
 MA-HOC	capital	en	Al Hoceima	1019577	1386994652	en/1019577.json	sitelink of Q310350: capital (P36) of Q1969619	stored	
 MA-IFR	capital	ar	إفران	51488	77058216	ar/51488.json	sitelink of Q1001887: capital (P36) of Q2301648	stored	
-MA-IFR	capital	en	Ifrane	2535471	1389276826	en/2535471.json	sitelink of Q1001887: capital (P36) of Q2301648	stored	
+MA-IFR	capital	en	Ifrane	2535471	1391029790	en/2535471.json	sitelink of Q1001887: capital (P36) of Q2301648	stored	
 MA-INE	capital	ar	إنزكان	186470	77902448	ar/186470.json	sitelink of Q2736030: capital (P36) of Q1662264	stored	
 MA-INE	capital	en	Inezgane	7276678	1383219430	en/7276678.json	sitelink of Q2736030: capital (P36) of Q1662264	stored	
-MA-JDI	capital	ar	الجديدة (المغرب)	51043	77103056	ar/51043.json	sitelink of Q219583: capital (P36) of Q599606	stored	
+MA-JDI	capital	ar	الجديدة (المغرب)	51043	78585660	ar/51043.json	sitelink of Q219583: capital (P36) of Q599606	stored	
 MA-JDI	capital	ar	دكالة	476942	78104178	ar/476942.json	sitelink of Q4115905: capital (P36) of Q599606	stored	
 MA-JDI	capital	en	Doukkala	20711189	1380634676	en/20711189.json	sitelink of Q4115905: capital (P36) of Q599606	stored	
-MA-JDI	capital	en	El Jadida	857988	1388878734	en/857988.json	sitelink of Q219583: capital (P36) of Q599606	stored	
+MA-JDI	capital	en	El Jadida	857988	1391418707	en/857988.json	sitelink of Q219583: capital (P36) of Q599606	stored	
 MA-JRA	capital	ar	جرادة (مدينة)	58983	72325409	ar/58983.json	sitelink of Q2287316: capital (P36) of Q1687516	stored	
 MA-JRA	capital	en	Jerada	4752575	1379420131	en/4752575.json	sitelink of Q2287316: capital (P36) of Q1687516	stored	
 MA-KEN	capital	ar	القنيطرة (المغرب)	50978	78510856	ar/50978.json	sitelink of Q478207: capital (P36) of Q284878	stored	
-MA-KEN	capital	en	Kenitra	647744	1389072880	en/647744.json	sitelink of Q478207: capital (P36) of Q284878	stored	
+MA-KEN	capital	en	Kenitra	647744	1391018932	en/647744.json	sitelink of Q478207: capital (P36) of Q284878	stored	
 MA-KES	capital	ar	قلعة السراغنة	58976	77719052	ar/58976.json	sitelink of Q3985724: capital (P36) of Q970179	stored	
-MA-KES	capital	en	Kalaat Sraghna	3883673	1376601326	en/3883673.json	sitelink of Q3985724: capital (P36) of Q970179	stored	
+MA-KES	capital	en	Kalaat Sraghna	3883673	1391037682	en/3883673.json	sitelink of Q3985724: capital (P36) of Q970179	stored	
 MA-KHE	capital	ar	الخميسات	51059	74674267	ar/51059.json	sitelink of Q1046653: capital (P36) of Q1740735	stored	
 MA-KHE	capital	en	Khemisset	3495772	1388041961	en/3495772.json	sitelink of Q1046653: capital (P36) of Q1740735	stored	
 MA-KHN	capital	ar	خنيفرة	21567	77316629	ar/21567.json	sitelink of Q990115: capital (P36) of Q1820589	stored	
 MA-KHN	capital	en	Khenifra	3877341	1386409502	en/3877341.json	sitelink of Q990115: capital (P36) of Q1820589	stored	
 MA-KHO	capital	ar	خريبكة	54176	77757379	ar/54176.json	sitelink of Q595974: capital (P36) of Q1740686	stored	
-MA-KHO	capital	en	Khouribga	1246447	1389986435	en/1246447.json	sitelink of Q595974: capital (P36) of Q1740686	stored	
+MA-KHO	capital	en	Khouribga	1246447	1390928102	en/1246447.json	sitelink of Q595974: capital (P36) of Q1740686	stored	
 MA-LAA	capital	ar	العيون (مدينة)	866526	78178182	ar/866526.json	sitelink of Q47837: capital (P36) of Q631610	reused	
 MA-LAA	capital	en	Laayoune	402075	1389573946	en/402075.json	sitelink of Q47837: capital (P36) of Q631610	reused	cited
 MA-LAR	capital	ar	العرائش	50965	76384705	ar/50965.json	sitelink of Q606775: capital (P36) of Q1759567	stored	
-MA-LAR	capital	en	Larache	891987	1390419562	en/891987.json	sitelink of Q606775: capital (P36) of Q1759567	stored	
+MA-LAR	capital	en	Larache	891987	1391087413	en/891987.json	sitelink of Q606775: capital (P36) of Q1759567	stored	
 MA-MAR MA-RAB	capital	ar	الرباط	6567	78027526	ar/6567.json	sitelink of Q3551: capital (P36) of Q1673256 | sitelink of Q3551: capital (P36) of Q966104	reused	
-MA-MAR MA-RAB	capital	en	Rabat	57400	1390426953	en/57400.json	sitelink of Q3551: capital (P36) of Q1673256 | sitelink of Q3551: capital (P36) of Q966104	reused	cited
+MA-MAR MA-RAB	capital	en	Rabat	57400	1391415197	en/57400.json	sitelink of Q3551: capital (P36) of Q1673256 | sitelink of Q3551: capital (P36) of Q966104	stored	cited
 MA-MDF	capital	ar	المضيق (المغرب)	38435	76751206	ar/38435.json	sitelink of Q2501764: capital (P36) of Q3408887	stored	
 MA-MDF	capital	en	M'diq	19479254	1376632058	en/19479254.json	sitelink of Q2501764: capital (P36) of Q3408887	stored	
 MA-MED	capital	ar	مديونة (المغرب)	719425	74089445	ar/719425.json	sitelink of Q2254188: capital (P36) of Q1957680	stored	
 MA-MED	capital	en	Mediouna, Morocco	32703923	1388925050	en/32703923.json	sitelink of Q2254188: capital (P36) of Q1957680	stored	
-MA-MEK	capital	ar	مكناس	24062	78095954	ar/24062.json	sitelink of Q178663: capital (P36) of Q3408890	stored	
+MA-MEK	capital	ar	مكناس	24062	78582112	ar/24062.json	sitelink of Q178663: capital (P36) of Q3408890	stored	
 MA-MEK	capital	en	Meknes	398081	1390655802	en/398081.json	sitelink of Q178663: capital (P36) of Q3408890	stored	
 MA-MID	capital	ar	ميدلت	51599	77028771	ar/51599.json	sitelink of Q2501809: capital (P36) of Q3408385	stored	
 MA-MID	capital	en	Midelt	6476851	1390656114	en/6476851.json	sitelink of Q2501809: capital (P36) of Q3408385	stored	
@@ -527,15 +527,15 @@ MA-OUA	capital	en	Ouarzazate	482608	1388880499	en/482608.json	sitelink of Q50520
 MA-OUD	capital	ar	الداخلة (مدينة)	51486	77091647	ar/51486.json	sitelink of Q345204: capital (P36) of Q2410368	reused	
 MA-OUD	capital	en	Dakhla, Western Sahara	402082	1389321126	en/402082.json	sitelink of Q345204: capital (P36) of Q2410368	reused	cited
 MA-OUJ	capital	ar	وجدة	51037	77147952	ar/51037.json	sitelink of Q193802: capital (P36) of Q1734717	reused	
-MA-OUJ	capital	en	Oujda	400674	1386925601	en/400674.json	sitelink of Q193802: capital (P36) of Q1734717	reused	cited
+MA-OUJ	capital	en	Oujda	400674	1391024979	en/400674.json	sitelink of Q193802: capital (P36) of Q1734717	stored	cited
 MA-OUZ	capital	ar	وزان	51484	74487918	ar/51484.json	sitelink of Q602426: capital (P36) of Q3408330	stored	
-MA-OUZ	capital	en	Ouazzane	587875	1379010116	en/587875.json	sitelink of Q602426: capital (P36) of Q3408330	stored	
+MA-OUZ	capital	en	Ouazzane	587875	1391024958	en/587875.json	sitelink of Q602426: capital (P36) of Q3408330	stored	
 MA-REH	capital	ar	ابن جرير	74519	76974504	ar/74519.json	sitelink of Q2542724: capital (P36) of Q3408399	stored	
 MA-REH	capital	en	Benguerir	9970316	1390217931	en/9970316.json	sitelink of Q2542724: capital (P36) of Q3408399	stored	
 MA-SAF	capital	ar	آسفي	51485	78497687	ar/51485.json	sitelink of Q183405: capital (P36) of Q637778	stored	
-MA-SAF	capital	en	Safi, Morocco	1560340	1390427454	en/1560340.json	sitelink of Q183405: capital (P36) of Q637778	stored	
+MA-SAF	capital	en	Safi, Morocco	1560340	1391027507	en/1560340.json	sitelink of Q183405: capital (P36) of Q637778	stored	
 MA-SAL	capital	ar	سلا	51489	78510747	ar/51489.json	sitelink of Q466046: capital (P36) of Q1611786	stored	
-MA-SAL	capital	en	Salé	1889525	1388163256	en/1889525.json	sitelink of Q466046: capital (P36) of Q1611786	stored	
+MA-SAL	capital	en	Salé	1889525	1391088648	en/1889525.json	sitelink of Q466046: capital (P36) of Q1611786	stored	
 MA-SEF	capital	ar	صفرو	50994	78491181	ar/50994.json	sitelink of Q1009308: capital (P36) of Q1969535	stored	
 MA-SEF	capital	en	Sefrou	23725851	1389592294	en/23725851.json	sitelink of Q1009308: capital (P36) of Q1969535	stored	
 MA-SET	capital	ar	سطات	51296	71884712	ar/51296.json	sitelink of Q818019: capital (P36) of Q1523840	stored	
@@ -543,39 +543,39 @@ MA-SET	capital	en	Settat	2213170	1388560977	en/2213170.json	sitelink of Q818019:
 MA-SIB	capital	ar	سيدي بنور	219706	78162537	ar/219706.json	sitelink of Q4418748: capital (P36) of Q3408408	stored	
 MA-SIB	capital	en	Sidi Bennour	25472676	1382862838	en/25472676.json	sitelink of Q4418748: capital (P36) of Q3408408	stored	
 MA-SIF	capital	ar	سيدي إفني	58988	77058637	ar/58988.json	sitelink of Q632361: capital (P36) of Q2672941	stored	
-MA-SIF	capital	en	Sidi Ifni	1038806	1390342991	en/1038806.json	sitelink of Q632361: capital (P36) of Q2672941	stored	
+MA-SIF	capital	en	Sidi Ifni	1038806	1391028092	en/1038806.json	sitelink of Q632361: capital (P36) of Q2672941	stored	
 MA-SIK	capital	ar	سيدي قاسم	51601	76458123	ar/51601.json	sitelink of Q2089594: capital (P36) of Q1969542	stored	
 MA-SIK	capital	en	Sidi Kacem	3877490	1376630846	en/3877490.json	sitelink of Q2089594: capital (P36) of Q1969542	stored	
 MA-SIL	capital	ar	سيدي سليمان (المغرب)	292334	77059028	ar/292334.json	sitelink of Q2359952: capital (P36) of Q3408411	stored	
-MA-SIL	capital	en	Sidi Slimane, Morocco	17641312	1376617903	en/17641312.json	sitelink of Q2359952: capital (P36) of Q3408411	stored	
+MA-SIL	capital	en	Sidi Slimane, Morocco	17641312	1391028097	en/17641312.json	sitelink of Q2359952: capital (P36) of Q3408411	stored	
 MA-SKH	capital	ar	تمارة	51494	75028326	ar/51494.json	sitelink of Q1635606: capital (P36) of Q737483	stored	
 MA-SKH	capital	en	Temara	14388241	1379008906	en/14388241.json	sitelink of Q1635606: capital (P36) of Q737483	stored	
 MA-TAF	capital	ar	طرفاية	51069	77732344	ar/51069.json	sitelink of Q988654: capital (P36) of Q15125620	stored	
-MA-TAF	capital	en	Tarfaya	1546268	1379010211	en/1546268.json	sitelink of Q988654: capital (P36) of Q15125620	stored	
+MA-TAF	capital	en	Tarfaya	1546268	1391388279	en/1546268.json	sitelink of Q988654: capital (P36) of Q15125620	stored	
 MA-TAI	capital	ar	تاوريرت	298661	77683722	ar/298661.json	sitelink of Q2329701: capital (P36) of Q2165392	stored	
 MA-TAI	capital	en	Taourirt, Morocco	17778319	1389583325	en/17778319.json	sitelink of Q2329701: capital (P36) of Q2165392	stored	
 MA-TAO	capital	ar	تاونات	58990	75958128	ar/58990.json	sitelink of Q2548730: capital (P36) of Q1969671	stored	
 MA-TAO	capital	en	Taounate	3877554	1379007281	en/3877554.json	sitelink of Q2548730: capital (P36) of Q1969671	stored	
-MA-TAR	capital	ar	تارودانت	54177	78486892	ar/54177.json	sitelink of Q762727: capital (P36) of Q2092298	stored	
+MA-TAR	capital	ar	تارودانت	54177	78529345	ar/54177.json	sitelink of Q762727: capital (P36) of Q2092298	stored	
 MA-TAR	capital	en	Taroudant	1663965	1385298237	en/1663965.json	sitelink of Q762727: capital (P36) of Q2092298	stored	
 MA-TAT	capital	ar	طاطا	51070	78512195	ar/51070.json	sitelink of Q1780997: capital (P36) of Q546437	stored	
 MA-TAT	capital	en	Tata, Morocco	14934622	1379009208	en/14934622.json	sitelink of Q1780997: capital (P36) of Q546437	stored	
-MA-TAZ	capital	ar	تازة	284545	76870761	ar/284545.json	sitelink of Q574469: capital (P36) of Q1819589	stored	
+MA-TAZ	capital	ar	تازة	284545	78529542	ar/284545.json	sitelink of Q574469: capital (P36) of Q1819589	stored	
 MA-TAZ	capital	en	Taza	1923972	1389124933	en/1923972.json	sitelink of Q574469: capital (P36) of Q1819589	stored	
 MA-TET	capital	ar	تطوان	51606	77292296	ar/51606.json	sitelink of Q185157: capital (P36) of Q1257443	stored	
-MA-TET	capital	en	Tétouan	359385	1389327933	en/359385.json	sitelink of Q185157: capital (P36) of Q1257443	stored	
+MA-TET	capital	en	Tétouan	359385	1391417037	en/359385.json	sitelink of Q185157: capital (P36) of Q1257443	stored	
 MA-TIN	capital	ar	تنغير	58992	76785687	ar/58992.json	sitelink of Q335141: capital (P36) of Q3408414	stored	
 MA-TIN	capital	en	Tinghir	3884046	1386409585	en/3884046.json	sitelink of Q335141: capital (P36) of Q3408414	stored	
 MA-TIZ	capital	ar	تزنيت	1789049	75969738	ar/1789049.json	sitelink of Q587107: capital (P36) of Q2339589	stored	
-MA-TIZ	capital	en	Tiznit	402071	1389131167	en/402071.json	sitelink of Q587107: capital (P36) of Q2339589	stored	
+MA-TIZ	capital	en	Tiznit	402071	1391031085	en/402071.json	sitelink of Q587107: capital (P36) of Q2339589	stored	
 MA-TNG	capital	ar	طنجة	11554	77490659	ar/11554.json	sitelink of Q126148: capital (P36) of Q2392485	reused	
-MA-TNG	capital	en	Tangier	288204	1389248833	en/288204.json	sitelink of Q126148: capital (P36) of Q2392485	reused	cited
+MA-TNG	capital	en	Tangier	288204	1391452235	en/288204.json	sitelink of Q126148: capital (P36) of Q2392485	stored	cited
 MA-TNT	capital	ar	طانطان	51065	78188369	ar/51065.json	sitelink of Q936316: capital (P36) of Q972535	stored	
-MA-TNT	capital	en	Tan-Tan	901406	1376630648	en/901406.json	sitelink of Q936316: capital (P36) of Q972535	stored	
+MA-TNT	capital	en	Tan-Tan	901406	1391028901	en/901406.json	sitelink of Q936316: capital (P36) of Q972535	stored	
 MA-YUS	capital	ar	اليوسفية (المغرب)	144270	77106513	ar/144270.json	sitelink of Q2627209: capital (P36) of Q3408420	stored	
 MA-YUS	capital	en	Youssoufia, Morocco	25493475	1376633376	en/25493475.json	sitelink of Q2627209: capital (P36) of Q3408420	stored	
 MA-ZAG	capital	ar	زاكورة	58993	74330599	ar/58993.json	sitelink of Q140354: capital (P36) of Q2265471	stored	
-MA-ZAG	capital	en	Zagora, Morocco	3883816	1389279692	en/3883816.json	sitelink of Q140354: capital (P36) of Q2265471	stored	
+MA-ZAG	capital	en	Zagora, Morocco	3883816	1391030983	en/3883816.json	sitelink of Q140354: capital (P36) of Q2265471	stored	
 PH-ABR	capital	en	Bangued	2043921	1389218536	en/2043921.json	sitelink of Q27995: capital (P36) of Q13711	stored	
 PH-ABR	capital	tl	Bangued	10969	2087088	tl/10969.json	sitelink of Q27995: capital (P36) of Q13711	stored	
 PH-AGN	capital	en	Cabadbaran	2049407	1386234820	en/2049407.json	sitelink of Q1692: capital (P36) of Q13714	stored	
@@ -584,7 +584,7 @@ PH-AGS	capital	en	Prosperidad	2050412	1378936380	en/2050412.json	sitelink of Q62
 PH-AGS	capital	tl	Prosperidad	11203	1907755	tl/11203.json	sitelink of Q627144: capital (P36) of Q13721	stored	
 PH-AKL	capital	en	Kalibo	901165	1389200019	en/901165.json	sitelink of Q626721: capital (P36) of Q13723	stored	
 PH-AKL	capital	tl	Kalibo	16016	2120594	tl/16016.json	sitelink of Q626721: capital (P36) of Q13723	stored	
-PH-ALB	capital	en	Legazpi, Albay	358925	1390651310	en/358925.json	sitelink of Q1696: capital (P36) of Q13726	reused	cited
+PH-ALB	capital	en	Legazpi, Albay	358925	1391603098	en/358925.json	sitelink of Q1696: capital (P36) of Q13726	stored	cited
 PH-ALB	capital	tl	Legazpi, Albay	15680	2222798	tl/15680.json	sitelink of Q1696: capital (P36) of Q13726	reused	
 PH-ANT	capital	en	San Jose de Buenavista	2062552	1383666018	en/2062552.json	sitelink of Q492619: capital (P36) of Q13727	stored	
 PH-ANT	capital	tl	San Jose de Buenavista	10301	2087107	tl/10301.json	sitelink of Q492619: capital (P36) of Q13727	stored	
@@ -608,11 +608,11 @@ PH-BTN	capital	en	Basco, Batanes	273356	1387779573	en/273356.json	sitelink of Q4
 PH-BTN	capital	tl	Basco	21237	1908324	tl/21237.json	sitelink of Q43180: capital (P36) of Q13740	stored	
 PH-BUK	capital	en	Malaybalay	453037	1373618064	en/453037.json	sitelink of Q1856: capital (P36) of Q13753	stored	
 PH-BUK	capital	tl	Malaybalay	38863	2128064	tl/38863.json	sitelink of Q1856: capital (P36) of Q13753	stored	
-PH-BUL	capital	en	Malolos	988423	1390776587	en/988423.json	sitelink of Q2180: capital (P36) of Q13755	stored	
-PH-BUL	capital	tl	Malolos	17728	2242890	tl/17728.json	sitelink of Q2180: capital (P36) of Q13755	stored	
+PH-BUL	capital	en	Malolos	988423	1391551301	en/988423.json	sitelink of Q2180: capital (P36) of Q13755	stored	
+PH-BUL	capital	tl	Malolos	17728	2246363	tl/17728.json	sitelink of Q2180: capital (P36) of Q13755	stored	
 PH-CAG	capital	en	Tuguegarao	47840643	1390408727	en/47840643.json	sitelink of Q2200: capital (P36) of Q13759	reused	cited
 PH-CAG	capital	tl	Tuguegarao	4351	2195950	tl/4351.json	sitelink of Q2200: capital (P36) of Q13759	reused	
-PH-CAM	capital	en	Mambajao	2111818	1376449092	en/2111818.json	sitelink of Q356518: capital (P36) of Q13769	stored	
+PH-CAM	capital	en	Mambajao	2111818	1391266000	en/2111818.json	sitelink of Q356518: capital (P36) of Q13769	stored	
 PH-CAM	capital	tl	Mambajao	15260	1978011	tl/15260.json	sitelink of Q356518: capital (P36) of Q13769	stored	
 PH-CAN	capital	en	Daet	2083847	1377560758	en/2083847.json	sitelink of Q356655: capital (P36) of Q13763	stored	
 PH-CAN	capital	tl	Daet	22562	1909022	tl/22562.json	sitelink of Q356655: capital (P36) of Q13763	stored	
@@ -650,7 +650,7 @@ PH-ILI	capital	en	Iloilo City	1356946	1390393400	en/1356946.json	sitelink of Q45
 PH-ILI	capital	tl	Lungsod ng Iloilo	9757	2070383	tl/9757.json	sitelink of Q459787: capital (P36) of Q13825	reused	cited
 PH-ILN	capital	en	Laoag	1189291	1387538622	en/1189291.json	sitelink of Q39738: capital (P36) of Q13813	stored	
 PH-ILN	capital	tl	Laoag	20161	2189942	tl/20161.json	sitelink of Q39738: capital (P36) of Q13813	stored	
-PH-ILS	capital	en	Vigan	869540	1390669400	en/869540.json	sitelink of Q235004: capital (P36) of Q12741	stored	
+PH-ILS	capital	en	Vigan	869540	1391288726	en/869540.json	sitelink of Q235004: capital (P36) of Q12741	stored	
 PH-ILS	capital	tl	Vigan	45539	2142719	tl/45539.json	sitelink of Q235004: capital (P36) of Q12741	stored	
 PH-ISA	capital	en	Ilagan	1440338	1388536645	en/1440338.json	sitelink of Q50179: capital (P36) of Q13826	stored	
 PH-ISA	capital	tl	Ilagan	23223	1908544	tl/23223.json	sitelink of Q50179: capital (P36) of Q13826	stored	
@@ -686,7 +686,7 @@ PH-MSR	capital	en	Cagayan de Oro	25040821	1389150847	en/25040821.json	sitelink o
 PH-MSR	capital	tl	Cagayan de Oro	45551	2231283	tl/45551.json	sitelink of Q1645: capital (P36) of Q13860	reused	
 PH-NCO	capital	en	Kidapawan	2117594	1378439096	en/2117594.json	sitelink of Q583137: capital (P36) of Q13791	stored	
 PH-NCO	capital	tl	Kidapawan	45529	2086715	tl/45529.json	sitelink of Q583137: capital (P36) of Q13791	stored	
-PH-NEC	capital	en	Bacolod	298840	1390667105	en/298840.json	sitelink of Q5217: capital (P36) of Q13862	reused	cited
+PH-NEC	capital	en	Bacolod	298840	1391175431	en/298840.json	sitelink of Q5217: capital (P36) of Q13862	stored	cited
 PH-NEC	capital	tl	Bacolod	9130	2214270	tl/9130.json	sitelink of Q5217: capital (P36) of Q13862	reused	
 PH-NER	capital	en	Dumaguete	613823	1387949988	en/613823.json	sitelink of Q873377: capital (P36) of Q13863	stored	cited
 PH-NER	capital	tl	Dumaguete	45569	2180895	tl/45569.json	sitelink of Q873377: capital (P36) of Q13863	stored	
@@ -702,7 +702,7 @@ PH-PAN	capital	en	Lingayen	2069092	1389190353	en/2069092.json	sitelink of Q41978
 PH-PAN	capital	tl	Lingayen	22799	2222417	tl/22799.json	sitelink of Q41978: capital (P36) of Q13871	stored	
 PH-PLW	capital	en	Puerto Princesa	2171719	1390481022	en/2171719.json	sitelink of Q111739: capital (P36) of Q13869	stored	
 PH-PLW	capital	tl	Puerto Princesa	9752	2086646	tl/9752.json	sitelink of Q111739: capital (P36) of Q13869	stored	
-PH-QUE	capital	en	Lucena	1809747	1389727659	en/1809747.json	sitelink of Q104125: capital (P36) of Q13872	stored	
+PH-QUE	capital	en	Lucena	1809747	1391551241	en/1809747.json	sitelink of Q104125: capital (P36) of Q13872	stored	
 PH-QUE	capital	tl	Lucena	169962	2239275	tl/169962.json	sitelink of Q104125: capital (P36) of Q13872	stored	
 PH-QUI	capital	en	Cabarroguis	2080125	1389397728	en/2080125.json	sitelink of Q53070: capital (P36) of Q13873	stored	
 PH-QUI	capital	tl	Cabarroguis	22861	2240554	tl/22861.json	sitelink of Q53070: capital (P36) of Q13873	stored	
@@ -721,7 +721,7 @@ PH-SLE	capital	tl	Maasin	45579	2191287	tl/45579.json	sitelink of Q1025387: capit
 PH-SLU	capital	en	Jolo, Sulu	1500436	1384365661	en/1500436.json	sitelink of Q156024: capital (P36) of Q13887	stored	
 PH-SLU	capital	tl	Jolo, Sulu	22692	2176915	tl/22692.json	sitelink of Q156024: capital (P36) of Q13887	stored	
 PH-SOR	capital	en	Sorsogon City	646005	1390406719	en/646005.json	sitelink of Q174096: capital (P36) of Q13881	stored	
-PH-SOR	capital	tl	Lungsod ng Sorsogon	22501	2182414	tl/22501.json	sitelink of Q174096: capital (P36) of Q13881	stored	
+PH-SOR	capital	tl	Lungsod ng Sorsogon	22501	2246476	tl/22501.json	sitelink of Q174096: capital (P36) of Q13881	stored	
 PH-SUK	capital	en	Isulan	2066453	1390097308	en/2066453.json	sitelink of Q173428: capital (P36) of Q13885	stored	
 PH-SUK	capital	tl	Isulan	49171	2178361	tl/49171.json	sitelink of Q173428: capital (P36) of Q13885	stored	
 PH-SUN	capital	en	Surigao City	2128215	1388244348	en/2128215.json	sitelink of Q1019949: capital (P36) of Q13889	stored	
@@ -795,8 +795,8 @@ Q1541953	capital	el	Πόθια	141013	11953458	el/141013.json	sitelink of Q21204
 Q1541953	capital	en	Pothia	41761191	1375872479	en/41761191.json	sitelink of Q2120402: capital (P36) of Q1541953	stored	
 Q16207	capital	en	Sanluri	5668608	1376237843	en/5668608.json	sitelink of Q13656: capital (P36) of Q16207	stored	
 Q16207	capital	en	Villacidro	5668658	1375475512	en/5668658.json	sitelink of Q13654: capital (P36) of Q16207	stored	
-Q16207	capital	it	Sanluri	30643	153150842	it/30643.json	sitelink of Q13656: capital (P36) of Q16207	stored	
-Q16207	capital	it	Villacidro	1891148	153553598	it/1891148.json	sitelink of Q13654: capital (P36) of Q16207	stored	
+Q16207	capital	it	Sanluri	30643	153803313	it/30643.json	sitelink of Q13656: capital (P36) of Q16207	stored	
+Q16207	capital	it	Villacidro	1891148	153792486	it/1891148.json	sitelink of Q13654: capital (P36) of Q16207	stored	
 Q16223	capital	en	Lanusei	5931416	1375139249	en/5931416.json	sitelink of Q13657: capital (P36) of Q16223	stored	
 Q16223	capital	en	Tortolì	4057682	1375313967	en/4057682.json	sitelink of Q13659: capital (P36) of Q16223	stored	
 Q16223	capital	it	Lanusei	32877	153377836	it/32877.json	sitelink of Q13657: capital (P36) of Q16223	stored	

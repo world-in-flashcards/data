@@ -403,9 +403,36 @@ AZ-ZAQ	capital	az	Zaqatala	116594	9160237	az/116594.json	sitelink of Q147548: ca
 AZ-ZAQ	capital	en	Zaqatala (city)	5009272	1382580521	en/5009272.json	sitelink of Q147548: capital (P36) of Q147553	stored	cited
 AZ-ZAR	capital	az	Zərdab	339039	9168518	az/339039.json	sitelink of Q747796: capital (P36) of Q249293	stored	cited
 AZ-ZAR	capital	en	Zardab (city)	18921002	1378493648	en/18921002.json	sitelink of Q747796: capital (P36) of Q249293	stored	cited
-BA-BIH	capital	hr	Sarajevo	15991	7567127	hr/15991.json	sitelink of Q11194: capital (P36) of Q11198	stored	
-BA-BIH BA-SRP BIH	capital	bs	Sarajevo	35	3941982	bs/35.json	sitelink of Q11194: capital (P36) of Q11198 | sitelink of Q11194: capital (P36) of Q11196 | sitelink of Q11194: capital (P36) of Q225	stored	
-BA-BIH BA-SRP BIH	capital	en	Sarajevo	26786	1390684241	en/26786.json	sitelink of Q11194: capital (P36) of Q11198 | sitelink of Q11194: capital (P36) of Q11196 | sitelink of Q11194: capital (P36) of Q225	stored	cited
+BA-01	capital	bs	Bihać	3141	3907089	bs/3141.json	sitelink of Q204434: capital (P36) of Q18248	reused	
+BA-01	capital	en	Bihać	540794	1387339564	en/540794.json	sitelink of Q204434: capital (P36) of Q18248	reused	
+BA-01	capital	hr	Bihać	23680	7567135	hr/23680.json	sitelink of Q204434: capital (P36) of Q18248	stored	
+BA-02	capital	bs	Orašje	1592	3848141	bs/1592.json	sitelink of Q994255: capital (P36) of Q18249	reused	
+BA-02	capital	en	Orašje	2459139	1383573688	en/2459139.json	sitelink of Q994255: capital (P36) of Q18249	reused	
+BA-02	capital	hr	Orašje	24976	7367823	hr/24976.json	sitelink of Q994255: capital (P36) of Q18249	stored	
+BA-03	capital	bs	Tuzla	1493	3947213	bs/1493.json	sitelink of Q174684: capital (P36) of Q18250	stored	
+BA-03	capital	en	Tuzla	524638	1389154366	en/524638.json	sitelink of Q174684: capital (P36) of Q18250	reused	
+BA-03	capital	hr	Tuzla	25135	7664635	hr/25135.json	sitelink of Q174684: capital (P36) of Q18250	stored	
+BA-04	capital	bs	Zenica	1476	3908284	bs/1476.json	sitelink of Q184046: capital (P36) of Q18253	reused	
+BA-04	capital	en	Zenica	548717	1386682840	en/548717.json	sitelink of Q184046: capital (P36) of Q18253	reused	
+BA-04	capital	hr	Zenica	20547	7565218	hr/20547.json	sitelink of Q184046: capital (P36) of Q18253	stored	
+BA-05	capital	bs	Goražde	1600	3848304	bs/1600.json	sitelink of Q504058: capital (P36) of Q18256	reused	
+BA-05	capital	en	Goražde	1554262	1391222585	en/1554262.json	sitelink of Q504058: capital (P36) of Q18256	stored	
+BA-05	capital	hr	Goražde	23596	7604117	hr/23596.json	sitelink of Q504058: capital (P36) of Q18256	stored	
+BA-06	capital	bs	Travnik	80	3900225	bs/80.json	sitelink of Q159818: capital (P36) of Q18262	reused	
+BA-06	capital	en	Travnik	714286	1383353625	en/714286.json	sitelink of Q159818: capital (P36) of Q18262	reused	
+BA-06	capital	hr	Travnik	13334	7617763	hr/13334.json	sitelink of Q159818: capital (P36) of Q18262	stored	
+BA-07	capital	bs	Mostar	817	3926949	bs/817.json	sitelink of Q93347: capital (P36) of Q18273	reused	
+BA-07	capital	en	Mostar	551361	1390942474	en/551361.json	sitelink of Q93347: capital (P36) of Q18273	stored	
+BA-07	capital	hr	Mostar	11019	7654058	hr/11019.json	sitelink of Q93347: capital (P36) of Q18273	stored	
+BA-08	capital	bs	Široki Brijeg	5505	3935735	bs/5505.json	sitelink of Q391729: capital (P36) of Q18275	reused	
+BA-08	capital	en	Široki Brijeg	834141	1386176767	en/834141.json	sitelink of Q391729: capital (P36) of Q18275	reused	
+BA-08	capital	hr	Široki Brijeg	11005	7626922	hr/11005.json	sitelink of Q391729: capital (P36) of Q18275	stored	
+BA-09 BA-BIH	capital	hr	Sarajevo	15991	7567127	hr/15991.json	sitelink of Q11194: capital (P36) of Q11198 | sitelink of Q11194: capital (P36) of Q18276	stored	
+BA-09 BA-BIH BA-SRP BIH	capital	bs	Sarajevo	35	3941982	bs/35.json	sitelink of Q11194: capital (P36) of Q11198 | sitelink of Q11194: capital (P36) of Q11196 | sitelink of Q11194: capital (P36) of Q225 | sitelink of Q11194: capital (P36) of Q18276	stored	
+BA-09 BA-BIH BA-SRP BIH	capital	en	Sarajevo	26786	1390684241	en/26786.json	sitelink of Q11194: capital (P36) of Q11198 | sitelink of Q11194: capital (P36) of Q11196 | sitelink of Q11194: capital (P36) of Q225 | sitelink of Q11194: capital (P36) of Q18276	stored	cited
+BA-10	capital	en	Livno	1671693	1379542260	en/1671693.json	sitelink of Q746073: capital (P36) of Q18277	reused	
+BA-10	capital	hr	Livno	11204	7631097	hr/11204.json	sitelink of Q746073: capital (P36) of Q18277	stored	
+BA-10	capital	sr	Ливно	8014	31965014	sr/8014.json	sitelink of Q746073: capital (P36) of Q18277	stored	
 BA-BRC	capital	bs	Brčko	1573	3942166	bs/1573.json	sitelink of Q322828: capital (P36) of Q194483	stored	
 BA-BRC	capital	en	Brčko	3058125	1387981497	en/3058125.json	sitelink of Q322828: capital (P36) of Q194483	stored	cited
 BA-BRC	capital	sr	Брчко	34936	31939739	sr/34936.json	sitelink of Q322828: capital (P36) of Q194483	stored	
@@ -7525,6 +7552,8 @@ AUT	flag	de	Flagge Österreichs	97946	272345012	de/97946.json	sitelink of Q46835
 AUT	flag	en	Flag of Austria	142708	1388402778	en/142708.json	sitelink of Q46835: flag (P163) of Q40	stored	cited
 AZE	flag	az	Azərbaycan bayrağı	58849	9244455	az/58849.json	sitelink of Q82236: flag (P163) of Q227	stored	
 AZE	flag	en	Flag of Azerbaijan	339643	1386707985	en/339643.json	sitelink of Q82236: flag (P163) of Q227	stored	
+BA-04	flag	bs	Zastava Zeničko-dobojskog kantona	402923	3940446	bs/402923.json	sitelink of Q1855558: flag (P163) of Q18253	reused	
+BA-09	flag	hr	Zastava Sarajeva	769001	7013636	hr/769001.json	sitelink of Q4487718: flag (P163) of Q18276	stored	
 BA-SRP	flag	bs	Zastava Republike Srpske	28110	3593957	bs/28110.json	sitelink of Q435309: flag (P163) of Q11196	stored	
 BA-SRP	flag	en	Flag of Republika Srpska	3059471	1386709442	en/3059471.json	sitelink of Q435309: flag (P163) of Q11196	stored	
 BA-SRP	flag	sr	Застава Републике Српске	30604	31838404	sr/30604.json	sitelink of Q435309: flag (P163) of Q11196	stored	

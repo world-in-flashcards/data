@@ -2353,3 +2353,258 @@ TW-KIN	reader	zhwiktionary	金城	1635678	9136865	zhwiktionary/1635678.json	cite
 TL-AL TL-AN TL-BA TL-BO TL-CO TL-DI TL-ER TL-LA TL-LI TL-MF TL-MT TL-VI	reader	en	Municipalities of Timor-Leste	689808	1356374962	en/689808.json	cited in the tables	stored		cited
 ESH.1_1	reader	en	Boujdour	2075158	1375152275	en/2075158.json	cited in the tables	stored		cited
 ESH.2_1	reader	en	Smara	402076	1386702918	en/402076.json	cited in the tables	stored		cited
+BA-01	reader	sh	Unsko-sanski kanton	11121	42553939	sh/11121.json	the pronunciation of the canton's native name (placeIPA)	stored		
+BA-02	reader	sh	Posavski kanton	11138	42553557	sh/11138.json	the pronunciation of the canton's native name (placeIPA)	stored		
+BA-03	reader	sh	Tuzlanski kanton	11146	42553928	sh/11146.json	the pronunciation of the canton's native name (placeIPA)	stored		
+BA-04	reader	sh	Zeničko-dobojski kanton	11142	42554107	sh/11142.json	the pronunciation of the canton's native name (placeIPA)	stored		
+BA-05	reader	sh	Bosansko-podrinjski kanton Goražde	11118	42554317	sh/11118.json	the pronunciation of the canton's native name (placeIPA)	stored		
+BA-06	reader	sh	Srednjobosanski kanton	11052	42553830	sh/11052.json	the pronunciation of the canton's native name (placeIPA)	stored		
+BA-07	reader	sh	Hercegovačko-neretvanski kanton	11144	42552646	sh/11144.json	the pronunciation of the canton's native name (placeIPA)	stored		
+BA-08	reader	sh	Zapadnohercegovački kanton	11140	42554100	sh/11140.json	the pronunciation of the canton's native name (placeIPA)	stored		
+BA-10	reader	sh	Kanton 10	11131	42552845	sh/11131.json	the pronunciation of the canton's native name (placeIPA)	stored		
+BA-02	reader	sh	Orašje	13107	42514083	sh/13107.json	the pronunciation of the capital's native name (capitalIPA)	stored		
+BA-08	reader	sh	Široki Brijeg	13080	42514930	sh/13080.json	the pronunciation of the capital's native name (capitalIPA)	stored		
+BA-10	reader	bs	Kanton 10	1046	3938740	bs/1046.json	the pronunciation of the canton's native name (placeIPA)	stored		
+IT-AG	reader	en	Agrigento	45105	1384720482	en/45105.json	the Italian pronunciation of a second-level card's name or capital	stored		
+IT-AG	reader	it	Agrigento	464	153670965	it/464.json	the Italian pronunciation of a second-level card's name or capital	stored		
+IT-RG	reader	en	Ragusa, Sicily	737279	1390168563	en/737279.json	the Italian pronunciation of a second-level card's name or capital	stored		
+IT-RG	reader	it	Ragusa (Italia)	1606798	153671093	it/1606798.json	the Italian pronunciation of a second-level card's name or capital	stored		
+IT-PN	reader	en	Pordenone	944061	1389897585	en/944061.json	the Italian pronunciation of a second-level card's name or capital	stored		
+IT-PN	reader	it	Pordenone	1753275	153563488	it/1753275.json	the Italian pronunciation of a second-level card's name or capital	stored		
+IT-MS	reader	en	Carrara	454788	1382134267	en/454788.json	the Italian pronunciation of a second-level card's name or capital	stored		
+BA-05	reader	shwiktionary	bosansko	174846	1126958	shwiktionary/174846@1126958.json	cited in the tables	stored		
+BA-02 BA-03 BA-05	reader	shwiktionary	kanton	19797	1448553	shwiktionary/19797@1448553.json	cited in the tables	stored		
+BA-07	reader	shwiktionary	hercegovačko	323855	1219082	shwiktionary/323855@1219082.json	cited in the tables	stored		
+BA-07	reader	shwiktionary	neretvanska	675760	694668	shwiktionary/675760@694668.json	cited in the tables	stored		
+BA-02	reader	shwiktionary	posavska	775454	794364	shwiktionary/775454@794364.json	cited in the tables	stored		
+BA-07	reader	shwiktionary	neretvanski	79413	92823	shwiktionary/79413@92823.json	cited in the tables	stored		
+BA-02	reader	shwiktionary	posavski	83232	97315	shwiktionary/83232@97315.json	cited in the tables	stored		
+BA-05	reader	shwiktionary	podrinjski	83536	97682	shwiktionary/83536@97682.json	cited in the tables	stored		
+BA-03	reader	shwiktionary	tuzlanski	85335	99798	shwiktionary/85335@99798.json	cited in the tables	stored		
+IT-MS	reader	it	Carrara	117812	153619041	it/117812.json	the Italian pronunciation of a second-level card's name or capital	stored		
+IT-MB	reader	en	Brianza	3956035	1359282361	en/3956035.json	the Italian pronunciation of a second-level card's name or capital	stored		
+IT-MB	reader	it	Brianza	57192	152403600	it/57192.json	the Italian pronunciation of a second-level card's name or capital	stored		
+IT-OT	reader	en	Gallura	44310	1323696595	en/44310.json	the Italian pronunciation of a second-level card's name or capital	stored		
+IT-OT	reader	it	Gallura	80886	152214093	it/80886.json	the Italian pronunciation of a second-level card's name or capital	stored		
+IT-SU	reader	en	Sulcis	12289355	1285348276	en/12289355.json	the Italian pronunciation of a second-level card's name or capital	stored		
+IT-SU	reader	en	Iglesiente	28597778	1135549294	en/28597778.json	the Italian pronunciation of a second-level card's name or capital	stored		
+IT-SU	reader	it	Sulcis	1228358	151003545	it/1228358.json	the Italian pronunciation of a second-level card's name or capital	stored		
+IT-SU	reader	it	Iglesiente	1612771	152926838	it/1612771.json	the Italian pronunciation of a second-level card's name or capital	stored		
+IT-SU	reader	it	Sulcis-Iglesiente	1611466	153566881	it/1611466.json	the Italian pronunciation of a second-level card's name or capital	stored		
+IT-VS	reader	en	Campidano	8885379	1308645989	en/8885379.json	the Italian pronunciation of a second-level card's name or capital	stored		
+IT-VS	reader	it	Campidano	898	149333072	it/898.json	the Italian pronunciation of a second-level card's name or capital	stored		
+IT-RM	reader	it	Roma Capitale	2523177	151906400	it/2523177.json	the Italian pronunciation of a second-level card's name or capital	stored		
+PH-LEY	reader	en	Palo, Leyte	2174618	1383873040	en/2174618.json	the Filipino pronunciation of a second-level card's capital	stored		
+PH-LEY	reader	tl	Palo, Leyte	47341	2197855	tl/47341.json	the Filipino pronunciation of a second-level card's capital	stored		
+PH-MGN	reader	en	Sultan Kudarat, Maguindanao del Norte	2172971	1384274091	en/2172971.json	the Filipino pronunciation of a second-level card's capital	stored		
+PH-MGN	reader	tl	Sultan Kudarat, Maguindanao del Norte	49158	2199382	tl/49158.json	the Filipino pronunciation of a second-level card's capital	stored		
+BD-05	reader	en	Bagerhat	2241765	1377927259	en/2241765.json	the district's capital town, for capitalEng and its capital point	stored		
+BD-05	reader	bn	বাগেরহাট	61198	9124157	bn/61198.json	the district's capital town, for capitalOri	stored		
+BD-25	reader	en	Jhalokati	6636084	1376258982	en/6636084.json	the district's capital town, for capitalEng and its capital point	stored		
+BD-25	reader	bn	ঝালকাঠি	379337	9022281	bn/379337.json	the district's capital town, for capitalOri	stored		
+BD-36	reader	en	Madaripur	21321731	1390668557	en/21321731.json	the district's capital town, for capitalEng and its capital point	stored		
+BD-36	reader	bn	মাদারীপুর	96254	9271637	bn/96254.json	the district's capital town, for capitalOri	stored		
+BD-38	reader	en	Moulvibazar	24096241	1376844022	en/24096241.json	the district's capital town, for capitalEng and its capital point	stored		
+BD-38	reader	bn	মৌলভীবাজার	652332	9325163	bn/652332.json	the district's capital town, for capitalOri	stored		
+PH-APA	reader	en	Luna, Apayao	1209488	1383869158	en/1209488.json	the province's capital town, for the capital cells	stored		
+PH-APA	reader	tl	Luna, Apayao	20370	1907371	tl/20370.json	the province's capital town, for the capital cells	stored		
+PH-SLU	reader	en	Patikul	2061949	1384357831	en/2061949.json	the province's capital town, for the capital cells	stored	Patikul, Sulu	
+PH-SLU	reader	tl	Patikul	22703	1907693	tl/22703.json	the province's capital town, for the capital cells	stored		
+PH-BAS	reader	en	Isabela, Basilan	322446	1390278322	en/322446.json	the province's capital town, for the capital cells	stored		
+PH-BAS	reader	tl	Isabela, Basilan	5425	2086775	tl/5425.json	the province's capital town, for the capital cells	stored		
+PH-BUL	reader	en	Seal of Bulacan	47133612	1363472435	en/47133612.json	the province's seal or flag, for its adoption and use	stored		
+PH-NUV	reader	en	Seal and flag of Nueva Vizcaya	66476218	1325658083	en/66476218.json	the province's seal or flag, for its adoption and use	stored		
+PH-BTG	reader	en	Flag of Batangas	47140443	1386711719	en/47140443.json	the province's seal or flag, for its adoption and use	stored		
+PH-MDC	reader	en	Seal of Occidental Mindoro	47132458	1184091652	en/47132458.json	the province's seal or flag, for its adoption and use	stored		
+MA-AGD	reader	shi	Tamnbaḍt n Agadir-Idawtanan	2145	73493	shi/2145.json	the unit's own article, for its native name and type word	stored		
+MA-AGD	reader	zgh	ⵜⴰⵎⵏⴱⴰⴹⵜ ⵏ ⴰⴳⴰⴷⵉⵔ ⵉⴷⴰⵡⵜⴰⵏⴰⵏ	4275	201381	zgh/4275.json	the unit's own article, for its native name and type word	stored		
+MA-AZI	reader	shi	Tasga n Azilal	2139	73749	shi/2139.json	the unit's own article, for its native name and type word	stored		
+MA-CAS	reader	shi	Tamnbaḍt n Tigmmi Tumlilt	2148	73496	shi/2148.json	the unit's own article, for its native name and type word	stored		
+MA-CHT	reader	shi	Tasga n Wactukn-Ayt Baha	2138	78715	shi/2138.json	the unit's own article, for its native name and type word	stored		
+MA-CHT	reader	zgh	ⵜⴰⵙⴳⴰ ⵏ ⵡⴰⵛⵜⵓⴽⵏ ⴰⵢⵜ ⴱⴰⵀⴰ	2045	200982	zgh/2045.json	the unit's own article, for its native name and type word	stored		
+MA-ERR	reader	zgh	ⵜⴰⵙⴳⴰ ⵏ ⵉⵎⵜⵖⵔⵏ	20071	202015	zgh/20071.json	the unit's own article, for its native name and type word	stored		
+MA-ESI	reader	zgh	ⵜⴰⵙⴳⴰ ⵏ ⵎⵓⴳⴰⴷⵓⵔ	4676	171005	zgh/4676.json	the unit's own article, for its native name and type word	stored		
+MA-HAO	reader	shi	Tamnaḍt n Lḥuz	3267	73486	shi/3267.json	the unit's own article, for its native name and type word	stored		
+MA-HAO	reader	zgh	ⵜⴰⵎⵏⴰⴹⵜ ⵏ ⵍⵃⵓⵣ	3299	201133	zgh/3299.json	the unit's own article, for its native name and type word	stored		
+MA-INE	reader	shi	Tamnbaḍt n Inzggan-Ayt Mllul	2146	73494	shi/2146.json	the unit's own article, for its native name and type word	stored		
+MA-INE	reader	zgh	ⵜⴰⵎⵏⴱⴰⴹⵜ ⵏ ⵉⵏⵣⴳⴳⴰⵏ ⴰⵢⵜ ⵎⵍⵍⵓⵍ	3289	200941	zgh/3289.json	the unit's own article, for its native name and type word	stored		
+MA-JDI	reader	shi	Tamnaḍt n Jdida	2140	73484	shi/2140.json	the unit's own article, for its native name and type word	stored		
+MA-JRA	reader	zgh	ⵜⴰⵙⴳⴰ ⵏ ⵊⵕⴰⴷⴰ	4680	212030	zgh/4680.json	the unit's own article, for its native name and type word	stored		
+MA-MID	reader	zgh	ⵜⴰⵙⴳⴰ ⵏ ⵎⵉⴷⵍⵜ	18700	178080	zgh/18700.json	the unit's own article, for its native name and type word	stored		
+MA-MOH	reader	shi	Tamnbaḍt n Muḥmmadya	2147	73495	shi/2147.json	the unit's own article, for its native name and type word	stored		
+MA-SAF	reader	zgh	ⵜⴰⵙⴳⴰ ⵏ ⵓⵙⴼⵉ	52804	177613	zgh/52804.json	the unit's own article, for its native name and type word	stored		
+MA-SEF	reader	zgh	ⵜⴰⵙⴳⴰ ⵏ ⵚⴼⵕⵓ	6137	178081	zgh/6137.json	the unit's own article, for its native name and type word	stored		
+MA-TAR	reader	shi	Tasga n Tarudant	2141	77488	shi/2141.json	the unit's own article, for its native name and type word	stored		
+MA-TAR	reader	zgh	ⵜⴰⵙⴳⴰ ⵏ ⵜⴰⵔⵓⴷⴰⵏⵜ	4274	99120	zgh/4274.json	the unit's own article, for its native name and type word	stored		
+MA-TAT	reader	shi	Tasga n Ṭaṭa	2143	73755	shi/2143.json	the unit's own article, for its native name and type word	stored		
+MA-TAT	reader	zgh	ⵜⴰⵙⴳⴰ ⵏ ⵟⴰⵟⴰ	4474	200981	zgh/4474.json	the unit's own article, for its native name and type word	stored		
+MA-TIZ	reader	shi	Tasga n Tznit	2142	73751	shi/2142.json	the unit's own article, for its native name and type word	stored		
+MA-TIZ	reader	zgh	ⵜⴰⵙⴳⴰ ⵏ ⵜⵉⵣⵏⵉⵜ	4671	201283	zgh/4671.json	the unit's own article, for its native name and type word	stored		
+MA-TNG	reader	shi	Tamnbaḍt n Ṭanja-Aṣila	2149	73497	shi/2149.json	the unit's own article, for its native name and type word	stored		
+MA-YUS	reader	zgh	ⵜⴰⵙⴳⴰ ⵏ ⵢⵓⵙⵓⴼⵉⵢⴰ	52825	177707	zgh/52825.json	the unit's own article, for its native name and type word	stored		
+MA-AGD	reader	zgh	ⴰⴳⴰⴷⵉⵔ	1032	177220	zgh/1032.json	the unit's capital city, for capitalOri	stored		
+MA-AOU	reader	zgh	ⴰⵡⵙⵔⴷ	1281	211958	zgh/1281.json	the unit's capital city, for capitalOri	stored		
+MA-AZI	reader	zgh	ⴰⵣⵉⵍⴰⵍ	1378	202275	zgh/1378.json	the unit's capital city, for capitalOri	stored		
+MA-BEM	reader	zgh	ⴰⵢⵜ ⵓⵎⵍⵍⴰⵍ	2544	201106	zgh/2544.json	the unit's capital city, for capitalOri	stored		
+MA-BER	reader	zgh	ⴱⵔⴽⴰⵏ	20346	154068	zgh/20346.json	the unit's capital city, for capitalOri	stored		
+MA-BES	reader	zgh	ⴱⵏⵙⵍⵉⵎⴰⵏ	40717	201794	zgh/40717.json	the unit's capital city, for capitalOri	stored		
+MA-BRR	reader	zgh	ⴱⵕⵛⵉⴷ	40715	201550	zgh/40715.json	the unit's capital city, for capitalOri	stored		
+MA-CAS	reader	zgh	ⵜⴰⵎⴷⵉⵏⵜ ⵏ ⴰⵏⴼⴰ	1986	164907	zgh/1986.json	the unit's capital city, for capitalOri	stored		
+MA-CHE	reader	zgh	ⵛⴼⵛⴰⵡⵏ	5467	169826	zgh/5467.json	the unit's capital city, for capitalOri	stored		
+MA-CHT	reader	zgh	ⴱⵉⵢⴳⵯⵔⴰ	1414	200913	zgh/1414.json	the unit's capital city, for capitalOri	stored		
+MA-ERR	reader	zgh	ⵉⵎⵜⵖⵔⵏ	18672	149886	zgh/18672.json	the unit's capital city, for capitalOri	stored		
+MA-ESI	reader	zgh	ⵎⵓⴳⴰⴷⵓⵔ	1750	176178	zgh/1750.json	the unit's capital city, for capitalOri	stored		
+MA-HAO	reader	zgh	ⵜⴰⵃⵏⵏⴰⵡⵜ	40720	201574	zgh/40720.json	the unit's capital city, for capitalOri	stored		
+MA-HOC	reader	zgh	ⵍⵃⵓⵙⵉⵎⴰ	4303	201124	zgh/4303.json	the unit's capital city, for capitalOri	stored		
+MA-IFR	reader	zgh	ⵉⴼⵔⴰⵏ	1583	201897	zgh/1583.json	the unit's capital city, for capitalOri	stored		
+MA-INE	reader	zgh	ⵉⵏⵣⴳⴳⴰⵏ	1629	201162	zgh/1629.json	the unit's capital city, for capitalOri	stored		
+MA-JDI	reader	zgh	ⵎⴰⵣⴰⴳⴰⵏ	1735	151573	zgh/1735.json	the unit's capital city, for capitalOri	stored		
+MA-KEN	reader	zgh	ⵍⵇⵏⴹⵕⵜ (ⵇⵏⵉⵟⵕⴰ)	40712	202173	zgh/40712.json	the unit's capital city, for capitalOri	stored		
+MA-KHN	reader	zgh	ⵅⵏⵉⴼⵔⴰ	1552	149173	zgh/1552.json	the unit's capital city, for capitalOri	stored		
+MA-KHO	reader	zgh	ⵅⵔⵉⴱⴳⴰ	6004	202044	zgh/6004.json	the unit's capital city, for capitalOri	stored		
+MA-LAA	reader	zgh	ⵍⵄⵢⵓⵏ	4113	202172	zgh/4113.json	the unit's capital city, for capitalOri	stored		
+MA-MAR	reader	zgh	ⵎⵕⵕⴰⴽⵛ	3281	171421	zgh/3281.json	the unit's capital city, for capitalOri	stored		
+MA-MEK	reader	zgh	ⵎⴽⵏⴰⵙ	18649	178059	zgh/18649.json	the unit's capital city, for capitalOri	stored		
+MA-MID	reader	zgh	ⵎⵉⴷⵍⵜ	17625	177966	zgh/17625.json	the unit's capital city, for capitalOri	stored		
+MA-MOH	reader	zgh	ⵍⵎⵓⵃⵎⵎⴰⴷⵉⵢⵢⴰ (ⵜⴰⵎⴷⵉⵏⵜ)	40714	212686	zgh/40714.json	the unit's capital city, for capitalOri	stored		
+MA-NAD	reader	zgh	ⵏⵏⴰⴹⵓⵕ	4306	202234	zgh/4306.json	the unit's capital city, for capitalOri	stored		
+MA-OUA	reader	zgh	ⵡⴰⵔⵣⴰⵣⴰⵜ	2232	140506	zgh/2232.json	the unit's capital city, for capitalOri	stored		
+MA-OUJ	reader	zgh	ⵡⵓⵊⴷⴰ	3121	201144	zgh/3121.json	the unit's capital city, for capitalOri	stored		
+MA-RAB	reader	zgh	ⵕⵕⴱⴰⴹ	1852	177316	zgh/1852.json	the unit's capital city, for capitalOri	stored		
+MA-SAL	reader	zgh	ⵙⵍⴰ	1871	97944	zgh/1871.json	the unit's capital city, for capitalOri	stored		
+MA-SEF	reader	zgh	ⵚⴼⵕⵓ	6001	174095	zgh/6001.json	the unit's capital city, for capitalOri	stored		
+MA-SET	reader	zgh	ⵥⵟⵟⴰⵜ	40713	202151	zgh/40713.json	the unit's capital city, for capitalOri	stored		
+MA-SIF	reader	zgh	ⵙⵉⴷⵉ ⵉⴼⵏⵉ	5340	201467	zgh/5340.json	the unit's capital city, for capitalOri	stored		
+MA-TAR	reader	zgh	ⵜⴰⵔⵓⴷⴰⵏⵜ	2036	201090	zgh/2036.json	the unit's capital city, for capitalOri	stored		
+MA-TAZ	reader	zgh	ⵜⴰⵣⴰ	2090	200985	zgh/2090.json	the unit's capital city, for capitalOri	stored		
+MA-TET	reader	zgh	ⵜⵉⵟⵟⴰⵡⵉⵏ	3508	201877	zgh/3508.json	the unit's capital city, for capitalOri	stored		
+MA-TIN	reader	zgh	ⵜⵉⵏⵖⵉⵔ	2134	202395	zgh/2134.json	the unit's capital city, for capitalOri	stored		
+MA-TIZ	reader	zgh	ⵜⵉⵣⵏⵉⵜ	2151	99930	zgh/2151.json	the unit's capital city, for capitalOri	stored		
+MA-TNG	reader	zgh	ⵟⴰⵏⵊⴰ	3806	201779	zgh/3806.json	the unit's capital city, for capitalOri	stored		
+NPL	reader	en	Nawalparasi (West of Bardaghat Susta) district	56907243	1373619342	en/56907243.json	the western half of Nawalparasi since 2015: its own article and item	stored	Parasi District	
+NPL	reader	en	Nawalpur District	56902118	1389331787	en/56902118.json	the eastern half of Nawalparasi since 2015: its official name	stored		
+NPL	reader	en	District Coordination Committee	66163331	1315660130	en/66163331.json	whether a district has a government of its own	stored		
+NPL	reader	en	District administration in Nepal	54487920	1338987331	en/54487920.json	the district assembly: its members and powers	stored	Jilla Sabha	
+NPL	reader	en	Susta	66418923	1389254568	en/66418923.json	whether the Susta area is disputed with India	stored		
+NPL	reader	en	Babai Rural Municipality	64494103	1377095920	en/64494103.json	its area and district, for the Dang and Salyan line	stored		
+NPL	reader	en	Kalimati Rural Municipality	59540514	1280140004	en/59540514.json	its area and district, for the Dang and Salyan line	stored		
+BFA	reader	fr	Karo-Peli	16973865	235263586	fr/16973865.json	a province of 2025 (Wikidata Q135587643's sitelink): its name, seat and creation	stored		
+BFA	reader	fr	Dyamongou	16880873	234888158	fr/16880873.json	a province of 2025 (Wikidata Q135588024's sitelink): its name, seat and creation	stored		
+BFA	reader	fr	Gobnangou	16973757	235063650	fr/16973757.json	a province of 2025 (Wikidata Q135676827's sitelink): its name, seat and creation	stored		
+NPL	reader	en	Susta territory	63470708	1384673639	en/63470708.json		stored		
+IRQ	reader	en	Kurdistan Region	3949386	1391461426	en/3949386.json	the Kurdistan Region: legal basis, government, extent, names, capital	stored		
+IRQ	reader	en	Disputed territories of northern Iraq	33670368	1389375600	en/33670368.json	the Article 140 territories: which districts, who holds them	stored	Disputed territories of Northern Iraq	
+IRQ	reader	en	Flag of Kurdistan	1335973	1389067103	en/1335973.json	the Kurdistan Region's flag in law	stored		
+IRQ	reader	en	Government of the Kurdistan Region	1330553	1370070985	en/1330553.json	the Kurdistan Region's government and its seat	stored	Kurdistan Regional Government	
+IRQ	reader	ckb	ھەرێمی کوردستان	29	1593390	ckb/29.json	the Kurdistan Region's native (Sorani) name	stored		
+IRQ	reader	ar	إقليم كردستان العراق	38168	78505151	ar/38168.json	the Kurdistan Region's Arabic name	stored		
+TZA	reader	en	Zanzibar	34414	1390209126	en/34414.json	Zanzibar: legal basis, government, extent, names, capital	stored		
+TZA	reader	en	Revolutionary Government of Zanzibar	9628786	1374692681	en/9628786.json	Zanzibar's government	stored		
+TZA	reader	en	Flag of Zanzibar	13652289	1386710154	en/13652289.json	Zanzibar's flag in law	stored		
+TZA	reader	sw	Zanzibar	2705	1540854	sw/2705.json	Zanzibar's Swahili name	stored		
+SRB	reader	en	Vojvodina	176801	1389381860	en/176801.json	Vojvodina: legal basis, government, extent, names, capital	stored		
+SRB	reader	en	Flag of Vojvodina	670328	1386709053	en/670328.json	Vojvodina's flag in law	stored		
+SRB	reader	en	Coat of arms of Vojvodina	1775827	1383265728	en/1775827.json	Vojvodina's coat of arms in law	stored		
+SRB	reader	en	Government of Vojvodina	25467470	1354113911	en/25467470.json	Vojvodina's government	stored		
+SRB	reader	sr	Војводина	975	31954885	sr/975.json	Vojvodina's Serbian name	stored		
+SRB	reader	hu	Vajdaság Autonóm Tartomány	7238	29438535	hu/7238.json	Vojvodina's Hungarian name	stored		
+IRQ	reader	en	Territory of the Kurdistan Region	82828512	1379008769	en/82828512.json	the Kurdistan Region's extent: the Green Line, the governorates, the administered area	stored		
+IRQ	reader	en	Federal regions of Iraq	78653380	1378015257	en/78653380.json	the legal basis of a federal region	stored		
+IRQ	reader	en	Emblem of the Kurdistan Region	5641179	1372196200	en/5641179.json	the Kurdistan Region's emblem	stored	Emblem of Kurdistan	
+NPL	reader	en	Phungling Municipality	1269829	1384684637	en/1269829.json	the seat of the district NP-101 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	फुङलिङ नगरपालिका	35438	1396531	ne/35438.json	the seat of the district NP-101 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Phidim Municipality	20670532	1384683324	en/20670532.json	the seat of the district NP-102 as its infobox links it, for capitalEng and capitalOri	stored	Phidim	
+NPL	reader	ne	फिदिम	6646	1387751	ne/6646.json	the seat of the district NP-102 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Ilam Municipality	7985885	1385011007	en/7985885.json	the seat of the district NP-103 as its infobox links it, for capitalEng and capitalOri	stored	Ilam, Nepal	
+NPL	reader	en	Bhadrapur Municipality	20372758	1377116482	en/20372758.json	the seat of the district NP-104 as its infobox links it, for capitalEng and capitalOri	stored	Bhadrapur, Mechi	
+NPL	reader	en	Inaruwa Municipality	7842388	1384684144	en/7842388.json	the seat of the district NP-106 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	इनरुवा नगरपालिका	6398	1396029	ne/6398.json	the seat of the district NP-106 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	धनकुटा जिल्ला	6320	1386561	ne/6320.json	the seat of the district NP-107 as its infobox links it, for capitalEng and capitalOri	stored	धनकुटा	
+NPL	reader	en	Myanglung Municipality	18253291	1384684912	en/18253291.json	the seat of the district NP-108 as its infobox links it, for capitalEng and capitalOri	stored	Myanglung	
+NPL	reader	en	Khandbari Municipality	10034262	1384683540	en/10034262.json	the seat of the district NP-109 as its infobox links it, for capitalEng and capitalOri	stored	Khandbari	
+NPL	reader	ne	खाँदबारी नगरपालिका	6326	1393655	ne/6326.json	the seat of the district NP-109 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Bhojpur, Nepal	66464144	1384682424	en/66464144.json	the seat of the district NP-110 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Solududhkunda Municipality	18350317	1384683859	en/18350317.json	the seat of the district NP-111 as its infobox links it, for capitalEng and capitalOri	stored	Salleri, Solukhumbu	
+NPL	reader	ne	सल्लेरी, सोलुखुम्बु	32026	1390824	ne/32026.json	the seat of the district NP-111 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Diktel Rupakot Majhuwagadhi Municipality	17776515	1378760034	en/17776515.json	the seat of the district NP-112 as its infobox links it, for capitalEng and capitalOri	stored	Diktel	
+NPL	reader	ne	दिक्तेल रुपाकोट मझुवागढी नगरपालिका	5855	1396375	ne/5855.json	the seat of the district NP-112 as its infobox links it, for capitalEng and capitalOri	stored	दिक्तेल नगरपालिका	
+NPL	reader	en	Siddhicharan Municipality	42866928	1375541000	en/42866928.json	the seat of the district NP-113 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Gaighat, Nepal	4557385	1377779369	en/4557385.json	the seat of the district NP-114 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	गाईघाट	9565	1393660	ne/9565.json	the seat of the district NP-114 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Janakpur	13019899	1390608464	en/13019899.json	the seat of the district NP-217 as its infobox links it, for capitalEng and capitalOri	stored	Janakpurdham	
+NPL	reader	ne	मलंगवा नगरपालिका	29862	1398622	ne/29862.json	the seat of the district NP-219 as its infobox links it, for capitalEng and capitalOri	stored	मलङ्गवा नगरपालिका	
+NPL	reader	en	Gaur, Nepal	10570153	1391552627	en/10570153.json	the seat of the district NP-232 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	गौर नगरपालिका	6396	1396197	ne/6396.json	the seat of the district NP-232 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Sindhulimadhi	81943182	1376864136	en/81943182.json	the seat of the district NP-320 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	सिन्धुलीमाढी	148193	1394003	ne/148193.json	the seat of the district NP-320 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Manthali, Ramechhap	20001690	1386768384	en/20001690.json	the seat of the district NP-321 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	मन्थली नगरपालिका	35797	1396669	ne/35797.json	the seat of the district NP-321 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Bhimeshwar	17672561	1379745859	en/17672561.json	the seat of the district NP-322 as its infobox links it, for capitalEng and capitalOri	stored	Charikot	
+NPL	reader	ne	भीमेश्वर नगरपालिका	6394	1396633	ne/6394.json	the seat of the district NP-322 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Chautara	14219097	1382349281	en/14219097.json	the seat of the district NP-323 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	चौतारा साँगाचोकगढी नगरपालिका	15519	1396239	ne/15519.json	the seat of the district NP-323 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Dhulikhel	9531880	1381461530	en/9531880.json	the seat of the district NP-324 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	धुलिखेल नगरपालिका	5820	1396411	ne/5820.json	the seat of the district NP-324 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Nuwakot, Bagmati Province	5743482	1378599340	en/5743482.json	the seat of the district NP-328 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	विदुर नगरपालिका	6393	1396849	ne/6393.json	the seat of the district NP-328 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Dhading Besi	7942331	1372315699	en/7942331.json	the seat of the district NP-330 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	धादिङवेशी	64601	1386610	ne/64601.json	the seat of the district NP-330 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Besishahar	16312880	1386008638	en/16312880.json	the seat of the district NP-437 as its infobox links it, for capitalEng and capitalOri	stored	Besisahar	
+NPL	reader	en	Chame Rural Municipality	18348533	1378531857	en/18348533.json	the seat of the district NP-438 as its infobox links it, for capitalEng and capitalOri	stored	Chame, Nepal	
+NPL	reader	en	Vyas Municipality	19974692	1375487755	en/19974692.json	the seat of the district NP-440 as its infobox links it, for capitalEng and capitalOri	stored	Damauli	
+NPL	reader	ne	दमौली	64243	1393746	ne/64243.json	the seat of the district NP-440 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Beni, Myagdi	16194042	1385391238	en/16194042.json	the seat of the district NP-444 as its infobox links it, for capitalEng and capitalOri	stored	Beni, Dhaulagiri	
+NPL	reader	ne	बेनी नगरपालिका	6614	1396600	ne/6614.json	the seat of the district NP-444 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Parasi, Nepal	49435053	1377918891	en/49435053.json	the seat of the district NP-547 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	परासी	3568	1393466	ne/3568.json	the seat of the district NP-547 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Tamghas	18347560	1386448650	en/18347560.json	the seat of the district NP-551 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	तम्घास	6585	1380185	ne/6585.json	the seat of the district NP-551 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Rolpa Municipality	3397148	1377927707	en/3397148.json	the seat of the district NP-554 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	रोल्पा नगरपालिका	131736	1396807	ne/131736.json	the seat of the district NP-554 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Pyuthan Municipality	5743784	1377114876	en/5743784.json	the seat of the district NP-555 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	प्युठान नगरपालिका	26216	1396507	ne/26216.json	the seat of the district NP-555 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Nepalgunj	5322150	1379319851	en/5322150.json	the seat of the district NP-557 as its infobox links it, for capitalEng and capitalOri	stored	Nepalganj	
+NPL	reader	en	Gulariya	16193369	1378259362	en/16193369.json	the seat of the district NP-558 as its infobox links it, for capitalEng and capitalOri	stored	Gularia	
+NPL	reader	ne	खलङ्गा, पश्चिम रुकुम	43355	1373669	ne/43355.json	the seat of the district NP-652 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Salyan Khalanga	18349923	1377938999	en/18349923.json	the seat of the district NP-653 as its infobox links it, for capitalEng and capitalOri	stored	Salyan, Nepal	
+NPL	reader	ne	शारदा नगरपालिका	76608	1395438	ne/76608.json	the seat of the district NP-653 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Khalanga, Jajarkot	19752024	1378266496	en/19752024.json	the seat of the district NP-660 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	खलङ्गा, जाजरकोट	29657	1384600	ne/29657.json	the seat of the district NP-660 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Dailekh	19671124	1377771180	en/19671124.json	the seat of the district NP-661 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	नारायण नगरपालिका	6469	1396430	ne/6469.json	the seat of the district NP-661 as its infobox links it, for capitalEng and capitalOri	stored	दैलेख बजार	
+NPL	reader	en	Dunai, Nepal	8883259	1374305915	en/8883259.json	the seat of the district NP-662 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	दुनै	5927	1374690	ne/5927.json	the seat of the district NP-662 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Manma	16210915	1378542801	en/16210915.json	the seat of the district NP-664 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	मान्म	28058	1374667	ne/28058.json	the seat of the district NP-664 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Gamgadhi	18348788	1377779662	en/18348788.json	the seat of the district NP-665 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	गमगढी	8845	1319482	ne/8845.json	the seat of the district NP-665 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	सिमीकोट	15494	1374019	ne/15494.json	the seat of the district NP-666 as its infobox links it, for capitalEng and capitalOri	stored	सिमिकोट	
+NPL	reader	en	Chainpur, Bajhang	19059431	1375465304	en/19059431.json	the seat of the district NP-767 as its infobox links it, for capitalEng and capitalOri	stored	Chainpur, Seti	
+NPL	reader	ne	चैनपुर, बझाङ	26110	1378083	ne/26110.json	the seat of the district NP-767 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Martadi	19061494	1381364579	en/19061494.json	the seat of the district NP-768 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	मार्तडी	11035	1389049	ne/11035.json	the seat of the district NP-768 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Mangalsen	15473864	1389316576	en/15473864.json	the seat of the district NP-769 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	मङ्गलसेन नगरपालिका	15491	1396653	ne/15491.json	the seat of the district NP-769 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Bhimdatta	5778244	1381315261	en/5778244.json	the seat of the district NP-772 as its infobox links it, for capitalEng and capitalOri	stored	Bheemdatta	
+NPL	reader	en	Amargadhi	20293594	1390640569	en/20293594.json	the seat of the district NP-773 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Khalanga, Darchula	20292191	1383085654	en/20292191.json	the seat of the district NP-775 as its infobox links it, for capitalEng and capitalOri	stored	Khalanga, Mahakali	
+NPL	reader	ne	खलङ्गा, दार्चुला	26772	1376472	ne/26772.json	the seat of the district NP-775 as its infobox links it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	नवलपरासी (बर्दघाट सुस्ता पश्चिम) जिल्ला	94425	1386740	ne/94425.json	the district's own Nepali article (item Q50824791), for placeOri	stored		
+NPL	reader	en	Bidur	16194374	1389458388	en/16194374.json	the seat of the district NP-328 as the List of districts of Nepal names it, for capitalEng and capitalOri	stored	Bidur Municipality	
+NPL	reader	en	Okhaldhunga	2749006	1384682879	en/2749006.json	the seat of the district NP-113 as the List of districts of Nepal names it, for capitalEng and capitalOri	stored		
+NPL	reader	ne	ओखलढुङ्गा जिल्ला	2658	1394151	ne/2658.json	the seat of the district NP-113 as the List of districts of Nepal names it, for capitalEng and capitalOri	stored	ओखलढुङ्गा	
+NPL	reader	en	Liwang	20293769	932967935	en/20293769.json	the seat of the district NP-554 as the List of districts of Nepal names it, for capitalEng and capitalOri	stored		
+NPL	reader	en	Kapilvastu Municipality	2264231	1376395623	en/2264231.json	the seat of the district NP-549 as the List of districts of Nepal names it, for capitalEng and capitalOri	stored	Taulihawa	
+NPL	reader	ne	कपिलवस्तु नगरपालिका	6643	1396066	ne/6643.json	the seat of the district NP-549 as the List of districts of Nepal names it, for capitalEng and capitalOri	stored	तौलिहवा	
+NPL	reader	ne	अमरगढी नगरपालिका	6381	1395997	ne/6381.json	the seat of the district NP-773 as the List of districts of Nepal names it, for capitalEng and capitalOri	stored		
+CIV	reader	fr	Régions de Côte d'Ivoire	5822801	239714648	fr/5822801.json	the list of regions: count, seats, government	stored		
+GIN	reader	fr	Préfecture de la Guinée	15417050	238845476	fr/15417050.json	the French list of prefectures, their seats and regions after 20 August 2026	stored		
+CIV	reader	en	Bongouanou	9735512	1377123018	en/9735512.json	the seat of Moronou Region (Wikidata Q20743715, P36 Q2910064)	stored		
+CIV	reader	fr	Bongouanou	2004577	241919760	fr/2004577.json	the seat of Moronou Region (Wikidata Q20743715, P36 Q2910064)	stored		
+CIV	reader	en	Soubré	9735494	1376882270	en/9735494.json	the seat of Nawa Region (Wikidata Q22080902, P36 Q1587131)	stored		
+CIV	reader	fr	Soubré	491905	242135651	fr/491905.json	the seat of Nawa Region (Wikidata Q22080902, P36 Q1587131)	stored		
+CIV	reader	en	Toumodi	21825715	1377953110	en/21825715.json	the seat of Bélier Region by Wikidata's P36 and French Wikipedia's list	stored		
+CIV	reader	en	Mankono	46579512	1378542629	en/46579512.json	the seat of Béré Region (the town; P36 names the department)	stored		
+FJI	reader	en	Local government in Fiji	670527	1257930662	en/670527.json	the provinces' councils, the divisions and Rotuma's status, for the second-level survey	stored		
+FJI	reader	en	Roko Tui	10453543	1381543798	en/10453543.json	the executive head of a provincial council, for the second-level survey	stored		
+FJ-R	reader	en	Council of Rotuma	1742682	1388745098	en/1742682.json	Rotuma's council, for the second-level survey (Rotuma is no province)	stored		
