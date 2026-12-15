@@ -1,6 +1,6 @@
 file	how	address	member	bytes	sha256	dataset	licence
 data/boundaries/World_EEZ_v12_20231025_LR.zip	hand	https://www.marineregions.org/downloads.php		26358854	5be66b2b2038b489ee9ad1675ae9c1ef3ac7b10fa016e6a6e8796fb37d31e55a	Marine Regions EEZ v12	CC BY 4.0
-data/boundaries/World_EEZ_v12_20231025_LR/eez_v12_lowres.gpkg	member	data/boundaries/World_EEZ_v12_20231025_LR.zip	eez_v12_lowres.gpkg	17133568	762988c8e045418f7438ca9528af082ef6da3e21748d3e04fa2ed1c8636ec816	Marine Regions EEZ v12	CC BY 4.0
+data/boundaries/World_EEZ_v12_20231025_LR/eez_v12_lowres.gpkg	member	data/boundaries/World_EEZ_v12_20231025_LR.zip	World_EEZ_v12_20231025_LR/eez_v12_lowres.gpkg	17133568	762988c8e045418f7438ca9528af082ef6da3e21748d3e04fa2ed1c8636ec816	Marine Regions EEZ v12	CC BY 4.0
 data/boundaries/gadm41_ABW.gpkg	url	https://geodata.ucdavis.edu/gadm/gadm4.1/gpkg/gadm41_ABW.gpkg		131072	5e7e8c2bae803074754b0a016c3cb3e9d56a1ef6dd15046d45b6dcfca89f65e3	GADM 4.1	non-commercial use, no redistribution
 data/boundaries/gadm41_AFG.gpkg	url	https://geodata.ucdavis.edu/gadm/gadm4.1/gpkg/gadm41_AFG.gpkg		1421312	08fb3ec5244aaa58121ddfa431b68d3e0e3b70fae3ab8d3a877dd4d0c79c3898	GADM 4.1	non-commercial use, no redistribution
 data/boundaries/gadm41_AGO.gpkg	url	https://geodata.ucdavis.edu/gadm/gadm4.1/gpkg/gadm41_AGO.gpkg		2699264	ef592ff9ebc9214b6c08531e08343eabef15f9484850634c064987981e227946	GADM 4.1	non-commercial use, no redistribution
