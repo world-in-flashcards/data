@@ -1,132 +1,132 @@
 code	country	item	wiki	title	pageid	revid	file	why	needed
-BD-01	BGD	Q806273	bn	বান্দরবান জেলা	2994	9280457	bn/2994.json	native:Bengali=bn (parent row language)	
-BD-01	BGD	Q806273	en	Bandarban District	2247830	1389760224	en/2247830.json	english	
-BD-02	BGD	Q808172	bn	বরগুনা জেলা	2988	9264314	bn/2988.json	native:Bengali=bn (parent row language)	
-BD-02	BGD	Q808172	en	Barguna District	2271264	1367538593	en/2271264.json	english	
-BD-03	BGD	Q2039066	bn	বগুড়া জেলা	3005	9263596	bn/3005.json	native:Bengali=bn (parent row language)	
-BD-03	BGD	Q2039066	en	Bogra District	2446140	1388918922	en/2446140.json	english	
-BD-04	BGD	Q897330	bn	ব্রাহ্মণবাড়িয়া জেলা	2995	9317520	bn/2995.json	native:Bengali=bn (parent row language)	
-BD-04	BGD	Q897330	en	Brahmanbaria District	2247836	1389349554	en/2247836.json	english	
-BD-05	BGD	Q2344861	bn	বাগেরহাট জেলা	2475	9211915	bn/2475.json	native:Bengali=bn (parent row language)	
-BD-05	BGD	Q2344861	en	Bagerhat District	2271319	1378738054	en/2271319.json	english	
-BD-06	BGD	Q1763301	bn	বরিশাল জেলা	2468	9240785	bn/2468.json	native:Bengali=bn (parent row language)	
-BD-06	BGD	Q1763301	en	Barisal District	2044759	1378738933	en/2044759.json	english	
-BD-07	BGD	Q855042	bn	ভোলা জেলা	2990	9270412	bn/2990.json	native:Bengali=bn (parent row language)	
-BD-07	BGD	Q855042	en	Bhola District	2065324	1378740558	en/2065324.json	english	
-BD-08	BGD	Q1480778	bn	কুমিল্লা জেলা	3001	9254393	bn/3001.json	native:Bengali=bn (parent row language)	
-BD-08	BGD	Q1480778	en	Comilla District	902039	1380011290	en/902039.json	english	
-BD-09	BGD	Q1429697	bn	চাঁদপুর জেলা	3000	9250670	bn/3000.json	native:Bengali=bn (parent row language)	
-BD-09	BGD	Q1429697	en	Chandpur District	2065339	1380164748	en/2065339.json	english	
-BD-10	BGD	Q1074991	bn	চট্টগ্রাম জেলা	2683	9250569	bn/2683.json	native:Bengali=bn (parent row language)	
-BD-10	BGD	Q1074991	en	Chittagong District	3392496	1388505462	en/3392496.json	english	
-BD-11	BGD	Q1122278	bn	কক্সবাজার জেলা	2684	9284550	bn/2684.json	native:Bengali=bn (parent row language)	
-BD-11	BGD	Q1122278	en	Cox's Bazar District	452471	1378746926	en/452471.json	english	
-BD-12	BGD	Q2094570	bn	চুয়াডাঙ্গা জেলা	3049	9250986	bn/3049.json	native:Bengali=bn (parent row language)	
-BD-12	BGD	Q2094570	en	Chuadanga District	2199368	1388650040	en/2199368.json	english	
-BD-13	BGD	Q1850485	bn	ঢাকা জেলা	2999	9205805	bn/2999.json	native:Bengali=bn (parent row language)	
-BD-13	BGD	Q1850485	en	Dhaka District	4233263	1382497111	en/4233263.json	english	
-BD-14	BGD	Q1985120	bn	দিনাজপুর জেলা	3011	9256796	bn/3011.json	native:Bengali=bn (parent row language)	
-BD-14	BGD	Q1985120	en	Dinajpur District, Bangladesh	2271261	1380008436	en/2271261.json	english	
-BD-15	BGD	Q2093552	bn	ফরিদপুর জেলা	3004	9234707	bn/3004.json	native:Bengali=bn (parent row language)	
-BD-15	BGD	Q2093552	en	Faridpur District	2250646	1390181955	en/2250646.json	english	
-BD-16	BGD	Q1404741	bn	ফেনী জেলা	2682	9286679	bn/2682.json	native:Bengali=bn (parent row language)	
-BD-16	BGD	Q1404741	en	Feni District	309819	1388399686	en/309819.json	english	
-BD-17	BGD	Q1537813	bn	গোপালগঞ্জ জেলা	3021	9319676	bn/3021.json	native:Bengali=bn (parent row language)	
-BD-17	BGD	Q1537813	en	Gopalganj District, Bangladesh	1953101	1388454995	en/1953101.json	english	
-BD-18	BGD	Q2094101	bn	গাজীপুর জেলা	3009	9249594	bn/3009.json	native:Bengali=bn (parent row language)	
-BD-18	BGD	Q2094101	en	Gazipur District	2274572	1382384842	en/2274572.json	english	
-BD-19	BGD	Q2344595	bn	গাইবান্ধা জেলা	2927	9289692	bn/2927.json	native:Bengali=bn (parent row language)	
-BD-19	BGD	Q2344595	en	Gaibandha District	2271273	1383396975	en/2271273.json	english	
-BD-20	BGD	Q1438974	bn	হবিগঞ্জ জেলা	3019	9209528	bn/3019.json	native:Bengali=bn (parent row language)	
-BD-20	BGD	Q1438974	en	Habiganj District	2271308	1381705864	en/2271308.json	english	
-BD-21	BGD	Q2039306	bn	জামালপুর জেলা	3015	9302145	bn/3015.json	native:Bengali=bn (parent row language)	
-BD-21	BGD	Q2039306	en	Jamalpur District	1401658	1380351072	en/1401658.json	english	
-BD-22	BGD	Q1862981	bn	যশোর জেলা	3048	9260776	bn/3048.json	native:Bengali=bn (parent row language)	
-BD-22	BGD	Q1862981	en	Jessore District	1897974	1376258218	en/1897974.json	english	
-BD-23	BGD	Q2188750	bn	ঝিনাইদহ জেলা	3052	9300968	bn/3052.json	native:Bengali=bn (parent row language)	
-BD-23	BGD	Q2188750	en	Jhenaidah District	2271323	1389001480	en/2271323.json	english	
-BD-24	BGD	Q2348146	bn	জয়পুরহাট জেলা	3012	9240627	bn/3012.json	native:Bengali=bn (parent row language)	
-BD-24	BGD	Q2348146	en	Joypurhat District	2271276	1379132709	en/2271276.json	english	
-BD-25	BGD	Q2093327	bn	ঝালকাঠি জেলা	2991	9151218	bn/2991.json	native:Bengali=bn (parent row language)	
-BD-25	BGD	Q2093327	en	Jhalokathi District	2274750	1379131598	en/2274750.json	english	
-BD-26	BGD	Q2344833	bn	কিশোরগঞ্জ জেলা	3018	9319266	bn/3018.json	native:Bengali=bn (parent row language)	
-BD-26	BGD	Q2344833	en	Kishoreganj District	2274537	1383921233	en/2274537.json	english	
-BD-27	BGD	Q2093344	bn	খুলনা জেলা	3053	9189229	bn/3053.json	native:Bengali=bn (parent row language)	
-BD-27	BGD	Q2093344	en	Khulna District	2366604	1388634132	en/2366604.json	english	
-BD-28	BGD	Q2348751	bn	কুড়িগ্রাম জেলা	3050	9264614	bn/3050.json	native:Bengali=bn (parent row language)	
-BD-28	BGD	Q2348751	en	Kurigram District	2064263	1383588649	en/2064263.json	english	
-BD-29	BGD	Q1429685	bn	খাগড়াছড়ি জেলা	3002	9284957	bn/3002.json	native:Bengali=bn (parent row language)	
-BD-29	BGD	Q1429685	en	Khagrachhari District	2247843	1380418045	en/2247843.json	english	
-BD-30	BGD	Q956895	bn	কুষ্টিয়া জেলা	3089	9307720	bn/3089.json	native:Bengali=bn (parent row language)	
-BD-30	BGD	Q956895	en	Kushtia District	2064101	1385114142	en/2064101.json	english	
-BD-31	BGD	Q1550252	bn	লক্ষ্মীপুর জেলা	3003	9277683	bn/3003.json	native:Bengali=bn (parent row language)	
-BD-31	BGD	Q1550252	en	Lakshmipur District	2247847	1389721351	en/2247847.json	english	
-BD-32	BGD	Q2373734	bn	লালমনিরহাট জেলা	3458	9152302	bn/3458.json	native:Bengali=bn (parent row language)	
-BD-32	BGD	Q2373734	en	Lalmonirhat District	2271278	1376596044	en/2271278.json	english	
-BD-33	BGD	Q2024719	bn	মানিকগঞ্জ জেলা	3446	9198989	bn/3446.json	native:Bengali=bn (parent row language)	
-BD-33	BGD	Q2024719	en	Manikganj District	2096719	1389323476	en/2096719.json	english	
-BD-34	BGD	Q1429976	bn	ময়মনসিংহ জেলা	3022	9282478	bn/3022.json	native:Bengali=bn (parent row language)	
-BD-34	BGD	Q1429976	en	Mymensingh District	2137787	1380010774	en/2137787.json	english	
-BD-35	BGD	Q1990519	bn	মুন্সীগঞ্জ জেলা	2739	9278721	bn/2739.json	native:Bengali=bn (parent row language)	
-BD-35	BGD	Q1990519	en	Munshiganj District	2274541	1374764119	en/2274541.json	english	
-BD-36	BGD	Q928836	bn	মাদারীপুর জেলা	3445	9271638	bn/3445.json	native:Bengali=bn (parent row language)	
-BD-36	BGD	Q928836	en	Madaripur District	2274539	1382097952	en/2274539.json	english	
-BD-37	BGD	Q2039085	bn	মাগুরা জেলা	3452	9271523	bn/3452.json	native:Bengali=bn (parent row language)	
-BD-37	BGD	Q2039085	en	Magura District	2153843	1386978751	en/2153843.json	english	
-BD-38	BGD	Q281435	bn	মৌলভীবাজার জেলা	3449	9277738	bn/3449.json	native:Bengali=bn (parent row language)	
-BD-38	BGD	Q281435	en	Moulvibazar District	2271310	1374761468	en/2271310.json	english	
-BD-39	BGD	Q1474206	bn	মেহেরপুর জেলা	3455	9240587	bn/3455.json	native:Bengali=bn (parent row language)	
-BD-39	BGD	Q1474206	en	Meherpur District	2271424	1376422962	en/2271424.json	english	
-BD-40	BGD	Q2208354	bn	নারায়ণগঞ্জ জেলা	3023	9267261	bn/3023.json	native:Bengali=bn (parent row language)	
-BD-40	BGD	Q2208354	en	Narayanganj District	2096733	1389647346	en/2096733.json	english	
-BD-41	BGD	Q2344966	bn	নেত্রকোণা জেলা	3454	9282290	bn/3454.json	native:Bengali=bn (parent row language)	
-BD-41	BGD	Q2344966	en	Netrokona District	2274549	1380249531	en/2274549.json	english	
-BD-42	BGD	Q2042638	bn	নরসিংদী জেলা	3054	9286037	bn/3054.json	native:Bengali=bn (parent row language)	
-BD-42	BGD	Q2042638	en	Narsingdi District	2274545	1374768136	en/2274545.json	english	
-BD-43	BGD	Q1550260	bn	নড়াইল জেলা	3448	9200276	bn/3448.json	native:Bengali=bn (parent row language)	
-BD-43	BGD	Q1550260	en	Narail District	2271328	1382421895	en/2271328.json	english	
-BD-44	BGD	Q2093361	bn	নাটোর জেলা	3051	9299936	bn/3051.json	native:Bengali=bn (parent row language)	
-BD-44	BGD	Q2093361	en	Natore District	2041512	1382024854	en/2041512.json	english	
-BD-45	BGD	Q46043	bn	চাঁপাইনবাবগঞ্জ জেলা	3071	9240569	bn/3071.json	native:Bengali=bn (parent row language)	
-BD-45	BGD	Q46043	en	Chapai Nawabganj District	2271284	1390078862	en/2271284.json	english	
-BD-46	BGD	Q2188627	bn	নীলফামারী জেলা	3459	9273261	bn/3459.json	native:Bengali=bn (parent row language)	
-BD-46	BGD	Q2188627	en	Nilphamari District	2271287	1390136940	en/2271287.json	english	
-BD-47	BGD	Q68585	bn	নোয়াখালী জেলা	3447	9227354	bn/3447.json	native:Bengali=bn (parent row language)	
-BD-47	BGD	Q68585	en	Noakhali District	1902404	1384136729	en/1902404.json	english	
-BD-48	BGD	Q2094277	bn	নওগাঁ জেলা	3070	9319612	bn/3070.json	native:Bengali=bn (parent row language)	
-BD-48	BGD	Q2094277	en	Naogaon District	2271280	1382787050	en/2271280.json	english	
-BD-49	BGD	Q1083505	bn	পাবনা জেলা	3087	9311812	bn/3087.json	native:Bengali=bn (parent row language)	
-BD-49	BGD	Q1083505	en	Pabna District	1793999	1390396148	en/1793999.json	english	
-BD-50	BGD	Q609190	bn	পিরোজপুর জেলা	2993	9200685	bn/2993.json	native:Bengali=bn (parent row language)	
-BD-50	BGD	Q609190	en	Pirojpur District	2271268	1374790695	en/2271268.json	english	
-BD-51	BGD	Q1429761	bn	পটুয়াখালী জেলা	2992	9183505	bn/2992.json	native:Bengali=bn (parent row language)	
-BD-51	BGD	Q1429761	en	Patuakhali District	2271271	1388297593	en/2271271.json	english	
-BD-52	BGD	Q2367822	bn	পঞ্চগড় জেলা	3456	9286554	bn/3456.json	native:Bengali=bn (parent row language)	
-BD-52	BGD	Q2367822	en	Panchagarh District	2271292	1380167571	en/2271292.json	english	
-BD-53	BGD	Q2348762	bn	রাজবাড়ী জেলা	3453	9276605	bn/3453.json	native:Bengali=bn (parent row language)	
-BD-53	BGD	Q2348762	en	Rajbari District	2274550	1390060130	en/2274550.json	english	
-BD-54	BGD	Q2344697	bn	রাজশাহী জেলা	2533	9254000	bn/2533.json	native:Bengali=bn (parent row language)	
-BD-54	BGD	Q2344697	en	Rajshahi District	2259881	1378972577	en/2259881.json	english	
-BD-55	BGD	Q2344570	bn	রংপুর জেলা	3073	9275289	bn/3073.json	native:Bengali=bn (parent row language)	
-BD-55	BGD	Q2344570	en	Rangpur District	2271295	1377495463	en/2271295.json	english	
-BD-56	BGD	Q2121686	bn	রাঙ্গামাটি জেলা	3214	9280845	bn/3214.json	native:Bengali=bn (parent row language)	
-BD-56	BGD	Q2121686	en	Rangamati District	2155871	1390397411	en/2155871.json	english	
-BD-57	BGD	Q2039314	bn	শেরপুর জেলা	3075	9257019	bn/3075.json	native:Bengali=bn (parent row language)	
-BD-57	BGD	Q2039314	en	Sherpur District	2274561	1388546369	en/2274561.json	english	
-BD-58	BGD	Q1233680	bn	সাতক্ষীরা জেলা	3450	9313999	bn/3450.json	native:Bengali=bn (parent row language)	
-BD-58	BGD	Q1233680	en	Satkhira District	2271324	1384864904	en/2271324.json	english	
-BD-59	BGD	Q2429432	bn	সিরাজগঞ্জ জেলা	3088	9233636	bn/3088.json	native:Bengali=bn (parent row language)	
-BD-59	BGD	Q2429432	en	Sirajganj District	2271296	1376865964	en/2271296.json	english	
-BD-60	BGD	Q2093352	bn	সিলেট জেলা	3055	9282715	bn/3055.json	native:Bengali=bn (parent row language)	
-BD-60	BGD	Q2093352	en	Sylhet District	2271314	1381749578	en/2271314.json	english	
-BD-61	BGD	Q2093388	bn	সুনামগঞ্জ জেলা	3072	9233892	bn/3072.json	native:Bengali=bn (parent row language)	
-BD-61	BGD	Q2093388	en	Sunamganj District	2064160	1376110969	en/2064160.json	english	
-BD-62	BGD	Q253007	bn	শরীয়তপুর জেলা	3451	9308377	bn/3451.json	native:Bengali=bn (parent row language)	
-BD-62	BGD	Q253007	en	Shariatpur District	2274556	1388718136	en/2274556.json	english	
-BD-63	BGD	Q952184	bn	টাঙ্গাইল জেলা	3024	9286403	bn/3024.json	native:Bengali=bn (parent row language)	
-BD-63	BGD	Q952184	en	Tangail District	1897981	1380166863	en/1897981.json	english	
-BD-64	BGD	Q2367825	bn	ঠাকুরগাঁও জেলা	3074	9230524	bn/3074.json	native:Bengali=bn (parent row language)	
-BD-64	BGD	Q2367825	en	Thakurgaon District	2271301	1388652901	en/2271301.json	english	
+BD-01	BGD	Q806273	bn	বান্দরবান জেলা	2994	9280457	bn/2994.json	native:Bengali=bn (parent row language)	cited
+BD-01	BGD	Q806273	en	Bandarban District	2247830	1389760224	en/2247830.json	english	cited
+BD-02	BGD	Q808172	bn	বরগুনা জেলা	2988	9264314	bn/2988.json	native:Bengali=bn (parent row language)	cited
+BD-02	BGD	Q808172	en	Barguna District	2271264	1367538593	en/2271264.json	english	cited
+BD-03	BGD	Q2039066	bn	বগুড়া জেলা	3005	9263596	bn/3005.json	native:Bengali=bn (parent row language)	cited
+BD-03	BGD	Q2039066	en	Bogra District	2446140	1388918922	en/2446140.json	english	cited
+BD-04	BGD	Q897330	bn	ব্রাহ্মণবাড়িয়া জেলা	2995	9317520	bn/2995.json	native:Bengali=bn (parent row language)	cited
+BD-04	BGD	Q897330	en	Brahmanbaria District	2247836	1389349554	en/2247836.json	english	cited
+BD-05	BGD	Q2344861	bn	বাগেরহাট জেলা	2475	9211915	bn/2475.json	native:Bengali=bn (parent row language)	cited
+BD-05	BGD	Q2344861	en	Bagerhat District	2271319	1378738054	en/2271319.json	english	cited
+BD-06	BGD	Q1763301	bn	বরিশাল জেলা	2468	9240785	bn/2468.json	native:Bengali=bn (parent row language)	cited
+BD-06	BGD	Q1763301	en	Barisal District	2044759	1378738933	en/2044759.json	english	cited
+BD-07	BGD	Q855042	bn	ভোলা জেলা	2990	9270412	bn/2990.json	native:Bengali=bn (parent row language)	cited
+BD-07	BGD	Q855042	en	Bhola District	2065324	1378740558	en/2065324.json	english	cited
+BD-08	BGD	Q1480778	bn	কুমিল্লা জেলা	3001	9254393	bn/3001.json	native:Bengali=bn (parent row language)	cited
+BD-08	BGD	Q1480778	en	Comilla District	902039	1380011290	en/902039.json	english	cited
+BD-09	BGD	Q1429697	bn	চাঁদপুর জেলা	3000	9250670	bn/3000.json	native:Bengali=bn (parent row language)	cited
+BD-09	BGD	Q1429697	en	Chandpur District	2065339	1380164748	en/2065339.json	english	cited
+BD-10	BGD	Q1074991	bn	চট্টগ্রাম জেলা	2683	9250569	bn/2683.json	native:Bengali=bn (parent row language)	cited
+BD-10	BGD	Q1074991	en	Chittagong District	3392496	1388505462	en/3392496.json	english	cited
+BD-11	BGD	Q1122278	bn	কক্সবাজার জেলা	2684	9284550	bn/2684.json	native:Bengali=bn (parent row language)	cited
+BD-11	BGD	Q1122278	en	Cox's Bazar District	452471	1378746926	en/452471.json	english	cited
+BD-12	BGD	Q2094570	bn	চুয়াডাঙ্গা জেলা	3049	9250986	bn/3049.json	native:Bengali=bn (parent row language)	cited
+BD-12	BGD	Q2094570	en	Chuadanga District	2199368	1388650040	en/2199368.json	english	cited
+BD-13	BGD	Q1850485	bn	ঢাকা জেলা	2999	9205805	bn/2999.json	native:Bengali=bn (parent row language)	cited
+BD-13	BGD	Q1850485	en	Dhaka District	4233263	1382497111	en/4233263.json	english	cited
+BD-14	BGD	Q1985120	bn	দিনাজপুর জেলা	3011	9256796	bn/3011.json	native:Bengali=bn (parent row language)	cited
+BD-14	BGD	Q1985120	en	Dinajpur District, Bangladesh	2271261	1380008436	en/2271261.json	english	cited
+BD-15	BGD	Q2093552	bn	ফরিদপুর জেলা	3004	9234707	bn/3004.json	native:Bengali=bn (parent row language)	cited
+BD-15	BGD	Q2093552	en	Faridpur District	2250646	1390181955	en/2250646.json	english	cited
+BD-16	BGD	Q1404741	bn	ফেনী জেলা	2682	9286679	bn/2682.json	native:Bengali=bn (parent row language)	cited
+BD-16	BGD	Q1404741	en	Feni District	309819	1388399686	en/309819.json	english	cited
+BD-17	BGD	Q1537813	bn	গোপালগঞ্জ জেলা	3021	9319676	bn/3021.json	native:Bengali=bn (parent row language)	cited
+BD-17	BGD	Q1537813	en	Gopalganj District, Bangladesh	1953101	1388454995	en/1953101.json	english	cited
+BD-18	BGD	Q2094101	bn	গাজীপুর জেলা	3009	9249594	bn/3009.json	native:Bengali=bn (parent row language)	cited
+BD-18	BGD	Q2094101	en	Gazipur District	2274572	1382384842	en/2274572.json	english	cited
+BD-19	BGD	Q2344595	bn	গাইবান্ধা জেলা	2927	9289692	bn/2927.json	native:Bengali=bn (parent row language)	cited
+BD-19	BGD	Q2344595	en	Gaibandha District	2271273	1383396975	en/2271273.json	english	cited
+BD-20	BGD	Q1438974	bn	হবিগঞ্জ জেলা	3019	9209528	bn/3019.json	native:Bengali=bn (parent row language)	cited
+BD-20	BGD	Q1438974	en	Habiganj District	2271308	1381705864	en/2271308.json	english	cited
+BD-21	BGD	Q2039306	bn	জামালপুর জেলা	3015	9302145	bn/3015.json	native:Bengali=bn (parent row language)	cited
+BD-21	BGD	Q2039306	en	Jamalpur District	1401658	1380351072	en/1401658.json	english	cited
+BD-22	BGD	Q1862981	bn	যশোর জেলা	3048	9260776	bn/3048.json	native:Bengali=bn (parent row language)	cited
+BD-22	BGD	Q1862981	en	Jessore District	1897974	1376258218	en/1897974.json	english	cited
+BD-23	BGD	Q2188750	bn	ঝিনাইদহ জেলা	3052	9300968	bn/3052.json	native:Bengali=bn (parent row language)	cited
+BD-23	BGD	Q2188750	en	Jhenaidah District	2271323	1389001480	en/2271323.json	english	cited
+BD-24	BGD	Q2348146	bn	জয়পুরহাট জেলা	3012	9240627	bn/3012.json	native:Bengali=bn (parent row language)	cited
+BD-24	BGD	Q2348146	en	Joypurhat District	2271276	1379132709	en/2271276.json	english	cited
+BD-25	BGD	Q2093327	bn	ঝালকাঠি জেলা	2991	9151218	bn/2991.json	native:Bengali=bn (parent row language)	cited
+BD-25	BGD	Q2093327	en	Jhalokathi District	2274750	1379131598	en/2274750.json	english	cited
+BD-26	BGD	Q2344833	bn	কিশোরগঞ্জ জেলা	3018	9319266	bn/3018.json	native:Bengali=bn (parent row language)	cited
+BD-26	BGD	Q2344833	en	Kishoreganj District	2274537	1383921233	en/2274537.json	english	cited
+BD-27	BGD	Q2093344	bn	খুলনা জেলা	3053	9189229	bn/3053.json	native:Bengali=bn (parent row language)	cited
+BD-27	BGD	Q2093344	en	Khulna District	2366604	1388634132	en/2366604.json	english	cited
+BD-28	BGD	Q2348751	bn	কুড়িগ্রাম জেলা	3050	9264614	bn/3050.json	native:Bengali=bn (parent row language)	cited
+BD-28	BGD	Q2348751	en	Kurigram District	2064263	1383588649	en/2064263.json	english	cited
+BD-29	BGD	Q1429685	bn	খাগড়াছড়ি জেলা	3002	9284957	bn/3002.json	native:Bengali=bn (parent row language)	cited
+BD-29	BGD	Q1429685	en	Khagrachhari District	2247843	1380418045	en/2247843.json	english	cited
+BD-30	BGD	Q956895	bn	কুষ্টিয়া জেলা	3089	9307720	bn/3089.json	native:Bengali=bn (parent row language)	cited
+BD-30	BGD	Q956895	en	Kushtia District	2064101	1385114142	en/2064101.json	english	cited
+BD-31	BGD	Q1550252	bn	লক্ষ্মীপুর জেলা	3003	9277683	bn/3003.json	native:Bengali=bn (parent row language)	cited
+BD-31	BGD	Q1550252	en	Lakshmipur District	2247847	1389721351	en/2247847.json	english	cited
+BD-32	BGD	Q2373734	bn	লালমনিরহাট জেলা	3458	9152302	bn/3458.json	native:Bengali=bn (parent row language)	cited
+BD-32	BGD	Q2373734	en	Lalmonirhat District	2271278	1376596044	en/2271278.json	english	cited
+BD-33	BGD	Q2024719	bn	মানিকগঞ্জ জেলা	3446	9198989	bn/3446.json	native:Bengali=bn (parent row language)	cited
+BD-33	BGD	Q2024719	en	Manikganj District	2096719	1389323476	en/2096719.json	english	cited
+BD-34	BGD	Q1429976	bn	ময়মনসিংহ জেলা	3022	9282478	bn/3022.json	native:Bengali=bn (parent row language)	cited
+BD-34	BGD	Q1429976	en	Mymensingh District	2137787	1380010774	en/2137787.json	english	cited
+BD-35	BGD	Q1990519	bn	মুন্সীগঞ্জ জেলা	2739	9278721	bn/2739.json	native:Bengali=bn (parent row language)	cited
+BD-35	BGD	Q1990519	en	Munshiganj District	2274541	1374764119	en/2274541.json	english	cited
+BD-36	BGD	Q928836	bn	মাদারীপুর জেলা	3445	9271638	bn/3445.json	native:Bengali=bn (parent row language)	cited
+BD-36	BGD	Q928836	en	Madaripur District	2274539	1382097952	en/2274539.json	english	cited
+BD-37	BGD	Q2039085	bn	মাগুরা জেলা	3452	9271523	bn/3452.json	native:Bengali=bn (parent row language)	cited
+BD-37	BGD	Q2039085	en	Magura District	2153843	1386978751	en/2153843.json	english	cited
+BD-38	BGD	Q281435	bn	মৌলভীবাজার জেলা	3449	9277738	bn/3449.json	native:Bengali=bn (parent row language)	cited
+BD-38	BGD	Q281435	en	Moulvibazar District	2271310	1374761468	en/2271310.json	english	cited
+BD-39	BGD	Q1474206	bn	মেহেরপুর জেলা	3455	9240587	bn/3455.json	native:Bengali=bn (parent row language)	cited
+BD-39	BGD	Q1474206	en	Meherpur District	2271424	1376422962	en/2271424.json	english	cited
+BD-40	BGD	Q2208354	bn	নারায়ণগঞ্জ জেলা	3023	9267261	bn/3023.json	native:Bengali=bn (parent row language)	cited
+BD-40	BGD	Q2208354	en	Narayanganj District	2096733	1389647346	en/2096733.json	english	cited
+BD-41	BGD	Q2344966	bn	নেত্রকোণা জেলা	3454	9282290	bn/3454.json	native:Bengali=bn (parent row language)	cited
+BD-41	BGD	Q2344966	en	Netrokona District	2274549	1380249531	en/2274549.json	english	cited
+BD-42	BGD	Q2042638	bn	নরসিংদী জেলা	3054	9286037	bn/3054.json	native:Bengali=bn (parent row language)	cited
+BD-42	BGD	Q2042638	en	Narsingdi District	2274545	1374768136	en/2274545.json	english	cited
+BD-43	BGD	Q1550260	bn	নড়াইল জেলা	3448	9200276	bn/3448.json	native:Bengali=bn (parent row language)	cited
+BD-43	BGD	Q1550260	en	Narail District	2271328	1382421895	en/2271328.json	english	cited
+BD-44	BGD	Q2093361	bn	নাটোর জেলা	3051	9299936	bn/3051.json	native:Bengali=bn (parent row language)	cited
+BD-44	BGD	Q2093361	en	Natore District	2041512	1382024854	en/2041512.json	english	cited
+BD-45	BGD	Q46043	bn	চাঁপাইনবাবগঞ্জ জেলা	3071	9240569	bn/3071.json	native:Bengali=bn (parent row language)	cited
+BD-45	BGD	Q46043	en	Chapai Nawabganj District	2271284	1390078862	en/2271284.json	english	cited
+BD-46	BGD	Q2188627	bn	নীলফামারী জেলা	3459	9273261	bn/3459.json	native:Bengali=bn (parent row language)	cited
+BD-46	BGD	Q2188627	en	Nilphamari District	2271287	1390136940	en/2271287.json	english	cited
+BD-47	BGD	Q68585	bn	নোয়াখালী জেলা	3447	9227354	bn/3447.json	native:Bengali=bn (parent row language)	cited
+BD-47	BGD	Q68585	en	Noakhali District	1902404	1384136729	en/1902404.json	english	cited
+BD-48	BGD	Q2094277	bn	নওগাঁ জেলা	3070	9319612	bn/3070.json	native:Bengali=bn (parent row language)	cited
+BD-48	BGD	Q2094277	en	Naogaon District	2271280	1382787050	en/2271280.json	english	cited
+BD-49	BGD	Q1083505	bn	পাবনা জেলা	3087	9311812	bn/3087.json	native:Bengali=bn (parent row language)	cited
+BD-49	BGD	Q1083505	en	Pabna District	1793999	1390396148	en/1793999.json	english	cited
+BD-50	BGD	Q609190	bn	পিরোজপুর জেলা	2993	9200685	bn/2993.json	native:Bengali=bn (parent row language)	cited
+BD-50	BGD	Q609190	en	Pirojpur District	2271268	1374790695	en/2271268.json	english	cited
+BD-51	BGD	Q1429761	bn	পটুয়াখালী জেলা	2992	9183505	bn/2992.json	native:Bengali=bn (parent row language)	cited
+BD-51	BGD	Q1429761	en	Patuakhali District	2271271	1388297593	en/2271271.json	english	cited
+BD-52	BGD	Q2367822	bn	পঞ্চগড় জেলা	3456	9286554	bn/3456.json	native:Bengali=bn (parent row language)	cited
+BD-52	BGD	Q2367822	en	Panchagarh District	2271292	1380167571	en/2271292.json	english	cited
+BD-53	BGD	Q2348762	bn	রাজবাড়ী জেলা	3453	9276605	bn/3453.json	native:Bengali=bn (parent row language)	cited
+BD-53	BGD	Q2348762	en	Rajbari District	2274550	1390060130	en/2274550.json	english	cited
+BD-54	BGD	Q2344697	bn	রাজশাহী জেলা	2533	9254000	bn/2533.json	native:Bengali=bn (parent row language)	cited
+BD-54	BGD	Q2344697	en	Rajshahi District	2259881	1378972577	en/2259881.json	english	cited
+BD-55	BGD	Q2344570	bn	রংপুর জেলা	3073	9275289	bn/3073.json	native:Bengali=bn (parent row language)	cited
+BD-55	BGD	Q2344570	en	Rangpur District	2271295	1377495463	en/2271295.json	english	cited
+BD-56	BGD	Q2121686	bn	রাঙ্গামাটি জেলা	3214	9280845	bn/3214.json	native:Bengali=bn (parent row language)	cited
+BD-56	BGD	Q2121686	en	Rangamati District	2155871	1390397411	en/2155871.json	english	cited
+BD-57	BGD	Q2039314	bn	শেরপুর জেলা	3075	9257019	bn/3075.json	native:Bengali=bn (parent row language)	cited
+BD-57	BGD	Q2039314	en	Sherpur District	2274561	1388546369	en/2274561.json	english	cited
+BD-58	BGD	Q1233680	bn	সাতক্ষীরা জেলা	3450	9313999	bn/3450.json	native:Bengali=bn (parent row language)	cited
+BD-58	BGD	Q1233680	en	Satkhira District	2271324	1384864904	en/2271324.json	english	cited
+BD-59	BGD	Q2429432	bn	সিরাজগঞ্জ জেলা	3088	9233636	bn/3088.json	native:Bengali=bn (parent row language)	cited
+BD-59	BGD	Q2429432	en	Sirajganj District	2271296	1376865964	en/2271296.json	english	cited
+BD-60	BGD	Q2093352	bn	সিলেট জেলা	3055	9282715	bn/3055.json	native:Bengali=bn (parent row language)	cited
+BD-60	BGD	Q2093352	en	Sylhet District	2271314	1381749578	en/2271314.json	english	cited
+BD-61	BGD	Q2093388	bn	সুনামগঞ্জ জেলা	3072	9233892	bn/3072.json	native:Bengali=bn (parent row language)	cited
+BD-61	BGD	Q2093388	en	Sunamganj District	2064160	1376110969	en/2064160.json	english	cited
+BD-62	BGD	Q253007	bn	শরীয়তপুর জেলা	3451	9308377	bn/3451.json	native:Bengali=bn (parent row language)	cited
+BD-62	BGD	Q253007	en	Shariatpur District	2274556	1388718136	en/2274556.json	english	cited
+BD-63	BGD	Q952184	bn	টাঙ্গাইল জেলা	3024	9286403	bn/3024.json	native:Bengali=bn (parent row language)	cited
+BD-63	BGD	Q952184	en	Tangail District	1897981	1380166863	en/1897981.json	english	cited
+BD-64	BGD	Q2367825	bn	ঠাকুরগাঁও জেলা	3074	9230524	bn/3074.json	native:Bengali=bn (parent row language)	cited
+BD-64	BGD	Q2367825	en	Thakurgaon District	2271301	1388652901	en/2271301.json	english	cited
 BF-BAL	BFA	Q805913	en	Balé Province	2140435	1374979126	en/2140435.json	english + native:English=en (parent row language)	
 BF-BAL	BFA	Q805913	fr	Balé (Burkina Faso)	119072	240941234	fr/119072.json	native:French=fr (parent row language)	
 BF-BAM	BFA	Q620710	en	Bam Province	2874523	1374979181	en/2874523.json	english + native:English=en (parent row language)	
@@ -247,537 +247,537 @@ FJ-13	FJI	Q1208362	en	Serua Province	3352997	1377941538	en/3352997.json	english 
 FJ-13	FJI	Q1208362	hi	सेरुआ प्रान्त	787571	4804970	hi/787571.json	native:Hindi=hi (parent row language)	
 FJ-14	FJI	Q1365322	en	Tailevu Province	3353139	1377947132	en/3353139.json	english + native:English=en (parent row language)	
 FJ-14	FJI	Q1365322	hi	ताइलेवु प्रान्त	787623	4762089	hi/787623.json	native:Hindi=hi (parent row language)	
-IT-AG	ITA	Q26160406	en	Province of Agrigento	1457267	1380729123	en/1457267.json	english	
-IT-AG	ITA	Q26160406	it	Libero consorzio comunale di Agrigento	2250165	153598301	it/2250165.json	native:Italian=it (parent row language)	
-IT-AL	ITA	Q15097	en	Province of Alessandria	1448810	1378094005	en/1448810.json	english	
-IT-AL	ITA	Q15097	it	Provincia di Alessandria	9287	153721916	it/9287.json	native:Italian=it (parent row language)	
-IT-AN	ITA	Q16114	en	Province of Ancona	1212747	1378800516	en/1212747.json	english	
-IT-AN	ITA	Q16114	it	Provincia di Ancona	3462	153703203	it/3462.json	native:Italian=it (parent row language)	
-IT-AP	ITA	Q16117	en	Province of Ascoli Piceno	1448752	1374794130	en/1448752.json	english	
-IT-AP	ITA	Q16117	it	Provincia di Ascoli Piceno	3463	153739785	it/3463.json	native:Italian=it (parent row language)	
-IT-AQ	ITA	Q16189	en	Province of L'Aquila	1049461	1377105675	en/1049461.json	english	
-IT-AQ	ITA	Q16189	it	Provincia dell'Aquila	3536	153576507	it/3536.json	native:Italian=it (parent row language)	
-IT-AR	ITA	Q16115	en	Province of Arezzo	1459652	1377105481	en/1459652.json	english	
-IT-AR	ITA	Q16115	it	Provincia di Arezzo	17339	153702241	it/17339.json	native:Italian=it (parent row language)	
-IT-AT	ITA	Q15099	en	Province of Asti	1449127	1377105489	en/1449127.json	english	
-IT-AT	ITA	Q15099	it	Provincia di Asti	9286	153701742	it/9286.json	native:Italian=it (parent row language)	
-IT-AV	ITA	Q16120	en	Province of Avellino	1418064	1389284217	en/1418064.json	english	
-IT-AV	ITA	Q16120	it	Provincia di Avellino	9185	153640886	it/9185.json	native:Italian=it (parent row language)	
-IT-BA	ITA	Q18241854	en	Metropolitan City of Bari	46671439	1376426901	en/46671439.json	english	
-IT-BA	ITA	Q18241854	it	Città metropolitana di Bari	4413994	153597901	it/4413994.json	native:Italian=it (parent row language)	
-IT-BG	ITA	Q16137	en	Province of Bergamo	987207	1390013980	en/987207.json	english	
-IT-BG	ITA	Q16137	it	Provincia di Bergamo	720700	153640909	it/720700.json	native:Italian=it (parent row language)	
-IT-BI	ITA	Q15094	en	Province of Biella	1449135	1374794149	en/1449135.json	english	
-IT-BI	ITA	Q15094	it	Provincia di Biella	3528	153701777	it/3528.json	native:Italian=it (parent row language)	
-IT-BL	ITA	Q16126	en	Province of Belluno	1460113	1375900125	en/1460113.json	english	
-IT-BL	ITA	Q16126	it	Provincia di Belluno	3561	153493058	it/3561.json	native:Italian=it (parent row language)	
-IT-BN	ITA	Q16134	en	Province of Benevento	144358	1377105506	en/144358.json	english	
-IT-BN	ITA	Q16134	it	Provincia di Benevento	9184	153218815	it/9184.json	native:Italian=it (parent row language)	
-IT-BO	ITA	Q18288145	en	Metropolitan City of Bologna	46951499	1387896218	en/46951499.json	english	
-IT-BO	ITA	Q18288145	it	Città metropolitana di Bologna	5134536	153262988	it/5134536.json	native:Italian=it (parent row language)	
-IT-BR	ITA	Q16148	en	Province of Brindisi	1457040	1377449133	en/1457040.json	english	
-IT-BR	ITA	Q16148	it	Provincia di Brindisi	120327	153641000	it/120327.json	native:Italian=it (parent row language)	
-IT-BS	ITA	Q16144	en	Province of Brescia	1037867	1382972082	en/1037867.json	english	
-IT-BS	ITA	Q16144	it	Provincia di Brescia	3293	153640991	it/3293.json	native:Italian=it (parent row language)	
-IT-BT	ITA	Q16124	en	Province of Barletta-Andria-Trani	1888163	1377105501	en/1888163.json	english	
-IT-BT	ITA	Q16124	it	Provincia di Barletta-Andria-Trani	2810184	153598114	it/2810184.json	native:Italian=it (parent row language)	
-IT-BZ	ITA	Q15124	de	Südtirol	3091863	272781304	de/3091863.json	native:German=de (parent row language)	
-IT-BZ	ITA	Q15124	en	South Tyrol	169611	1389754656	en/169611.json	english	
-IT-BZ	ITA	Q15124	it	Provincia autonoma di Bolzano	17421	153533586	it/17421.json	native:Italian=it (parent row language)	
-IT-CA	ITA	Q3622022	en	Metropolitan City of Cagliari	29366171	1372016021	en/29366171.json	english	
-IT-CA	ITA	Q3622022	it	Città metropolitana di Cagliari	1673364	153494404	it/1673364.json	native:Italian=it (parent row language)	
-IT-CB	ITA	Q16151	en	Province of Campobasso	1448793	1374794155	en/1448793.json	english	
-IT-CB	ITA	Q16151	it	Provincia di Campobasso	9168	153381844	it/9168.json	native:Italian=it (parent row language)	
-IT-CE	ITA	Q16153	en	Province of Caserta	1418102	1375984970	en/1418102.json	english	
-IT-CE	ITA	Q16153	it	Provincia di Caserta	9276	153641154	it/9276.json	native:Italian=it (parent row language)	
-IT-CH	ITA	Q16160	en	Province of Chieti	1049471	1380809526	en/1049471.json	english	
-IT-CH	ITA	Q16160	it	Provincia di Chieti	9157	153320833	it/9157.json	native:Italian=it (parent row language)	
-IT-CL	ITA	Q26160410	en	Province of Caltanissetta	1112394	1377672772	en/1112394.json	english	
-IT-CL	ITA	Q26160410	it	Libero consorzio comunale di Caltanissetta	3511	153684132	it/3511.json	native:Italian=it (parent row language)	
-IT-CN	ITA	Q15091	en	Province of Cuneo	961044	1386086646	en/961044.json	english	
-IT-CN	ITA	Q15091	it	Provincia di Cuneo	2611615	153722085	it/2611615.json	native:Italian=it (parent row language)	
-IT-CO	ITA	Q16161	en	Province of Como	987168	1377105558	en/987168.json	english	
-IT-CO	ITA	Q16161	it	Provincia di Como	9573	153693929	it/9573.json	native:Italian=it (parent row language)	
-IT-CR	ITA	Q16163	en	Province of Cremona	1039023	1387077934	en/1039023.json	english	
-IT-CR	ITA	Q16163	it	Provincia di Cremona	17305	153641362	it/17305.json	native:Italian=it (parent row language)	
-IT-CS	ITA	Q16162	en	Province of Cosenza	1417933	1377105565	en/1417933.json	english	
-IT-CS	ITA	Q16162	it	Provincia di Cosenza	1412458	153641326	it/1412458.json	native:Italian=it (parent row language)	
-IT-CT	ITA	Q20991246	en	Metropolitan City of Catania	48743362	1376426906	en/48743362.json	english	
-IT-CT	ITA	Q20991246	it	Città metropolitana di Catania	5542442	153598360	it/5542442.json	native:Italian=it (parent row language)	
-IT-CZ	ITA	Q16159	en	Province of Catanzaro	1417927	1377105544	en/1417927.json	english	
-IT-CZ	ITA	Q16159	it	Provincia di Catanzaro	9279	153576591	it/9279.json	native:Italian=it (parent row language)	
-IT-EN	ITA	Q26160408	en	Province of Enna	1459389	1377764452	en/1459389.json	english	
-IT-EN	ITA	Q26160408	it	Libero consorzio comunale di Enna	3367	153725923	it/3367.json	native:Italian=it (parent row language)	
-IT-FC	ITA	Q16180	en	Province of Forlì-Cesena	987097	1377105627	en/987097.json	english	
-IT-FC	ITA	Q16180	it	Provincia di Forlì-Cesena	21045	153641503	it/21045.json	native:Italian=it (parent row language)	
-IT-FE	ITA	Q16168	en	Province of Ferrara	987089	1377105613	en/987089.json	english	
-IT-FE	ITA	Q16168	it	Provincia di Ferrara	3308	153641483	it/3308.json	native:Italian=it (parent row language)	
-IT-FG	ITA	Q15129	en	Province of Foggia	1457058	1377105620	en/1457058.json	english	
-IT-FG	ITA	Q15129	it	Provincia di Foggia	3472	153641496	it/3472.json	native:Italian=it (parent row language)	
-IT-FI	ITA	Q18288148	en	Metropolitan City of Florence	45624325	1376426911	en/45624325.json	english	
-IT-FI	ITA	Q18288148	it	Città metropolitana di Firenze	5166194	153702267	it/5166194.json	native:Italian=it (parent row language)	
-IT-FM	ITA	Q16167	en	Province of Fermo	1963447	1377105607	en/1963447.json	english	
-IT-FM	ITA	Q16167	it	Provincia di Fermo	29822	153703237	it/29822.json	native:Italian=it (parent row language)	
-IT-FR	ITA	Q16181	en	Province of Frosinone	1448576	1377105636	en/1448576.json	english	
-IT-FR	ITA	Q16181	it	Provincia di Frosinone	3532	153576627	it/3532.json	native:Italian=it (parent row language)	
-IT-GE	ITA	Q18288152	en	Metropolitan City of Genoa	46951493	1381531163	en/46951493.json	english	
-IT-GE	ITA	Q18288152	it	Città metropolitana di Genova	5137223	153733466	it/5137223.json	native:Italian=it (parent row language)	
-IT-GR	ITA	Q16185	en	Province of Grosseto	13122	1377105651	en/13122.json	english	
-IT-GR	ITA	Q16185	it	Provincia di Grosseto	9162	153702293	it/9162.json	native:Italian=it (parent row language)	
-IT-IM	ITA	Q16186	en	Province of Imperia	1448629	1377105659	en/1448629.json	english	
-IT-IM	ITA	Q16186	it	Provincia di Imperia	688422	153599122	it/688422.json	native:Italian=it (parent row language)	
-IT-IS	ITA	Q16187	en	Province of Isernia	1448800	1377105666	en/1448800.json	english	
-IT-IS	ITA	Q16187	it	Provincia di Isernia	9169	153381845	it/9169.json	native:Italian=it (parent row language)	
-IT-KR	ITA	Q16165	en	Province of Crotone	1417953	1377105582	en/1417953.json	english	
-IT-KR	ITA	Q16165	it	Provincia di Crotone	9278	153576611	it/9278.json	native:Italian=it (parent row language)	
-IT-LC	ITA	Q16199	en	Province of Lecco	1039060	1368750825	en/1039060.json	english	
-IT-LC	ITA	Q16199	it	Provincia di Lecco	17306	153599331	it/17306.json	native:Italian=it (parent row language)	
-IT-LE	ITA	Q16197	en	Province of Lecce	1457062	1378462027	en/1457062.json	english	
-IT-LE	ITA	Q16197	it	Provincia di Lecce	3368	153598212	it/3368.json	native:Italian=it (parent row language)	
-IT-LI	ITA	Q16200	en	Province of Livorno	1459696	1390059586	en/1459696.json	english	
-IT-LI	ITA	Q16200	it	Provincia di Livorno	9163	153730014	it/9163.json	native:Italian=it (parent row language)	
-IT-LO	ITA	Q16201	en	Province of Lodi	1039071	1377105727	en/1039071.json	english	
-IT-LO	ITA	Q16201	it	Provincia di Lodi	3436	153660700	it/3436.json	native:Italian=it (parent row language)	
-IT-LT	ITA	Q16196	en	Province of Latina	1448582	1377105688	en/1448582.json	english	
-IT-LT	ITA	Q16196	it	Provincia di Latina	3459	153576672	it/3459.json	native:Italian=it (parent row language)	
-IT-LU	ITA	Q16202	en	Province of Lucca	1459702	1377248151	en/1459702.json	english	
-IT-LU	ITA	Q16202	it	Provincia di Lucca	17340	153702378	it/17340.json	native:Italian=it (parent row language)	
-IT-MB	ITA	Q16210	en	Province of Monza and Brianza	1933102	1376656411	en/1933102.json	english	
-IT-MB	ITA	Q16210	it	Provincia di Monza e della Brianza	20412	153642015	it/20412.json	native:Italian=it (parent row language)	
-IT-MC	ITA	Q16203	en	Province of Macerata	1448762	1377105743	en/1448762.json	english	
-IT-MC	ITA	Q16203	it	Provincia di Macerata	3464	153703372	it/3464.json	native:Italian=it (parent row language)	
-IT-ME	ITA	Q20991250	en	Metropolitan City of Messina	48743356	1376426930	en/48743356.json	english	
-IT-ME	ITA	Q20991250	it	Città metropolitana di Messina	3336	153598384	it/3336.json	native:Italian=it (parent row language)	
-IT-MI	ITA	Q18288155	en	Metropolitan City of Milan	44016514	1382783225	en/44016514.json	english	
-IT-MI	ITA	Q18288155	it	Città metropolitana di Milano	5161996	153757277	it/5161996.json	native:Italian=it (parent row language)	
-IT-MN	ITA	Q16204	en	Province of Mantua	1039111	1377105749	en/1039111.json	english	
-IT-MN	ITA	Q16204	it	Provincia di Mantova	17307	153599493	it/17307.json	native:Italian=it (parent row language)	
-IT-MO	ITA	Q16209	en	Province of Modena	987102	1377105772	en/987102.json	english	
-IT-MO	ITA	Q16209	it	Provincia di Modena	3390	153304608	it/3390.json	native:Italian=it (parent row language)	
-IT-MS	ITA	Q16205	en	Province of Massa-Carrara	20995	1377267729	en/20995.json	english	
-IT-MS	ITA	Q16205	it	Provincia di Massa-Carrara	17341	153702427	it/17341.json	native:Italian=it (parent row language)	
-IT-MT	ITA	Q16206	en	Province of Matera	1417894	1377105763	en/1417894.json	english	
-IT-MT	ITA	Q16206	it	Provincia di Matera	3386	153382149	it/3386.json	native:Italian=it (parent row language)	
-IT-NA	ITA	Q18241891	en	Metropolitan City of Naples	45499719	1376464034	en/45499719.json	english	
-IT-NA	ITA	Q18241891	it	Città metropolitana di Napoli	5166166	153119997	it/5166166.json	native:Italian=it (parent row language)	
-IT-NO	ITA	Q16216	en	Province of Novara	1449169	1377105781	en/1449169.json	english	
-IT-NO	ITA	Q16216	it	Provincia di Novara	9285	153701864	it/9285.json	native:Italian=it (parent row language)	
-IT-NU	ITA	Q16220	en	Province of Nuoro	1457176	1377910046	en/1457176.json	english	
-IT-NU	ITA	Q16220	it	Provincia di Nuoro	9281	153611991	it/9281.json	native:Italian=it (parent row language)	
-IT-OR	ITA	Q16225	en	Province of Oristano	1457191	1377923345	en/1457191.json	english	
-IT-OR	ITA	Q16225	it	Provincia di Oristano	9282	153615281	it/9282.json	native:Italian=it (parent row language)	
-IT-PA	ITA	Q20795016	en	Metropolitan City of Palermo	47643670	1376426947	en/47643670.json	english	
-IT-PA	ITA	Q20795016	it	Città metropolitana di Palermo	5162029	153715116	it/5162029.json	native:Italian=it (parent row language)	
-IT-PC	ITA	Q16243	en	Province of Piacenza	987127	1390523034	en/987127.json	english	
-IT-PC	ITA	Q16243	it	Provincia di Piacenza	3381	153642570	it/3381.json	native:Italian=it (parent row language)	
-IT-PD	ITA	Q16226	en	Province of Padua	990214	1390344438	en/990214.json	english	
-IT-PD	ITA	Q16226	it	Provincia di Padova	9172	153493159	it/9172.json	native:Italian=it (parent row language)	
-IT-PE	ITA	Q16242	en	Province of Pescara	1049480	1374794203	en/1049480.json	english	
-IT-PE	ITA	Q16242	it	Provincia di Pescara	9158	153642375	it/9158.json	native:Italian=it (parent row language)	
-IT-PG	ITA	Q16240	en	Province of Perugia	990244	1377105853	en/990244.json	english	
-IT-PG	ITA	Q16240	it	Provincia di Perugia	3299	153642264	it/3299.json	native:Italian=it (parent row language)	
-IT-PI	ITA	Q16244	en	Province of Pisa	1459714	1377105878	en/1459714.json	english	
-IT-PI	ITA	Q16244	it	Provincia di Pisa	9164	153702482	it/9164.json	native:Italian=it (parent row language)	
-IT-PO	ITA	Q16250	en	Province of Prato	1459738	1377105915	en/1459738.json	english	
-IT-PO	ITA	Q16250	it	Provincia di Prato	17342	153702535	it/17342.json	native:Italian=it (parent row language)	
-IT-PR	ITA	Q16228	en	Province of Parma	987110	1377105833	en/987110.json	english	
-IT-PR	ITA	Q16228	it	Provincia di Parma	9187	153576738	it/9187.json	native:Italian=it (parent row language)	
-IT-PT	ITA	Q16245	en	Province of Pistoia	1459719	1377105885	en/1459719.json	english	
-IT-PT	ITA	Q16245	it	Provincia di Pistoia	3593	153702502	it/3593.json	native:Italian=it (parent row language)	
-IT-PU	ITA	Q16241	en	Province of Pesaro and Urbino	1448773	1377105859	en/1448773.json	english	
-IT-PU	ITA	Q16241	it	Provincia di Pesaro e Urbino	3465	153703399	it/3465.json	native:Italian=it (parent row language)	
-IT-PV	ITA	Q16231	en	Province of Pavia	1448723	1377105845	en/1448723.json	english	
-IT-PV	ITA	Q16231	it	Provincia di Pavia	2701153	153599746	it/2701153.json	native:Italian=it (parent row language)	
-IT-PZ	ITA	Q16249	en	Province of Potenza	1417904	1377105908	en/1417904.json	english	
-IT-PZ	ITA	Q16249	it	Provincia di Potenza	9182	153642613	it/9182.json	native:Italian=it (parent row language)	
-IT-RA	ITA	Q16252	en	Province of Ravenna	987144	1377105932	en/987144.json	english	
-IT-RA	ITA	Q16252	it	Provincia di Ravenna	9188	153576756	it/9188.json	native:Italian=it (parent row language)	
-IT-RC	ITA	Q3678586	en	Metropolitan City of Reggio Calabria	46951505	1387746268	en/46951505.json	english	
-IT-RC	ITA	Q3678586	it	Città metropolitana di Reggio Calabria	4270401	153046880	it/4270401.json	native:Italian=it (parent row language)	
-IT-RE	ITA	Q16254	en	Province of Reggio Emilia	736523	1385437733	en/736523.json	english	
-IT-RE	ITA	Q16254	it	Provincia di Reggio Emilia	17780	153576759	it/17780.json	native:Italian=it (parent row language)	
-IT-RG	ITA	Q26160405	en	Province of Ragusa	461819	1377708590	en/461819.json	english	
-IT-RG	ITA	Q26160405	it	Libero consorzio comunale di Ragusa	5988349	153598422	it/5988349.json	native:Italian=it (parent row language)	
-IT-RI	ITA	Q16267	en	Province of Rieti	1448595	1377105939	en/1448595.json	english	
-IT-RI	ITA	Q16267	it	Provincia di Rieti	9160	153642724	it/9160.json	native:Italian=it (parent row language)	
-IT-RM	ITA	Q18288160	en	Metropolitan City of Rome Capital	44978776	1378150498	en/44978776.json	english	
-IT-RM	ITA	Q18288160	it	Città metropolitana di Roma Capitale	5156662	153525904	it/5156662.json	native:Italian=it (parent row language)	
-IT-RN	ITA	Q16268	en	Province of Rimini	1418158	1378249213	en/1418158.json	english	
-IT-RN	ITA	Q16268	it	Provincia di Rimini	9190	153576761	it/9190.json	native:Italian=it (parent row language)	
-IT-RO	ITA	Q16270	en	Province of Rovigo	990213	1377105955	en/990213.json	english	
-IT-RO	ITA	Q16270	it	Provincia di Rovigo	3355	153493185	it/3355.json	native:Italian=it (parent row language)	
-IT-SA	ITA	Q16271	en	Province of Salerno	1418110	1377105963	en/1418110.json	english	
-IT-SA	ITA	Q16271	it	Provincia di Salerno	3301	153642804	it/3301.json	native:Italian=it (parent row language)	
-IT-SI	ITA	Q16275	en	Province of Siena	1250274	1377307368	en/1250274.json	english	
-IT-SI	ITA	Q16275	it	Provincia di Siena	9161	153702552	it/9161.json	native:Italian=it (parent row language)	
-IT-SO	ITA	Q16282	en	Province of Sondrio	1448731	1377106000	en/1448731.json	english	
-IT-SO	ITA	Q16282	it	Provincia di Sondrio	678461	153642881	it/678461.json	native:Italian=it (parent row language)	
-IT-SP	ITA	Q16188	en	Province of La Spezia	1448631	1377105680	en/1448631.json	english	
-IT-SP	ITA	Q16188	it	Provincia della Spezia	9275	153640647	it/9275.json	native:Italian=it (parent row language)	
-IT-SR	ITA	Q25510290	en	Province of Syracuse	1459378	1377778722	en/1459378.json	english	
-IT-SR	ITA	Q25510290	it	Libero consorzio comunale di Siracusa	5717121	153675772	it/5717121.json	native:Italian=it (parent row language)	
-IT-SV	ITA	Q16274	en	Province of Savona	1448640	1387164220	en/1448640.json	english	
-IT-SV	ITA	Q16274	it	Provincia di Savona	9273	153599185	it/9273.json	native:Italian=it (parent row language)	
-IT-TA	ITA	Q16283	en	Province of Taranto	1457072	1377106011	en/1457072.json	english	
-IT-TA	ITA	Q16283	it	Provincia di Taranto	9171	153576806	it/9171.json	native:Italian=it (parent row language)	
-IT-TE	ITA	Q16284	en	Province of Teramo	1049488	1384468455	en/1049488.json	english	
-IT-TE	ITA	Q16284	it	Provincia di Teramo	402035	153576807	it/402035.json	native:Italian=it (parent row language)	
+IT-AG	ITA	Q26160406	en	Province of Agrigento	1457267	1380729123	en/1457267.json	english	cited
+IT-AG	ITA	Q26160406	it	Libero consorzio comunale di Agrigento	2250165	153598301	it/2250165.json	native:Italian=it (parent row language)	cited
+IT-AL	ITA	Q15097	en	Province of Alessandria	1448810	1378094005	en/1448810.json	english	cited
+IT-AL	ITA	Q15097	it	Provincia di Alessandria	9287	153721916	it/9287.json	native:Italian=it (parent row language)	cited
+IT-AN	ITA	Q16114	en	Province of Ancona	1212747	1378800516	en/1212747.json	english	cited
+IT-AN	ITA	Q16114	it	Provincia di Ancona	3462	153703203	it/3462.json	native:Italian=it (parent row language)	cited
+IT-AP	ITA	Q16117	en	Province of Ascoli Piceno	1448752	1374794130	en/1448752.json	english	cited
+IT-AP	ITA	Q16117	it	Provincia di Ascoli Piceno	3463	153739785	it/3463.json	native:Italian=it (parent row language)	cited
+IT-AQ	ITA	Q16189	en	Province of L'Aquila	1049461	1377105675	en/1049461.json	english	cited
+IT-AQ	ITA	Q16189	it	Provincia dell'Aquila	3536	153576507	it/3536.json	native:Italian=it (parent row language)	cited
+IT-AR	ITA	Q16115	en	Province of Arezzo	1459652	1377105481	en/1459652.json	english	cited
+IT-AR	ITA	Q16115	it	Provincia di Arezzo	17339	153702241	it/17339.json	native:Italian=it (parent row language)	cited
+IT-AT	ITA	Q15099	en	Province of Asti	1449127	1377105489	en/1449127.json	english	cited
+IT-AT	ITA	Q15099	it	Provincia di Asti	9286	153701742	it/9286.json	native:Italian=it (parent row language)	cited
+IT-AV	ITA	Q16120	en	Province of Avellino	1418064	1389284217	en/1418064.json	english	cited
+IT-AV	ITA	Q16120	it	Provincia di Avellino	9185	153640886	it/9185.json	native:Italian=it (parent row language)	cited
+IT-BA	ITA	Q18241854	en	Metropolitan City of Bari	46671439	1376426901	en/46671439.json	english	cited
+IT-BA	ITA	Q18241854	it	Città metropolitana di Bari	4413994	153597901	it/4413994.json	native:Italian=it (parent row language)	cited
+IT-BG	ITA	Q16137	en	Province of Bergamo	987207	1390013980	en/987207.json	english	cited
+IT-BG	ITA	Q16137	it	Provincia di Bergamo	720700	153640909	it/720700.json	native:Italian=it (parent row language)	cited
+IT-BI	ITA	Q15094	en	Province of Biella	1449135	1374794149	en/1449135.json	english	cited
+IT-BI	ITA	Q15094	it	Provincia di Biella	3528	153701777	it/3528.json	native:Italian=it (parent row language)	cited
+IT-BL	ITA	Q16126	en	Province of Belluno	1460113	1375900125	en/1460113.json	english	cited
+IT-BL	ITA	Q16126	it	Provincia di Belluno	3561	153493058	it/3561.json	native:Italian=it (parent row language)	cited
+IT-BN	ITA	Q16134	en	Province of Benevento	144358	1377105506	en/144358.json	english	cited
+IT-BN	ITA	Q16134	it	Provincia di Benevento	9184	153218815	it/9184.json	native:Italian=it (parent row language)	cited
+IT-BO	ITA	Q18288145	en	Metropolitan City of Bologna	46951499	1387896218	en/46951499.json	english	cited
+IT-BO	ITA	Q18288145	it	Città metropolitana di Bologna	5134536	153262988	it/5134536.json	native:Italian=it (parent row language)	cited
+IT-BR	ITA	Q16148	en	Province of Brindisi	1457040	1377449133	en/1457040.json	english	cited
+IT-BR	ITA	Q16148	it	Provincia di Brindisi	120327	153641000	it/120327.json	native:Italian=it (parent row language)	cited
+IT-BS	ITA	Q16144	en	Province of Brescia	1037867	1382972082	en/1037867.json	english	cited
+IT-BS	ITA	Q16144	it	Provincia di Brescia	3293	153640991	it/3293.json	native:Italian=it (parent row language)	cited
+IT-BT	ITA	Q16124	en	Province of Barletta-Andria-Trani	1888163	1377105501	en/1888163.json	english	cited
+IT-BT	ITA	Q16124	it	Provincia di Barletta-Andria-Trani	2810184	153598114	it/2810184.json	native:Italian=it (parent row language)	cited
+IT-BZ	ITA	Q15124	de	Südtirol	3091863	272781304	de/3091863.json	native:German=de (parent row language)	cited
+IT-BZ	ITA	Q15124	en	South Tyrol	169611	1389754656	en/169611.json	english	cited
+IT-BZ	ITA	Q15124	it	Provincia autonoma di Bolzano	17421	153533586	it/17421.json	native:Italian=it (parent row language)	cited
+IT-CA	ITA	Q3622022	en	Metropolitan City of Cagliari	29366171	1372016021	en/29366171.json	english	cited
+IT-CA	ITA	Q3622022	it	Città metropolitana di Cagliari	1673364	153494404	it/1673364.json	native:Italian=it (parent row language)	cited
+IT-CB	ITA	Q16151	en	Province of Campobasso	1448793	1374794155	en/1448793.json	english	cited
+IT-CB	ITA	Q16151	it	Provincia di Campobasso	9168	153381844	it/9168.json	native:Italian=it (parent row language)	cited
+IT-CE	ITA	Q16153	en	Province of Caserta	1418102	1375984970	en/1418102.json	english	cited
+IT-CE	ITA	Q16153	it	Provincia di Caserta	9276	153641154	it/9276.json	native:Italian=it (parent row language)	cited
+IT-CH	ITA	Q16160	en	Province of Chieti	1049471	1380809526	en/1049471.json	english	cited
+IT-CH	ITA	Q16160	it	Provincia di Chieti	9157	153320833	it/9157.json	native:Italian=it (parent row language)	cited
+IT-CL	ITA	Q26160410	en	Province of Caltanissetta	1112394	1377672772	en/1112394.json	english	cited
+IT-CL	ITA	Q26160410	it	Libero consorzio comunale di Caltanissetta	3511	153684132	it/3511.json	native:Italian=it (parent row language)	cited
+IT-CN	ITA	Q15091	en	Province of Cuneo	961044	1386086646	en/961044.json	english	cited
+IT-CN	ITA	Q15091	it	Provincia di Cuneo	2611615	153722085	it/2611615.json	native:Italian=it (parent row language)	cited
+IT-CO	ITA	Q16161	en	Province of Como	987168	1377105558	en/987168.json	english	cited
+IT-CO	ITA	Q16161	it	Provincia di Como	9573	153693929	it/9573.json	native:Italian=it (parent row language)	cited
+IT-CR	ITA	Q16163	en	Province of Cremona	1039023	1387077934	en/1039023.json	english	cited
+IT-CR	ITA	Q16163	it	Provincia di Cremona	17305	153641362	it/17305.json	native:Italian=it (parent row language)	cited
+IT-CS	ITA	Q16162	en	Province of Cosenza	1417933	1377105565	en/1417933.json	english	cited
+IT-CS	ITA	Q16162	it	Provincia di Cosenza	1412458	153641326	it/1412458.json	native:Italian=it (parent row language)	cited
+IT-CT	ITA	Q20991246	en	Metropolitan City of Catania	48743362	1376426906	en/48743362.json	english	cited
+IT-CT	ITA	Q20991246	it	Città metropolitana di Catania	5542442	153598360	it/5542442.json	native:Italian=it (parent row language)	cited
+IT-CZ	ITA	Q16159	en	Province of Catanzaro	1417927	1377105544	en/1417927.json	english	cited
+IT-CZ	ITA	Q16159	it	Provincia di Catanzaro	9279	153576591	it/9279.json	native:Italian=it (parent row language)	cited
+IT-EN	ITA	Q26160408	en	Province of Enna	1459389	1377764452	en/1459389.json	english	cited
+IT-EN	ITA	Q26160408	it	Libero consorzio comunale di Enna	3367	153725923	it/3367.json	native:Italian=it (parent row language)	cited
+IT-FC	ITA	Q16180	en	Province of Forlì-Cesena	987097	1377105627	en/987097.json	english	cited
+IT-FC	ITA	Q16180	it	Provincia di Forlì-Cesena	21045	153641503	it/21045.json	native:Italian=it (parent row language)	cited
+IT-FE	ITA	Q16168	en	Province of Ferrara	987089	1377105613	en/987089.json	english	cited
+IT-FE	ITA	Q16168	it	Provincia di Ferrara	3308	153641483	it/3308.json	native:Italian=it (parent row language)	cited
+IT-FG	ITA	Q15129	en	Province of Foggia	1457058	1377105620	en/1457058.json	english	cited
+IT-FG	ITA	Q15129	it	Provincia di Foggia	3472	153641496	it/3472.json	native:Italian=it (parent row language)	cited
+IT-FI	ITA	Q18288148	en	Metropolitan City of Florence	45624325	1376426911	en/45624325.json	english	cited
+IT-FI	ITA	Q18288148	it	Città metropolitana di Firenze	5166194	153702267	it/5166194.json	native:Italian=it (parent row language)	cited
+IT-FM	ITA	Q16167	en	Province of Fermo	1963447	1377105607	en/1963447.json	english	cited
+IT-FM	ITA	Q16167	it	Provincia di Fermo	29822	153703237	it/29822.json	native:Italian=it (parent row language)	cited
+IT-FR	ITA	Q16181	en	Province of Frosinone	1448576	1377105636	en/1448576.json	english	cited
+IT-FR	ITA	Q16181	it	Provincia di Frosinone	3532	153576627	it/3532.json	native:Italian=it (parent row language)	cited
+IT-GE	ITA	Q18288152	en	Metropolitan City of Genoa	46951493	1381531163	en/46951493.json	english	cited
+IT-GE	ITA	Q18288152	it	Città metropolitana di Genova	5137223	153733466	it/5137223.json	native:Italian=it (parent row language)	cited
+IT-GR	ITA	Q16185	en	Province of Grosseto	13122	1377105651	en/13122.json	english	cited
+IT-GR	ITA	Q16185	it	Provincia di Grosseto	9162	153702293	it/9162.json	native:Italian=it (parent row language)	cited
+IT-IM	ITA	Q16186	en	Province of Imperia	1448629	1377105659	en/1448629.json	english	cited
+IT-IM	ITA	Q16186	it	Provincia di Imperia	688422	153599122	it/688422.json	native:Italian=it (parent row language)	cited
+IT-IS	ITA	Q16187	en	Province of Isernia	1448800	1377105666	en/1448800.json	english	cited
+IT-IS	ITA	Q16187	it	Provincia di Isernia	9169	153381845	it/9169.json	native:Italian=it (parent row language)	cited
+IT-KR	ITA	Q16165	en	Province of Crotone	1417953	1377105582	en/1417953.json	english	cited
+IT-KR	ITA	Q16165	it	Provincia di Crotone	9278	153576611	it/9278.json	native:Italian=it (parent row language)	cited
+IT-LC	ITA	Q16199	en	Province of Lecco	1039060	1368750825	en/1039060.json	english	cited
+IT-LC	ITA	Q16199	it	Provincia di Lecco	17306	153599331	it/17306.json	native:Italian=it (parent row language)	cited
+IT-LE	ITA	Q16197	en	Province of Lecce	1457062	1378462027	en/1457062.json	english	cited
+IT-LE	ITA	Q16197	it	Provincia di Lecce	3368	153598212	it/3368.json	native:Italian=it (parent row language)	cited
+IT-LI	ITA	Q16200	en	Province of Livorno	1459696	1390059586	en/1459696.json	english	cited
+IT-LI	ITA	Q16200	it	Provincia di Livorno	9163	153730014	it/9163.json	native:Italian=it (parent row language)	cited
+IT-LO	ITA	Q16201	en	Province of Lodi	1039071	1377105727	en/1039071.json	english	cited
+IT-LO	ITA	Q16201	it	Provincia di Lodi	3436	153660700	it/3436.json	native:Italian=it (parent row language)	cited
+IT-LT	ITA	Q16196	en	Province of Latina	1448582	1377105688	en/1448582.json	english	cited
+IT-LT	ITA	Q16196	it	Provincia di Latina	3459	153576672	it/3459.json	native:Italian=it (parent row language)	cited
+IT-LU	ITA	Q16202	en	Province of Lucca	1459702	1377248151	en/1459702.json	english	cited
+IT-LU	ITA	Q16202	it	Provincia di Lucca	17340	153702378	it/17340.json	native:Italian=it (parent row language)	cited
+IT-MB	ITA	Q16210	en	Province of Monza and Brianza	1933102	1376656411	en/1933102.json	english	cited
+IT-MB	ITA	Q16210	it	Provincia di Monza e della Brianza	20412	153642015	it/20412.json	native:Italian=it (parent row language)	cited
+IT-MC	ITA	Q16203	en	Province of Macerata	1448762	1377105743	en/1448762.json	english	cited
+IT-MC	ITA	Q16203	it	Provincia di Macerata	3464	153703372	it/3464.json	native:Italian=it (parent row language)	cited
+IT-ME	ITA	Q20991250	en	Metropolitan City of Messina	48743356	1376426930	en/48743356.json	english	cited
+IT-ME	ITA	Q20991250	it	Città metropolitana di Messina	3336	153598384	it/3336.json	native:Italian=it (parent row language)	cited
+IT-MI	ITA	Q18288155	en	Metropolitan City of Milan	44016514	1382783225	en/44016514.json	english	cited
+IT-MI	ITA	Q18288155	it	Città metropolitana di Milano	5161996	153757277	it/5161996.json	native:Italian=it (parent row language)	cited
+IT-MN	ITA	Q16204	en	Province of Mantua	1039111	1377105749	en/1039111.json	english	cited
+IT-MN	ITA	Q16204	it	Provincia di Mantova	17307	153599493	it/17307.json	native:Italian=it (parent row language)	cited
+IT-MO	ITA	Q16209	en	Province of Modena	987102	1377105772	en/987102.json	english	cited
+IT-MO	ITA	Q16209	it	Provincia di Modena	3390	153304608	it/3390.json	native:Italian=it (parent row language)	cited
+IT-MS	ITA	Q16205	en	Province of Massa-Carrara	20995	1377267729	en/20995.json	english	cited
+IT-MS	ITA	Q16205	it	Provincia di Massa-Carrara	17341	153702427	it/17341.json	native:Italian=it (parent row language)	cited
+IT-MT	ITA	Q16206	en	Province of Matera	1417894	1377105763	en/1417894.json	english	cited
+IT-MT	ITA	Q16206	it	Provincia di Matera	3386	153382149	it/3386.json	native:Italian=it (parent row language)	cited
+IT-NA	ITA	Q18241891	en	Metropolitan City of Naples	45499719	1376464034	en/45499719.json	english	cited
+IT-NA	ITA	Q18241891	it	Città metropolitana di Napoli	5166166	153119997	it/5166166.json	native:Italian=it (parent row language)	cited
+IT-NO	ITA	Q16216	en	Province of Novara	1449169	1377105781	en/1449169.json	english	cited
+IT-NO	ITA	Q16216	it	Provincia di Novara	9285	153701864	it/9285.json	native:Italian=it (parent row language)	cited
+IT-NU	ITA	Q16220	en	Province of Nuoro	1457176	1377910046	en/1457176.json	english	cited
+IT-NU	ITA	Q16220	it	Provincia di Nuoro	9281	153611991	it/9281.json	native:Italian=it (parent row language)	cited
+IT-OR	ITA	Q16225	en	Province of Oristano	1457191	1377923345	en/1457191.json	english	cited
+IT-OR	ITA	Q16225	it	Provincia di Oristano	9282	153615281	it/9282.json	native:Italian=it (parent row language)	cited
+IT-PA	ITA	Q20795016	en	Metropolitan City of Palermo	47643670	1376426947	en/47643670.json	english	cited
+IT-PA	ITA	Q20795016	it	Città metropolitana di Palermo	5162029	153715116	it/5162029.json	native:Italian=it (parent row language)	cited
+IT-PC	ITA	Q16243	en	Province of Piacenza	987127	1390523034	en/987127.json	english	cited
+IT-PC	ITA	Q16243	it	Provincia di Piacenza	3381	153642570	it/3381.json	native:Italian=it (parent row language)	cited
+IT-PD	ITA	Q16226	en	Province of Padua	990214	1390344438	en/990214.json	english	cited
+IT-PD	ITA	Q16226	it	Provincia di Padova	9172	153493159	it/9172.json	native:Italian=it (parent row language)	cited
+IT-PE	ITA	Q16242	en	Province of Pescara	1049480	1374794203	en/1049480.json	english	cited
+IT-PE	ITA	Q16242	it	Provincia di Pescara	9158	153642375	it/9158.json	native:Italian=it (parent row language)	cited
+IT-PG	ITA	Q16240	en	Province of Perugia	990244	1377105853	en/990244.json	english	cited
+IT-PG	ITA	Q16240	it	Provincia di Perugia	3299	153642264	it/3299.json	native:Italian=it (parent row language)	cited
+IT-PI	ITA	Q16244	en	Province of Pisa	1459714	1377105878	en/1459714.json	english	cited
+IT-PI	ITA	Q16244	it	Provincia di Pisa	9164	153702482	it/9164.json	native:Italian=it (parent row language)	cited
+IT-PO	ITA	Q16250	en	Province of Prato	1459738	1377105915	en/1459738.json	english	cited
+IT-PO	ITA	Q16250	it	Provincia di Prato	17342	153702535	it/17342.json	native:Italian=it (parent row language)	cited
+IT-PR	ITA	Q16228	en	Province of Parma	987110	1377105833	en/987110.json	english	cited
+IT-PR	ITA	Q16228	it	Provincia di Parma	9187	153576738	it/9187.json	native:Italian=it (parent row language)	cited
+IT-PT	ITA	Q16245	en	Province of Pistoia	1459719	1377105885	en/1459719.json	english	cited
+IT-PT	ITA	Q16245	it	Provincia di Pistoia	3593	153702502	it/3593.json	native:Italian=it (parent row language)	cited
+IT-PU	ITA	Q16241	en	Province of Pesaro and Urbino	1448773	1377105859	en/1448773.json	english	cited
+IT-PU	ITA	Q16241	it	Provincia di Pesaro e Urbino	3465	153703399	it/3465.json	native:Italian=it (parent row language)	cited
+IT-PV	ITA	Q16231	en	Province of Pavia	1448723	1377105845	en/1448723.json	english	cited
+IT-PV	ITA	Q16231	it	Provincia di Pavia	2701153	153599746	it/2701153.json	native:Italian=it (parent row language)	cited
+IT-PZ	ITA	Q16249	en	Province of Potenza	1417904	1377105908	en/1417904.json	english	cited
+IT-PZ	ITA	Q16249	it	Provincia di Potenza	9182	153642613	it/9182.json	native:Italian=it (parent row language)	cited
+IT-RA	ITA	Q16252	en	Province of Ravenna	987144	1377105932	en/987144.json	english	cited
+IT-RA	ITA	Q16252	it	Provincia di Ravenna	9188	153576756	it/9188.json	native:Italian=it (parent row language)	cited
+IT-RC	ITA	Q3678586	en	Metropolitan City of Reggio Calabria	46951505	1387746268	en/46951505.json	english	cited
+IT-RC	ITA	Q3678586	it	Città metropolitana di Reggio Calabria	4270401	153046880	it/4270401.json	native:Italian=it (parent row language)	cited
+IT-RE	ITA	Q16254	en	Province of Reggio Emilia	736523	1385437733	en/736523.json	english	cited
+IT-RE	ITA	Q16254	it	Provincia di Reggio Emilia	17780	153576759	it/17780.json	native:Italian=it (parent row language)	cited
+IT-RG	ITA	Q26160405	en	Province of Ragusa	461819	1377708590	en/461819.json	english	cited
+IT-RG	ITA	Q26160405	it	Libero consorzio comunale di Ragusa	5988349	153598422	it/5988349.json	native:Italian=it (parent row language)	cited
+IT-RI	ITA	Q16267	en	Province of Rieti	1448595	1377105939	en/1448595.json	english	cited
+IT-RI	ITA	Q16267	it	Provincia di Rieti	9160	153642724	it/9160.json	native:Italian=it (parent row language)	cited
+IT-RM	ITA	Q18288160	en	Metropolitan City of Rome Capital	44978776	1378150498	en/44978776.json	english	cited
+IT-RM	ITA	Q18288160	it	Città metropolitana di Roma Capitale	5156662	153525904	it/5156662.json	native:Italian=it (parent row language)	cited
+IT-RN	ITA	Q16268	en	Province of Rimini	1418158	1378249213	en/1418158.json	english	cited
+IT-RN	ITA	Q16268	it	Provincia di Rimini	9190	153576761	it/9190.json	native:Italian=it (parent row language)	cited
+IT-RO	ITA	Q16270	en	Province of Rovigo	990213	1377105955	en/990213.json	english	cited
+IT-RO	ITA	Q16270	it	Provincia di Rovigo	3355	153493185	it/3355.json	native:Italian=it (parent row language)	cited
+IT-SA	ITA	Q16271	en	Province of Salerno	1418110	1377105963	en/1418110.json	english	cited
+IT-SA	ITA	Q16271	it	Provincia di Salerno	3301	153642804	it/3301.json	native:Italian=it (parent row language)	cited
+IT-SI	ITA	Q16275	en	Province of Siena	1250274	1377307368	en/1250274.json	english	cited
+IT-SI	ITA	Q16275	it	Provincia di Siena	9161	153702552	it/9161.json	native:Italian=it (parent row language)	cited
+IT-SO	ITA	Q16282	en	Province of Sondrio	1448731	1377106000	en/1448731.json	english	cited
+IT-SO	ITA	Q16282	it	Provincia di Sondrio	678461	153642881	it/678461.json	native:Italian=it (parent row language)	cited
+IT-SP	ITA	Q16188	en	Province of La Spezia	1448631	1377105680	en/1448631.json	english	cited
+IT-SP	ITA	Q16188	it	Provincia della Spezia	9275	153640647	it/9275.json	native:Italian=it (parent row language)	cited
+IT-SR	ITA	Q25510290	en	Province of Syracuse	1459378	1377778722	en/1459378.json	english	cited
+IT-SR	ITA	Q25510290	it	Libero consorzio comunale di Siracusa	5717121	153675772	it/5717121.json	native:Italian=it (parent row language)	cited
+IT-SV	ITA	Q16274	en	Province of Savona	1448640	1387164220	en/1448640.json	english	cited
+IT-SV	ITA	Q16274	it	Provincia di Savona	9273	153599185	it/9273.json	native:Italian=it (parent row language)	cited
+IT-TA	ITA	Q16283	en	Province of Taranto	1457072	1377106011	en/1457072.json	english	cited
+IT-TA	ITA	Q16283	it	Provincia di Taranto	9171	153576806	it/9171.json	native:Italian=it (parent row language)	cited
+IT-TE	ITA	Q16284	en	Province of Teramo	1049488	1384468455	en/1049488.json	english	cited
+IT-TE	ITA	Q16284	it	Provincia di Teramo	402035	153576807	it/402035.json	native:Italian=it (parent row language)	cited
 IT-TN	ITA	Q16289	de	Trentino	174123	272156261	de/174123.json	native:German=de (parent row language)	
-IT-TN	ITA	Q16289	en	Trentino	1459804	1390530015	en/1459804.json	english	
-IT-TN	ITA	Q16289	it	Provincia autonoma di Trento	17420	153750854	it/17420.json	native:Italian=it (parent row language)	
-IT-TO	ITA	Q18288162	en	Metropolitan City of Turin	45017056	1370202873	en/45017056.json	english	
-IT-TO	ITA	Q18288162	it	Città metropolitana di Torino	4921152	153701905	it/4921152.json	native:Italian=it (parent row language)	
-IT-TP	ITA	Q26160403	en	Province of Trapani	1459347	1381829541	en/1459347.json	english	
-IT-TP	ITA	Q26160403	it	Libero consorzio comunale di Trapani	5717125	153598463	it/5717125.json	native:Italian=it (parent row language)	
-IT-TR	ITA	Q16286	en	Province of Terni	990240	1377106026	en/990240.json	english	
-IT-TR	ITA	Q16286	it	Provincia di Terni	8975	153604546	it/8975.json	native:Italian=it (parent row language)	
-IT-TV	ITA	Q16292	en	Province of Treviso	990208	1377106038	en/990208.json	english	
-IT-TV	ITA	Q16292	it	Provincia di Treviso	9173	153642985	it/9173.json	native:Italian=it (parent row language)	
-IT-VA	ITA	Q16299	en	Province of Varese	1173840	1389088648	en/1173840.json	english	
-IT-VA	ITA	Q16299	it	Provincia di Varese	17308	153643036	it/17308.json	native:Italian=it (parent row language)	
-IT-VB	ITA	Q16312	en	Province of Verbano-Cusio-Ossola	1095610	1379190774	en/1095610.json	english	
-IT-VB	ITA	Q16312	it	Provincia del Verbano-Cusio-Ossola	9288	153702022	it/9288.json	native:Italian=it (parent row language)	
-IT-VC	ITA	Q15096	en	Province of Vercelli	1449202	1377106086	en/1449202.json	english	
-IT-VC	ITA	Q15096	it	Provincia di Vercelli	9283	153702047	it/9283.json	native:Italian=it (parent row language)	
-IT-VE	ITA	Q3678587	en	Metropolitan City of Venice	46703064	1376426974	en/46703064.json	english	
-IT-VE	ITA	Q3678587	it	Città metropolitana di Venezia	4189522	153537137	it/4189522.json	native:Italian=it (parent row language)	
-IT-VI	ITA	Q16316	en	Province of Vicenza	987214	1377736239	en/987214.json	english	
-IT-VI	ITA	Q16316	it	Provincia di Vicenza	1348980	153643104	it/1348980.json	native:Italian=it (parent row language)	
-IT-VR	ITA	Q16314	en	Province of Verona	990199	1386423903	en/990199.json	english	
-IT-VR	ITA	Q16314	it	Provincia di Verona	9175	153493429	it/9175.json	native:Italian=it (parent row language)	
-IT-VT	ITA	Q16318	en	Province of Viterbo	1448604	1387792092	en/1448604.json	english	
-IT-VT	ITA	Q16318	it	Provincia di Viterbo	3328	153643157	it/3328.json	native:Italian=it (parent row language)	
-IT-VV	ITA	Q16315	en	Province of Vibo Valentia	1417994	1383400571	en/1417994.json	english	
-IT-VV	ITA	Q16315	it	Provincia di Vibo Valentia	9277	153586420	it/9277.json	native:Italian=it (parent row language)	
-MA-AGD	MAR	Q389976	ar	عمالة أكادير إداوتنان	51303	73657447	ar/51303.json	native:Arabic=ar (parent row language)	
-MA-AGD	MAR	Q389976	en	Agadir-Ida Ou Tanane Prefecture	81169882	1390297736	en/81169882.json	english	
-MA-AOU	MAR	Q972665	ar	إقليم أوسرد	51849	77864660	ar/51849.json	native:Arabic=ar (parent row language)	
-MA-AOU	MAR	Q972665	en	Aousserd Province	23727448	1348160096	en/23727448.json	english	
-MA-ASZ	MAR	Q180994	ar	إقليم آسا الزاك	55871	77864575	ar/55871.json	native:Arabic=ar (parent row language)	
-MA-ASZ	MAR	Q180994	en	Assa-Zag Province	23727351	1378202372	en/23727351.json	english	
-MA-AZI	MAR	Q793763	ar	إقليم أزيلال	51807	77864621	ar/51807.json	native:Arabic=ar (parent row language)	
-MA-AZI	MAR	Q793763	en	Azilal Province	23726682	1387114356	en/23726682.json	english	
-MA-BEM	MAR	Q1019461	ar	إقليم بني ملال	51808	77864996	ar/51808.json	native:Arabic=ar (parent row language)	
-MA-BEM	MAR	Q1019461	en	Beni Mellal Province	23726685	1389315192	en/23726685.json	english	
-MA-BER	MAR	Q820802	ar	إقليم بركان	51809	77988507	ar/51809.json	native:Arabic=ar (parent row language)	
-MA-BER	MAR	Q820802	en	Berkane Province	23727158	1382784147	en/23727158.json	english	
-MA-BES	MAR	Q15198365	ar	إقليم بنسليمان	51289	77864989	ar/51289.json	native:Arabic=ar (parent row language)	
-MA-BES	MAR	Q15198365	en	Benslimane Province	23725720	1386081373	en/23725720.json	english	
-MA-BOD	MAR	Q895028	ar	إقليم بوجدور	51811	77868211	ar/51811.json	native:Arabic=ar (parent row language)	
+IT-TN	ITA	Q16289	en	Trentino	1459804	1390530015	en/1459804.json	english	cited
+IT-TN	ITA	Q16289	it	Provincia autonoma di Trento	17420	153750854	it/17420.json	native:Italian=it (parent row language)	cited
+IT-TO	ITA	Q18288162	en	Metropolitan City of Turin	45017056	1370202873	en/45017056.json	english	cited
+IT-TO	ITA	Q18288162	it	Città metropolitana di Torino	4921152	153701905	it/4921152.json	native:Italian=it (parent row language)	cited
+IT-TP	ITA	Q26160403	en	Province of Trapani	1459347	1381829541	en/1459347.json	english	cited
+IT-TP	ITA	Q26160403	it	Libero consorzio comunale di Trapani	5717125	153598463	it/5717125.json	native:Italian=it (parent row language)	cited
+IT-TR	ITA	Q16286	en	Province of Terni	990240	1377106026	en/990240.json	english	cited
+IT-TR	ITA	Q16286	it	Provincia di Terni	8975	153604546	it/8975.json	native:Italian=it (parent row language)	cited
+IT-TV	ITA	Q16292	en	Province of Treviso	990208	1377106038	en/990208.json	english	cited
+IT-TV	ITA	Q16292	it	Provincia di Treviso	9173	153642985	it/9173.json	native:Italian=it (parent row language)	cited
+IT-VA	ITA	Q16299	en	Province of Varese	1173840	1389088648	en/1173840.json	english	cited
+IT-VA	ITA	Q16299	it	Provincia di Varese	17308	153643036	it/17308.json	native:Italian=it (parent row language)	cited
+IT-VB	ITA	Q16312	en	Province of Verbano-Cusio-Ossola	1095610	1379190774	en/1095610.json	english	cited
+IT-VB	ITA	Q16312	it	Provincia del Verbano-Cusio-Ossola	9288	153702022	it/9288.json	native:Italian=it (parent row language)	cited
+IT-VC	ITA	Q15096	en	Province of Vercelli	1449202	1377106086	en/1449202.json	english	cited
+IT-VC	ITA	Q15096	it	Provincia di Vercelli	9283	153702047	it/9283.json	native:Italian=it (parent row language)	cited
+IT-VE	ITA	Q3678587	en	Metropolitan City of Venice	46703064	1376426974	en/46703064.json	english	cited
+IT-VE	ITA	Q3678587	it	Città metropolitana di Venezia	4189522	153537137	it/4189522.json	native:Italian=it (parent row language)	cited
+IT-VI	ITA	Q16316	en	Province of Vicenza	987214	1377736239	en/987214.json	english	cited
+IT-VI	ITA	Q16316	it	Provincia di Vicenza	1348980	153643104	it/1348980.json	native:Italian=it (parent row language)	cited
+IT-VR	ITA	Q16314	en	Province of Verona	990199	1386423903	en/990199.json	english	cited
+IT-VR	ITA	Q16314	it	Provincia di Verona	9175	153493429	it/9175.json	native:Italian=it (parent row language)	cited
+IT-VT	ITA	Q16318	en	Province of Viterbo	1448604	1387792092	en/1448604.json	english	cited
+IT-VT	ITA	Q16318	it	Provincia di Viterbo	3328	153643157	it/3328.json	native:Italian=it (parent row language)	cited
+IT-VV	ITA	Q16315	en	Province of Vibo Valentia	1417994	1383400571	en/1417994.json	english	cited
+IT-VV	ITA	Q16315	it	Provincia di Vibo Valentia	9277	153586420	it/9277.json	native:Italian=it (parent row language)	cited
+MA-AGD	MAR	Q389976	ar	عمالة أكادير إداوتنان	51303	73657447	ar/51303.json	native:Arabic=ar (parent row language)	cited
+MA-AGD	MAR	Q389976	en	Agadir-Ida Ou Tanane Prefecture	81169882	1390297736	en/81169882.json	english	cited
+MA-AOU	MAR	Q972665	ar	إقليم أوسرد	51849	77864660	ar/51849.json	native:Arabic=ar (parent row language)	cited
+MA-AOU	MAR	Q972665	en	Aousserd Province	23727448	1348160096	en/23727448.json	english	cited
+MA-ASZ	MAR	Q180994	ar	إقليم آسا الزاك	55871	77864575	ar/55871.json	native:Arabic=ar (parent row language)	cited
+MA-ASZ	MAR	Q180994	en	Assa-Zag Province	23727351	1378202372	en/23727351.json	english	cited
+MA-AZI	MAR	Q793763	ar	إقليم أزيلال	51807	77864621	ar/51807.json	native:Arabic=ar (parent row language)	cited
+MA-AZI	MAR	Q793763	en	Azilal Province	23726682	1387114356	en/23726682.json	english	cited
+MA-BEM	MAR	Q1019461	ar	إقليم بني ملال	51808	77864996	ar/51808.json	native:Arabic=ar (parent row language)	cited
+MA-BEM	MAR	Q1019461	en	Beni Mellal Province	23726685	1389315192	en/23726685.json	english	cited
+MA-BER	MAR	Q820802	ar	إقليم بركان	51809	77988507	ar/51809.json	native:Arabic=ar (parent row language)	cited
+MA-BER	MAR	Q820802	en	Berkane Province	23727158	1382784147	en/23727158.json	english	cited
+MA-BES	MAR	Q15198365	ar	إقليم بنسليمان	51289	77864989	ar/51289.json	native:Arabic=ar (parent row language)	cited
+MA-BES	MAR	Q15198365	en	Benslimane Province	23725720	1386081373	en/23725720.json	english	cited
+MA-BOD	MAR	Q895028	ar	إقليم بوجدور	51811	77868211	ar/51811.json	native:Arabic=ar (parent row language)	cited
 MA-BOD	MAR	Q895028	en	Boujdour Province	23727435	1374145051	en/23727435.json	english	cited
-MA-BOM	MAR	Q895063	ar	إقليم بولمان	51813	78127235	ar/51813.json	native:Arabic=ar (parent row language)	
-MA-BOM	MAR	Q895063	en	Boulemane Province	23725911	1386619384	en/23725911.json	english	
-MA-BRR	MAR	Q2395317	ar	إقليم برشيد	1466259	77864969	ar/1466259.json	native:Arabic=ar (parent row language)	
-MA-BRR	MAR	Q2395317	en	Berrechid Province	49889426	1380267364	en/49889426.json	english	
-MA-CAS	MAR	Q649078	ar	عمالة الدار البيضاء	1519803	73564211	ar/1519803.json	native:Arabic=ar (parent row language)	
-MA-CHE	MAR	Q2354922	ar	إقليم شفشاون	51814	77868188	ar/51814.json	native:Arabic=ar (parent row language)	
-MA-CHE	MAR	Q2354922	en	Chefchaouen Province	23727057	1386606403	en/23727057.json	english	
-MA-CHI	MAR	Q1072085	ar	إقليم شيشاوة	51816	77865286	ar/51816.json	native:Arabic=ar (parent row language)	
-MA-CHI	MAR	Q1072085	en	Chichaoua Province	19326126	1383432588	en/19326126.json	english	
-MA-CHT	MAR	Q2424820	ar	إقليم اشتوكة أيت باها	52427	77864721	ar/52427.json	native:Arabic=ar (parent row language)	
-MA-CHT	MAR	Q2424820	en	Chtouka-Ait Baha Province	19326001	1390288560	en/19326001.json	english	
-MA-DRI	MAR	Q1440552	ar	إقليم الدريوش	850428	77864795	ar/850428.json	native:Arabic=ar (parent row language)	
-MA-DRI	MAR	Q1440552	en	Driouch Province	38937297	1381716616	en/38937297.json	english	
-MA-ERR	MAR	Q2024447	ar	إقليم الرشيدية	51738	77864802	ar/51738.json	native:Arabic=ar (parent row language)	
-MA-ERR	MAR	Q2024447	en	Errachidia Province	23036881	1388865046	en/23036881.json	english	
-MA-ESI	MAR	Q1368543	ar	إقليم الصويرة	51818	77864832	ar/51818.json	native:Arabic=ar (parent row language)	
-MA-ESI	MAR	Q1368543	en	Essaouira Province	23726287	1389293017	en/23726287.json	english	
+MA-BOM	MAR	Q895063	ar	إقليم بولمان	51813	78127235	ar/51813.json	native:Arabic=ar (parent row language)	cited
+MA-BOM	MAR	Q895063	en	Boulemane Province	23725911	1386619384	en/23725911.json	english	cited
+MA-BRR	MAR	Q2395317	ar	إقليم برشيد	1466259	77864969	ar/1466259.json	native:Arabic=ar (parent row language)	cited
+MA-BRR	MAR	Q2395317	en	Berrechid Province	49889426	1380267364	en/49889426.json	english	cited
+MA-CAS	MAR	Q649078	ar	عمالة الدار البيضاء	1519803	73564211	ar/1519803.json	native:Arabic=ar (parent row language)	cited
+MA-CHE	MAR	Q2354922	ar	إقليم شفشاون	51814	77868188	ar/51814.json	native:Arabic=ar (parent row language)	cited
+MA-CHE	MAR	Q2354922	en	Chefchaouen Province	23727057	1386606403	en/23727057.json	english	cited
+MA-CHI	MAR	Q1072085	ar	إقليم شيشاوة	51816	77865286	ar/51816.json	native:Arabic=ar (parent row language)	cited
+MA-CHI	MAR	Q1072085	en	Chichaoua Province	19326126	1383432588	en/19326126.json	english	cited
+MA-CHT	MAR	Q2424820	ar	إقليم اشتوكة أيت باها	52427	77864721	ar/52427.json	native:Arabic=ar (parent row language)	cited
+MA-CHT	MAR	Q2424820	en	Chtouka-Ait Baha Province	19326001	1390288560	en/19326001.json	english	cited
+MA-DRI	MAR	Q1440552	ar	إقليم الدريوش	850428	77864795	ar/850428.json	native:Arabic=ar (parent row language)	cited
+MA-DRI	MAR	Q1440552	en	Driouch Province	38937297	1381716616	en/38937297.json	english	cited
+MA-ERR	MAR	Q2024447	ar	إقليم الرشيدية	51738	77864802	ar/51738.json	native:Arabic=ar (parent row language)	cited
+MA-ERR	MAR	Q2024447	en	Errachidia Province	23036881	1388865046	en/23036881.json	english	cited
+MA-ESI	MAR	Q1368543	ar	إقليم الصويرة	51818	77864832	ar/51818.json	native:Arabic=ar (parent row language)	cited
+MA-ESI	MAR	Q1368543	en	Essaouira Province	23726287	1389293017	en/23726287.json	english	cited
 MA-ESM	MAR	Q1366420	ar	إقليم السمارة	51822	77864807	ar/51822.json	native:Arabic=ar (parent row language)	cited
 MA-ESM	MAR	Q1366420	en	Es Semara Province	23727429	1361869721	en/23727429.json	english	cited
-MA-FAH	MAR	Q2013946	ar	إقليم الفحص أنجرة	55872	77864864	ar/55872.json	native:Arabic=ar (parent row language)	
-MA-FAH	MAR	Q2013946	en	Fahs-Anjra Province	23727043	1384451558	en/23727043.json	english	
-MA-FES	MAR	Q1479285	ar	عمالة فاس	55875	75325835	ar/55875.json	native:Arabic=ar (parent row language)	
-MA-FIG	MAR	Q1412034	ar	إقليم فجيج	51823	77865366	ar/51823.json	native:Arabic=ar (parent row language)	
-MA-FIG	MAR	Q1412034	en	Figuig Province	23727160	1380268858	en/23727160.json	english	
-MA-FQH	MAR	Q3408359	ar	إقليم الفقيه بن صالح	1475922	77864868	ar/1475922.json	native:Arabic=ar (parent row language)	
-MA-FQH	MAR	Q3408359	en	Fquih Ben Salah Province	49889224	1374209840	en/49889224.json	english	
-MA-GUE	MAR	Q923219	ar	إقليم كلميم	51824	77865448	ar/51824.json	native:Arabic=ar (parent row language)	
-MA-GUE	MAR	Q923219	en	Guelmim Province	23727359	1386756678	en/23727359.json	english	
-MA-GUF	MAR	Q3408363	ar	إقليم جرسيف	1562843	77865141	ar/1562843.json	native:Arabic=ar (parent row language)	
-MA-GUF	MAR	Q3408363	en	Guercif Province	49857083	1380268897	en/49857083.json	english	
-MA-HAJ	MAR	Q2540509	ar	إقليم الحاجب	51819	77864765	ar/51819.json	native:Arabic=ar (parent row language)	
-MA-HAJ	MAR	Q2540509	en	El Hajeb Province	23727102	1383977100	en/23727102.json	english	
-MA-HAO	MAR	Q2150989	ar	إقليم الحوز	51803	77864777	ar/51803.json	native:Arabic=ar (parent row language)	
-MA-HAO	MAR	Q2150989	en	Al Haouz Province	19326097	1385297012	en/19326097.json	english	
-MA-HOC	MAR	Q1969619	ar	إقليم الحسيمة	51804	77864774	ar/51804.json	native:Arabic=ar (parent row language)	
-MA-HOC	MAR	Q1969619	en	Al Hoceima Province	19326248	1386850023	en/19326248.json	english	
-MA-IFR	MAR	Q2301648	ar	إقليم إفران	51826	77864702	ar/51826.json	native:Arabic=ar (parent row language)	
-MA-IFR	MAR	Q2301648	en	Ifrane Province	23727105	1386597517	en/23727105.json	english	
-MA-INE	MAR	Q1662264	ar	عمالة إنزكان أيت ملول	52431	75759410	ar/52431.json	native:Arabic=ar (parent row language)	
-MA-INE	MAR	Q1662264	en	Inezgane-Aït Melloul Prefecture	23727210	1390314986	en/23727210.json	english	
-MA-JDI	MAR	Q599606	ar	إقليم الجديدة	51308	77864762	ar/51308.json	native:Arabic=ar (parent row language)	
-MA-JDI	MAR	Q599606	en	El Jadida Province	12241356	1379180040	en/12241356.json	english	
-MA-JRA	MAR	Q1687516	ar	إقليم جرادة	51827	77865138	ar/51827.json	native:Arabic=ar (parent row language)	
-MA-JRA	MAR	Q1687516	en	Jerada Province	23727163	1380268941	en/23727163.json	english	
-MA-KEN	MAR	Q284878	ar	إقليم القنيطرة	51828	77864905	ar/51828.json	native:Arabic=ar (parent row language)	
-MA-KEN	MAR	Q284878	en	Kenitra Province	23726699	1386850189	en/23726699.json	english	
-MA-KES	MAR	Q970179	ar	إقليم قلعة السراغنة	51820	77865382	ar/51820.json	native:Arabic=ar (parent row language)	
-MA-KES	MAR	Q970179	en	Kalaat Sraghna Province	19326174	1386281092	en/19326174.json	english	
-MA-KHE	MAR	Q1740735	ar	إقليم الخميسات	51829	77864791	ar/51829.json	native:Arabic=ar (parent row language)	
-MA-KHE	MAR	Q1740735	en	Khemisset Province	23726613	1388745420	en/23726613.json	english	
-MA-KHN	MAR	Q1820589	ar	إقليم خنيفرة	51830	77865181	ar/51830.json	native:Arabic=ar (parent row language)	
-MA-KHN	MAR	Q1820589	en	Khenifra Province	23727111	1389231305	en/23727111.json	english	
-MA-KHO	MAR	Q1740686	ar	إقليم خريبكة	142387	77865171	ar/142387.json	native:Arabic=ar (parent row language)	
-MA-KHO	MAR	Q1740686	en	Khouribga Province	23725757	1380591756	en/23725757.json	english	
-MA-LAA	MAR	Q631610	ar	إقليم العيون	51831	77864861	ar/51831.json	native:Arabic=ar (parent row language)	
+MA-FAH	MAR	Q2013946	ar	إقليم الفحص أنجرة	55872	77864864	ar/55872.json	native:Arabic=ar (parent row language)	cited
+MA-FAH	MAR	Q2013946	en	Fahs-Anjra Province	23727043	1384451558	en/23727043.json	english	cited
+MA-FES	MAR	Q1479285	ar	عمالة فاس	55875	75325835	ar/55875.json	native:Arabic=ar (parent row language)	cited
+MA-FIG	MAR	Q1412034	ar	إقليم فجيج	51823	77865366	ar/51823.json	native:Arabic=ar (parent row language)	cited
+MA-FIG	MAR	Q1412034	en	Figuig Province	23727160	1380268858	en/23727160.json	english	cited
+MA-FQH	MAR	Q3408359	ar	إقليم الفقيه بن صالح	1475922	77864868	ar/1475922.json	native:Arabic=ar (parent row language)	cited
+MA-FQH	MAR	Q3408359	en	Fquih Ben Salah Province	49889224	1374209840	en/49889224.json	english	cited
+MA-GUE	MAR	Q923219	ar	إقليم كلميم	51824	77865448	ar/51824.json	native:Arabic=ar (parent row language)	cited
+MA-GUE	MAR	Q923219	en	Guelmim Province	23727359	1386756678	en/23727359.json	english	cited
+MA-GUF	MAR	Q3408363	ar	إقليم جرسيف	1562843	77865141	ar/1562843.json	native:Arabic=ar (parent row language)	cited
+MA-GUF	MAR	Q3408363	en	Guercif Province	49857083	1380268897	en/49857083.json	english	cited
+MA-HAJ	MAR	Q2540509	ar	إقليم الحاجب	51819	77864765	ar/51819.json	native:Arabic=ar (parent row language)	cited
+MA-HAJ	MAR	Q2540509	en	El Hajeb Province	23727102	1383977100	en/23727102.json	english	cited
+MA-HAO	MAR	Q2150989	ar	إقليم الحوز	51803	77864777	ar/51803.json	native:Arabic=ar (parent row language)	cited
+MA-HAO	MAR	Q2150989	en	Al Haouz Province	19326097	1385297012	en/19326097.json	english	cited
+MA-HOC	MAR	Q1969619	ar	إقليم الحسيمة	51804	77864774	ar/51804.json	native:Arabic=ar (parent row language)	cited
+MA-HOC	MAR	Q1969619	en	Al Hoceima Province	19326248	1386850023	en/19326248.json	english	cited
+MA-IFR	MAR	Q2301648	ar	إقليم إفران	51826	77864702	ar/51826.json	native:Arabic=ar (parent row language)	cited
+MA-IFR	MAR	Q2301648	en	Ifrane Province	23727105	1386597517	en/23727105.json	english	cited
+MA-INE	MAR	Q1662264	ar	عمالة إنزكان أيت ملول	52431	75759410	ar/52431.json	native:Arabic=ar (parent row language)	cited
+MA-INE	MAR	Q1662264	en	Inezgane-Aït Melloul Prefecture	23727210	1390314986	en/23727210.json	english	cited
+MA-JDI	MAR	Q599606	ar	إقليم الجديدة	51308	77864762	ar/51308.json	native:Arabic=ar (parent row language)	cited
+MA-JDI	MAR	Q599606	en	El Jadida Province	12241356	1379180040	en/12241356.json	english	cited
+MA-JRA	MAR	Q1687516	ar	إقليم جرادة	51827	77865138	ar/51827.json	native:Arabic=ar (parent row language)	cited
+MA-JRA	MAR	Q1687516	en	Jerada Province	23727163	1380268941	en/23727163.json	english	cited
+MA-KEN	MAR	Q284878	ar	إقليم القنيطرة	51828	77864905	ar/51828.json	native:Arabic=ar (parent row language)	cited
+MA-KEN	MAR	Q284878	en	Kenitra Province	23726699	1386850189	en/23726699.json	english	cited
+MA-KES	MAR	Q970179	ar	إقليم قلعة السراغنة	51820	77865382	ar/51820.json	native:Arabic=ar (parent row language)	cited
+MA-KES	MAR	Q970179	en	Kalaat Sraghna Province	19326174	1386281092	en/19326174.json	english	cited
+MA-KHE	MAR	Q1740735	ar	إقليم الخميسات	51829	77864791	ar/51829.json	native:Arabic=ar (parent row language)	cited
+MA-KHE	MAR	Q1740735	en	Khemisset Province	23726613	1388745420	en/23726613.json	english	cited
+MA-KHN	MAR	Q1820589	ar	إقليم خنيفرة	51830	77865181	ar/51830.json	native:Arabic=ar (parent row language)	cited
+MA-KHN	MAR	Q1820589	en	Khenifra Province	23727111	1389231305	en/23727111.json	english	cited
+MA-KHO	MAR	Q1740686	ar	إقليم خريبكة	142387	77865171	ar/142387.json	native:Arabic=ar (parent row language)	cited
+MA-KHO	MAR	Q1740686	en	Khouribga Province	23725757	1380591756	en/23725757.json	english	cited
+MA-LAA	MAR	Q631610	ar	إقليم العيون	51831	77864861	ar/51831.json	native:Arabic=ar (parent row language)	cited
 MA-LAA	MAR	Q631610	en	Laayoune Province	23727438	1386850100	en/23727438.json	english	cited
-MA-LAR	MAR	Q1759567	ar	إقليم العرائش	51833	77864839	ar/51833.json	native:Arabic=ar (parent row language)	
-MA-LAR	MAR	Q1759567	en	Larache Province	23727055	1379688957	en/23727055.json	english	
-MA-MAR	MAR	Q1673256	ar	عمالة مراكش	55874	76576124	ar/55874.json	native:Arabic=ar (parent row language)	
-MA-MDF	MAR	Q3408887	ar	عمالة المضيق الفنيدق	2095660	75325798	ar/2095660.json	native:Arabic=ar (parent row language)	
-MA-MDF	MAR	Q3408887	en	M'diq-Fnideq Prefecture	53266796	1386405898	en/53266796.json	english	
-MA-MED	MAR	Q1957680	ar	إقليم مديونة	245128	77865607	ar/245128.json	native:Arabic=ar (parent row language)	
-MA-MED	MAR	Q1957680	en	Mediouna Province	23726655	1386280846	en/23726655.json	english	
-MA-MEK	MAR	Q3408890	ar	عمالة مكناس	83610	75759415	ar/83610.json	native:Arabic=ar (parent row language)	
-MA-MEK	MAR	Q3408890	en	Meknes Prefecture	23727092	1389063283	en/23727092.json	english	
-MA-MID	MAR	Q3408385	ar	إقليم ميدلت	1464499	77865648	ar/1464499.json	native:Arabic=ar (parent row language)	
-MA-MID	MAR	Q3408385	en	Midelt Province	36448801	1389553114	en/36448801.json	english	
-MA-MOH	MAR	Q1149096	ar	عمالة المحمدية	52436	75325783	ar/52436.json	native:Arabic=ar (parent row language)	
-MA-MOU	MAR	Q1950226	ar	إقليم مولاي يعقوب	61017	77865638	ar/61017.json	native:Arabic=ar (parent row language)	
-MA-MOU	MAR	Q1950226	en	Moulay Yacoub Province	12943521	1382908855	en/12943521.json	english	
-MA-NAD	MAR	Q367864	ar	إقليم الناظور	52437	77864934	ar/52437.json	native:Arabic=ar (parent row language)	
-MA-NAD	MAR	Q367864	en	Nador Province	23727166	1388830401	en/23727166.json	english	
-MA-NOU	MAR	Q516261	ar	إقليم النواصر	245130	78177615	ar/245130.json	native:Arabic=ar (parent row language)	
-MA-NOU	MAR	Q516261	en	Nouaceur Province	23726659	1380267745	en/23726659.json	english	
-MA-OUA	MAR	Q1629229	ar	إقليم ورزازات	414265	77865728	ar/414265.json	native:Arabic=ar (parent row language)	
-MA-OUA	MAR	Q1629229	en	Ouarzazate Province	23727259	1390538670	en/23727259.json	english	
-MA-OUD	MAR	Q2410368	ar	إقليم وادي الذهب	51835	77868143	ar/51835.json	native:Arabic=ar (parent row language)	
+MA-LAR	MAR	Q1759567	ar	إقليم العرائش	51833	77864839	ar/51833.json	native:Arabic=ar (parent row language)	cited
+MA-LAR	MAR	Q1759567	en	Larache Province	23727055	1379688957	en/23727055.json	english	cited
+MA-MAR	MAR	Q1673256	ar	عمالة مراكش	55874	76576124	ar/55874.json	native:Arabic=ar (parent row language)	cited
+MA-MDF	MAR	Q3408887	ar	عمالة المضيق الفنيدق	2095660	75325798	ar/2095660.json	native:Arabic=ar (parent row language)	cited
+MA-MDF	MAR	Q3408887	en	M'diq-Fnideq Prefecture	53266796	1386405898	en/53266796.json	english	cited
+MA-MED	MAR	Q1957680	ar	إقليم مديونة	245128	77865607	ar/245128.json	native:Arabic=ar (parent row language)	cited
+MA-MED	MAR	Q1957680	en	Mediouna Province	23726655	1386280846	en/23726655.json	english	cited
+MA-MEK	MAR	Q3408890	ar	عمالة مكناس	83610	75759415	ar/83610.json	native:Arabic=ar (parent row language)	cited
+MA-MEK	MAR	Q3408890	en	Meknes Prefecture	23727092	1389063283	en/23727092.json	english	cited
+MA-MID	MAR	Q3408385	ar	إقليم ميدلت	1464499	77865648	ar/1464499.json	native:Arabic=ar (parent row language)	cited
+MA-MID	MAR	Q3408385	en	Midelt Province	36448801	1389553114	en/36448801.json	english	cited
+MA-MOH	MAR	Q1149096	ar	عمالة المحمدية	52436	75325783	ar/52436.json	native:Arabic=ar (parent row language)	cited
+MA-MOU	MAR	Q1950226	ar	إقليم مولاي يعقوب	61017	77865638	ar/61017.json	native:Arabic=ar (parent row language)	cited
+MA-MOU	MAR	Q1950226	en	Moulay Yacoub Province	12943521	1382908855	en/12943521.json	english	cited
+MA-NAD	MAR	Q367864	ar	إقليم الناظور	52437	77864934	ar/52437.json	native:Arabic=ar (parent row language)	cited
+MA-NAD	MAR	Q367864	en	Nador Province	23727166	1388830401	en/23727166.json	english	cited
+MA-NOU	MAR	Q516261	ar	إقليم النواصر	245130	78177615	ar/245130.json	native:Arabic=ar (parent row language)	cited
+MA-NOU	MAR	Q516261	en	Nouaceur Province	23726659	1380267745	en/23726659.json	english	cited
+MA-OUA	MAR	Q1629229	ar	إقليم ورزازات	414265	77865728	ar/414265.json	native:Arabic=ar (parent row language)	cited
+MA-OUA	MAR	Q1629229	en	Ouarzazate Province	23727259	1390538670	en/23727259.json	english	cited
+MA-OUD	MAR	Q2410368	ar	إقليم وادي الذهب	51835	77868143	ar/51835.json	native:Arabic=ar (parent row language)	cited
 MA-OUD	MAR	Q2410368	en	Oued Ed-Dahab Province	23727446	1377684854	en/23727446.json	english	cited
-MA-OUJ	MAR	Q1734717	ar	عمالة وجدة أنكاد	52438	69448372	ar/52438.json	native:Arabic=ar (parent row language)	
-MA-OUJ	MAR	Q1734717	en	Oujda-Angad Prefecture	47662722	1380269003	en/47662722.json	english	
-MA-OUZ	MAR	Q3408330	ar	إقليم وزان	987427	77865731	ar/987427.json	native:Arabic=ar (parent row language)	
-MA-OUZ	MAR	Q3408330	en	Ouezzane Province	49276349	1380612650	en/49276349.json	english	
-MA-RAB	MAR	Q966104	ar	عمالة الرباط	52439	74918773	ar/52439.json	native:Arabic=ar (parent row language)	
-MA-REH	MAR	Q3408399	ar	إقليم الرحامنة	771322	77864798	ar/771322.json	native:Arabic=ar (parent row language)	
-MA-REH	MAR	Q3408399	en	Rehamna Province	49410948	1380268414	en/49410948.json	english	
-MA-SAF	MAR	Q637778	ar	إقليم آسفي	51312	77864576	ar/51312.json	native:Arabic=ar (parent row language)	
-MA-SAF	MAR	Q637778	en	Safi Province	23725990	1386935471	en/23725990.json	english	
-MA-SAL	MAR	Q1611786	ar	عمالة سلا	52440	75759413	ar/52440.json	native:Arabic=ar (parent row language)	
-MA-SEF	MAR	Q1969535	ar	إقليم صفرو	51837	77865298	ar/51837.json	native:Arabic=ar (parent row language)	
-MA-SEF	MAR	Q1969535	en	Sefrou Province	12943490	1381657073	en/12943490.json	english	
-MA-SET	MAR	Q1523840	ar	إقليم سطات	586098	77865232	ar/586098.json	native:Arabic=ar (parent row language)	
-MA-SET	MAR	Q1523840	en	Settat Province	23725771	1380267821	en/23725771.json	english	
-MA-SIB	MAR	Q3408408	ar	إقليم سيدي بنور	2088730	77865249	ar/2088730.json	native:Arabic=ar (parent row language)	
-MA-SIB	MAR	Q3408408	en	Sidi Bennour Province	49889383	1390070264	en/49889383.json	english	
-MA-SIF	MAR	Q2672941	ar	إقليم سيدي إفني	884654	77865245	ar/884654.json	native:Arabic=ar (parent row language)	
-MA-SIF	MAR	Q2672941	en	Sidi Ifni Province	29497670	1386636341	en/29497670.json	english	
-MA-SIK	MAR	Q1969542	ar	إقليم سيدي قاسم	51838	77865254	ar/51838.json	native:Arabic=ar (parent row language)	
-MA-SIK	MAR	Q1969542	en	Sidi Kacem Province	23726703	1380269190	en/23726703.json	english	
-MA-SIL	MAR	Q3408411	ar	إقليم سيدي سليمان	1002965	77865253	ar/1002965.json	native:Arabic=ar (parent row language)	
-MA-SIL	MAR	Q3408411	en	Sidi Slimane Province	42890026	1380269239	en/42890026.json	english	
-MA-SKH	MAR	Q737483	ar	عمالة الصخيرات تمارة	52444	75325768	ar/52444.json	native:Arabic=ar (parent row language)	
-MA-SKH	MAR	Q737483	en	Skhirate-Témara Prefecture	23726599	1380269315	en/23726599.json	english	
-MA-TAF	MAR	Q15125620	ar	إقليم طرفاية	2089158	77865309	ar/2089158.json	native:Arabic=ar (parent row language)	
-MA-TAF	MAR	Q15125620	en	Tarfaya Province	41510392	1367477376	en/41510392.json	english	
-MA-TAI	MAR	Q2165392	ar	إقليم تاوريرت	52449	78433867	ar/52449.json	native:Arabic=ar (parent row language)	
-MA-TAI	MAR	Q2165392	en	Taourirt Province	23727169	1386420830	en/23727169.json	english	
-MA-TAO	MAR	Q1969671	ar	إقليم تاونات	51841	77865086	ar/51841.json	native:Arabic=ar (parent row language)	
-MA-TAO	MAR	Q1969671	en	Taounate Province	8583354	1386420772	en/8583354.json	english	
-MA-TAR	MAR	Q2092298	ar	إقليم تارودانت	51842	77970677	ar/51842.json	native:Arabic=ar (parent row language)	
-MA-TAR	MAR	Q2092298	en	Taroudant Province	23727263	1390475887	en/23727263.json	english	
-MA-TAT	MAR	Q546437	ar	إقليم طاطا	51844	78510499	ar/51844.json	native:Arabic=ar (parent row language)	
-MA-TAT	MAR	Q546437	en	Tata Province	23727369	1385293408	en/23727369.json	english	
-MA-TAZ	MAR	Q1819589	ar	إقليم تازة	51845	77865067	ar/51845.json	native:Arabic=ar (parent row language)	
-MA-TAZ	MAR	Q1819589	en	Taza Province	23726575	1388145137	en/23726575.json	english	
-MA-TET	MAR	Q1257443	ar	إقليم تطوان	51847	77865117	ar/51847.json	native:Arabic=ar (parent row language)	
-MA-TET	MAR	Q1257443	en	Tétouan Province	23727050	1389343532	en/23727050.json	english	
-MA-TIN	MAR	Q3408414	ar	إقليم تنغير	2089315	77865118	ar/2089315.json	native:Arabic=ar (parent row language)	
-MA-TIN	MAR	Q3408414	en	Tinghir Province	49889595	1386428580	en/49889595.json	english	
-MA-TIZ	MAR	Q2339589	ar	إقليم تزنيت	48501	77865114	ar/48501.json	native:Arabic=ar (parent row language)	
-MA-TIZ	MAR	Q2339589	en	Tiznit Province	23727268	1386612089	en/23727268.json	english	
-MA-TNG	MAR	Q2392485	ar	عمالة طنجة أصيلة	55873	77167221	ar/55873.json	native:Arabic=ar (parent row language)	
-MA-TNG	MAR	Q2392485	en	Tangier-Assilah Prefecture	23726972	1379690405	en/23726972.json	english	
-MA-TNT	MAR	Q972535	ar	إقليم طانطان	51840	77865305	ar/51840.json	native:Arabic=ar (parent row language)	
-MA-TNT	MAR	Q972535	en	Tan-Tan Province	23727362	1379080570	en/23727362.json	english	
-MA-YUS	MAR	Q3408420	ar	إقليم اليوسفية	1055182	77864943	ar/1055182.json	native:Arabic=ar (parent row language)	
-MA-YUS	MAR	Q3408420	en	Youssoufia Province	49889532	1380268579	en/49889532.json	english	
-MA-ZAG	MAR	Q2265471	ar	إقليم زاكورة	418707	77865218	ar/418707.json	native:Arabic=ar (parent row language)	
-MA-ZAG	MAR	Q2265471	en	Zagora Province	23727273	1390218216	en/23727273.json	english	
-PH-ABR	PHL	Q13711	en	Abra (province)	2402209	1381104846	en/2402209.json	english + native:English=en (parent row language)	
-PH-ABR	PHL	Q13711	tl	Abra	4491	2228473	tl/4491.json	native:Filipino=tl (parent row language)	
-PH-AGN	PHL	Q13714	en	Agusan del Norte	267453	1390364780	en/267453.json	english + native:English=en (parent row language)	
-PH-AGN	PHL	Q13714	tl	Agusan del Norte	8390	2205509	tl/8390.json	native:Filipino=tl (parent row language)	
-PH-AGS	PHL	Q13721	en	Agusan del Sur	267456	1388207138	en/267456.json	english + native:English=en (parent row language)	
-PH-AGS	PHL	Q13721	tl	Agusan del Sur	9184	2205511	tl/9184.json	native:Filipino=tl (parent row language)	
-PH-AKL	PHL	Q13723	en	Aklan	266867	1379917769	en/266867.json	english + native:English=en (parent row language)	
-PH-AKL	PHL	Q13723	tl	Aklan	9185	2205571	tl/9185.json	native:Filipino=tl (parent row language)	
-PH-ALB	PHL	Q13726	en	Albay	253167	1389275605	en/253167.json	english + native:English=en (parent row language)	
-PH-ALB	PHL	Q13726	tl	Albay	5751	2226654	tl/5751.json	native:Filipino=tl (parent row language)	
-PH-ANT	PHL	Q13727	en	Antique (province)	266938	1389275728	en/266938.json	english + native:English=en (parent row language)	
-PH-ANT	PHL	Q13727	tl	Antique	9186	2215114	tl/9186.json	native:Filipino=tl (parent row language)	
-PH-APA	PHL	Q13728	en	Apayao	274637	1387252861	en/274637.json	english + native:English=en (parent row language)	
-PH-APA	PHL	Q13728	tl	Apayao	9187	2205529	tl/9187.json	native:Filipino=tl (parent row language)	
-PH-AUR	PHL	Q13730	en	Aurora (province)	261926	1390187410	en/261926.json	english + native:English=en (parent row language)	
-PH-AUR	PHL	Q13730	tl	Aurora (lalawigan)	9189	2205517	tl/9189.json	native:Filipino=tl (parent row language)	
-PH-BAN	PHL	Q13739	en	Bataan	255612	1389275836	en/255612.json	english + native:English=en (parent row language)	
-PH-BAN	PHL	Q13739	tl	Bataan	4839	2205518	tl/4839.json	native:Filipino=tl (parent row language)	
-PH-BAS	PHL	Q13737	en	Basilan	297003	1383962983	en/297003.json	english + native:English=en (parent row language)	
-PH-BAS	PHL	Q13737	tl	Basilan	5276	2205389	tl/5276.json	native:Filipino=tl (parent row language)	
-PH-BEN	PHL	Q13750	en	Benguet	274018	1384911417	en/274018.json	english + native:English=en (parent row language)	
-PH-BEN	PHL	Q13750	tl	Benguet	9545	2205530	tl/9545.json	native:Filipino=tl (parent row language)	
-PH-BIL	PHL	Q13751	en	Biliran	246768	1381570878	en/246768.json	english + native:English=en (parent row language)	
-PH-BIL	PHL	Q13751	tl	Biliran	9546	2205540	tl/9546.json	native:Filipino=tl (parent row language)	
-PH-BOH	PHL	Q13752	en	Bohol	244394	1381851093	en/244394.json	english + native:English=en (parent row language)	
-PH-BOH	PHL	Q13752	tl	Bohol	9547	2205525	tl/9547.json	native:Filipino=tl (parent row language)	
-PH-BTG	PHL	Q13744	en	Batangas	236843	1389195267	en/236843.json	english + native:English=en (parent row language)	
-PH-BTG	PHL	Q13744	tl	Batangas	9168	2205370	tl/9168.json	native:Filipino=tl (parent row language)	
-PH-BTN	PHL	Q13740	en	Batanes	271016	1390372432	en/271016.json	english + native:English=en (parent row language)	
-PH-BTN	PHL	Q13740	tl	Batanes	1751	2243822	tl/1751.json	native:Filipino=tl (parent row language)	
-PH-BUK	PHL	Q13753	en	Bukidnon	261222	1384514646	en/261222.json	english + native:English=en (parent row language)	
-PH-BUK	PHL	Q13753	tl	Bukidnon	9548	2214285	tl/9548.json	native:Filipino=tl (parent row language)	
-PH-BUL	PHL	Q13755	en	Bulacan	252408	1390641924	en/252408.json	english + native:English=en (parent row language)	
-PH-BUL	PHL	Q13755	tl	Bulacan	1710	2205519	tl/1710.json	native:Filipino=tl (parent row language)	
-PH-CAG	PHL	Q13759	en	Cagayan	271064	1390452817	en/271064.json	english + native:English=en (parent row language)	
-PH-CAG	PHL	Q13759	tl	Cagayan	5729	2227956	tl/5729.json	native:Filipino=tl (parent row language)	
-PH-CAM	PHL	Q13769	en	Camiguin	261071	1389011634	en/261071.json	english + native:English=en (parent row language)	
-PH-CAM	PHL	Q13769	tl	Camiguin	9549	2205563	tl/9549.json	native:Filipino=tl (parent row language)	
-PH-CAN	PHL	Q13763	en	Camarines Norte	255885	1388997480	en/255885.json	english + native:English=en (parent row language)	
-PH-CAN	PHL	Q13763	tl	Camarines Norte	4967	2205395	tl/4967.json	native:Filipino=tl (parent row language)	
-PH-CAP	PHL	Q13772	en	Capiz	266940	1389276002	en/266940.json	english + native:English=en (parent row language)	
-PH-CAP	PHL	Q13772	tl	Capiz	9550	2205575	tl/9550.json	native:Filipino=tl (parent row language)	
-PH-CAS	PHL	Q13767	en	Camarines Sur	255883	1388869659	en/255883.json	english + native:English=en (parent row language)	
-PH-CAS	PHL	Q13767	tl	Camarines Sur	4741	2205396	tl/4741.json	native:Filipino=tl (parent row language)	
-PH-CAT	PHL	Q13778	en	Catanduanes	255829	1384900580	en/255829.json	english + native:English=en (parent row language)	
-PH-CAT	PHL	Q13778	tl	Catanduanes	5755	2241448	tl/5755.json	native:Filipino=tl (parent row language)	
-PH-CAV	PHL	Q13785	en	Cavite	213121	1390491158	en/213121.json	english + native:English=en (parent row language)	
-PH-CAV	PHL	Q13785	tl	Kabite	1321	2205365	tl/1321.json	native:Filipino=tl (parent row language)	
-PH-CEB	PHL	Q13786	en	Cebu	160278	1388124175	en/160278.json	english + native:English=en (parent row language)	
-PH-CEB	PHL	Q13786	tl	Cebu	8997	2205526	tl/8997.json	native:Filipino=tl (parent row language)	
-PH-COM	PHL	Q13789	en	Davao de Oro	296993	1383873490	en/296993.json	english + native:English=en (parent row language)	
-PH-COM	PHL	Q13789	tl	Davao de Oro	9551	2205534	tl/9551.json	native:Filipino=tl (parent row language)	
-PH-DAO	PHL	Q13806	en	Davao Oriental	296986	1387096205	en/296986.json	english + native:English=en (parent row language)	
-PH-DAO	PHL	Q13806	tl	Davao Oriental	9592	2205539	tl/9592.json	native:Filipino=tl (parent row language)	
-PH-DAS	PHL	Q13794	en	Davao del Sur	263028	1385490134	en/263028.json	english + native:English=en (parent row language)	
-PH-DAS	PHL	Q13794	tl	Davao del Sur	9591	2244327	tl/9591.json	native:Filipino=tl (parent row language)	
-PH-DAV	PHL	Q13792	en	Davao del Norte	296118	1384514751	en/296118.json	english + native:English=en (parent row language)	
-PH-DAV	PHL	Q13792	tl	Davao del Norte	9553	2205536	tl/9553.json	native:Filipino=tl (parent row language)	
-PH-DIN	PHL	Q13807	en	Dinagat Islands	3185248	1388259619	en/3185248.json	english + native:English=en (parent row language)	
-PH-DIN	PHL	Q13807	tl	Kapuluang Dinagat	18051	2205512	tl/18051.json	native:Filipino=tl (parent row language)	
-PH-DVO	PHL	Q3656379	en	Davao Occidental	38297169	1387085711	en/38297169.json	english + native:English=en (parent row language)	
-PH-DVO	PHL	Q3656379	tl	Davao Occidental	202466	2205538	tl/202466.json	native:Filipino=tl (parent row language)	
-PH-EAS	PHL	Q13809	en	Eastern Samar	284840	1381159978	en/284840.json	english + native:English=en (parent row language)	
-PH-EAS	PHL	Q13809	tl	Silangang Samar	9593	2214246	tl/9593.json	native:Filipino=tl (parent row language)	
-PH-GUI	PHL	Q13810	en	Guimaras	266824	1375542858	en/266824.json	english + native:English=en (parent row language)	
-PH-GUI	PHL	Q13810	tl	Guimaras	9594	2240880	tl/9594.json	native:Filipino=tl (parent row language)	
-PH-IFU	PHL	Q13812	en	Ifugao	274081	1387296661	en/274081.json	english + native:English=en (parent row language)	
-PH-IFU	PHL	Q13812	tl	Ifugao	9595	2205531	tl/9595.json	native:Filipino=tl (parent row language)	
-PH-ILI	PHL	Q13825	en	Iloilo	266805	1389881857	en/266805.json	english + native:English=en (parent row language)	
-PH-ILI	PHL	Q13825	tl	Iloilo	9596	2214254	tl/9596.json	native:Filipino=tl (parent row language)	
-PH-ILN	PHL	Q13813	en	Ilocos Norte	269888	1388991789	en/269888.json	english + native:English=en (parent row language)	
-PH-ILN	PHL	Q13813	tl	Ilocos Norte	1218	2227963	tl/1218.json	native:Filipino=tl (parent row language)	
-PH-ILS	PHL	Q12741	en	Ilocos Sur	269894	1389925268	en/269894.json	english + native:English=en (parent row language)	
-PH-ILS	PHL	Q12741	tl	Ilocos Sur	4848	2205547	tl/4848.json	native:Filipino=tl (parent row language)	
-PH-ISA	PHL	Q13826	en	Isabela (province)	271106	1390851603	en/271106.json	english + native:English=en (parent row language)	
-PH-ISA	PHL	Q13826	tl	Isabela (lalawigan)	9597	2205401	tl/9597.json	native:Filipino=tl (parent row language)	
-PH-KAL	PHL	Q13827	en	Kalinga (province)	274643	1387501662	en/274643.json	english + native:English=en (parent row language)	
-PH-KAL	PHL	Q13827	tl	Kalinga	9598	2205532	tl/9598.json	native:Filipino=tl (parent row language)	
-PH-LAG	PHL	Q13840	en	Laguna (province)	216776	1389866340	en/216776.json	english + native:English=en (parent row language)	
-PH-LAG	PHL	Q13840	tl	Laguna	9599	2236654	tl/9599.json	native:Filipino=tl (parent row language)	
-PH-LAN	PHL	Q13841	en	Lanao del Norte	260940	1376815291	en/260940.json	english + native:English=en (parent row language)	
-PH-LAN	PHL	Q13841	tl	Lanao del Norte	9603	2205564	tl/9603.json	native:Filipino=tl (parent row language)	
-PH-LAS	PHL	Q13843	en	Lanao del Sur	297370	1379446594	en/297370.json	english + native:English=en (parent row language)	
-PH-LAS	PHL	Q13843	tl	Lanao del Sur	9043	2205390	tl/9043.json	native:Filipino=tl (parent row language)	
-PH-LEY	PHL	Q13844	en	Leyte (province)	245296	1388843634	en/245296.json	english + native:English=en (parent row language)	
-PH-LEY	PHL	Q13844	tl	Leyte	9606	2214247	tl/9606.json	native:Filipino=tl (parent row language)	
-PH-LUN	PHL	Q13829	en	La Union	269897	1390009341	en/269897.json	english + native:English=en (parent row language)	
-PH-LUN	PHL	Q13829	tl	La Union	3310	2241701	tl/3310.json	native:Filipino=tl (parent row language)	
-PH-MAD	PHL	Q13846	en	Marinduque	240466	1390196899	en/240466.json	english + native:English=en (parent row language)	
-PH-MAD	PHL	Q13846	tl	Marinduque	9893	2205553	tl/9893.json	native:Filipino=tl (parent row language)	
-PH-MAS	PHL	Q13847	en	Masbate	255817	1388235822	en/255817.json	english + native:English=en (parent row language)	
-PH-MAS	PHL	Q13847	tl	Masbate	9129	2205397	tl/9129.json	native:Filipino=tl (parent row language)	
-PH-MDC	PHL	Q13867	en	Occidental Mindoro	261951	1379920720	en/261951.json	english + native:English=en (parent row language)	
-PH-MDC	PHL	Q13867	tl	Occidental Mindoro	9878	2205554	tl/9878.json	native:Filipino=tl (parent row language)	
-PH-MDR	PHL	Q13868	en	Oriental Mindoro	261948	1389727241	en/261948.json	english + native:English=en (parent row language)	
-PH-MDR	PHL	Q13868	tl	Oriental Mindoro	10168	2205555	tl/10168.json	native:Filipino=tl (parent row language)	
-PH-MGN	PHL	Q114019739	en	Maguindanao del Norte	67871247	1388301503	en/67871247.json	english + native:English=en (parent row language)	
-PH-MGN	PHL	Q114019739	tl	Maguindanao del Norte	320147	2205391	tl/320147.json	native:Filipino=tl (parent row language)	
-PH-MGS	PHL	Q114019748	en	Maguindanao del Sur	67871248	1389790159	en/67871248.json	english + native:English=en (parent row language)	
-PH-MGS	PHL	Q114019748	tl	Maguindanao del Sur	320148	2205392	tl/320148.json	native:Filipino=tl (parent row language)	
-PH-MOU	PHL	Q13861	en	Mountain Province	274625	1387716351	en/274625.json	english + native:English=en (parent row language)	
-PH-MOU	PHL	Q13861	tl	Lalawigang Bulubundukin	10028	2229959	tl/10028.json	native:Filipino=tl (parent row language)	
-PH-MSC	PHL	Q13857	en	Misamis Occidental	260936	1381330438	en/260936.json	english + native:English=en (parent row language)	
-PH-MSC	PHL	Q13857	tl	Misamis Occidental	10002	2205565	tl/10002.json	native:Filipino=tl (parent row language)	
-PH-MSR	PHL	Q13860	en	Misamis Oriental	261058	1389150580	en/261058.json	english + native:English=en (parent row language)	
-PH-MSR	PHL	Q13860	tl	Misamis Oriental	10004	2205566	tl/10004.json	native:Filipino=tl (parent row language)	
-PH-NCO	PHL	Q13791	en	Cotabato	297394	1376570030	en/297394.json	english + native:English=en (parent row language)	
-PH-NCO	PHL	Q13791	tl	Cotabato (lalawigan)	9552	2214257	tl/9552.json	native:Filipino=tl (parent row language)	
-PH-NEC	PHL	Q13862	en	Negros Occidental	266813	1383733584	en/266813.json	english + native:English=en (parent row language)	
-PH-NEC	PHL	Q13862	tl	Negros Occidental	7770	2214253	tl/7770.json	native:Filipino=tl (parent row language)	
-PH-NER	PHL	Q13863	en	Negros Oriental	261980	1387968588	en/261980.json	english + native:English=en (parent row language)	
-PH-NER	PHL	Q13863	tl	Negros Oriental	10045	2205560	tl/10045.json	native:Filipino=tl (parent row language)	
-PH-NSA	PHL	Q13864	en	Northern Samar	284836	1381164106	en/284836.json	english + native:English=en (parent row language)	
-PH-NSA	PHL	Q13864	tl	Hilagang Samar	1708	2205543	tl/1708.json	native:Filipino=tl (parent row language)	
-PH-NUE	PHL	Q13865	en	Nueva Ecija	255648	1390650780	en/255648.json	english + native:English=en (parent row language)	
-PH-NUE	PHL	Q13865	tl	Nueva Ecija	10160	2239600	tl/10160.json	native:Filipino=tl (parent row language)	
-PH-NUV	PHL	Q13866	en	Nueva Vizcaya	271109	1381412292	en/271109.json	english + native:English=en (parent row language)	
-PH-NUV	PHL	Q13866	tl	Nueva Vizcaya	5719	2205402	tl/5719.json	native:Filipino=tl (parent row language)	
-PH-PAM	PHL	Q13870	en	Pampanga	255602	1390656613	en/255602.json	english + native:English=en (parent row language)	
-PH-PAM	PHL	Q13870	tl	Pampanga	10218	2242470	tl/10218.json	native:Filipino=tl (parent row language)	
-PH-PAN	PHL	Q13871	en	Pangasinan	1691800	1390021858	en/1691800.json	english + native:English=en (parent row language)	
-PH-PAN	PHL	Q13871	tl	Pangasinan	5830	2244547	tl/5830.json	native:Filipino=tl (parent row language)	
-PH-PLW	PHL	Q13869	en	Palawan	240395	1389446516	en/240395.json	english + native:English=en (parent row language)	
-PH-PLW	PHL	Q13869	tl	Palawan	10217	2214244	tl/10217.json	native:Filipino=tl (parent row language)	
-PH-QUE	PHL	Q13872	en	Quezon	21076638	1390202690	en/21076638.json	english + native:English=en (parent row language)	
-PH-QUE	PHL	Q13872	tl	Quezon	640	2205368	tl/640.json	native:Filipino=tl (parent row language)	
-PH-QUI	PHL	Q13873	en	Quirino	271114	1382882152	en/271114.json	english + native:English=en (parent row language)	
-PH-QUI	PHL	Q13873	tl	Quirino	1120	2239850	tl/1120.json	native:Filipino=tl (parent row language)	
-PH-RIZ	PHL	Q13874	en	Rizal (province)	232458	1389026686	en/232458.json	english + native:English=en (parent row language)	
-PH-RIZ	PHL	Q13874	tl	Rizal	639	2218871	tl/639.json	native:Filipino=tl (parent row language)	
-PH-ROM	PHL	Q13875	en	Romblon	240407	1380216313	en/240407.json	english + native:English=en (parent row language)	
-PH-ROM	PHL	Q13875	tl	Romblon	10242	2205557	tl/10242.json	native:Filipino=tl (parent row language)	
-PH-SAR	PHL	Q13877	en	Sarangani	297388	1381866527	en/297388.json	english + native:English=en (parent row language)	
-PH-SAR	PHL	Q13877	tl	Sarangani	1323	2215761	tl/1323.json	native:Filipino=tl (parent row language)	
-PH-SCO	PHL	Q13882	en	South Cotabato	297377	1390462829	en/297377.json	english + native:English=en (parent row language)	
-PH-SCO	PHL	Q13882	tl	Timog Cotabato	10192	2205569	tl/10192.json	native:Filipino=tl (parent row language)	
-PH-SIG	PHL	Q13879	en	Siquijor	244520	1383196423	en/244520.json	english + native:English=en (parent row language)	
-PH-SIG	PHL	Q13879	tl	Siquijor	10270	2205561	tl/10270.json	native:Filipino=tl (parent row language)	
-PH-SLE	PHL	Q13884	en	Southern Leyte	246347	1381016588	en/246347.json	english + native:English=en (parent row language)	
-PH-SLE	PHL	Q13884	tl	Katimugang Leyte	10313	2205545	tl/10313.json	native:Filipino=tl (parent row language)	
-PH-SLU	PHL	Q13887	en	Sulu	297092	1383724997	en/297092.json	english + native:English=en (parent row language)	
-PH-SLU	PHL	Q13887	tl	Sulu	9045	2205579	tl/9045.json	native:Filipino=tl (parent row language)	
-PH-SOR	PHL	Q13881	en	Sorsogon	255812	1388291207	en/255812.json	english + native:English=en (parent row language)	
-PH-SOR	PHL	Q13881	tl	Sorsogon	10247	2242025	tl/10247.json	native:Filipino=tl (parent row language)	
-PH-SUK	PHL	Q13885	en	Sultan Kudarat	297384	1383391636	en/297384.json	english + native:English=en (parent row language)	
-PH-SUK	PHL	Q13885	tl	Sultan Kudarat	10432	2205570	tl/10432.json	native:Filipino=tl (parent row language)	
-PH-SUN	PHL	Q13889	en	Surigao del Norte	267461	1388259440	en/267461.json	english + native:English=en (parent row language)	
-PH-SUN	PHL	Q13889	tl	Surigao del Norte	10589	2240040	tl/10589.json	native:Filipino=tl (parent row language)	
-PH-SUR	PHL	Q13891	en	Surigao del Sur	267469	1382434107	en/267469.json	english + native:English=en (parent row language)	
-PH-SUR	PHL	Q13891	tl	Surigao del Sur	10590	2205516	tl/10590.json	native:Filipino=tl (parent row language)	
-PH-TAR	PHL	Q13892	en	Tarlac	255631	1389789879	en/255631.json	english + native:English=en (parent row language)	
-PH-TAR	PHL	Q13892	tl	Tarlac	10597	2238139	tl/10597.json	native:Filipino=tl (parent row language)	
-PH-TAW	PHL	Q13893	en	Tawi-Tawi	297097	1380759276	en/297097.json	english + native:English=en (parent row language)	
-PH-TAW	PHL	Q13893	tl	Tawi-Tawi	9046	2205393	tl/9046.json	native:Filipino=tl (parent row language)	
-PH-WSA	PHL	Q13876	en	Samar (province)	284843	1383404981	en/284843.json	english + native:English=en (parent row language)	
-PH-WSA	PHL	Q13876	tl	Samar (lalawigan)	10245	2205544	tl/10245.json	native:Filipino=tl (parent row language)	
-PH-ZAN	PHL	Q13899	en	Zamboanga del Norte	256093	1379919297	en/256093.json	english + native:English=en (parent row language)	
-PH-ZAN	PHL	Q13899	tl	Zamboanga del Norte	10598	2242625	tl/10598.json	native:Filipino=tl (parent row language)	
-PH-ZAS	PHL	Q13900	en	Zamboanga del Sur	256096	1381231602	en/256096.json	english + native:English=en (parent row language)	
-PH-ZAS	PHL	Q13900	tl	Zamboanga del Sur	10599	2236577	tl/10599.json	native:Filipino=tl (parent row language)	
-PH-ZMB	PHL	Q13895	en	Zambales	255626	1390656365	en/255626.json	english + native:English=en (parent row language)	
-PH-ZMB	PHL	Q13895	tl	Zambales	10600	2209779	tl/10600.json	native:Filipino=tl (parent row language)	
-PH-ZSI	PHL	Q13902	en	Zamboanga Sibugay	260803	1379919283	en/260803.json	english + native:English=en (parent row language)	
-PH-ZSI	PHL	Q13902	tl	Zamboanga Sibugay	2215	2205582	tl/2215.json	native:Filipino=tl (parent row language)	
+MA-OUJ	MAR	Q1734717	ar	عمالة وجدة أنكاد	52438	69448372	ar/52438.json	native:Arabic=ar (parent row language)	cited
+MA-OUJ	MAR	Q1734717	en	Oujda-Angad Prefecture	47662722	1380269003	en/47662722.json	english	cited
+MA-OUZ	MAR	Q3408330	ar	إقليم وزان	987427	77865731	ar/987427.json	native:Arabic=ar (parent row language)	cited
+MA-OUZ	MAR	Q3408330	en	Ouezzane Province	49276349	1380612650	en/49276349.json	english	cited
+MA-RAB	MAR	Q966104	ar	عمالة الرباط	52439	74918773	ar/52439.json	native:Arabic=ar (parent row language)	cited
+MA-REH	MAR	Q3408399	ar	إقليم الرحامنة	771322	77864798	ar/771322.json	native:Arabic=ar (parent row language)	cited
+MA-REH	MAR	Q3408399	en	Rehamna Province	49410948	1380268414	en/49410948.json	english	cited
+MA-SAF	MAR	Q637778	ar	إقليم آسفي	51312	77864576	ar/51312.json	native:Arabic=ar (parent row language)	cited
+MA-SAF	MAR	Q637778	en	Safi Province	23725990	1386935471	en/23725990.json	english	cited
+MA-SAL	MAR	Q1611786	ar	عمالة سلا	52440	75759413	ar/52440.json	native:Arabic=ar (parent row language)	cited
+MA-SEF	MAR	Q1969535	ar	إقليم صفرو	51837	77865298	ar/51837.json	native:Arabic=ar (parent row language)	cited
+MA-SEF	MAR	Q1969535	en	Sefrou Province	12943490	1381657073	en/12943490.json	english	cited
+MA-SET	MAR	Q1523840	ar	إقليم سطات	586098	77865232	ar/586098.json	native:Arabic=ar (parent row language)	cited
+MA-SET	MAR	Q1523840	en	Settat Province	23725771	1380267821	en/23725771.json	english	cited
+MA-SIB	MAR	Q3408408	ar	إقليم سيدي بنور	2088730	77865249	ar/2088730.json	native:Arabic=ar (parent row language)	cited
+MA-SIB	MAR	Q3408408	en	Sidi Bennour Province	49889383	1390070264	en/49889383.json	english	cited
+MA-SIF	MAR	Q2672941	ar	إقليم سيدي إفني	884654	77865245	ar/884654.json	native:Arabic=ar (parent row language)	cited
+MA-SIF	MAR	Q2672941	en	Sidi Ifni Province	29497670	1386636341	en/29497670.json	english	cited
+MA-SIK	MAR	Q1969542	ar	إقليم سيدي قاسم	51838	77865254	ar/51838.json	native:Arabic=ar (parent row language)	cited
+MA-SIK	MAR	Q1969542	en	Sidi Kacem Province	23726703	1380269190	en/23726703.json	english	cited
+MA-SIL	MAR	Q3408411	ar	إقليم سيدي سليمان	1002965	77865253	ar/1002965.json	native:Arabic=ar (parent row language)	cited
+MA-SIL	MAR	Q3408411	en	Sidi Slimane Province	42890026	1380269239	en/42890026.json	english	cited
+MA-SKH	MAR	Q737483	ar	عمالة الصخيرات تمارة	52444	75325768	ar/52444.json	native:Arabic=ar (parent row language)	cited
+MA-SKH	MAR	Q737483	en	Skhirate-Témara Prefecture	23726599	1380269315	en/23726599.json	english	cited
+MA-TAF	MAR	Q15125620	ar	إقليم طرفاية	2089158	77865309	ar/2089158.json	native:Arabic=ar (parent row language)	cited
+MA-TAF	MAR	Q15125620	en	Tarfaya Province	41510392	1367477376	en/41510392.json	english	cited
+MA-TAI	MAR	Q2165392	ar	إقليم تاوريرت	52449	78433867	ar/52449.json	native:Arabic=ar (parent row language)	cited
+MA-TAI	MAR	Q2165392	en	Taourirt Province	23727169	1386420830	en/23727169.json	english	cited
+MA-TAO	MAR	Q1969671	ar	إقليم تاونات	51841	77865086	ar/51841.json	native:Arabic=ar (parent row language)	cited
+MA-TAO	MAR	Q1969671	en	Taounate Province	8583354	1386420772	en/8583354.json	english	cited
+MA-TAR	MAR	Q2092298	ar	إقليم تارودانت	51842	77970677	ar/51842.json	native:Arabic=ar (parent row language)	cited
+MA-TAR	MAR	Q2092298	en	Taroudant Province	23727263	1390475887	en/23727263.json	english	cited
+MA-TAT	MAR	Q546437	ar	إقليم طاطا	51844	78510499	ar/51844.json	native:Arabic=ar (parent row language)	cited
+MA-TAT	MAR	Q546437	en	Tata Province	23727369	1385293408	en/23727369.json	english	cited
+MA-TAZ	MAR	Q1819589	ar	إقليم تازة	51845	77865067	ar/51845.json	native:Arabic=ar (parent row language)	cited
+MA-TAZ	MAR	Q1819589	en	Taza Province	23726575	1388145137	en/23726575.json	english	cited
+MA-TET	MAR	Q1257443	ar	إقليم تطوان	51847	77865117	ar/51847.json	native:Arabic=ar (parent row language)	cited
+MA-TET	MAR	Q1257443	en	Tétouan Province	23727050	1389343532	en/23727050.json	english	cited
+MA-TIN	MAR	Q3408414	ar	إقليم تنغير	2089315	77865118	ar/2089315.json	native:Arabic=ar (parent row language)	cited
+MA-TIN	MAR	Q3408414	en	Tinghir Province	49889595	1386428580	en/49889595.json	english	cited
+MA-TIZ	MAR	Q2339589	ar	إقليم تزنيت	48501	77865114	ar/48501.json	native:Arabic=ar (parent row language)	cited
+MA-TIZ	MAR	Q2339589	en	Tiznit Province	23727268	1386612089	en/23727268.json	english	cited
+MA-TNG	MAR	Q2392485	ar	عمالة طنجة أصيلة	55873	77167221	ar/55873.json	native:Arabic=ar (parent row language)	cited
+MA-TNG	MAR	Q2392485	en	Tangier-Assilah Prefecture	23726972	1379690405	en/23726972.json	english	cited
+MA-TNT	MAR	Q972535	ar	إقليم طانطان	51840	77865305	ar/51840.json	native:Arabic=ar (parent row language)	cited
+MA-TNT	MAR	Q972535	en	Tan-Tan Province	23727362	1379080570	en/23727362.json	english	cited
+MA-YUS	MAR	Q3408420	ar	إقليم اليوسفية	1055182	77864943	ar/1055182.json	native:Arabic=ar (parent row language)	cited
+MA-YUS	MAR	Q3408420	en	Youssoufia Province	49889532	1380268579	en/49889532.json	english	cited
+MA-ZAG	MAR	Q2265471	ar	إقليم زاكورة	418707	77865218	ar/418707.json	native:Arabic=ar (parent row language)	cited
+MA-ZAG	MAR	Q2265471	en	Zagora Province	23727273	1390218216	en/23727273.json	english	cited
+PH-ABR	PHL	Q13711	en	Abra (province)	2402209	1381104846	en/2402209.json	english + native:English=en (parent row language)	cited
+PH-ABR	PHL	Q13711	tl	Abra	4491	2228473	tl/4491.json	native:Filipino=tl (parent row language)	cited
+PH-AGN	PHL	Q13714	en	Agusan del Norte	267453	1390364780	en/267453.json	english + native:English=en (parent row language)	cited
+PH-AGN	PHL	Q13714	tl	Agusan del Norte	8390	2205509	tl/8390.json	native:Filipino=tl (parent row language)	cited
+PH-AGS	PHL	Q13721	en	Agusan del Sur	267456	1388207138	en/267456.json	english + native:English=en (parent row language)	cited
+PH-AGS	PHL	Q13721	tl	Agusan del Sur	9184	2205511	tl/9184.json	native:Filipino=tl (parent row language)	cited
+PH-AKL	PHL	Q13723	en	Aklan	266867	1379917769	en/266867.json	english + native:English=en (parent row language)	cited
+PH-AKL	PHL	Q13723	tl	Aklan	9185	2205571	tl/9185.json	native:Filipino=tl (parent row language)	cited
+PH-ALB	PHL	Q13726	en	Albay	253167	1389275605	en/253167.json	english + native:English=en (parent row language)	cited
+PH-ALB	PHL	Q13726	tl	Albay	5751	2226654	tl/5751.json	native:Filipino=tl (parent row language)	cited
+PH-ANT	PHL	Q13727	en	Antique (province)	266938	1389275728	en/266938.json	english + native:English=en (parent row language)	cited
+PH-ANT	PHL	Q13727	tl	Antique	9186	2215114	tl/9186.json	native:Filipino=tl (parent row language)	cited
+PH-APA	PHL	Q13728	en	Apayao	274637	1387252861	en/274637.json	english + native:English=en (parent row language)	cited
+PH-APA	PHL	Q13728	tl	Apayao	9187	2205529	tl/9187.json	native:Filipino=tl (parent row language)	cited
+PH-AUR	PHL	Q13730	en	Aurora (province)	261926	1390187410	en/261926.json	english + native:English=en (parent row language)	cited
+PH-AUR	PHL	Q13730	tl	Aurora (lalawigan)	9189	2205517	tl/9189.json	native:Filipino=tl (parent row language)	cited
+PH-BAN	PHL	Q13739	en	Bataan	255612	1389275836	en/255612.json	english + native:English=en (parent row language)	cited
+PH-BAN	PHL	Q13739	tl	Bataan	4839	2205518	tl/4839.json	native:Filipino=tl (parent row language)	cited
+PH-BAS	PHL	Q13737	en	Basilan	297003	1383962983	en/297003.json	english + native:English=en (parent row language)	cited
+PH-BAS	PHL	Q13737	tl	Basilan	5276	2205389	tl/5276.json	native:Filipino=tl (parent row language)	cited
+PH-BEN	PHL	Q13750	en	Benguet	274018	1384911417	en/274018.json	english + native:English=en (parent row language)	cited
+PH-BEN	PHL	Q13750	tl	Benguet	9545	2205530	tl/9545.json	native:Filipino=tl (parent row language)	cited
+PH-BIL	PHL	Q13751	en	Biliran	246768	1381570878	en/246768.json	english + native:English=en (parent row language)	cited
+PH-BIL	PHL	Q13751	tl	Biliran	9546	2205540	tl/9546.json	native:Filipino=tl (parent row language)	cited
+PH-BOH	PHL	Q13752	en	Bohol	244394	1381851093	en/244394.json	english + native:English=en (parent row language)	cited
+PH-BOH	PHL	Q13752	tl	Bohol	9547	2205525	tl/9547.json	native:Filipino=tl (parent row language)	cited
+PH-BTG	PHL	Q13744	en	Batangas	236843	1389195267	en/236843.json	english + native:English=en (parent row language)	cited
+PH-BTG	PHL	Q13744	tl	Batangas	9168	2205370	tl/9168.json	native:Filipino=tl (parent row language)	cited
+PH-BTN	PHL	Q13740	en	Batanes	271016	1390372432	en/271016.json	english + native:English=en (parent row language)	cited
+PH-BTN	PHL	Q13740	tl	Batanes	1751	2243822	tl/1751.json	native:Filipino=tl (parent row language)	cited
+PH-BUK	PHL	Q13753	en	Bukidnon	261222	1384514646	en/261222.json	english + native:English=en (parent row language)	cited
+PH-BUK	PHL	Q13753	tl	Bukidnon	9548	2214285	tl/9548.json	native:Filipino=tl (parent row language)	cited
+PH-BUL	PHL	Q13755	en	Bulacan	252408	1390641924	en/252408.json	english + native:English=en (parent row language)	cited
+PH-BUL	PHL	Q13755	tl	Bulacan	1710	2205519	tl/1710.json	native:Filipino=tl (parent row language)	cited
+PH-CAG	PHL	Q13759	en	Cagayan	271064	1390452817	en/271064.json	english + native:English=en (parent row language)	cited
+PH-CAG	PHL	Q13759	tl	Cagayan	5729	2227956	tl/5729.json	native:Filipino=tl (parent row language)	cited
+PH-CAM	PHL	Q13769	en	Camiguin	261071	1389011634	en/261071.json	english + native:English=en (parent row language)	cited
+PH-CAM	PHL	Q13769	tl	Camiguin	9549	2205563	tl/9549.json	native:Filipino=tl (parent row language)	cited
+PH-CAN	PHL	Q13763	en	Camarines Norte	255885	1388997480	en/255885.json	english + native:English=en (parent row language)	cited
+PH-CAN	PHL	Q13763	tl	Camarines Norte	4967	2205395	tl/4967.json	native:Filipino=tl (parent row language)	cited
+PH-CAP	PHL	Q13772	en	Capiz	266940	1389276002	en/266940.json	english + native:English=en (parent row language)	cited
+PH-CAP	PHL	Q13772	tl	Capiz	9550	2205575	tl/9550.json	native:Filipino=tl (parent row language)	cited
+PH-CAS	PHL	Q13767	en	Camarines Sur	255883	1388869659	en/255883.json	english + native:English=en (parent row language)	cited
+PH-CAS	PHL	Q13767	tl	Camarines Sur	4741	2205396	tl/4741.json	native:Filipino=tl (parent row language)	cited
+PH-CAT	PHL	Q13778	en	Catanduanes	255829	1384900580	en/255829.json	english + native:English=en (parent row language)	cited
+PH-CAT	PHL	Q13778	tl	Catanduanes	5755	2241448	tl/5755.json	native:Filipino=tl (parent row language)	cited
+PH-CAV	PHL	Q13785	en	Cavite	213121	1390491158	en/213121.json	english + native:English=en (parent row language)	cited
+PH-CAV	PHL	Q13785	tl	Kabite	1321	2205365	tl/1321.json	native:Filipino=tl (parent row language)	cited
+PH-CEB	PHL	Q13786	en	Cebu	160278	1388124175	en/160278.json	english + native:English=en (parent row language)	cited
+PH-CEB	PHL	Q13786	tl	Cebu	8997	2205526	tl/8997.json	native:Filipino=tl (parent row language)	cited
+PH-COM	PHL	Q13789	en	Davao de Oro	296993	1383873490	en/296993.json	english + native:English=en (parent row language)	cited
+PH-COM	PHL	Q13789	tl	Davao de Oro	9551	2205534	tl/9551.json	native:Filipino=tl (parent row language)	cited
+PH-DAO	PHL	Q13806	en	Davao Oriental	296986	1387096205	en/296986.json	english + native:English=en (parent row language)	cited
+PH-DAO	PHL	Q13806	tl	Davao Oriental	9592	2205539	tl/9592.json	native:Filipino=tl (parent row language)	cited
+PH-DAS	PHL	Q13794	en	Davao del Sur	263028	1385490134	en/263028.json	english + native:English=en (parent row language)	cited
+PH-DAS	PHL	Q13794	tl	Davao del Sur	9591	2244327	tl/9591.json	native:Filipino=tl (parent row language)	cited
+PH-DAV	PHL	Q13792	en	Davao del Norte	296118	1384514751	en/296118.json	english + native:English=en (parent row language)	cited
+PH-DAV	PHL	Q13792	tl	Davao del Norte	9553	2205536	tl/9553.json	native:Filipino=tl (parent row language)	cited
+PH-DIN	PHL	Q13807	en	Dinagat Islands	3185248	1388259619	en/3185248.json	english + native:English=en (parent row language)	cited
+PH-DIN	PHL	Q13807	tl	Kapuluang Dinagat	18051	2205512	tl/18051.json	native:Filipino=tl (parent row language)	cited
+PH-DVO	PHL	Q3656379	en	Davao Occidental	38297169	1387085711	en/38297169.json	english + native:English=en (parent row language)	cited
+PH-DVO	PHL	Q3656379	tl	Davao Occidental	202466	2205538	tl/202466.json	native:Filipino=tl (parent row language)	cited
+PH-EAS	PHL	Q13809	en	Eastern Samar	284840	1381159978	en/284840.json	english + native:English=en (parent row language)	cited
+PH-EAS	PHL	Q13809	tl	Silangang Samar	9593	2214246	tl/9593.json	native:Filipino=tl (parent row language)	cited
+PH-GUI	PHL	Q13810	en	Guimaras	266824	1375542858	en/266824.json	english + native:English=en (parent row language)	cited
+PH-GUI	PHL	Q13810	tl	Guimaras	9594	2240880	tl/9594.json	native:Filipino=tl (parent row language)	cited
+PH-IFU	PHL	Q13812	en	Ifugao	274081	1387296661	en/274081.json	english + native:English=en (parent row language)	cited
+PH-IFU	PHL	Q13812	tl	Ifugao	9595	2205531	tl/9595.json	native:Filipino=tl (parent row language)	cited
+PH-ILI	PHL	Q13825	en	Iloilo	266805	1389881857	en/266805.json	english + native:English=en (parent row language)	cited
+PH-ILI	PHL	Q13825	tl	Iloilo	9596	2214254	tl/9596.json	native:Filipino=tl (parent row language)	cited
+PH-ILN	PHL	Q13813	en	Ilocos Norte	269888	1388991789	en/269888.json	english + native:English=en (parent row language)	cited
+PH-ILN	PHL	Q13813	tl	Ilocos Norte	1218	2227963	tl/1218.json	native:Filipino=tl (parent row language)	cited
+PH-ILS	PHL	Q12741	en	Ilocos Sur	269894	1389925268	en/269894.json	english + native:English=en (parent row language)	cited
+PH-ILS	PHL	Q12741	tl	Ilocos Sur	4848	2205547	tl/4848.json	native:Filipino=tl (parent row language)	cited
+PH-ISA	PHL	Q13826	en	Isabela (province)	271106	1390851603	en/271106.json	english + native:English=en (parent row language)	cited
+PH-ISA	PHL	Q13826	tl	Isabela (lalawigan)	9597	2205401	tl/9597.json	native:Filipino=tl (parent row language)	cited
+PH-KAL	PHL	Q13827	en	Kalinga (province)	274643	1387501662	en/274643.json	english + native:English=en (parent row language)	cited
+PH-KAL	PHL	Q13827	tl	Kalinga	9598	2205532	tl/9598.json	native:Filipino=tl (parent row language)	cited
+PH-LAG	PHL	Q13840	en	Laguna (province)	216776	1389866340	en/216776.json	english + native:English=en (parent row language)	cited
+PH-LAG	PHL	Q13840	tl	Laguna	9599	2236654	tl/9599.json	native:Filipino=tl (parent row language)	cited
+PH-LAN	PHL	Q13841	en	Lanao del Norte	260940	1376815291	en/260940.json	english + native:English=en (parent row language)	cited
+PH-LAN	PHL	Q13841	tl	Lanao del Norte	9603	2205564	tl/9603.json	native:Filipino=tl (parent row language)	cited
+PH-LAS	PHL	Q13843	en	Lanao del Sur	297370	1379446594	en/297370.json	english + native:English=en (parent row language)	cited
+PH-LAS	PHL	Q13843	tl	Lanao del Sur	9043	2205390	tl/9043.json	native:Filipino=tl (parent row language)	cited
+PH-LEY	PHL	Q13844	en	Leyte (province)	245296	1388843634	en/245296.json	english + native:English=en (parent row language)	cited
+PH-LEY	PHL	Q13844	tl	Leyte	9606	2214247	tl/9606.json	native:Filipino=tl (parent row language)	cited
+PH-LUN	PHL	Q13829	en	La Union	269897	1390009341	en/269897.json	english + native:English=en (parent row language)	cited
+PH-LUN	PHL	Q13829	tl	La Union	3310	2241701	tl/3310.json	native:Filipino=tl (parent row language)	cited
+PH-MAD	PHL	Q13846	en	Marinduque	240466	1390196899	en/240466.json	english + native:English=en (parent row language)	cited
+PH-MAD	PHL	Q13846	tl	Marinduque	9893	2205553	tl/9893.json	native:Filipino=tl (parent row language)	cited
+PH-MAS	PHL	Q13847	en	Masbate	255817	1388235822	en/255817.json	english + native:English=en (parent row language)	cited
+PH-MAS	PHL	Q13847	tl	Masbate	9129	2205397	tl/9129.json	native:Filipino=tl (parent row language)	cited
+PH-MDC	PHL	Q13867	en	Occidental Mindoro	261951	1379920720	en/261951.json	english + native:English=en (parent row language)	cited
+PH-MDC	PHL	Q13867	tl	Occidental Mindoro	9878	2205554	tl/9878.json	native:Filipino=tl (parent row language)	cited
+PH-MDR	PHL	Q13868	en	Oriental Mindoro	261948	1389727241	en/261948.json	english + native:English=en (parent row language)	cited
+PH-MDR	PHL	Q13868	tl	Oriental Mindoro	10168	2205555	tl/10168.json	native:Filipino=tl (parent row language)	cited
+PH-MGN	PHL	Q114019739	en	Maguindanao del Norte	67871247	1388301503	en/67871247.json	english + native:English=en (parent row language)	cited
+PH-MGN	PHL	Q114019739	tl	Maguindanao del Norte	320147	2205391	tl/320147.json	native:Filipino=tl (parent row language)	cited
+PH-MGS	PHL	Q114019748	en	Maguindanao del Sur	67871248	1389790159	en/67871248.json	english + native:English=en (parent row language)	cited
+PH-MGS	PHL	Q114019748	tl	Maguindanao del Sur	320148	2205392	tl/320148.json	native:Filipino=tl (parent row language)	cited
+PH-MOU	PHL	Q13861	en	Mountain Province	274625	1387716351	en/274625.json	english + native:English=en (parent row language)	cited
+PH-MOU	PHL	Q13861	tl	Lalawigang Bulubundukin	10028	2229959	tl/10028.json	native:Filipino=tl (parent row language)	cited
+PH-MSC	PHL	Q13857	en	Misamis Occidental	260936	1381330438	en/260936.json	english + native:English=en (parent row language)	cited
+PH-MSC	PHL	Q13857	tl	Misamis Occidental	10002	2205565	tl/10002.json	native:Filipino=tl (parent row language)	cited
+PH-MSR	PHL	Q13860	en	Misamis Oriental	261058	1389150580	en/261058.json	english + native:English=en (parent row language)	cited
+PH-MSR	PHL	Q13860	tl	Misamis Oriental	10004	2205566	tl/10004.json	native:Filipino=tl (parent row language)	cited
+PH-NCO	PHL	Q13791	en	Cotabato	297394	1376570030	en/297394.json	english + native:English=en (parent row language)	cited
+PH-NCO	PHL	Q13791	tl	Cotabato (lalawigan)	9552	2214257	tl/9552.json	native:Filipino=tl (parent row language)	cited
+PH-NEC	PHL	Q13862	en	Negros Occidental	266813	1383733584	en/266813.json	english + native:English=en (parent row language)	cited
+PH-NEC	PHL	Q13862	tl	Negros Occidental	7770	2214253	tl/7770.json	native:Filipino=tl (parent row language)	cited
+PH-NER	PHL	Q13863	en	Negros Oriental	261980	1387968588	en/261980.json	english + native:English=en (parent row language)	cited
+PH-NER	PHL	Q13863	tl	Negros Oriental	10045	2205560	tl/10045.json	native:Filipino=tl (parent row language)	cited
+PH-NSA	PHL	Q13864	en	Northern Samar	284836	1381164106	en/284836.json	english + native:English=en (parent row language)	cited
+PH-NSA	PHL	Q13864	tl	Hilagang Samar	1708	2205543	tl/1708.json	native:Filipino=tl (parent row language)	cited
+PH-NUE	PHL	Q13865	en	Nueva Ecija	255648	1390650780	en/255648.json	english + native:English=en (parent row language)	cited
+PH-NUE	PHL	Q13865	tl	Nueva Ecija	10160	2239600	tl/10160.json	native:Filipino=tl (parent row language)	cited
+PH-NUV	PHL	Q13866	en	Nueva Vizcaya	271109	1381412292	en/271109.json	english + native:English=en (parent row language)	cited
+PH-NUV	PHL	Q13866	tl	Nueva Vizcaya	5719	2205402	tl/5719.json	native:Filipino=tl (parent row language)	cited
+PH-PAM	PHL	Q13870	en	Pampanga	255602	1390656613	en/255602.json	english + native:English=en (parent row language)	cited
+PH-PAM	PHL	Q13870	tl	Pampanga	10218	2242470	tl/10218.json	native:Filipino=tl (parent row language)	cited
+PH-PAN	PHL	Q13871	en	Pangasinan	1691800	1390021858	en/1691800.json	english + native:English=en (parent row language)	cited
+PH-PAN	PHL	Q13871	tl	Pangasinan	5830	2244547	tl/5830.json	native:Filipino=tl (parent row language)	cited
+PH-PLW	PHL	Q13869	en	Palawan	240395	1389446516	en/240395.json	english + native:English=en (parent row language)	cited
+PH-PLW	PHL	Q13869	tl	Palawan	10217	2214244	tl/10217.json	native:Filipino=tl (parent row language)	cited
+PH-QUE	PHL	Q13872	en	Quezon	21076638	1390202690	en/21076638.json	english + native:English=en (parent row language)	cited
+PH-QUE	PHL	Q13872	tl	Quezon	640	2205368	tl/640.json	native:Filipino=tl (parent row language)	cited
+PH-QUI	PHL	Q13873	en	Quirino	271114	1382882152	en/271114.json	english + native:English=en (parent row language)	cited
+PH-QUI	PHL	Q13873	tl	Quirino	1120	2239850	tl/1120.json	native:Filipino=tl (parent row language)	cited
+PH-RIZ	PHL	Q13874	en	Rizal (province)	232458	1389026686	en/232458.json	english + native:English=en (parent row language)	cited
+PH-RIZ	PHL	Q13874	tl	Rizal	639	2218871	tl/639.json	native:Filipino=tl (parent row language)	cited
+PH-ROM	PHL	Q13875	en	Romblon	240407	1380216313	en/240407.json	english + native:English=en (parent row language)	cited
+PH-ROM	PHL	Q13875	tl	Romblon	10242	2205557	tl/10242.json	native:Filipino=tl (parent row language)	cited
+PH-SAR	PHL	Q13877	en	Sarangani	297388	1381866527	en/297388.json	english + native:English=en (parent row language)	cited
+PH-SAR	PHL	Q13877	tl	Sarangani	1323	2215761	tl/1323.json	native:Filipino=tl (parent row language)	cited
+PH-SCO	PHL	Q13882	en	South Cotabato	297377	1390462829	en/297377.json	english + native:English=en (parent row language)	cited
+PH-SCO	PHL	Q13882	tl	Timog Cotabato	10192	2205569	tl/10192.json	native:Filipino=tl (parent row language)	cited
+PH-SIG	PHL	Q13879	en	Siquijor	244520	1383196423	en/244520.json	english + native:English=en (parent row language)	cited
+PH-SIG	PHL	Q13879	tl	Siquijor	10270	2205561	tl/10270.json	native:Filipino=tl (parent row language)	cited
+PH-SLE	PHL	Q13884	en	Southern Leyte	246347	1381016588	en/246347.json	english + native:English=en (parent row language)	cited
+PH-SLE	PHL	Q13884	tl	Katimugang Leyte	10313	2205545	tl/10313.json	native:Filipino=tl (parent row language)	cited
+PH-SLU	PHL	Q13887	en	Sulu	297092	1383724997	en/297092.json	english + native:English=en (parent row language)	cited
+PH-SLU	PHL	Q13887	tl	Sulu	9045	2205579	tl/9045.json	native:Filipino=tl (parent row language)	cited
+PH-SOR	PHL	Q13881	en	Sorsogon	255812	1388291207	en/255812.json	english + native:English=en (parent row language)	cited
+PH-SOR	PHL	Q13881	tl	Sorsogon	10247	2242025	tl/10247.json	native:Filipino=tl (parent row language)	cited
+PH-SUK	PHL	Q13885	en	Sultan Kudarat	297384	1383391636	en/297384.json	english + native:English=en (parent row language)	cited
+PH-SUK	PHL	Q13885	tl	Sultan Kudarat	10432	2205570	tl/10432.json	native:Filipino=tl (parent row language)	cited
+PH-SUN	PHL	Q13889	en	Surigao del Norte	267461	1388259440	en/267461.json	english + native:English=en (parent row language)	cited
+PH-SUN	PHL	Q13889	tl	Surigao del Norte	10589	2240040	tl/10589.json	native:Filipino=tl (parent row language)	cited
+PH-SUR	PHL	Q13891	en	Surigao del Sur	267469	1382434107	en/267469.json	english + native:English=en (parent row language)	cited
+PH-SUR	PHL	Q13891	tl	Surigao del Sur	10590	2205516	tl/10590.json	native:Filipino=tl (parent row language)	cited
+PH-TAR	PHL	Q13892	en	Tarlac	255631	1389789879	en/255631.json	english + native:English=en (parent row language)	cited
+PH-TAR	PHL	Q13892	tl	Tarlac	10597	2238139	tl/10597.json	native:Filipino=tl (parent row language)	cited
+PH-TAW	PHL	Q13893	en	Tawi-Tawi	297097	1380759276	en/297097.json	english + native:English=en (parent row language)	cited
+PH-TAW	PHL	Q13893	tl	Tawi-Tawi	9046	2205393	tl/9046.json	native:Filipino=tl (parent row language)	cited
+PH-WSA	PHL	Q13876	en	Samar (province)	284843	1383404981	en/284843.json	english + native:English=en (parent row language)	cited
+PH-WSA	PHL	Q13876	tl	Samar (lalawigan)	10245	2205544	tl/10245.json	native:Filipino=tl (parent row language)	cited
+PH-ZAN	PHL	Q13899	en	Zamboanga del Norte	256093	1379919297	en/256093.json	english + native:English=en (parent row language)	cited
+PH-ZAN	PHL	Q13899	tl	Zamboanga del Norte	10598	2242625	tl/10598.json	native:Filipino=tl (parent row language)	cited
+PH-ZAS	PHL	Q13900	en	Zamboanga del Sur	256096	1381231602	en/256096.json	english + native:English=en (parent row language)	cited
+PH-ZAS	PHL	Q13900	tl	Zamboanga del Sur	10599	2236577	tl/10599.json	native:Filipino=tl (parent row language)	cited
+PH-ZMB	PHL	Q13895	en	Zambales	255626	1390656365	en/255626.json	english + native:English=en (parent row language)	cited
+PH-ZMB	PHL	Q13895	tl	Zambales	10600	2209779	tl/10600.json	native:Filipino=tl (parent row language)	cited
+PH-ZSI	PHL	Q13902	en	Zamboanga Sibugay	260803	1379919283	en/260803.json	english + native:English=en (parent row language)	cited
+PH-ZSI	PHL	Q13902	tl	Zamboanga Sibugay	2215	2205582	tl/2215.json	native:Filipino=tl (parent row language)	cited
 Q100166	GBR	Q100166	en	Orkney	22645	1390765258	en/22645.json	english + native:English=en (parent row language)	
 Q100166	GBR	Q100166	gd	Arcaibh	1824	572841	gd/1824.json	native:Scottish Gaelic=gd (parent row language)	
 Q100166	GBR	Q100166	sco	Orkney	2464	864244	sco/2464.json	native:Scots=sco (parent row language)	
-Q104182151	ITA	Q104182151	en	Province of Gorizia	1418169	1377105644	en/1418169.json	english	
-Q104182151	ITA	Q104182151	it	Ente di decentramento regionale di Gorizia	8968661	153493730	it/8968661.json	native:Italian=it (parent row language)	
-Q104182212	ITA	Q104182212	en	Province of Udine	1418185	1377106052	en/1418185.json	english	
-Q104182212	ITA	Q104182212	it	Ente di decentramento regionale di Udine	8968412	153494060	it/8968412.json	native:Italian=it (parent row language)	
+Q104182151	ITA	Q104182151	en	Province of Gorizia	1418169	1377105644	en/1418169.json	english	cited
+Q104182151	ITA	Q104182151	it	Ente di decentramento regionale di Gorizia	8968661	153493730	it/8968661.json	native:Italian=it (parent row language)	cited
+Q104182212	ITA	Q104182212	en	Province of Udine	1418185	1377106052	en/1418185.json	english	cited
+Q104182212	ITA	Q104182212	it	Ente di decentramento regionale di Udine	8968412	153494060	it/8968412.json	native:Italian=it (parent row language)	cited
 Q1063649	GRC	Q1063649	el	Περιφερειακή Ενότητα Ηλείας	7983	11548331	el/7983.json	native:Greek=el (country row language)	
 Q1063649	GRC	Q1063649	en	Elis	321948	1383454020	en/321948.json	english	
 Q10690	GBR	Q10690	cy	Caerdydd	1465	15324491	cy/1465.json	native:Welsh=cy (parent row language)	
 Q10690	GBR	Q10690	en	Cardiff	5882	1390081875	en/5882.json	english + native:English=en (parent row language)	cited
-Q106917336	ITA	Q106917336	en	Province of Trieste	1418181	1377106048	en/1418181.json	english	
-Q106917336	ITA	Q106917336	it	Ente di decentramento regionale di Trieste	8960369	153493928	it/8960369.json	native:Italian=it (parent row language)	
-Q106917364	ITA	Q106917364	en	Province of Pordenone	1418172	1379655643	en/1418172.json	english	
-Q106917364	ITA	Q106917364	it	Ente di decentramento regionale di Pordenone	8968629	153493792	it/8968629.json	native:Italian=it (parent row language)	
-Q106996869	ITA	Q106996869	en	Province of Gallura North-East Sardinia	80383008	1381235585	en/80383008.json	english	
-Q106996869	ITA	Q106996869	it	Provincia della Gallura Nord-Est Sardegna	8905972	153640617	it/8905972.json	native:Italian=it (parent row language)	
-Q106997093	ITA	Q106997093	en	Province of Sulcis Iglesiente	80445528	1378967763	en/80445528.json	english	
-Q106997093	ITA	Q106997093	it	Provincia del Sulcis Iglesiente	8944667	153494859	it/8944667.json	native:Italian=it (parent row language)	
-Q106997185	ITA	Q106997185	en	Metropolitan City of Sassari	80385744	1379583205	en/80385744.json	english	
-Q106997185	ITA	Q106997185	it	Città metropolitana di Sassari	8944193	153494796	it/8944193.json	native:Italian=it (parent row language)	
+Q106917336	ITA	Q106917336	en	Province of Trieste	1418181	1377106048	en/1418181.json	english	cited
+Q106917336	ITA	Q106917336	it	Ente di decentramento regionale di Trieste	8960369	153493928	it/8960369.json	native:Italian=it (parent row language)	cited
+Q106917364	ITA	Q106917364	en	Province of Pordenone	1418172	1379655643	en/1418172.json	english	cited
+Q106917364	ITA	Q106917364	it	Ente di decentramento regionale di Pordenone	8968629	153493792	it/8968629.json	native:Italian=it (parent row language)	cited
+Q106996869	ITA	Q106996869	en	Province of Gallura North-East Sardinia	80383008	1381235585	en/80383008.json	english	cited
+Q106996869	ITA	Q106996869	it	Provincia della Gallura Nord-Est Sardegna	8905972	153640617	it/8905972.json	native:Italian=it (parent row language)	cited
+Q106997093	ITA	Q106997093	en	Province of Sulcis Iglesiente	80445528	1378967763	en/80445528.json	english	cited
+Q106997093	ITA	Q106997093	it	Provincia del Sulcis Iglesiente	8944667	153494859	it/8944667.json	native:Italian=it (parent row language)	cited
+Q106997185	ITA	Q106997185	en	Metropolitan City of Sassari	80385744	1379583205	en/80385744.json	english	cited
+Q106997185	ITA	Q106997185	it	Città metropolitana di Sassari	8944193	153494796	it/8944193.json	native:Italian=it (parent row language)	cited
 Q1080115	GRC	Q1080115	el	Περιφερειακή Ενότητα Καστοριάς	8203	11916823	el/8203.json	native:Greek=el (country row language)	
 Q1080115	GRC	Q1080115	en	Kastoria (regional unit)	2322074	1375808013	en/2322074.json	english	
 Q109128	GBR	Q109128	cy	Gwynedd	1544	14781713	cy/1544.json	native:Welsh=cy (parent row language)	
@@ -824,10 +824,10 @@ Q156150	GBR	Q156150	cy	Powys	1561	14781750	cy/1561.json	native:Welsh=cy (parent 
 Q156150	GBR	Q156150	en	Powys	143738	1390164076	en/143738.json	english + native:English=en (parent row language)	
 Q1598248	GRC	Q1598248	el	Περιφερειακή Ενότητα Σποράδων	380207	10449475	el/380207.json	native:Greek=el (country row language)	
 Q1598248	GRC	Q1598248	en	Sporades	370152	1375877172	en/370152.json	english	
-Q16207	ITA	Q16207	en	Province of Medio Campidano	1489458	1381283821	en/1489458.json	english	
-Q16207	ITA	Q16207	it	Provincia del Medio Campidano	3358	153640452	it/3358.json	native:Italian=it (parent row language)	
-Q16223	ITA	Q16223	en	Province of Ogliastra	159884	1378200119	en/159884.json	english	
-Q16223	ITA	Q16223	it	Provincia dell'Ogliastra	3383	153640605	it/3383.json	native:Italian=it (parent row language)	
+Q16207	ITA	Q16207	en	Province of Medio Campidano	1489458	1381283821	en/1489458.json	english	cited
+Q16207	ITA	Q16207	it	Provincia del Medio Campidano	3358	153640452	it/3358.json	native:Italian=it (parent row language)	cited
+Q16223	ITA	Q16223	en	Province of Ogliastra	159884	1378200119	en/159884.json	english	cited
+Q16223	ITA	Q16223	it	Provincia dell'Ogliastra	3383	153640605	it/3383.json	native:Italian=it (parent row language)	cited
 Q1625595	GRC	Q1625595	el	Περιφερειακή Ενότητα Καβάλας	207190	11764637	el/207190.json	native:Greek=el (country row language)	
 Q1625595	GRC	Q1625595	en	Kavala (regional unit)	1806321	1375885578	en/1806321.json	english	
 Q16303761	GRC	Q16303761	el	Ιθάκη	19470	11888629	el/19470.json	native:Greek=el (country row language)	

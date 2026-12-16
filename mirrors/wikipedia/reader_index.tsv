@@ -2365,13 +2365,13 @@ BA-10	reader	sh	Kanton 10	11131	42552845	sh/11131.json	the pronunciation of the 
 BA-02	reader	sh	Orašje	13107	42514083	sh/13107.json	the pronunciation of the capital's native name (capitalIPA)	stored		cited
 BA-08	reader	sh	Široki Brijeg	13080	42514930	sh/13080.json	the pronunciation of the capital's native name (capitalIPA)	stored		cited
 BA-10	reader	bs	Kanton 10	1046	3938740	bs/1046.json	the pronunciation of the canton's native name (placeIPA)	stored		cited
-IT-AG	reader	en	Agrigento	45105	1384720482	en/45105.json	the Italian pronunciation of a second-level card's name or capital	stored		
-IT-AG	reader	it	Agrigento	464	153670965	it/464.json	the Italian pronunciation of a second-level card's name or capital	stored		
-IT-RG	reader	en	Ragusa, Sicily	737279	1390168563	en/737279.json	the Italian pronunciation of a second-level card's name or capital	stored		
-IT-RG	reader	it	Ragusa (Italia)	1606798	153671093	it/1606798.json	the Italian pronunciation of a second-level card's name or capital	stored		
-IT-PN	reader	en	Pordenone	944061	1389897585	en/944061.json	the Italian pronunciation of a second-level card's name or capital	stored		
-IT-PN	reader	it	Pordenone	1753275	153563488	it/1753275.json	the Italian pronunciation of a second-level card's name or capital	stored		
-IT-MS	reader	en	Carrara	454788	1382134267	en/454788.json	the Italian pronunciation of a second-level card's name or capital	stored		
+IT-AG	reader	en	Agrigento	45105	1384720482	en/45105.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
+IT-AG	reader	it	Agrigento	464	153670965	it/464.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
+IT-RG	reader	en	Ragusa, Sicily	737279	1390168563	en/737279.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
+IT-RG	reader	it	Ragusa (Italia)	1606798	153671093	it/1606798.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
+IT-PN	reader	en	Pordenone	944061	1389897585	en/944061.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
+IT-PN	reader	it	Pordenone	1753275	153563488	it/1753275.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
+IT-MS	reader	en	Carrara	454788	1382134267	en/454788.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
 BA-05	reader	shwiktionary	bosansko	174846	1126958	shwiktionary/174846@1126958.json	cited in the tables	stored		cited
 BA-02 BA-03 BA-05	reader	shwiktionary	kanton	19797	1448553	shwiktionary/19797@1448553.json	cited in the tables	stored		cited
 BA-07	reader	shwiktionary	hercegovačko	323855	1219082	shwiktionary/323855@1219082.json	cited in the tables	stored		cited
@@ -2381,28 +2381,28 @@ BA-07	reader	shwiktionary	neretvanski	79413	92823	shwiktionary/79413@92823.json	
 BA-02	reader	shwiktionary	posavski	83232	97315	shwiktionary/83232@97315.json	cited in the tables	stored		cited
 BA-05	reader	shwiktionary	podrinjski	83536	97682	shwiktionary/83536@97682.json	cited in the tables	stored		cited
 BA-03	reader	shwiktionary	tuzlanski	85335	99798	shwiktionary/85335@99798.json	cited in the tables	stored		cited
-IT-MS	reader	it	Carrara	117812	153619041	it/117812.json	the Italian pronunciation of a second-level card's name or capital	stored		
-IT-MB	reader	en	Brianza	3956035	1359282361	en/3956035.json	the Italian pronunciation of a second-level card's name or capital	stored		
-IT-MB	reader	it	Brianza	57192	152403600	it/57192.json	the Italian pronunciation of a second-level card's name or capital	stored		
-IT-OT	reader	en	Gallura	44310	1323696595	en/44310.json	the Italian pronunciation of a second-level card's name or capital	stored		
-IT-OT	reader	it	Gallura	80886	152214093	it/80886.json	the Italian pronunciation of a second-level card's name or capital	stored		
-IT-SU	reader	en	Sulcis	12289355	1285348276	en/12289355.json	the Italian pronunciation of a second-level card's name or capital	stored		
-IT-SU	reader	en	Iglesiente	28597778	1135549294	en/28597778.json	the Italian pronunciation of a second-level card's name or capital	stored		
-IT-SU	reader	it	Sulcis	1228358	151003545	it/1228358.json	the Italian pronunciation of a second-level card's name or capital	stored		
-IT-SU	reader	it	Iglesiente	1612771	152926838	it/1612771.json	the Italian pronunciation of a second-level card's name or capital	stored		
-IT-SU	reader	it	Sulcis-Iglesiente	1611466	153566881	it/1611466.json	the Italian pronunciation of a second-level card's name or capital	stored		
-IT-VS	reader	en	Campidano	8885379	1308645989	en/8885379.json	the Italian pronunciation of a second-level card's name or capital	stored		
-IT-VS	reader	it	Campidano	898	149333072	it/898.json	the Italian pronunciation of a second-level card's name or capital	stored		
-IT-RM	reader	it	Roma Capitale	2523177	151906400	it/2523177.json	the Italian pronunciation of a second-level card's name or capital	stored		
-PH-LEY	reader	en	Palo, Leyte	2174618	1383873040	en/2174618.json	the Filipino pronunciation of a second-level card's capital	stored		
+IT-MS	reader	it	Carrara	117812	153619041	it/117812.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
+IT-MB	reader	en	Brianza	3956035	1359282361	en/3956035.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
+IT-MB	reader	it	Brianza	57192	152403600	it/57192.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
+IT-OT	reader	en	Gallura	44310	1323696595	en/44310.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
+IT-OT	reader	it	Gallura	80886	152214093	it/80886.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
+IT-SU	reader	en	Sulcis	12289355	1285348276	en/12289355.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
+IT-SU	reader	en	Iglesiente	28597778	1135549294	en/28597778.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
+IT-SU	reader	it	Sulcis	1228358	151003545	it/1228358.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
+IT-SU	reader	it	Iglesiente	1612771	152926838	it/1612771.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
+IT-SU	reader	it	Sulcis-Iglesiente	1611466	153566881	it/1611466.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
+IT-VS	reader	en	Campidano	8885379	1308645989	en/8885379.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
+IT-VS	reader	it	Campidano	898	149333072	it/898.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
+IT-RM	reader	it	Roma Capitale	2523177	151906400	it/2523177.json	the Italian pronunciation of a second-level card's name or capital	stored		cited
+PH-LEY	reader	en	Palo, Leyte	2174618	1383873040	en/2174618.json	the Filipino pronunciation of a second-level card's capital	stored		cited
 PH-LEY	reader	tl	Palo, Leyte	47341	2197855	tl/47341.json	the Filipino pronunciation of a second-level card's capital	stored		
-PH-MGN	reader	en	Sultan Kudarat, Maguindanao del Norte	2172971	1384274091	en/2172971.json	the Filipino pronunciation of a second-level card's capital	stored		
+PH-MGN	reader	en	Sultan Kudarat, Maguindanao del Norte	2172971	1384274091	en/2172971.json	the Filipino pronunciation of a second-level card's capital	stored		cited
 PH-MGN	reader	tl	Sultan Kudarat, Maguindanao del Norte	49158	2199382	tl/49158.json	the Filipino pronunciation of a second-level card's capital	stored		
-BD-05	reader	en	Bagerhat	2241765	1377927259	en/2241765.json	the district's capital town, for capitalEng and its capital point	stored		
+BD-05	reader	en	Bagerhat	2241765	1377927259	en/2241765.json	the district's capital town, for capitalEng and its capital point	stored		cited
 BD-05	reader	bn	বাগেরহাট	61198	9124157	bn/61198.json	the district's capital town, for capitalOri	stored		
 BD-25	reader	en	Jhalokati	6636084	1376258982	en/6636084.json	the district's capital town, for capitalEng and its capital point	stored		
 BD-25	reader	bn	ঝালকাঠি	379337	9022281	bn/379337.json	the district's capital town, for capitalOri	stored		
-BD-36	reader	en	Madaripur	21321731	1390668557	en/21321731.json	the district's capital town, for capitalEng and its capital point	stored		
+BD-36	reader	en	Madaripur	21321731	1390668557	en/21321731.json	the district's capital town, for capitalEng and its capital point	stored		cited
 BD-36	reader	bn	মাদারীপুর	96254	9271637	bn/96254.json	the district's capital town, for capitalOri	stored		
 BD-38	reader	en	Moulvibazar	24096241	1376844022	en/24096241.json	the district's capital town, for capitalEng and its capital point	stored		
 BD-38	reader	bn	মৌলভীবাজার	652332	9325163	bn/652332.json	the district's capital town, for capitalOri	stored		
@@ -2412,8 +2412,8 @@ PH-SLU	reader	en	Patikul	2061949	1384357831	en/2061949.json	the province's capit
 PH-SLU	reader	tl	Patikul	22703	1907693	tl/22703.json	the province's capital town, for the capital cells	stored		
 PH-BAS	reader	en	Isabela, Basilan	322446	1390278322	en/322446.json	the province's capital town, for the capital cells	stored		
 PH-BAS	reader	tl	Isabela, Basilan	5425	2086775	tl/5425.json	the province's capital town, for the capital cells	stored		
-PH-BUL	reader	en	Seal of Bulacan	47133612	1363472435	en/47133612.json	the province's seal or flag, for its adoption and use	stored		
-PH-NUV	reader	en	Seal and flag of Nueva Vizcaya	66476218	1325658083	en/66476218.json	the province's seal or flag, for its adoption and use	stored		
+PH-BUL	reader	en	Seal of Bulacan	47133612	1363472435	en/47133612.json	the province's seal or flag, for its adoption and use	stored		cited
+PH-NUV	reader	en	Seal and flag of Nueva Vizcaya	66476218	1325658083	en/66476218.json	the province's seal or flag, for its adoption and use	stored		cited
 PH-BTG	reader	en	Flag of Batangas	47140443	1386711719	en/47140443.json	the province's seal or flag, for its adoption and use	stored		
 PH-MDC	reader	en	Seal of Occidental Mindoro	47132458	1184091652	en/47132458.json	the province's seal or flag, for its adoption and use	stored		
 MA-AGD	reader	shi	Tamnbaḍt n Agadir-Idawtanan	2145	73493	shi/2145.json	the unit's own article, for its native name and type word	stored		
@@ -2608,3 +2608,859 @@ CIV	reader	en	Mankono	46579512	1378542629	en/46579512.json	the seat of Béré Re
 FJI	reader	en	Local government in Fiji	670527	1257930662	en/670527.json	the provinces' councils, the divisions and Rotuma's status, for the second-level survey	stored		
 FJI	reader	en	Roko Tui	10453543	1381543798	en/10453543.json	the executive head of a provincial council, for the second-level survey	stored		
 FJ-R	reader	en	Council of Rotuma	1742682	1388745098	en/1742682.json	Rotuma's council, for the second-level survey (Rotuma is no province)	stored		
+MA-BOM	reader	ar	ميسور	108782	77159732	ar/108782.json	cited in the tables	stored		cited
+MA-CHT	reader	ar	بيوكرى	1190968	76389373	ar/1190968.json	cited in the tables	stored		cited
+MA-DRI	reader	ar	الدريوش	142861	74690029	ar/142861.json	cited in the tables	stored		cited
+MA-YUS	reader	ar	اليوسفية (المغرب)	144270	77106513	ar/144270.json	cited in the tables	stored		cited
+MA-FQH	reader	ar	الفقيه بن صالح	167226	72506502	ar/167226.json	cited in the tables	stored		cited
+MA-TIZ	reader	ar	تزنيت	1789049	75969738	ar/1789049.json	cited in the tables	stored		cited
+MA-CHI	reader	ar	شيشاوة	185567	71994378	ar/185567.json	cited in the tables	stored		cited
+MA-INE	reader	ar	إنزكان	186470	77902448	ar/186470.json	cited in the tables	stored		cited
+MA-FAH	reader	ar	أنجرة	2143733	77715634	ar/2143733.json	cited in the tables	stored		cited
+MA-KHN	reader	ar	خنيفرة	21567	77316629	ar/21567.json	cited in the tables	stored		cited
+MA-SIB	reader	ar	سيدي بنور	219706	78162537	ar/219706.json	cited in the tables	stored		cited
+MA-BOD	reader	ar	بوجدور	240045	74495217	ar/240045.json	cited in the tables	stored		cited
+MA-MEK	reader	ar	مكناس	24062	78582112	ar/24062.json	cited in the tables	stored		cited
+MA-MOH	reader	ar	المحمدية (المغرب)	24268	72839213	ar/24268.json	cited in the tables	stored		cited
+MA-AOU	reader	ar	أوسرد	2832716	78563728	ar/2832716.json	cited in the tables	stored		cited
+MA-TAZ	reader	ar	تازة	284545	78529542	ar/284545.json	cited in the tables	stored		cited
+MA-HAO	reader	ar	بلدية تحناوت	292204	74751819	ar/292204.json	cited in the tables	stored		cited
+MA-SIL	reader	ar	سيدي سليمان (المغرب)	292334	77059028	ar/292334.json	cited in the tables	stored		cited
+MA-GUF	reader	ar	جرسيف	293358	74696648	ar/293358.json	cited in the tables	stored		cited
+MA-TAI	reader	ar	تاوريرت	298661	77683722	ar/298661.json	cited in the tables	stored		cited
+MA-ESM	reader	ar	السمارة (مدينة)	3347	76572763	ar/3347.json	cited in the tables	stored		cited
+MA-MOU	reader	ar	مولاي يعقوب	343169	74604847	ar/343169.json	cited in the tables	stored		cited
+MA-MDF	reader	ar	المضيق (المغرب)	38435	76751206	ar/38435.json	cited in the tables	stored		cited
+MA-ASZ	reader	ar	آسا (مدينة)	3926129	73075849	ar/3926129.json	cited in the tables	stored		cited
+MA-ESI	reader	ar	الصويرة	447085	77000002	ar/447085.json	cited in the tables	stored		cited
+MA-LAR	reader	ar	العرائش	50965	76384705	ar/50965.json	cited in the tables	stored		cited
+MA-KEN	reader	ar	القنيطرة (المغرب)	50978	78510856	ar/50978.json	cited in the tables	stored		cited
+MA-SEF	reader	ar	صفرو	50994	78491181	ar/50994.json	cited in the tables	stored		cited
+MA-HAJ	reader	ar	الحاجب (مدينة مغربية)	51013	70935788	ar/51013.json	cited in the tables	stored		cited
+MA-OUA	reader	ar	ورزازات	51020	76053849	ar/51020.json	cited in the tables	stored		cited
+MA-HOC	reader	ar	الحسيمة	51029	76751289	ar/51029.json	cited in the tables	stored		cited
+MA-JDI	reader	ar	الجديدة (المغرب)	51043	78585660	ar/51043.json	cited in the tables	stored		cited
+MA-KHE	reader	ar	الخميسات	51059	74674267	ar/51059.json	cited in the tables	stored		cited
+MA-TNT	reader	ar	طانطان	51065	78188369	ar/51065.json	cited in the tables	stored		cited
+MA-TAF	reader	ar	طرفاية	51069	77732344	ar/51069.json	cited in the tables	stored		cited
+MA-TAT	reader	ar	طاطا	51070	78512195	ar/51070.json	cited in the tables	stored		cited
+MA-SET	reader	ar	سطات	51296	71884712	ar/51296.json	cited in the tables	stored		cited
+MA-OUZ	reader	ar	وزان	51484	74487918	ar/51484.json	cited in the tables	stored		cited
+MA-SAF	reader	ar	آسفي	51485	78497687	ar/51485.json	cited in the tables	stored		cited
+MA-IFR	reader	ar	إفران	51488	77058216	ar/51488.json	cited in the tables	stored		cited
+MA-SAL	reader	ar	سلا	51489	78510747	ar/51489.json	cited in the tables	stored		cited
+MA-SKH	reader	ar	تمارة	51494	75028326	ar/51494.json	cited in the tables	stored		cited
+MA-MID	reader	ar	ميدلت	51599	77028771	ar/51599.json	cited in the tables	stored		cited
+MA-SIK	reader	ar	سيدي قاسم	51601	76458123	ar/51601.json	cited in the tables	stored		cited
+MA-TET	reader	ar	تطوان	51606	77292296	ar/51606.json	cited in the tables	stored		cited
+MA-CHE	reader	ar	شفشاون	54175	77082804	ar/54175.json	cited in the tables	stored		cited
+MA-KHO	reader	ar	خريبكة	54176	77757379	ar/54176.json	cited in the tables	stored		cited
+MA-TAR	reader	ar	تارودانت	54177	78529345	ar/54177.json	cited in the tables	stored		cited
+MA-BES	reader	ar	بنسليمان	543469	76087435	ar/543469.json	cited in the tables	stored		cited
+MA-AZI	reader	ar	أزيلال	58971	74050450	ar/58971.json	cited in the tables	stored		cited
+MA-BER	reader	ar	بركان (مدينة)	58972	76370020	ar/58972.json	cited in the tables	stored		cited
+MA-KES	reader	ar	قلعة السراغنة	58976	77719052	ar/58976.json	cited in the tables	stored		cited
+MA-JRA	reader	ar	جرادة (مدينة)	58983	72325409	ar/58983.json	cited in the tables	stored		cited
+MA-SIF	reader	ar	سيدي إفني	58988	77058637	ar/58988.json	cited in the tables	stored		cited
+MA-TAO	reader	ar	تاونات	58990	75958128	ar/58990.json	cited in the tables	stored		cited
+MA-TIN	reader	ar	تنغير	58992	76785687	ar/58992.json	cited in the tables	stored		cited
+MA-ZAG	reader	ar	زاكورة	58993	74330599	ar/58993.json	cited in the tables	stored		cited
+MA-BRR	reader	ar	برشيد	65753	75702496	ar/65753.json	cited in the tables	stored		cited
+MA-NOU	reader	ar	النواصر	718856	75849954	ar/718856.json	cited in the tables	stored		cited
+MA-MED	reader	ar	مديونة (المغرب)	719425	74089445	ar/719425.json	cited in the tables	stored		cited
+MA-REH	reader	ar	ابن جرير	74519	76974504	ar/74519.json	cited in the tables	stored		cited
+MA-NAD	reader	ar	الناظور (المغرب)	80853	77937014	ar/80853.json	cited in the tables	stored		cited
+MA-FIG	reader	ar	بوعرفة (المغرب)	99313	72732875	ar/99313.json	cited in the tables	stored		cited
+MA-FES	reader	arwiktionary	فاس	14055	1142050	arwiktionary/14055.json	cited in the tables	stored		cited
+BD-59	reader	bn	সিরাজগঞ্জ	10756	9323155	bn/10756.json	cited in the tables	stored		cited
+BD-16	reader	bn	ফেনী	114549	9213444	bn/114549.json	cited in the tables	stored		cited
+BD-08	reader	bn	কুমিল্লা	2523	9247907	bn/2523.json	cited in the tables	stored		cited
+BD-03	reader	bn	বগুড়া	2524	9309040	bn/2524.json	cited in the tables	stored		cited
+BD-52	reader	bn	পঞ্চগড়	260950	9078258	bn/260950.json	cited in the tables	stored		cited
+BD-20	reader	bn	হবিগঞ্জ	260951	9236147	bn/260951.json	cited in the tables	stored		cited
+BD-11	reader	bn	কক্সবাজার	3059	9188615	bn/3059.json	cited in the tables	stored		cited
+BD-48	reader	bn	নওগাঁ	328860	9078857	bn/328860.json	cited in the tables	stored		cited
+BD-51	reader	bn	পটুয়াখালী	346515	9076924	bn/346515.json	cited in the tables	stored		cited
+BD-50	reader	bn	পিরোজপুর	354441	9261317	bn/354441.json	cited in the tables	stored		cited
+BD-29	reader	bn	খাগড়াছড়ি	401856	9315418	bn/401856.json	cited in the tables	stored		cited
+BD-53	reader	bn	রাজবাড়ী	518389	9276604	bn/518389.json	cited in the tables	stored		cited
+BD-35	reader	bn	মুন্সীগঞ্জ	586714	8206371	bn/586714.json	cited in the tables	stored		cited
+BD-63	reader	bn	টাঙ্গাইল	58691	9253496	bn/58691.json	cited in the tables	stored		cited
+BD-37	reader	bn	মাগুরা	589313	9078867	bn/589313.json	cited in the tables	stored		cited
+BD-64	reader	bn	ঠাকুরগাঁও	595356	9082465	bn/595356.json	cited in the tables	stored		cited
+BD-18	reader	bn	গাজীপুর	598068	9267252	bn/598068.json	cited in the tables	stored		cited
+BD-14	reader	bn	দিনাজপুর	6082	9164879	bn/6082.json	cited in the tables	stored		cited
+BD-47	reader	bn	মাইজদী	625821	9326191	bn/625821.json	cited in the tables	stored		cited
+BD-21	reader	bn	জামালপুর	63840	9243608	bn/63840.json	cited in the tables	stored		cited
+BD-61	reader	bn	সুনামগঞ্জ	65567	9125609	bn/65567.json	cited in the tables	stored		cited
+BD-43	reader	bn	নড়াইল	67852	9065583	bn/67852.json	cited in the tables	stored		cited
+BD-31	reader	bn	লক্ষ্মীপুর	732195	9122954	bn/732195.json	cited in the tables	stored		cited
+BD-56	reader	bn	রাঙ্গামাটি	778757	9280560	bn/778757.json	cited in the tables	stored		cited
+BD-40	reader	bn	নারায়ণগঞ্জ	783900	9236797	bn/783900.json	cited in the tables	stored		cited
+BD-09	reader	bn	চাঁদপুর	784220	9078849	bn/784220.json	cited in the tables	stored		cited
+BD-12	reader	bn	চুয়াডাঙ্গা	784602	9108127	bn/784602.json	cited in the tables	stored		cited
+BD-15	reader	bn	ফরিদপুর	784933	9318383	bn/784933.json	cited in the tables	stored		cited
+BD-04	reader	bn	ব্রাহ্মণবাড়িয়া	785928	9161447	bn/785928.json	cited in the tables	stored		cited
+BD-26	reader	bn	কিশোরগঞ্জ	787041	9247724	bn/787041.json	cited in the tables	stored		cited
+BD-07	reader	bn	ভোলা	78721	8993375	bn/78721.json	cited in the tables	stored		cited
+BD-45	reader	bn	চাঁপাইনবাবগঞ্জ	787341	9078850	bn/787341.json	cited in the tables	stored		cited
+BD-30	reader	bn	কুষ্টিয়া	787410	9315475	bn/787410.json	cited in the tables	stored		cited
+BD-42	reader	bn	নরসিংদী	787806	9286017	bn/787806.json	cited in the tables	stored		cited
+BD-23	reader	bn	ঝিনাইদহ	787848	9208449	bn/787848.json	cited in the tables	stored		cited
+BD-58	reader	bn	সাতক্ষীরা	787886	9129512	bn/787886.json	cited in the tables	stored		cited
+BD-46	reader	bn	নীলফামারী	788373	8947862	bn/788373.json	cited in the tables	stored		cited
+BD-01	reader	bn	বান্দরবান	788690	9280569	bn/788690.json	cited in the tables	stored		cited
+BD-17	reader	bn	গোপালগঞ্জ	789050	9295253	bn/789050.json	cited in the tables	stored		cited
+BD-33	reader	bn	মানিকগঞ্জ	789290	9171696	bn/789290.json	cited in the tables	stored		cited
+BD-44	reader	bn	নাটোর	789531	9078256	bn/789531.json	cited in the tables	stored		cited
+BD-39	reader	bn	মেহেরপুর	789796	8853936	bn/789796.json	cited in the tables	stored		cited
+BD-19	reader	bn	গাইবান্ধা	789941	9253655	bn/789941.json	cited in the tables	stored		cited
+BD-62	reader	bn	শরীয়তপুর	790096	9176273	bn/790096.json	cited in the tables	stored		cited
+BD-57	reader	bn	শেরপুর	790355	9318343	bn/790355.json	cited in the tables	stored		cited
+BD-02	reader	bn	বরগুনা	798974	9167856	bn/798974.json	cited in the tables	stored		cited
+BD-49	reader	bn	পাবনা	83030	9313165	bn/83030.json	cited in the tables	stored		cited
+BD-22	reader	bn	যশোর	8842	9078868	bn/8842.json	cited in the tables	stored		cited
+BD-32	reader	bn	লালমনিরহাট	928202	9316143	bn/928202.json	cited in the tables	stored		cited
+BD-28	reader	bn	কুড়িগ্রাম	928271	9163632	bn/928271.json	cited in the tables	stored		cited
+BD-24	reader	bn	জয়পুরহাট	928280	9078245	bn/928280.json	cited in the tables	stored		cited
+BD-41	reader	bn	নেত্রকোণা	928285	9232266	bn/928285.json	cited in the tables	stored		cited
+BD-47	reader	bnwiktionary	মাইজদী	11498	87748	bnwiktionary/11498@87748.json	cited in the tables	stored		cited
+BD-37	reader	bnwiktionary	মাগুরা জেলা	12214	87750	bnwiktionary/12214@87750.json	cited in the tables	stored		cited
+BD-40	reader	bnwiktionary	নারায়ণগঞ্জ জেলা	12235	116600	bnwiktionary/12235@116600.json	cited in the tables	stored		cited
+BD-32	reader	bnwiktionary	লালমনিরহাট জেলা	12259	88100	bnwiktionary/12259@88100.json	cited in the tables	stored		cited
+BD-37	reader	bnwiktionary	মাগুরা	12627	133397	bnwiktionary/12627@133397.json	cited in the tables	stored		cited
+BD-25	reader	bnwiktionary	ঝালকাঠি	170561	513952	bnwiktionary/170561@513952.json	cited in the tables	stored		cited
+BD-02	reader	bnwiktionary	বরগুনা	170562	513954	bnwiktionary/170562@513954.json	cited in the tables	stored		cited
+BD-19	reader	bnwiktionary	গাইবান্ধা	170591	514030	bnwiktionary/170591@514030.json	cited in the tables	stored		cited
+BD-16	reader	bnwiktionary	ফেনী	170592	514031	bnwiktionary/170592@514031.json	cited in the tables	stored		cited
+BD-42	reader	bnwiktionary	নরসিংদী	170593	514033	bnwiktionary/170593@514033.json	cited in the tables	stored		cited
+BD-12	reader	bnwiktionary	চুয়াডাঙ্গা	170594	514035	bnwiktionary/170594@514035.json	cited in the tables	stored		cited
+BD-41	reader	bnwiktionary	নেত্রকোণা	170595	514039	bnwiktionary/170595@514039.json	cited in the tables	stored		cited
+BD-46	reader	bnwiktionary	নীলফামারী	170596	514043	bnwiktionary/170596@514043.json	cited in the tables	stored		cited
+BD-61	reader	bnwiktionary	সুনামগঞ্জ	170603	514051	bnwiktionary/170603@514051.json	cited in the tables	stored		cited
+BD-20	reader	bnwiktionary	হবিগঞ্জ	170604	514052	bnwiktionary/170604@514052.json	cited in the tables	stored		cited
+BD-29	reader	bnwiktionary	খাগড়াছড়ি	170605	514054	bnwiktionary/170605@514054.json	cited in the tables	stored		cited
+BD-51	reader	bnwiktionary	পটুয়াখালী	170606	514055	bnwiktionary/170606@514055.json	cited in the tables	stored		cited
+BD-45	reader	bnwiktionary	চাঁপাইনবাবগঞ্জ	170607	514056	bnwiktionary/170607@514056.json	cited in the tables	stored		cited
+BD-17 BD-21 BD-39 BD-45 BD-57 BD-59 BD-61 BD-62	reader	bnwiktionary	জামালপুর	170608	514057	bnwiktionary/170608@514057.json	cited in the tables	stored		cited
+BD-24	reader	bnwiktionary	জয়পুরহাট	170609	514058	bnwiktionary/170609@514058.json	cited in the tables	stored		cited
+BD-56	reader	bnwiktionary	রাঙ্গামাটি	170610	514059	bnwiktionary/170610@514059.json	cited in the tables	stored		cited
+BD-53	reader	bnwiktionary	রাজবাড়ী	170611	514060	bnwiktionary/170611@514060.json	cited in the tables	stored		cited
+BD-17 BD-26 BD-39 BD-45 BD-57 BD-59 BD-61 BD-62	reader	bnwiktionary	কিশোরগঞ্জ	170612	514062	bnwiktionary/170612@514062.json	cited in the tables	stored		cited
+BD-18	reader	bnwiktionary	গাজীপুর	170613	514064	bnwiktionary/170613@514064.json	cited in the tables	stored		cited
+BD-17	reader	bnwiktionary	গোপালগঞ্জ	170614	514065	bnwiktionary/170614@514065.json	cited in the tables	stored		cited
+BD-09	reader	bnwiktionary	চাঁদপুর	170615	514066	bnwiktionary/170615@514066.json	cited in the tables	stored		cited
+BD-63	reader	bnwiktionary	টাঙ্গাইল	170616	514067	bnwiktionary/170616@514067.json	cited in the tables	stored		cited
+BD-44	reader	bnwiktionary	নাটোর	170617	514068	bnwiktionary/170617@514068.json	cited in the tables	stored		cited
+BD-43	reader	bnwiktionary	নড়াইল	170618	514069	bnwiktionary/170618@514069.json	cited in the tables	stored		cited
+BD-17 BD-39 BD-45 BD-50 BD-57 BD-59 BD-61 BD-62	reader	bnwiktionary	পিরোজপুর	170619	514071	bnwiktionary/170619@514071.json	cited in the tables	stored		cited
+BD-15 BD-17 BD-39 BD-45 BD-57 BD-59 BD-61 BD-62	reader	bnwiktionary	ফরিদপুর	170620	514072	bnwiktionary/170620@514072.json	cited in the tables	stored		cited
+BD-36	reader	bnwiktionary	মাদারীপুর	170621	514073	bnwiktionary/170621@514073.json	cited in the tables	stored		cited
+BD-33	reader	bnwiktionary	মানিকগঞ্জ	170622	514074	bnwiktionary/170622@514074.json	cited in the tables	stored		cited
+BD-39	reader	bnwiktionary	মেহেরপুর	170624	514076	bnwiktionary/170624@514076.json	cited in the tables	stored		cited
+BD-38	reader	bnwiktionary	মৌলভীবাজার	170625	514077	bnwiktionary/170625@514077.json	cited in the tables	stored		cited
+BD-62	reader	bnwiktionary	শরীয়তপুর	170626	514078	bnwiktionary/170626@514078.json	cited in the tables	stored		cited
+BD-57	reader	bnwiktionary	শেরপুর	170627	514079	bnwiktionary/170627@514079.json	cited in the tables	stored		cited
+BD-59	reader	bnwiktionary	সিরাজগঞ্জ	170628	514080	bnwiktionary/170628@514080.json	cited in the tables	stored		cited
+BD-07	reader	bnwiktionary	ভোলা	9010	514042	bnwiktionary/9010@514042.json	cited in the tables	stored		cited
+BD-08	reader	bnwiktionary	কুমিল্লা	9195	514028	bnwiktionary/9195@514028.json	cited in the tables	stored		cited
+IT-BZ	reader	de	Bozen	12519	272930116	de/12519.json	cited in the tables	stored		cited
+PH-WSA	reader	en	Catbalogan	10031908	1389446122	en/10031908.json	cited in the tables	stored		cited
+PH-BOH	reader	en	Flag of Bohol	10086250	1386709968	en/10086250.json	cited in the tables	stored		cited
+BD-43	reader	en	Narail	10120393	1376918894	en/10120393.json	cited in the tables	stored		cited
+IT-VI	reader	en	Vicenza	101583	1379698714	en/101583.json	cited in the tables	stored		cited
+MA-HOC	reader	en	Al Hoceima	1019577	1386994652	en/1019577.json	cited in the tables	stored		cited
+IT-AV	reader	en	Avellino	1023181	1390257715	en/1023181.json	cited in the tables	stored		cited
+MA-SIF	reader	en	Sidi Ifni	1038806	1391028092	en/1038806.json	cited in the tables	stored		cited
+IT-PU	reader	en	Pesaro	1042195	1390094957	en/1042195.json	cited in the tables	stored		cited
+IT-CS	reader	en	Cosenza	1054497	1374299795	en/1054497.json	cited in the tables	stored		cited
+IT-GR	reader	en	Grosseto	1054770	1387397114	en/1054770.json	cited in the tables	stored		cited
+IT-BI	reader	en	Biella	1065432	1385670371	en/1065432.json	cited in the tables	stored		cited
+IT-TE	reader	en	Teramo	1086522	1389924789	en/1086522.json	cited in the tables	stored		cited
+BD-08	reader	en	Comilla	11754022	1391008633	en/11754022.json	cited in the tables	stored		cited
+PH-ILN	reader	en	Laoag	1189291	1387538622	en/1189291.json	cited in the tables	stored		cited
+MA-KHO	reader	en	Khouribga	1246447	1390928102	en/1246447.json	cited in the tables	stored		cited
+PH-LAG	reader	en	Santa Cruz, Laguna	1276019	1389860211	en/1276019.json	cited in the tables	stored		cited
+BD-20	reader	en	Habiganj	13129238	1384761442	en/13129238.json	cited in the tables	stored		cited
+BD-45	reader	en	Chapai Nawabganj	13257817	1373553552	en/13257817.json	cited in the tables	stored		cited
+IT-MC	reader	en	Macerata	1351182	1375144321	en/1351182.json	cited in the tables	stored		cited
+MA-SKH	reader	en	Temara	14388241	1379008906	en/14388241.json	cited in the tables	stored		cited
+PH-ISA	reader	en	Ilagan	1440338	1388536645	en/1440338.json	cited in the tables	stored		cited
+PH-ZMB	reader	en	Iba, Zambales	1484433	1390645741	en/1484433.json	cited in the tables	stored		cited
+BD-42	reader	en	Narsingdi	14900723	1385731191	en/14900723.json	cited in the tables	stored		cited
+MA-TAT	reader	en	Tata, Morocco	14934622	1379009208	en/14934622.json	cited in the tables	stored		cited
+PH-SLU	reader	en	Jolo, Sulu	1500436	1384365661	en/1500436.json	cited in the tables	stored		cited
+IT-SU	reader	en	Iglesias, Sardinia	1508794	1386400268	en/1508794.json	cited in the tables	stored		cited
+MA-TAF	reader	en	Tarfaya	1546268	1391388279	en/1546268.json	cited in the tables	stored		cited
+BD-61	reader	en	Sunamganj	15477874	1376933180	en/15477874.json	cited in the tables	stored		cited
+MA-SAF	reader	en	Safi, Morocco	1560340	1391027507	en/1560340.json	cited in the tables	stored		cited
+PH-MAS	reader	en	Masbate City	1561623	1379920579	en/1561623.json	cited in the tables	stored		cited
+MA-NAD	reader	en	Nador	1575187	1388355288	en/1575187.json	cited in the tables	stored		cited
+IT-SP	reader	en	La Spezia	161618	1390095077	en/161618.json	cited in the tables	stored		cited
+IT-OR	reader	en	Oristano	165342	1386406480	en/165342.json	cited in the tables	stored		cited
+BD-33	reader	en	Manikganj	16592153	1384091345	en/16592153.json	cited in the tables	stored		cited
+BD-35	reader	en	Munshiganj	16592201	1378778833	en/16592201.json	cited in the tables	stored		cited
+BD-62	reader	en	Shariatpur	16592222	1378460588	en/16592222.json	cited in the tables	stored		cited
+BD-31	reader	en	Lakshmipur	16592304	1379459399	en/16592304.json	cited in the tables	stored		cited
+BD-19	reader	en	Gaibandha	16592317	1375884353	en/16592317.json	cited in the tables	stored		cited
+BD-32	reader	en	Lalmonirhat	16592329	1379459952	en/16592329.json	cited in the tables	stored		cited
+BD-52	reader	en	Panchagarh	16592341	1377545162	en/16592341.json	cited in the tables	stored		cited
+BD-50	reader	en	Pirojpur	16592374	1386774806	en/16592374.json	cited in the tables	stored		cited
+IT-BL	reader	en	Belluno	1663191	1379785216	en/1663191.json	cited in the tables	stored		cited
+MA-TAR	reader	en	Taroudant	1663965	1385298237	en/1663965.json	cited in the tables	stored		cited
+MA-BES	reader	en	Benslimane	1669801	1379007739	en/1669801.json	cited in the tables	stored		cited
+PH-BOH	reader	en	Tagbilaran	1686313	1378233662	en/1686313.json	cited in the tables	stored		cited
+IT-VV	reader	en	Vibo Valentia	1741414	1375472222	en/1741414.json	cited in the tables	stored		cited
+MA-SIL	reader	en	Sidi Slimane, Morocco	17641312	1391028097	en/17641312.json	cited in the tables	stored		cited
+MA-TAI	reader	en	Taourirt, Morocco	17778319	1389583325	en/17778319.json	cited in the tables	stored		cited
+BD-58	reader	en	Satkhira	18087354	1378604764	en/18087354.json	cited in the tables	stored		cited
+PH-QUE	reader	en	Lucena	1809747	1391551241	en/1809747.json	cited in the tables	stored		cited
+IT-PO	reader	en	Prato	1821975	1385995762	en/1821975.json	cited in the tables	stored		cited
+IT-PT	reader	en	Pistoia	183875	1390508790	en/183875.json	cited in the tables	stored		cited
+IT-FC	reader	en	Cesena	183898	1380184426	en/183898.json	cited in the tables	stored		cited
+PH-CAT	reader	en	Virac, Catanduanes	1875023	1373643550	en/1875023.json	cited in the tables	stored		cited
+PH-NSA	reader	en	Catarman, Northern Samar	1885525	1390371199	en/1885525.json	cited in the tables	stored		cited
+MA-SAL	reader	en	Salé	1889525	1391088648	en/1889525.json	cited in the tables	stored		cited
+IT-BZ	reader	en	Bolzano	191106	1389376826	en/191106.json	cited in the tables	stored		cited
+MA-TAZ	reader	en	Taza	1923972	1389124933	en/1923972.json	cited in the tables	stored		cited
+MA-MDF	reader	en	M'diq	19479254	1376632058	en/19479254.json	cited in the tables	stored		cited
+IT-SO	reader	en	Sondrio	198132	1386927029	en/198132.json	cited in the tables	stored		cited
+BD-63	reader	en	Tangail	1997520	1386923640	en/1997520.json	cited in the tables	stored		cited
+MA-CHE	reader	en	Chefchaouen	2014809	1386237152	en/2014809.json	cited in the tables	stored		cited
+IT-CH	reader	en	Chieti	2025111	1389791486	en/2025111.json	cited in the tables	stored		cited
+PH-ABR	reader	en	Bangued	2043921	1389218536	en/2043921.json	cited in the tables	stored		cited
+PH-AGN	reader	en	Cabadbaran	2049407	1386234820	en/2049407.json	cited in the tables	stored		cited
+PH-AGS	reader	en	Prosperidad	2050412	1378936380	en/2050412.json	cited in the tables	stored		cited
+PH-SIG	reader	en	Siquijor, Siquijor	2050948	1384671957	en/2050948.json	cited in the tables	stored		cited
+PH-ANT	reader	en	San Jose de Buenavista	2062552	1383666018	en/2062552.json	cited in the tables	stored		cited
+BD-30	reader	en	Kushtia	2064185	1383321088	en/2064185.json	cited in the tables	stored		cited
+PH-SUK	reader	en	Isulan	2066453	1390097308	en/2066453.json	cited in the tables	stored		cited
+PH-DAV	reader	en	Tagum	2066528	1388334537	en/2066528.json	cited in the tables	stored		cited
+PH-PAN	reader	en	Lingayen	2069092	1389190353	en/2069092.json	cited in the tables	stored		cited
+PH-NUV	reader	en	Bayombong	2069867	1382335692	en/2069867.json	cited in the tables	stored		cited
+PH-TAW	reader	en	Bongao	2070471	1380841651	en/2070471.json	cited in the tables	stored		cited
+IT-FC	reader	en	Forlì	2072467	1379692723	en/2072467.json	cited in the tables	stored		cited
+IT-LT	reader	en	Latina, Lazio	2072707	1376462111	en/2072707.json	cited in the tables	stored		cited
+PH-QUI	reader	en	Cabarroguis	2080125	1389397728	en/2080125.json	cited in the tables	stored		cited
+PH-CAN	reader	en	Daet	2083847	1377560758	en/2083847.json	cited in the tables	stored		cited
+BD-40	reader	en	Narayanganj	2100685	1390650316	en/2100685.json	cited in the tables	stored		cited
+PH-CAV	reader	en	Trece Martires	2103616	1385636386	en/2103616.json	cited in the tables	stored		cited
+PH-BEN	reader	en	La Trinidad, Benguet	2105025	1387022616	en/2105025.json	cited in the tables	stored		cited
+MA-ASZ	reader	en	Assa, Morocco	21080989	1378201987	en/21080989.json	cited in the tables	stored		cited
+PH-CAM	reader	en	Mambajao	2111818	1391266000	en/2111818.json	cited in the tables	stored		cited
+PH-BIL	reader	en	Naval, Biliran	2111910	1376922139	en/2111910.json	cited in the tables	stored		cited
+PH-NCO	reader	en	Kidapawan	2117594	1378439096	en/2117594.json	cited in the tables	stored		cited
+PH-MGS	reader	en	Buluan	2117627	1384787178	en/2117627.json	cited in the tables	stored		cited
+PH-ROM	reader	en	Romblon, Romblon	2117806	1384980665	en/2117806.json	cited in the tables	stored		cited
+PH-MOU	reader	en	Bontoc, Mountain Province	2118046	1389169279	en/2118046.json	cited in the tables	stored		cited
+PH-APA	reader	en	Kabugao	2118598	1383870123	en/2118598.json	cited in the tables	stored		cited
+PH-MAD	reader	en	Boac, Marinduque	2118689	1389727061	en/2118689.json	cited in the tables	stored		cited
+PH-ZSI	reader	en	Ipil, Zamboanga Sibugay	2123648	1378140988	en/2123648.json	cited in the tables	stored		cited
+PH-COM	reader	en	Nabunturan	2126527	1374765948	en/2126527.json	cited in the tables	stored		cited
+PH-KAL	reader	en	Tabuk, Kalinga	2126574	1387270286	en/2126574.json	cited in the tables	stored		cited
+PH-DIN	reader	en	San Jose, Dinagat Islands	2128204	1376765849	en/2128204.json	cited in the tables	stored		cited
+PH-SUN	reader	en	Surigao City	2128215	1388244348	en/2128215.json	cited in the tables	stored		cited
+BD-23	reader	en	Jhenaidah	21321716	1374446655	en/21321716.json	cited in the tables	stored		cited
+PH-MDC	reader	en	Mamburao	2138637	1378774154	en/2138637.json	cited in the tables	stored		cited
+PH-MSC	reader	en	Oroquieta	2138670	1386700119	en/2138670.json	cited in the tables	stored		cited
+PH-CAS	reader	en	Pili, Camarines Sur	2138906	1377372193	en/2138906.json	cited in the tables	stored		cited
+PH-IFU	reader	en	Lagawe	2138977	1377386392	en/2138977.json	cited in the tables	stored		cited
+PH-TAR	reader	en	Tarlac City	2144455	1381598330	en/2144455.json	cited in the tables	stored		cited
+PH-DVO	reader	en	Malita	2154623	1378935334	en/2154623.json	cited in the tables	stored		cited
+PH-DAO	reader	en	Mati, Davao Oriental	2154658	1386911954	en/2154658.json	cited in the tables	stored		cited
+PH-EAS	reader	en	Borongan	2154873	1386606143	en/2154873.json	cited in the tables	stored		cited
+PH-SLE	reader	en	Maasin	2155900	1385453814	en/2155900.json	cited in the tables	stored		cited
+PH-LAN	reader	en	Tubod, Lanao del Norte	2160729	1378242284	en/2160729.json	cited in the tables	stored		cited
+PH-PLW	reader	en	Puerto Princesa	2171719	1390481022	en/2171719.json	cited in the tables	stored		cited
+PH-NUE	reader	en	Palayan	2174767	1390402769	en/2174767.json	cited in the tables	stored		cited
+BD-39	reader	en	Meherpur	2199448	1376422954	en/2199448.json	cited in the tables	stored		cited
+IT-NU	reader	en	Nuoro	22120	1386401320	en/22120.json	cited in the tables	stored		cited
+MA-SET	reader	en	Settat	2213170	1388560977	en/2213170.json	cited in the tables	stored		cited
+IT-UD	reader	en	Udine	223464	1382838940	en/223464.json	cited in the tables	stored		cited
+BD-56	reader	en	Rangamati	2245419	1390423254	en/2245419.json	cited in the tables	stored		cited
+BD-12	reader	en	Chuadanga	2247869	1373554108	en/2247869.json	cited in the tables	stored		cited
+BD-03	reader	en	Bogra	2247892	1391498758	en/2247892.json	cited in the tables	stored		cited
+BD-44	reader	en	Natore	2263328	1373645431	en/2263328.json	cited in the tables	stored		cited
+BD-11	reader	en	Cox's Bazar	2271204	1388676470	en/2271204.json	cited in the tables	stored		cited
+IT-FG	reader	en	Foggia	2358151	1390870013	en/2358151.json	cited in the tables	stored		cited
+MA-SEF	reader	en	Sefrou	23725851	1389592294	en/23725851.json	cited in the tables	stored		cited
+MA-CHI	reader	en	Chichaoua	23726155	1379008449	en/23726155.json	cited in the tables	stored		cited
+MA-NOU	reader	en	Nouaceur	23726662	1353944648	en/23726662.json	cited in the tables	stored		cited
+MA-HAJ	reader	en	El Hajeb	23727122	1384059697	en/23727122.json	cited in the tables	stored		cited
+MA-AOU	reader	en	Aousserd	23727454	1376981084	en/23727454.json	cited in the tables	stored		cited
+MA-BRR	reader	en	Berrechid	23836651	1389561942	en/23836651.json	cited in the tables	stored		cited
+MA-BER	reader	en	Berkane	2384471	1382852938	en/2384471.json	cited in the tables	stored		cited
+IT-BG	reader	en	Bergamo	239064	1391549178	en/239064.json	cited in the tables	stored		cited
+IT-PC	reader	en	Piacenza	240090	1383097412	en/240090.json	cited in the tables	stored		cited
+IT-PR	reader	en	Parma	24231	1391235199	en/24231.json	cited in the tables	stored		cited
+BD-49	reader	en	Pabna	2425741	1377336078	en/2425741.json	cited in the tables	stored		cited
+IT-LI	reader	en	Livorno	246305	1385245275	en/246305.json	cited in the tables	stored		cited
+IT-PI	reader	en	Pisa	24636	1390213234	en/24636.json	cited in the tables	stored		cited
+BD-48	reader	en	Naogaon	2468667	1390058200	en/2468667.json	cited in the tables	stored		cited
+BD-51	reader	en	Patuakhali	2492588	1390860162	en/2492588.json	cited in the tables	stored		cited
+IT-LC	reader	en	Lecco	249828	1374529282	en/249828.json	cited in the tables	stored		cited
+IT-CR	reader	en	Cremona	252374	1385490266	en/252374.json	cited in the tables	stored		cited
+MA-IFR	reader	en	Ifrane	2535471	1391029790	en/2535471.json	cited in the tables	stored		cited
+MA-GUF	reader	en	Guercif	25472398	1390563834	en/25472398.json	cited in the tables	stored		cited
+MA-SIB	reader	en	Sidi Bennour	25472676	1382862838	en/25472676.json	cited in the tables	stored		cited
+BD-14	reader	en	Dinajpur	2548695	1377598254	en/2548695.json	cited in the tables	stored		cited
+MA-YUS	reader	en	Youssoufia, Morocco	25493475	1376633376	en/25493475.json	cited in the tables	stored		cited
+MA-BOM	reader	en	Missour	25494327	1379008026	en/25494327.json	cited in the tables	stored		cited
+MA-HAO	reader	en	Tahannaout	25494699	1379008274	en/25494699.json	cited in the tables	stored		cited
+PH-BAS	reader	en	Lamitan	25531394	1383763562	en/25531394.json	cited in the tables	stored		cited
+MA-FQH	reader	en	Fquih Ben Salah	26066418	1376612653	en/26066418.json	cited in the tables	stored		cited
+MA-DRI	reader	en	Driouch	26069720	1377766240	en/26069720.json	cited in the tables	stored		cited
+MA-CHT	reader	en	Biougra	26069871	1378724931	en/26069871.json	cited in the tables	stored		cited
+IT-BT	reader	en	Andria	2629272	1380087157	en/2629272.json	cited in the tables	stored		cited
+IT-VR	reader	en	Verona	263991	1387994419	en/263991.json	cited in the tables	stored		cited
+IT-VB	reader	en	Verbania	2651855	1375471689	en/2651855.json	cited in the tables	stored		cited
+PH-BTN	reader	en	Basco, Batanes	273356	1387779573	en/273356.json	cited in the tables	stored		cited
+IT-SI	reader	en	Siena	27856145	1388288413	en/27856145.json	cited in the tables	stored		cited
+IT-RI	reader	en	Rieti	2824456	1389975112	en/2824456.json	cited in the tables	stored		cited
+IT-SR	reader	en	Syracuse, Sicily	28441	1389897966	en/28441.json	cited in the tables	stored		cited
+IT-CE	reader	en	Caserta	2861948	1381131433	en/2861948.json	cited in the tables	stored		cited
+IT-FM	reader	en	Fermo	2920742	1377131715	en/2920742.json	cited in the tables	stored		cited
+IT-BT	reader	en	Trani	2976166	1375960397	en/2976166.json	cited in the tables	stored		cited
+BD-59	reader	en	Sirajganj	2981073	1376865947	en/2981073.json	cited in the tables	stored		cited
+IT-GO	reader	en	Gorizia	298622	1390095015	en/298622.json	cited in the tables	stored		cited
+IT-IM	reader	en	Imperia	30860758	1375137578	en/30860758.json	cited in the tables	stored		cited
+IT-AP	reader	en	Ascoli Piceno	317541	1382700173	en/317541.json	cited in the tables	stored		cited
+IT-BA IT-CA IT-CT IT-FI IT-ME IT-NA IT-PA IT-RC IT-RM IT-SS	reader	en	Metropolitan cities of Italy	31859998	1373676169	en/31859998.json	cited in the tables	stored		cited
+MA-FIG	reader	en	Bouarfa, Morocco	32692682	1391582406	en/32692682.json	cited in the tables	stored		cited
+MA-MED	reader	en	Mediouna, Morocco	32703923	1388925050	en/32703923.json	cited in the tables	stored		cited
+BD-18	reader	en	Gazipur	3275628	1386434553	en/3275628.json	cited in the tables	stored		cited
+BD-17	reader	en	Gopalganj, Bangladesh	3402134	1388355933	en/3402134.json	cited in the tables	stored		cited
+MA-KHE	reader	en	Khemisset	3495772	1388041961	en/3495772.json	cited in the tables	stored		cited
+MA-TET	reader	en	Tétouan	359385	1391417037	en/359385.json	cited in the tables	stored		cited
+PH-BUK	reader	en	Flag of Bukidnon	36675966	1386711339	en/36675966.json	cited in the tables	stored		cited
+IT-RA	reader	en	Ravenna	37409	1390094783	en/37409.json	cited in the tables	stored		cited
+MA-FAH	reader	en	Anjra	38571864	1380261834	en/38571864.json	cited in the tables	stored		cited
+MA-AZI	reader	en	Azilal	3877139	1390222796	en/3877139.json	cited in the tables	stored		cited
+MA-KHN	reader	en	Khenifra	3877341	1386409502	en/3877341.json	cited in the tables	stored		cited
+MA-SIK	reader	en	Sidi Kacem	3877490	1376630846	en/3877490.json	cited in the tables	stored		cited
+MA-TAO	reader	en	Taounate	3877554	1379007281	en/3877554.json	cited in the tables	stored		cited
+MA-KES	reader	en	Kalaat Sraghna	3883673	1391037682	en/3883673.json	cited in the tables	stored		cited
+MA-ZAG	reader	en	Zagora, Morocco	3883816	1391030983	en/3883816.json	cited in the tables	stored		cited
+MA-TIN	reader	en	Tinghir	3884046	1386409585	en/3884046.json	cited in the tables	stored		cited
+IT-BR	reader	en	Brindisi	392267	1380944619	en/392267.json	cited in the tables	stored		cited
+MA-ESI	reader	en	Essaouira	398027	1390787973	en/398027.json	cited in the tables	stored		cited
+MA-MEK	reader	en	Meknes	398081	1390655802	en/398081.json	cited in the tables	stored		cited
+MA-TIZ	reader	en	Tiznit	402071	1391031085	en/402071.json	cited in the tables	stored		cited
+IT-OG	reader	en	Tortolì	4057682	1375313967	en/4057682.json	cited in the tables	stored		cited
+PH-SLE	reader	en	Flag of Southern Leyte	40626763	1387436334	en/40626763.json	cited in the tables	stored		cited
+IT-PU	reader	en	Urbino	410081	1382687495	en/410081.json	cited in the tables	stored		cited
+BD-22	reader	en	Jessore	42103537	1382217595	en/42103537.json	cited in the tables	stored		cited
+PH-ZAN	reader	en	Dipolog	433098	1389708565	en/433098.json	cited in the tables	stored		cited
+BD-47	reader	en	Maijdee Court	44119108	1376444404	en/44119108.json	cited in the tables	stored		cited
+IT-OT	reader	en	Tempio Pausania	44306	1377132725	en/44306.json	cited in the tables	stored		cited
+IT-OT	reader	en	Olbia	44308	1386402693	en/44308.json	cited in the tables	stored		cited
+PH-DAS	reader	en	Digos	443928	1377971743	en/443928.json	cited in the tables	stored		cited
+BD-04	reader	en	Brahmanbaria	44760175	1391006923	en/44760175.json	cited in the tables	stored		cited
+IT-CT	reader	en	Catania	44776	1390403244	en/44776.json	cited in the tables	stored		cited
+BD-16	reader	en	Feni, Bangladesh	44777701	1387545954	en/44777701.json	cited in the tables	stored		cited
+IT-TP	reader	en	Trapani	44778	1380608083	en/44778.json	cited in the tables	stored		cited
+IT-PV	reader	en	Pavia	44934	1390315312	en/44934.json	cited in the tables	stored		cited
+IT-RC	reader	en	Reggio Calabria	44942	1389200442	en/44942.json	cited in the tables	stored		cited
+PH-BUK	reader	en	Malaybalay	453037	1373618064	en/453037.json	cited in the tables	stored		cited
+IT-AL	reader	en	Alessandria	453172	1390176202	en/453172.json	cited in the tables	stored		cited
+IT-SS	reader	en	Sassari	45427	1387939493	en/45427.json	cited in the tables	stored		cited
+IT-AT	reader	en	Asti	45743	1382137109	en/45743.json	cited in the tables	stored		cited
+IT-FE	reader	en	Ferrara	45846	1380107678	en/45846.json	cited in the tables	stored		cited
+IT-LU	reader	en	Lucca	46169	1390427967	en/46169.json	cited in the tables	stored		cited
+PH-RIZ	reader	en	Antipolo	463873	1390824897	en/463873.json	cited in the tables	stored		cited
+MA-JRA	reader	en	Jerada	4752575	1379420131	en/4752575.json	cited in the tables	stored		cited
+IT-BS	reader	en	Brescia	47862814	1390094623	en/47862814.json	cited in the tables	stored		cited
+MA-OUA	reader	en	Ouarzazate	482608	1388880499	en/482608.json	cited in the tables	stored		cited
+IT-SU	reader	en	Carbonia, Sardinia	4958172	1374984292	en/4958172.json	cited in the tables	stored		cited
+IT-MN	reader	en	Mantua	50187	1388988464	en/50187.json	cited in the tables	stored		cited
+IT-PD	reader	en	Padua	50240	1383750578	en/50240.json	cited in the tables	stored		cited
+MA-MOU	reader	en	Moulay Yacoub	50612866	1379402670	en/50612866.json	cited in the tables	stored		cited
+PH-AUR	reader	en	Baler, Aurora	513222	1385628224	en/513222.json	cited in the tables	stored		cited
+IT-NO	reader	en	Novara	5141756	1390094577	en/5141756.json	cited in the tables	stored		cited
+IT-TR	reader	en	Terni	54168	1381373683	en/54168.json	cited in the tables	stored		cited
+IT-MS	reader	en	Massa, Tuscany	5446471	1375146853	en/5446471.json	cited in the tables	stored		cited
+IT-TA	reader	en	Taranto	56148	1390654412	en/56148.json	cited in the tables	stored		cited
+IT-VS	reader	en	Sanluri	5668608	1376237843	en/5668608.json	cited in the tables	stored		cited
+IT-VS	reader	en	Villacidro	5668658	1375475512	en/5668658.json	cited in the tables	stored		cited
+MA-OUZ	reader	en	Ouazzane	587875	1391024958	en/587875.json	cited in the tables	stored		cited
+IT-OG	reader	en	Lanusei	5931416	1375139249	en/5931416.json	cited in the tables	stored		cited
+IT-ME	reader	en	Messina	59705	1390221438	en/59705.json	cited in the tables	stored		cited
+PH-BAN	reader	en	Balanga, Bataan	598695	1387353381	en/598695.json	cited in the tables	stored		cited
+IT-MT	reader	en	Matera	60040	1386278737	en/60040.json	cited in the tables	stored		cited
+BD-24	reader	en	Joypurhat	6052606	1388163200	en/6052606.json	cited in the tables	stored		cited
+IT-VA	reader	en	Varese	60663	1377639661	en/60663.json	cited in the tables	stored		cited
+IT-CO	reader	en	Como	60679	1388669485	en/60679.json	cited in the tables	stored		cited
+BD-09	reader	en	Chandpur, Bangladesh	61607998	1381409666	en/61607998.json	cited in the tables	stored		cited
+BD-15	reader	en	Faridpur, Bangladesh	61624493	1377605018	en/61624493.json	cited in the tables	stored		cited
+BD-21	reader	en	Jamalpur, Bangladesh	61624901	1380350956	en/61624901.json	cited in the tables	stored		cited
+IT-SA	reader	en	Salerno	62415	1391544392	en/62415.json	cited in the tables	stored		cited
+IT-MO	reader	en	Modena	62418	1375611089	en/62418.json	cited in the tables	stored		cited
+IT-RE	reader	en	Reggio Emilia	644189	1387819351	en/644189.json	cited in the tables	stored		cited
+PH-SOR	reader	en	Sorsogon City	646005	1390406719	en/646005.json	cited in the tables	stored		cited
+MA-MID	reader	en	Midelt	6476851	1390656114	en/6476851.json	cited in the tables	stored		cited
+MA-KEN	reader	en	Kenitra	647744	1391018932	en/647744.json	cited in the tables	stored		cited
+IT-LO	reader	en	Lodi, Lombardy	64996	1380353471	en/64996.json	cited in the tables	stored		cited
+IT-MB	reader	en	Monza	65143	1386000152	en/65143.json	cited in the tables	stored		cited
+PH-BTG	reader	en	Batangas City	653997	1388085277	en/653997.json	cited in the tables	stored		cited
+BD-07	reader	en	Bhola (town)	6635981	1374139309	en/6635981.json	cited in the tables	stored		cited
+BD-29	reader	en	Khagrachhari	6636212	1390424544	en/6636212.json	cited in the tables	stored		cited
+BD-02	reader	en	Barguna	6838589	1374984190	en/6838589.json	cited in the tables	stored		cited
+BD-28	reader	en	Kurigram	6928701	1376581006	en/6928701.json	cited in the tables	stored		cited
+BD-01	reader	en	Bandarban	7189499	1381844424	en/7189499.json	cited in the tables	stored		cited
+IT-VC	reader	en	Vercelli	726056	1389656661	en/726056.json	cited in the tables	stored		cited
+MA-INE	reader	en	Inezgane	7276678	1383219430	en/7276678.json	cited in the tables	stored		cited
+IT-BN	reader	en	Benevento	73336	1391163425	en/73336.json	cited in the tables	stored		cited
+BD-46	reader	en	Nilphamari	73940008	1378115354	en/73940008.json	cited in the tables	stored		cited
+IT-SV	reader	en	Savona	745321	1374930672	en/745321.json	cited in the tables	stored		cited
+BD-41	reader	en	Netrokona	7455424	1390036542	en/7455424.json	cited in the tables	stored		cited
+BD-37	reader	en	Magura, Bangladesh	74725464	1373653493	en/74725464.json	cited in the tables	stored		cited
+IT-LE	reader	en	Lecce	751632	1387815511	en/751632.json	cited in the tables	stored		cited
+BD-53	reader	en	Rajbari, Bangladesh	75891038	1376586689	en/75891038.json	cited in the tables	stored		cited
+IT-IS	reader	en	Isernia	761879	1379028046	en/761879.json	cited in the tables	stored		cited
+BD-64	reader	en	Thakurgaon	76352569	1376959856	en/76352569.json	cited in the tables	stored		cited
+BD-57	reader	en	Sherpur, Bangladesh	76512571	1376854289	en/76512571.json	cited in the tables	stored		cited
+MA-AGD MA-AOU MA-ASZ MA-AZI MA-BEM MA-BER MA-BES MA-BOD MA-BOM MA-BRR MA-CAS MA-CHE MA-CHI MA-CHT MA-DRI MA-ERR MA-ESI MA-ESM MA-FAH MA-FES MA-FIG MA-FQH MA-GUE MA-GUF MA-HAJ MA-HAO MA-HOC MA-IFR MA-INE MA-JDI MA-JRA MA-KEN MA-KES MA-KHE MA-KHN MA-KHO MA-LAA MA-LAR MA-MAR MA-MDF MA-MED MA-MEK MA-MID MA-MOH MA-MOU MA-NAD MA-NOU MA-OUA MA-OUD MA-OUJ MA-OUZ MA-RAB MA-REH MA-SAF MA-SAL MA-SEF MA-SET MA-SIB MA-SIF MA-SIK MA-SIL MA-SKH MA-TAF MA-TAI MA-TAO MA-TAR MA-TAT MA-TAZ MA-TET MA-TIN MA-TIZ MA-TNG MA-TNT MA-YUS MA-ZAG	reader	en	Prefectures and provinces of Morocco	7773517	1388750792	en/7773517.json	cited in the tables	stored		cited
+IT-RN	reader	en	Rimini	80351	1389655206	en/80351.json	cited in the tables	stored		cited
+IT-KR	reader	en	Crotone	81177	1390094839	en/81177.json	cited in the tables	stored		cited
+IT-PE	reader	en	Pescara	822576	1379711537	en/822576.json	cited in the tables	stored		cited
+MA-MOH	reader	en	Mohammedia	848175	1388560490	en/848175.json	cited in the tables	stored		cited
+PH-SAR	reader	en	Alabel	854731	1384674832	en/854731.json	cited in the tables	stored		cited
+MA-JDI	reader	en	El Jadida	857988	1391418707	en/857988.json	cited in the tables	stored		cited
+PH-ILS	reader	en	Vigan	869540	1391288726	en/869540.json	cited in the tables	stored		cited
+PH-LAS	reader	en	Marawi	871065	1376459615	en/871065.json	cited in the tables	stored		cited
+PH-SUR	reader	en	Tandag	877402	1389763135	en/877402.json	cited in the tables	stored		cited
+MA-LAR	reader	en	Larache	891987	1391087413	en/891987.json	cited in the tables	stored		cited
+PH-AKL	reader	en	Kalibo	901165	1389200019	en/901165.json	cited in the tables	stored		cited
+MA-TNT	reader	en	Tan-Tan	901406	1391028901	en/901406.json	cited in the tables	stored		cited
+IT-EN	reader	en	Enna	923091	1374410283	en/923091.json	cited in the tables	stored		cited
+IT-CL	reader	en	Caltanissetta	923123	1374931991	en/923123.json	cited in the tables	stored		cited
+IT-TV	reader	en	Treviso	925340	1390428814	en/925340.json	cited in the tables	stored		cited
+IT-RO	reader	en	Rovigo	925342	1381156323	en/925342.json	cited in the tables	stored		cited
+IT-VT	reader	en	Viterbo	92898	1375478047	en/92898.json	cited in the tables	stored		cited
+BD-26	reader	en	Kishoreganj	9324419	1378285452	en/9324419.json	cited in the tables	stored		cited
+IT-BT	reader	en	Barletta	936265	1388766640	en/936265.json	cited in the tables	stored		cited
+PH-GUI	reader	en	Jordan, Guimaras	936580	1388775625	en/936580.json	cited in the tables	stored		cited
+BD-05	reader	en	Bagerhat Sadar Upazila	9511036	1377927266	en/9511036.json	cited in the tables	stored		cited
+IT-CN	reader	en	Cuneo	961045	1390320135	en/961045.json	cited in the tables	stored		cited
+PH-CAP	reader	en	Roxas City	980928	1385754873	en/980928.json	cited in the tables	stored		cited
+IT-FR	reader	en	Frosinone	982612	1384323378	en/982612.json	cited in the tables	stored		cited
+PH-BUL	reader	en	Malolos	988423	1391551301	en/988423.json	cited in the tables	stored		cited
+IT-AR	reader	en	Arezzo	99189	1391482176	en/99189.json	cited in the tables	stored		cited
+MA-REH	reader	en	Benguerir	9970316	1390217931	en/9970316.json	cited in the tables	stored		cited
+IT-RM	reader	enwiktionary	Roma	1005413	96222642	enwiktionary/1005413@96222642.json	cited in the tables	stored		cited
+IT-OT	reader	enwiktionary	nord-est	1006426	93093448	enwiktionary/1006426@93093448.json	cited in the tables	stored		cited
+PH-MOU	reader	enwiktionary	Lalawigang Bulubundukin	10124117	93041416	enwiktionary/10124117@93041416.json	cited in the tables	stored		cited
+PH-ABR	reader	enwiktionary	Bangued	10144596	91648168	enwiktionary/10144596@91648168.json	cited in the tables	stored		cited
+PH-BAN	reader	enwiktionary	Balanga	10158092	93041187	enwiktionary/10158092@93041187.json	cited in the tables	stored		cited
+BD-48	reader	enwiktionary	নওগাঁ	10173490	87759177	enwiktionary/10173490@87759177.json	cited in the tables	stored		cited
+MA-REH	reader	enwiktionary	ابن	1028299	96373832	enwiktionary/1028299@96373832.json	cited in the tables	stored		cited
+PH-MGS	reader	enwiktionary	Buluan	10464891	83845218	enwiktionary/10464891@83845218.json	cited in the tables	stored		cited
+PH-SCO	reader	enwiktionary	Timog Cotabato	10479276	87811434	enwiktionary/10479276@87811434.json	cited in the tables	stored		cited
+PH-NCO	reader	enwiktionary	Kidapawan	10479284	87811456	enwiktionary/10479284@87811456.json	cited in the tables	stored		cited
+PH-BAS	reader	enwiktionary	Lamitan	10642708	93041425	enwiktionary/10642708@93041425.json	cited in the tables	stored		cited
+PH-AGN	reader	enwiktionary	Cabadbaran	10646934	91051503	enwiktionary/10646934@91051503.json	cited in the tables	stored		cited
+PH-APA	reader	enwiktionary	Kabugao	10661487	93041384	enwiktionary/10661487@93041384.json	cited in the tables	stored		cited
+PH-KAL	reader	enwiktionary	Tabuk	10662248	95425920	enwiktionary/10662248@95425920.json	cited in the tables	stored		cited
+PH-WSA	reader	enwiktionary	Catbalogan	10670617	83165702	enwiktionary/10670617@83165702.json	cited in the tables	stored		cited
+PH-SUK	reader	enwiktionary	Isulan	10692193	83512677	enwiktionary/10692193@83512677.json	cited in the tables	stored		cited
+PH-QUI	reader	enwiktionary	Cabarroguis	10743709	83856811	enwiktionary/10743709@83856811.json	cited in the tables	stored		cited
+PH-IFU	reader	enwiktionary	Lagawe	10744930	91686835	enwiktionary/10744930@91686835.json	cited in the tables	stored		cited
+PH-SAR	reader	enwiktionary	Alabel	10771755	83989588	enwiktionary/10771755@83989588.json	cited in the tables	stored		cited
+PH-ABR	reader	enwiktionary	Abra	107824	87715605	enwiktionary/107824@87715605.json	cited in the tables	stored		cited
+PH-CAM	reader	enwiktionary	Mambajao	10817023	90101120	enwiktionary/10817023@90101120.json	cited in the tables	stored		cited
+PH-TAW	reader	enwiktionary	Bongao	10937447	84787665	enwiktionary/10937447@84787665.json	cited in the tables	stored		cited
+IT-OT	reader	enwiktionary	Nord-Est	11084241	90100337	enwiktionary/11084241@90100337.json	cited in the tables	stored		cited
+MA-AGD	reader	enwiktionary	ⴰⴳⴰⴷⵉⵔ	11285418	92928752	enwiktionary/11285418@92928752.json	cited in the tables	stored		cited
+PH-AUR	reader	enwiktionary	Aurora	113010	96341674	enwiktionary/113010@96341674.json	cited in the tables	stored		cited
+PH-CAV	reader	enwiktionary	Kabite	11629607	90374381	enwiktionary/11629607@90374381.json	cited in the tables	stored		cited
+MA-SAL	reader	enwiktionary	سلا	1191169	93008062	enwiktionary/1191169.json	cited in the tables	stored		cited
+PH-TAR	reader	enwiktionary	Lungsod ng Tarlac	12027435	92486072	enwiktionary/12027435@92486072.json	cited in the tables	stored		cited
+MA-TAT	reader	enwiktionary	طاطا	12063404	92639265	enwiktionary/12063404@92639265.json	cited in the tables	stored		cited
+MA-INE	reader	enwiktionary	أيت	12107074	93309996	enwiktionary/12107074@93309996.json	cited in the tables	stored		cited
+PH-PAM	reader	enwiktionary	Pampanga	1222356	91945696	enwiktionary/1222356@91945696.json	cited in the tables	stored		cited
+IT-VS	reader	enwiktionary	Medio	12361521	94032753	enwiktionary/12361521@94032753.json	cited in the tables	stored		cited
+IT-TN	reader	enwiktionary	Trentino	1382138	95831616	enwiktionary/1382138@95831616.json	cited in the tables	stored		cited
+PH-DAO	reader	enwiktionary	Mati	1779905	92982630	enwiktionary/1779905@92982630.json	cited in the tables	stored		cited
+MA-RAB	reader	enwiktionary	الرباط	1813295	93355550	enwiktionary/1813295.json	cited in the tables	stored		cited
+MA-LAA	reader	enwiktionary	العيون	1822144	93321941	enwiktionary/1822144@93321941.json	cited in the tables	stored		cited
+IT-VS	reader	enwiktionary	medio	184522	96368371	enwiktionary/184522@96368371.json	cited in the tables	stored		cited
+MA-TET	reader	enwiktionary	تطوان	1868659	91984755	enwiktionary/1868659.json	cited in the tables	stored		cited
+BD-13	reader	enwiktionary	ঢাকা	2109556	92194756	enwiktionary/2109556@92194756.json	cited in the tables	stored		cited
+BD-02	reader	enwiktionary	বরগুনা জেলা	2231698	87689578	enwiktionary/2231698@87689578.json	cited in the tables	stored		cited
+BD-61	reader	enwiktionary	সুনামগঞ্জ জেলা	2231717	87689623	enwiktionary/2231717@87689623.json	cited in the tables	stored		cited
+BD-57	reader	enwiktionary	শেরপুর জেলা	2231727	87689672	enwiktionary/2231727@87689672.json	cited in the tables	stored		cited
+BD-40	reader	enwiktionary	নারায়ণগঞ্জ জেলা	2231739	87689736	enwiktionary/2231739@87689736.json	cited in the tables	stored		cited
+BD-13	reader	enwiktionary	ঢাকা জেলা	2231752	87689803	enwiktionary/2231752@87689803.json	cited in the tables	stored		cited
+BD-17	reader	enwiktionary	গোপালগঞ্জ জেলা	2231755	87689835	enwiktionary/2231755@87689835.json	cited in the tables	stored		cited
+BD-47	reader	enwiktionary	নোয়াখালী জেলা	2231767	87689895	enwiktionary/2231767@87689895.json	cited in the tables	stored		cited
+BD-52	reader	enwiktionary	পঞ্চগড় জেলা	2231794	87690029	enwiktionary/2231794@87690029.json	cited in the tables	stored		cited
+BD-39	reader	enwiktionary	মেহেরপুর জেলা	2231814	87690107	enwiktionary/2231814@87690107.json	cited in the tables	stored		cited
+BD-37	reader	enwiktionary	মাগুরা জেলা	2231819	87690143	enwiktionary/2231819@87690143.json	cited in the tables	stored		cited
+BD-59	reader	enwiktionary	সিরাজগঞ্জ জেলা	2231835	87690177	enwiktionary/2231835@87690177.json	cited in the tables	stored		cited
+BD-54	reader	enwiktionary	রাজশাহী জেলা	2231836	87690190	enwiktionary/2231836@87690190.json	cited in the tables	stored		cited
+BD-10	reader	enwiktionary	চট্টগ্রাম	2231898	89799273	enwiktionary/2231898@89799273.json	cited in the tables	stored		cited
+IT-MS	reader	enwiktionary	Massa	2470437	90041703	enwiktionary/2470437@90041703.json	cited in the tables	stored		cited
+PH-PAN	reader	enwiktionary	Pangasinan	266971	95981736	enwiktionary/266971@95981736.json	cited in the tables	stored		cited
+IT-MB	reader	enwiktionary	della	297002	95876217	enwiktionary/297002@95876217.json	cited in the tables	stored		cited
+IT-MS	reader	enwiktionary	Carrara	3083381	87815898	enwiktionary/3083381@87815898.json	cited in the tables	stored		cited
+PH-GUI	reader	enwiktionary	Jordan	3191	96332921	enwiktionary/3191@96332921.json	cited in the tables	stored		cited
+PH-PLW	reader	enwiktionary	Palawan	324601	95872859	enwiktionary/324601@95872859.json	cited in the tables	stored		cited
+PH-WSA	reader	enwiktionary	Samar	324604	93487594	enwiktionary/324604@93487594.json	cited in the tables	stored		cited
+PH-AKL	reader	enwiktionary	Kalibo	338696	93041378	enwiktionary/338696@93041378.json	cited in the tables	stored		cited
+PH-AKL	reader	enwiktionary	Aklan	338704	89505230	enwiktionary/338704@89505230.json	cited in the tables	stored		cited
+IT-AG	reader	enwiktionary	Agrigento	36036	89712057	enwiktionary/36036@89712057.json	cited in the tables	stored		cited
+IT-CL	reader	enwiktionary	Caltanissetta	36054	87791159	enwiktionary/36054@87791159.json	cited in the tables	stored		cited
+IT-CS	reader	enwiktionary	Cosenza	36064	91314119	enwiktionary/36064@91314119.json	cited in the tables	stored		cited
+IT-PN	reader	enwiktionary	Pordenone	36192	90558934	enwiktionary/36192@90558934.json	cited in the tables	stored		cited
+IT-RG	reader	enwiktionary	Ragusa	36195	92167306	enwiktionary/36195@92167306.json	cited in the tables	stored		cited
+IT-OT	reader	enwiktionary	Gallura	3936119	88009540	enwiktionary/3936119@88009540.json	cited in the tables	stored		cited
+PH-LEY	reader	enwiktionary	Palo	4240634	93041542	enwiktionary/4240634@93041542.json	cited in the tables	stored		cited
+MA-MAR	reader	enwiktionary	مراكش	4708625	93330992	enwiktionary/4708625.json	cited in the tables	stored		cited
+PH-SLU	reader	enwiktionary	Sulu	4798940	92642943	enwiktionary/4798940@92642943.json	cited in the tables	stored		cited
+MA-CAS	reader	enwiktionary	الدار البيضاء	4914137	93355604	enwiktionary/4914137@93355604.json	cited in the tables	stored		cited
+MA-ASZ	reader	enwiktionary	آسا	4931167	91814409	enwiktionary/4931167@91814409.json	cited in the tables	stored		cited
+PH-LAG	reader	enwiktionary	Laguna	5008355	93433872	enwiktionary/5008355@93433872.json	cited in the tables	stored		cited
+BD-55	reader	enwiktionary	রংপুর	5052044	93381633	enwiktionary/5052044@93381633.json	cited in the tables	stored		cited
+PH-QUI	reader	enwiktionary	Quirino	5129197	96342449	enwiktionary/5129197@96342449.json	cited in the tables	stored		cited
+IT-VS	reader	enwiktionary	Medio Campidano	5258481	63111918	enwiktionary/5258481@63111918.json	cited in the tables	stored		cited
+PH-ISA	reader	enwiktionary	Isabela	5369627	92415807	enwiktionary/5369627@92415807.json	cited in the tables	stored		cited
+PH-ZMB	reader	enwiktionary	Zambales	5598046	87985741	enwiktionary/5598046@87985741.json	cited in the tables	stored		cited
+MA-BER	reader	enwiktionary	بركان	5654593	93437780	enwiktionary/5654593@93437780.json	cited in the tables	stored		cited
+IT-OT	reader	enwiktionary	Sardegna	56731	90559171	enwiktionary/56731@90559171.json	cited in the tables	stored		cited
+IT-VS	reader	enwiktionary	Campidano	570599	87807673	enwiktionary/570599@87807673.json	cited in the tables	stored		cited
+PH-CEB	reader	enwiktionary	Cebu	58253	95954409	enwiktionary/58253@95954409.json	cited in the tables	stored		cited
+PH-BTN	reader	enwiktionary	Basco	6240828	89426583	enwiktionary/6240828@89426583.json	cited in the tables	stored		cited
+PH-QUE	reader	enwiktionary	Lucena	6244375	91118464	enwiktionary/6244375@91118464.json	cited in the tables	stored		cited
+PH-ISA	reader	enwiktionary	Ilagan	6256574	93041353	enwiktionary/6256574@93041353.json	cited in the tables	stored		cited
+PH-CAS	reader	enwiktionary	Pili	6274206	95817252	enwiktionary/6274206@95817252.json	cited in the tables	stored		cited
+PH-RIZ	reader	enwiktionary	Rizal	6327863	96181108	enwiktionary/6327863@96181108.json	cited in the tables	stored		cited
+PH-BIL	reader	enwiktionary	Naval	6330128	87366910	enwiktionary/6330128@87366910.json	cited in the tables	stored		cited
+PH-BOH	reader	enwiktionary	Bohol	6343591	95989692	enwiktionary/6343591@95989692.json	cited in the tables	stored		cited
+PH-BTG	reader	enwiktionary	Batangas	6344867	90360721	enwiktionary/6344867@90360721.json	cited in the tables	stored		cited
+PH-NUE	reader	enwiktionary	Nueva Ecija	6344871	91711722	enwiktionary/6344871@91711722.json	cited in the tables	stored		cited
+PH-NUE	reader	enwiktionary	Palayan	6344892	93359173	enwiktionary/6344892@93359173.json	cited in the tables	stored		cited
+PH-ALB	reader	enwiktionary	Legazpi	6346679	95832419	enwiktionary/6346679@95832419.json	cited in the tables	stored		cited
+PH-ALB	reader	enwiktionary	Albay	6351346	95870585	enwiktionary/6351346@95870585.json	cited in the tables	stored		cited
+PH-BUL	reader	enwiktionary	Bulacan	6351350	91565084	enwiktionary/6351350@91565084.json	cited in the tables	stored		cited
+PH-QUE	reader	enwiktionary	Quezon	6351361	96342446	enwiktionary/6351361@96342446.json	cited in the tables	stored		cited
+PH-SUN	reader	enwiktionary	Surigao	6356643	96342658	enwiktionary/6356643@96342658.json	cited in the tables	stored		cited
+PH-CAP	reader	enwiktionary	Roxas	6387942	96342562	enwiktionary/6387942@96342562.json	cited in the tables	stored		cited
+PH-SIG	reader	enwiktionary	Siquijor	6388688	89460088	enwiktionary/6388688@89460088.json	cited in the tables	stored		cited
+PH-BAS	reader	enwiktionary	Basilan	6398912	93486946	enwiktionary/6398912@93486946.json	cited in the tables	stored		cited
+PH-LEY	reader	enwiktionary	Leyte	6420959	90467959	enwiktionary/6420959@90467959.json	cited in the tables	stored		cited
+PH-MAS	reader	enwiktionary	Masbate	6500909	95989854	enwiktionary/6500909@95989854.json	cited in the tables	stored		cited
+PH-CAP	reader	enwiktionary	Capiz	6564113	93486817	enwiktionary/6564113@93486817.json	cited in the tables	stored		cited
+PH-ANT	reader	enwiktionary	Antique	6581478	93486886	enwiktionary/6581478@93486886.json	cited in the tables	stored		cited
+PH-NEC	reader	enwiktionary	Bacolod	6589417	93486930	enwiktionary/6589417@93486930.json	cited in the tables	stored		cited
+PH-MAD	reader	enwiktionary	Boac	6589452	83882510	enwiktionary/6589452@83882510.json	cited in the tables	stored		cited
+PH-MAD	reader	enwiktionary	Marinduque	6589920	93487432	enwiktionary/6589920@93487432.json	cited in the tables	stored		cited
+PH-SOR	reader	enwiktionary	Sorsogon	6592713	89433810	enwiktionary/6592713@89433810.json	cited in the tables	stored		cited
+PH-DAV	reader	enwiktionary	Tagum	6594715	92126336	enwiktionary/6594715@92126336.json	cited in the tables	stored		cited
+PH-ROM	reader	enwiktionary	Romblon	6605580	93487565	enwiktionary/6605580@93487565.json	cited in the tables	stored		cited
+PH-MSR	reader	enwiktionary	Misamis Oriental	6605587	95989962	enwiktionary/6605587@95989962.json	cited in the tables	stored		cited
+PH-SLE	reader	enwiktionary	Maasin	6606538	93041450	enwiktionary/6606538@93041450.json	cited in the tables	stored		cited
+PH-BOH	reader	enwiktionary	Tagbilaran	6606542	85414612	enwiktionary/6606542@85414612.json	cited in the tables	stored		cited
+PH-NSA	reader	enwiktionary	Catarman	6621945	95989975	enwiktionary/6621945@95989975.json	cited in the tables	stored		cited
+PH-CAM	reader	enwiktionary	Camiguin	6621948	95989976	enwiktionary/6621948@95989976.json	cited in the tables	stored		cited
+PH-CAS	reader	enwiktionary	Camarines Sur	6630146	89428001	enwiktionary/6630146@89428001.json	cited in the tables	stored		cited
+PH-ZSI	reader	enwiktionary	Zamboanga Sibugay	6630148	87899854	enwiktionary/6630148@87899854.json	cited in the tables	stored		cited
+MA-INE	reader	enwiktionary	ملول	6652428	96239927	enwiktionary/6652428@96239927.json	cited in the tables	stored		cited
+PH-CAV	reader	enwiktionary	Trece Martires	6654874	90185638	enwiktionary/6654874@90185638.json	cited in the tables	stored		cited
+PH-BUK	reader	enwiktionary	Bukidnon	6656016	95989993	enwiktionary/6656016@95989993.json	cited in the tables	stored		cited
+PH-LUN	reader	enwiktionary	La Union	6656017	93487307	enwiktionary/6656017@93487307.json	cited in the tables	stored		cited
+PH-ZAN	reader	enwiktionary	Dipolog	6656032	95989994	enwiktionary/6656032@95989994.json	cited in the tables	stored		cited
+PH-AGN	reader	enwiktionary	Agusan del Norte	6656033	87368037	enwiktionary/6656033@87368037.json	cited in the tables	stored		cited
+PH-AGS	reader	enwiktionary	Agusan del Sur	6656034	87368038	enwiktionary/6656034@87368038.json	cited in the tables	stored		cited
+PH-ZAN	reader	enwiktionary	Zamboanga del Norte	6656035	91275874	enwiktionary/6656035@91275874.json	cited in the tables	stored		cited
+PH-SUR	reader	enwiktionary	Surigao del Sur	6656036	87368039	enwiktionary/6656036@87368039.json	cited in the tables	stored		cited
+PH-ZAS	reader	enwiktionary	Zamboanga del Sur	6656038	91275873	enwiktionary/6656038@91275873.json	cited in the tables	stored		cited
+PH-SUN	reader	enwiktionary	Surigao del Norte	6656039	87368041	enwiktionary/6656039@87368041.json	cited in the tables	stored		cited
+PH-CAN	reader	enwiktionary	Camarines Norte	6656041	89427998	enwiktionary/6656041@89427998.json	cited in the tables	stored		cited
+PH-ILN	reader	enwiktionary	Ilocos Norte	6656042	87368042	enwiktionary/6656042@87368042.json	cited in the tables	stored		cited
+PH-ILS	reader	enwiktionary	Ilocos Sur	6656043	91174841	enwiktionary/6656043@91174841.json	cited in the tables	stored		cited
+PH-AGS	reader	enwiktionary	Prosperidad	6656059	83660678	enwiktionary/6656059@83660678.json	cited in the tables	stored		cited
+PH-BTN	reader	enwiktionary	Batanes	6670587	91741183	enwiktionary/6670587@91741183.json	cited in the tables	stored		cited
+PH-BUK	reader	enwiktionary	Malaybalay	6688672	83475310	enwiktionary/6688672@83475310.json	cited in the tables	stored		cited
+PH-SAR	reader	enwiktionary	Sarangani	6762247	85414722	enwiktionary/6762247@85414722.json	cited in the tables	stored		cited
+PH-DVO	reader	enwiktionary	Malita	6762262	90510729	enwiktionary/6762262@90510729.json	cited in the tables	stored		cited
+PH-DVO	reader	enwiktionary	Davao Occidental	6762291	90453769	enwiktionary/6762291@90453769.json	cited in the tables	stored		cited
+PH-RIZ	reader	enwiktionary	Antipolo	6779164	92454169	enwiktionary/6779164@92454169.json	cited in the tables	stored		cited
+MA-JRA	reader	enwiktionary	جرادة	6819323	96229450	enwiktionary/6819323@96229450.json	cited in the tables	stored		cited
+PH-DAS	reader	enwiktionary	Digos	6852758	85041104	enwiktionary/6852758@85041104.json	cited in the tables	stored		cited
+PH-SUR	reader	enwiktionary	Tandag	6853007	83561913	enwiktionary/6853007@83561913.json	cited in the tables	stored		cited
+PH-KAL	reader	enwiktionary	Kalinga	6888463	93422505	enwiktionary/6888463@93422505.json	cited in the tables	stored		cited
+PH-MOU	reader	enwiktionary	Bontoc	6888706	87893014	enwiktionary/6888706@87893014.json	cited in the tables	stored		cited
+PH-APA	reader	enwiktionary	Apayao	6889227	87939278	enwiktionary/6889227@87939278.json	cited in the tables	stored		cited
+PH-BEN	reader	enwiktionary	Benguet	6889387	95990176	enwiktionary/6889387@95990176.json	cited in the tables	stored		cited
+PH-IFU	reader	enwiktionary	Ifugao	6889388	93487226	enwiktionary/6889388@93487226.json	cited in the tables	stored		cited
+PH-BAN	reader	enwiktionary	Bataan	6889389	93486944	enwiktionary/6889389@93486944.json	cited in the tables	stored		cited
+PH-BIL	reader	enwiktionary	Biliran	6889391	88271531	enwiktionary/6889391@88271531.json	cited in the tables	stored		cited
+PH-CAG	reader	enwiktionary	Cagayan	6889393	93530155	enwiktionary/6889393@93530155.json	cited in the tables	stored		cited
+PH-CAT	reader	enwiktionary	Catanduanes	6889394	89427006	enwiktionary/6889394@89427006.json	cited in the tables	stored		cited
+PH-DAV	reader	enwiktionary	Davao del Norte	6889396	90453761	enwiktionary/6889396@90453761.json	cited in the tables	stored		cited
+PH-DAS	reader	enwiktionary	Davao del Sur	6889398	90453763	enwiktionary/6889398@90453763.json	cited in the tables	stored		cited
+PH-DAO	reader	enwiktionary	Davao Oriental	6889399	90453771	enwiktionary/6889399@90453771.json	cited in the tables	stored		cited
+PH-NCO	reader	enwiktionary	Cotabato	6889401	90366919	enwiktionary/6889401.json	cited in the tables	stored		cited
+PH-GUI	reader	enwiktionary	Guimaras	6889402	88270703	enwiktionary/6889402@88270703.json	cited in the tables	stored		cited
+PH-ILI	reader	enwiktionary	Iloilo	6889403	89293395	enwiktionary/6889403.json	cited in the tables	stored		cited
+PH-LAN	reader	enwiktionary	Lanao del Norte	6889404	95990177	enwiktionary/6889404@95990177.json	cited in the tables	stored		cited
+PH-LAS	reader	enwiktionary	Lanao del Sur	6889405	95990178	enwiktionary/6889405@95990178.json	cited in the tables	stored		cited
+PH-NER	reader	enwiktionary	Negros Oriental	6889407	87939417	enwiktionary/6889407@87939417.json	cited in the tables	stored		cited
+PH-NEC	reader	enwiktionary	Negros Occidental	6889408	85414814	enwiktionary/6889408@85414814.json	cited in the tables	stored		cited
+PH-MSC	reader	enwiktionary	Misamis Occidental	6889409	85414815	enwiktionary/6889409@85414815.json	cited in the tables	stored		cited
+PH-TAW	reader	enwiktionary	Tawi-Tawi	6889436	88273683	enwiktionary/6889436@88273683.json	cited in the tables	stored		cited
+PH-TAR	reader	enwiktionary	Tarlac	6889439	96342678	enwiktionary/6889439@96342678.json	cited in the tables	stored		cited
+PH-MGN PH-SUK	reader	enwiktionary	Sultan Kudarat	6889442	95990181	enwiktionary/6889442@95990181.json	cited in the tables	stored		cited
+PH-MDR	reader	enwiktionary	Oriental Mindoro	6889450	87939448	enwiktionary/6889450@87939448.json	cited in the tables	stored		cited
+PH-MDC	reader	enwiktionary	Occidental Mindoro	6889451	87939459	enwiktionary/6889451@87939459.json	cited in the tables	stored		cited
+PH-NUV	reader	enwiktionary	Nueva Vizcaya	6889463	91711765	enwiktionary/6889463@91711765.json	cited in the tables	stored		cited
+PH-COM	reader	enwiktionary	Nabunturan	6901563	95990211	enwiktionary/6901563@95990211.json	cited in the tables	stored		cited
+PH-NER	reader	enwiktionary	Dumaguete	6942305	88129883	enwiktionary/6942305@88129883.json	cited in the tables	stored		cited
+MA-FAH	reader	enwiktionary	أنجرة	6977457	96226179	enwiktionary/6977457@96226179.json	cited in the tables	stored		cited
+PH-LAN	reader	enwiktionary	Tubod	7330347	95990448	enwiktionary/7330347@95990448.json	cited in the tables	stored		cited
+PH-ILS	reader	enwiktionary	Vigan	7410849	88643273	enwiktionary/7410849@88643273.json	cited in the tables	stored		cited
+MA-MEK	reader	enwiktionary	مكناس	7501580	93331935	enwiktionary/7501580.json	cited in the tables	stored		cited
+MA-TNG	reader	enwiktionary	طنجة	7501582	93466384	enwiktionary/7501582.json	cited in the tables	stored		cited
+MA-ESI	reader	enwiktionary	الصويرة	7501583	96306308	enwiktionary/7501583@96306308.json	cited in the tables	stored		cited
+MA-OUJ	reader	enwiktionary	وجدة	7501585	96375222	enwiktionary/7501585@96375222.json	cited in the tables	stored		cited
+MA-HOC	reader	enwiktionary	الحسيمة	7501588	93321833	enwiktionary/7501588.json	cited in the tables	stored		cited
+MA-KEN	reader	enwiktionary	القنيطرة	7501599	93321982	enwiktionary/7501599.json	cited in the tables	stored		cited
+MA-SKH	reader	enwiktionary	تمارة	7501600	96306362	enwiktionary/7501600@96306362.json	cited in the tables	stored		cited
+MA-SAF	reader	enwiktionary	آسفي	7501602	93318941	enwiktionary/7501602.json	cited in the tables	stored		cited
+MA-MOH	reader	enwiktionary	المحمدية	7501605	90051234	enwiktionary/7501605@90051234.json	cited in the tables	stored		cited
+MA-KHO	reader	enwiktionary	خريبكة	7501610	96306387	enwiktionary/7501610@96306387.json	cited in the tables	stored		cited
+MA-JDI	reader	enwiktionary	الجديدة	7501614	93321809	enwiktionary/7501614@93321809.json	cited in the tables	stored		cited
+PH-COM	reader	enwiktionary	Davao de Oro	7544953	90453766	enwiktionary/7544953@90453766.json	cited in the tables	stored		cited
+PH-ZMB	reader	enwiktionary	Iba	7591719	92063653	enwiktionary/7591719@92063653.json	cited in the tables	stored		cited
+PH-AUR	reader	enwiktionary	Baler	7593205	89426466	enwiktionary/7593205@89426466.json	cited in the tables	stored		cited
+PH-CAN	reader	enwiktionary	Daet	7593206	89427017	enwiktionary/7593206@89427017.json	cited in the tables	stored		cited
+PH-CAT	reader	enwiktionary	Virac	7593207	90374353	enwiktionary/7593207@90374353.json	cited in the tables	stored		cited
+PH-BEN	reader	enwiktionary	La Trinidad	7593238	93497568	enwiktionary/7593238@93497568.json	cited in the tables	stored		cited
+PH-PAN	reader	enwiktionary	Lingayen	7593285	89849933	enwiktionary/7593285@89849933.json	cited in the tables	stored		cited
+PH-MSC	reader	enwiktionary	Oroquieta	7595334	87799167	enwiktionary/7595334@87799167.json	cited in the tables	stored		cited
+PH-ILN	reader	enwiktionary	Laoag	7595342	90923506	enwiktionary/7595342@90923506.json	cited in the tables	stored		cited
+PH-PLW	reader	enwiktionary	Puerto Princesa	7596183	87799486	enwiktionary/7596183@87799486.json	cited in the tables	stored		cited
+MA-NAD	reader	enwiktionary	الناظور	7760389	96306329	enwiktionary/7760389@96306329.json	cited in the tables	stored		cited
+MA-TAZ	reader	enwiktionary	تازة	7760408	96306351	enwiktionary/7760408@96306351.json	cited in the tables	stored		cited
+MA-SET	reader	enwiktionary	سطات	7760414	93326603	enwiktionary/7760414@93326603.json	cited in the tables	stored		cited
+MA-BRR	reader	enwiktionary	برشيد	7760421	96306346	enwiktionary/7760421@96306346.json	cited in the tables	stored		cited
+MA-KHE	reader	enwiktionary	الخميسات	7760424	93321842	enwiktionary/7760424@93321842.json	cited in the tables	stored		cited
+MA-INE	reader	enwiktionary	إنزكان	7760437	93320482	enwiktionary/7760437@93320482.json	cited in the tables	stored		cited
+MA-LAR	reader	enwiktionary	العرائش	7760453	96306311	enwiktionary/7760453@96306311.json	cited in the tables	stored		cited
+MA-KHN	reader	enwiktionary	خنيفرة	7761900	93325362	enwiktionary/7761900.json	cited in the tables	stored		cited
+MA-TAI	reader	enwiktionary	تاوريرت	7761912	93007899	enwiktionary/7761912@93007899.json	cited in the tables	stored		cited
+MA-FQH MA-REH	reader	enwiktionary	الفقيه بن صالح	7761915	90792505	enwiktionary/7761915@90792505.json	cited in the tables	stored		cited
+MA-KES	reader	enwiktionary	قلعة السراغنة	7761928	93413252	enwiktionary/7761928@93413252.json	cited in the tables	stored		cited
+BD-60	reader	enwiktionary	সিলেট	8110510	89782845	enwiktionary/8110510@89782845.json	cited in the tables	stored		cited
+MA-ASZ	reader	enwiktionary	ⵥⵥⴰⴳ	8143785	92667723	enwiktionary/8143785@92667723.json	cited in the tables	stored		cited
+PH-DIN	reader	enwiktionary	Kapuluang Dinagat	8404187	79259314	enwiktionary/8404187@79259314.json	cited in the tables	stored		cited
+PH-EAS	reader	enwiktionary	Silangang Samar	8427375	79412393	enwiktionary/8427375@79412393.json	cited in the tables	stored		cited
+IT-MB	reader	enwiktionary	e	8537	96380541	enwiktionary/8537@96380541.json	cited in the tables	stored		cited
+BD-34	reader	enwiktionary	ময়মনসিংহ	8572338	91216539	enwiktionary/8572338@91216539.json	cited in the tables	stored		cited
+PH-NSA	reader	enwiktionary	Hilagang Samar	8650610	79412397	enwiktionary/8650610@79412397.json	cited in the tables	stored		cited
+PH-SLU	reader	enwiktionary	Jolo	8684106	93660552	enwiktionary/8684106@93660552.json	cited in the tables	stored		cited
+BD-07	reader	enwiktionary	ভোলা	8793263	83406954	enwiktionary/8793263@83406954.json	cited in the tables	stored		cited
+PH-BUL	reader	enwiktionary	Malolos	8846501	85416572	enwiktionary/8846501@85416572.json	cited in the tables	stored		cited
+BD-47	reader	enwiktionary	নোয়াখালী	9187253	87727926	enwiktionary/9187253@87727926.json	cited in the tables	stored		cited
+BD-03	reader	enwiktionary	বগুড়া	9228662	88222873	enwiktionary/9228662@88222873.json	cited in the tables	stored		cited
+MA-OUD	reader	enwiktionary	وادي	923866	96298373	enwiktionary/923866@96298373.json	cited in the tables	stored		cited
+PH-CAG	reader	enwiktionary	Tuguegarao	9244628	96026053	enwiktionary/9244628@96026053.json	cited in the tables	stored		cited
+BD-04	reader	enwiktionary	ব্রাহ্মণবাড়িয়া	9246887	93555161	enwiktionary/9246887@93555161.json	cited in the tables	stored		cited
+BD-28	reader	enwiktionary	কুড়িগ্রাম	9252935	87750474	enwiktionary/9252935@87750474.json	cited in the tables	stored		cited
+BD-05	reader	enwiktionary	বাগেরহাট	9257046	93602058	enwiktionary/9257046@93602058.json	cited in the tables	stored		cited
+BD-22	reader	enwiktionary	যশোর	9264296	88417523	enwiktionary/9264296@88417523.json	cited in the tables	stored		cited
+BD-52	reader	enwiktionary	পঞ্চগড়	9266787	93567303	enwiktionary/9266787@93567303.json	cited in the tables	stored		cited
+BD-01	reader	enwiktionary	বান্দরবান	9269731	92245395	enwiktionary/9269731@92245395.json	cited in the tables	stored		cited
+BD-64	reader	enwiktionary	ঠাকুরগাঁও	9274676	92245454	enwiktionary/9274676@92245454.json	cited in the tables	stored		cited
+BD-58	reader	enwiktionary	সাতক্ষীরা	9274922	92290745	enwiktionary/9274922@92290745.json	cited in the tables	stored		cited
+BD-23	reader	enwiktionary	ঝিনাইদহ	9317765	93567306	enwiktionary/9317765@93567306.json	cited in the tables	stored		cited
+BD-30	reader	enwiktionary	কুষ্টিয়া	9330845	93567297	enwiktionary/9330845@93567297.json	cited in the tables	stored		cited
+MA-REH	reader	enwiktionary	جرير	9342244	93324419	enwiktionary/9342244@93324419.json	cited in the tables	stored		cited
+BD-49	reader	enwiktionary	পাবনা	9344118	93567293	enwiktionary/9344118@93567293.json	cited in the tables	stored		cited
+IT-MB	reader	enwiktionary	Brianza	935034	95803129	enwiktionary/935034@95803129.json	cited in the tables	stored		cited
+PH-NUV	reader	enwiktionary	Bayombong	9400490	80499145	enwiktionary/9400490@80499145.json	cited in the tables	stored		cited
+PH-MDC	reader	enwiktionary	Mamburao	9436797	92739459	enwiktionary/9436797@92739459.json	cited in the tables	stored		cited
+PH-EAS	reader	enwiktionary	Borongan	9439182	95990625	enwiktionary/9439182@95990625.json	cited in the tables	stored		cited
+PH-ANT	reader	enwiktionary	San Jose de Buenavista	9459051	93498600	enwiktionary/9459051@93498600.json	cited in the tables	stored		cited
+PH-MGN	reader	enwiktionary	Maguindanao del Norte	9461967	89429824	enwiktionary/9461967@89429824.json	cited in the tables	stored		cited
+PH-MGS	reader	enwiktionary	Maguindanao del Sur	9461970	89429825	enwiktionary/9461970@89429825.json	cited in the tables	stored		cited
+PH-ZSI	reader	enwiktionary	Ipil	9463929	83893826	enwiktionary/9463929@83893826.json	cited in the tables	stored		cited
+BD-11	reader	enwiktionary	কক্সবাজার	9906445	87687129	enwiktionary/9906445@87687129.json	cited in the tables	stored		cited
+IT-RM	reader	enwiktionary	capitale	99492	93506326	enwiktionary/99492@93506326.json	cited in the tables	stored		cited
+MA-AGD	reader	enwiktionary	أكادير	9956372	93809692	enwiktionary/9956372@93809692.json	cited in the tables	stored		cited
+PH-LAS	reader	enwiktionary	Marawi	9980899	87700376	enwiktionary/9980899@87700376.json	cited in the tables	stored		cited
+IT-BT	reader	it	Barletta	100129	153632880	it/100129.json	cited in the tables	stored		cited
+IT-VI	reader	it	Vicenza	1010452	153241795	it/1010452.json	cited in the tables	stored		cited
+IT-CH	reader	it	Chieti	1094119	153754115	it/1094119.json	cited in the tables	stored		cited
+IT-MC	reader	it	Macerata	110198	153105199	it/110198.json	cited in the tables	stored		cited
+IT-CO	reader	it	Como	1214	153193753	it/1214.json	cited in the tables	stored		cited
+IT-RN	reader	it	Rimini	1284799	153721867	it/1284799.json	cited in the tables	stored		cited
+IT-LU	reader	it	Lucca	1358360	153322433	it/1358360.json	cited in the tables	stored		cited
+IT-BN	reader	it	Benevento	1460826	153428103	it/1460826.json	cited in the tables	stored		cited
+IT-TE	reader	it	Teramo	149376	153377311	it/149376.json	cited in the tables	stored		cited
+IT-CN	reader	it	Cuneo	1607293	153332842	it/1607293.json	cited in the tables	stored		cited
+IT-CL	reader	it	Caltanissetta	1611306	153787794	it/1611306.json	cited in the tables	stored		cited
+IT-EN	reader	it	Enna	1712	153245353	it/1712.json	cited in the tables	stored		cited
+IT-RE	reader	it	Reggio Emilia	17781	153689489	it/17781.json	cited in the tables	stored		cited
+IT-FE	reader	it	Ferrara	1854	153144345	it/1854.json	cited in the tables	stored		cited
+IT-FC	reader	it	Cesena	1890751	153509851	it/1890751.json	cited in the tables	stored		cited
+IT-VS	reader	it	Villacidro	1891148	153792486	it/1891148.json	cited in the tables	stored		cited
+IT-GR	reader	it	Grosseto	199237	153511550	it/199237.json	cited in the tables	stored		cited
+IT-PO	reader	it	Prato (Italia)	2000968	153706880	it/2000968.json	cited in the tables	stored		cited
+IT-OR	reader	it	Oristano	2039873	153584977	it/2039873.json	cited in the tables	stored		cited
+IT-MO	reader	it	Modena	2134654	153494926	it/2134654.json	cited in the tables	stored		cited
+IT-VA	reader	it	Varese	2142885	153418367	it/2142885.json	cited in the tables	stored		cited
+IT-PD	reader	it	Padova	2175049	153760877	it/2175049.json	cited in the tables	stored		cited
+IT-VV	reader	it	Vibo Valentia	2291823	153124666	it/2291823.json	cited in the tables	stored		cited
+IT-SU	reader	it	Carbonia	2350760	153373951	it/2350760.json	cited in the tables	stored		cited
+IT-RA	reader	it	Ravenna	2352731	153681613	it/2352731.json	cited in the tables	stored		cited
+IT-FG	reader	it	Foggia	2357803	153459595	it/2357803.json	cited in the tables	stored		cited
+IT-FM	reader	it	Fermo (Italia)	2397242	153120602	it/2397242.json	cited in the tables	stored		cited
+IT-SS	reader	it	Sassari	2405549	153511100	it/2405549.json	cited in the tables	stored		cited
+IT-MB	reader	it	Monza	2420176	153338893	it/2420176.json	cited in the tables	stored		cited
+IT-TA	reader	it	Taranto	2430321	153743762	it/2430321.json	cited in the tables	stored		cited
+IT-IM	reader	it	Imperia	2487691	153344538	it/2487691.json	cited in the tables	stored		cited
+IT-BG	reader	it	Bergamo	2495945	152898636	it/2495945.json	cited in the tables	stored		cited
+IT-AL	reader	it	Alessandria (Italia)	2504741	153509183	it/2504741.json	cited in the tables	stored		cited
+IT-PR	reader	it	Parma	2508155	153706373	it/2508155.json	cited in the tables	stored		cited
+IT-TR	reader	it	Terni	2533949	153432647	it/2533949.json	cited in the tables	stored		cited
+IT-AR	reader	it	Arezzo	2561055	153635057	it/2561055.json	cited in the tables	stored		cited
+IT-FR	reader	it	Frosinone	2571263	153702447	it/2571263.json	cited in the tables	stored		cited
+IT-BL	reader	it	Belluno	2586064	153694190	it/2586064.json	cited in the tables	stored		cited
+IT-SR	reader	it	Siracusa	258746	153772993	it/258746.json	cited in the tables	stored		cited
+IT-AT	reader	it	Asti	2588376	153159623	it/2588376.json	cited in the tables	stored		cited
+IT-SA	reader	it	Salerno	2608540	153787188	it/2608540.json	cited in the tables	stored		cited
+IT-UD	reader	it	Udine	2621525	153701019	it/2621525.json	cited in the tables	stored		cited
+IT-RI	reader	it	Rieti	2623301	153718114	it/2623301.json	cited in the tables	stored		cited
+IT-SO	reader	it	Sondrio	2633721	153385212	it/2633721.json	cited in the tables	stored		cited
+IT-BT	reader	it	Trani	2676364	153219117	it/2676364.json	cited in the tables	stored		cited
+IT-CE	reader	it	Caserta	2690302	153807739	it/2690302.json	cited in the tables	stored		cited
+IT-BR	reader	it	Brindisi	2696804	153504902	it/2696804.json	cited in the tables	stored		cited
+IT-FC	reader	it	Forlì	2716791	153757726	it/2716791.json	cited in the tables	stored		cited
+IT-MN	reader	it	Mantova	2743	153765655	it/2743.json	cited in the tables	stored		cited
+IT-BT	reader	it	Andria	2771796	153081035	it/2771796.json	cited in the tables	stored		cited
+IT-IS	reader	it	Isernia	2789394	153358358	it/2789394.json	cited in the tables	stored		cited
+IT-AV	reader	it	Avellino	2799857	153612001	it/2799857.json	cited in the tables	stored		cited
+IT-KR	reader	it	Crotone	281270	153619522	it/281270.json	cited in the tables	stored		cited
+IT-MT	reader	it	Matera	2815	153590282	it/2815.json	cited in the tables	stored		cited
+IT-LE	reader	it	Lecce	2843386	153756266	it/2843386.json	cited in the tables	stored		cited
+IT-ME	reader	it	Messina	2866894	153830484	it/2866894.json	cited in the tables	stored		cited
+IT-TV	reader	it	Treviso	2872429	153821206	it/2872429.json	cited in the tables	stored		cited
+IT-VR	reader	it	Verona	2951758	153735998	it/2951758.json	cited in the tables	stored		cited
+IT-NU	reader	it	Nuoro	2999	153423089	it/2999.json	cited in the tables	stored		cited
+IT-SU	reader	it	Iglesias (Italia)	3026997	153441255	it/3026997.json	cited in the tables	stored		cited
+IT-NO	reader	it	Novara	3028	153389064	it/3028.json	cited in the tables	stored		cited
+IT-GO	reader	it	Gorizia	303445	153729440	it/303445.json	cited in the tables	stored		cited
+IT-VS	reader	it	Sanluri	30643	153803313	it/30643.json	cited in the tables	stored		cited
+IT-OT	reader	it	Olbia	3132	153441245	it/3132.json	cited in the tables	stored		cited
+IT-OG	reader	it	Lanusei	32877	153377836	it/32877.json	cited in the tables	stored		cited
+IT-OG	reader	it	Tortolì	32979	153609010	it/32979.json	cited in the tables	stored		cited
+IT-PU	reader	it	Pesaro	3538	153687130	it/3538.json	cited in the tables	stored		cited
+IT-PI	reader	it	Pisa	3549	153809458	it/3549.json	cited in the tables	stored		cited
+IT-PT	reader	it	Pistoia	365562	153750806	it/365562.json	cited in the tables	stored		cited
+IT-TP	reader	it	Trapani	4173	153828913	it/4173.json	cited in the tables	stored		cited
+IT-OT	reader	it	Tempio Pausania	4217	153274283	it/4217.json	cited in the tables	stored		cited
+IT-PU	reader	it	Urbino	4396	153747910	it/4396.json	cited in the tables	stored		cited
+IT-VT	reader	it	Viterbo	4466	153794433	it/4466.json	cited in the tables	stored		cited
+IT-LT	reader	it	Latina	590193	153802709	it/590193.json	cited in the tables	stored		cited
+IT-VC	reader	it	Vercelli	604958	153568625	it/604958.json	cited in the tables	stored		cited
+IT-BZ	reader	it	Bolzano	624	153570053	it/624.json	cited in the tables	stored		cited
+IT-BS	reader	it	Brescia	660	153648976	it/660.json	cited in the tables	stored		cited
+IT-RC	reader	it	Reggio Calabria	749413	153689383	it/749413.json	cited in the tables	stored		cited
+IT-BI	reader	it	Biella	784	153394314	it/784.json	cited in the tables	stored		cited
+IT-CS	reader	it	Cosenza	8458	153744870	it/8458.json	cited in the tables	stored		cited
+IT-PE	reader	it	Pescara	8463	153662108	it/8463.json	cited in the tables	stored		cited
+IT-LI	reader	it	Livorno	8466	153706613	it/8466.json	cited in the tables	stored		cited
+IT-SI	reader	it	Siena	8472	153739949	it/8472.json	cited in the tables	stored		cited
+IT-AP	reader	it	Ascoli Piceno	8474	153824600	it/8474.json	cited in the tables	stored		cited
+IT-RO	reader	it	Rovigo	8480	153760463	it/8480.json	cited in the tables	stored		cited
+IT-PC	reader	it	Piacenza	8485	153635052	it/8485.json	cited in the tables	stored		cited
+IT-CT	reader	it	Catania	849	153829444	it/849.json	cited in the tables	stored		cited
+IT-SV	reader	it	Savona	8492	153820403	it/8492.json	cited in the tables	stored		cited
+IT-SP	reader	it	La Spezia	8493	153554119	it/8493.json	cited in the tables	stored		cited
+IT-CR	reader	it	Cremona	8494	153652051	it/8494.json	cited in the tables	stored		cited
+IT-LC	reader	it	Lecco	8495	153823659	it/8495.json	cited in the tables	stored		cited
+IT-VB	reader	it	Verbania	8501	153127822	it/8501.json	cited in the tables	stored		cited
+IT-LO	reader	it	Lodi	8505	153801921	it/8505.json	cited in the tables	stored		cited
+IT-MS	reader	it	Massa (Italia)	875754	153737175	it/875754.json	cited in the tables	stored		cited
+IT-PV	reader	it	Pavia	906244	153535353	it/906244.json	cited in the tables	stored		cited
+IT-OT	reader	itwiktionary	nord-est	144031	3702482	itwiktionary/144031@3702482.json	cited in the tables	stored		cited
+IT-MS	reader	itwiktionary	Carrara	148776	3360796	itwiktionary/148776@3360796.json	cited in the tables	stored		cited
+IT-MB	reader	itwiktionary	e	20981	4273680	itwiktionary/20981@4273680.json	cited in the tables	stored		cited
+IT-CL	reader	itwiktionary	Caltanissetta	45707	3684916	itwiktionary/45707@3684916.json	cited in the tables	stored		cited
+IT-MB	reader	itwiktionary	Brianza	46345	4072833	itwiktionary/46345@4072833.json	cited in the tables	stored		cited
+IT-OT	reader	itwiktionary	Sardegna	47343	3979620	itwiktionary/47343@3979620.json	cited in the tables	stored		cited
+IT-MB	reader	itwiktionary	della	54580	3759203	itwiktionary/54580@3759203.json	cited in the tables	stored		cited
+IT-VS	reader	itwiktionary	medio	56311	4069146	itwiktionary/56311@4069146.json	cited in the tables	stored		cited
+IT-TN	reader	itwiktionary	Trentino	591794	4264207	itwiktionary/591794@4264207.json	cited in the tables	stored		cited
+IT-VS	reader	itwiktionary	Campidano	65724	3437846	itwiktionary/65724@3437846.json	cited in the tables	stored		cited
+PH-ANT	reader	tl	San Jose de Buenavista	10301	2087107	tl/10301.json	cited in the tables	stored		cited
+PH-ABR	reader	tl	Bangued	10969	2087088	tl/10969.json	cited in the tables	stored		cited
+PH-AGS	reader	tl	Prosperidad	11203	1907755	tl/11203.json	cited in the tables	stored		cited
+PH-CAM	reader	tl	Mambajao	15260	1978011	tl/15260.json	cited in the tables	stored		cited
+PH-MAS	reader	tl	Lungsod ng Masbate	15683	2219566	tl/15683.json	cited in the tables	stored		cited
+PH-AKL	reader	tl	Kalibo	16016	2120594	tl/16016.json	cited in the tables	stored		cited
+PH-TAR	reader	tl	Lungsod ng Tarlac	16881	2214281	tl/16881.json	cited in the tables	stored		cited
+PH-QUE	reader	tl	Lucena	169962	2239275	tl/169962.json	cited in the tables	stored		cited
+PH-BUL	reader	tl	Malolos	17728	2246363	tl/17728.json	cited in the tables	stored		cited
+PH-CAV	reader	tl	Trece Martires	19150	2150040	tl/19150.json	cited in the tables	stored		cited
+PH-RIZ	reader	tl	Antipolo	19894	2142620	tl/19894.json	cited in the tables	stored		cited
+PH-AGN	reader	tl	Cabadbaran	20076	2107337	tl/20076.json	cited in the tables	stored		cited
+PH-ILN	reader	tl	Laoag	20161	2189942	tl/20161.json	cited in the tables	stored		cited
+PH-APA	reader	tl	Kabugao	20369	1908605	tl/20369.json	cited in the tables	stored		cited
+PH-SIG	reader	tl	Siquijor, Siquijor	21102	1908042	tl/21102.json	cited in the tables	stored		cited
+PH-GUI	reader	tl	Jordan, Guimaras	21105	1908590	tl/21105.json	cited in the tables	stored		cited
+PH-BEN	reader	tl	La Trinidad	21129	1998608	tl/21129.json	cited in the tables	stored		cited
+PH-BIL	reader	tl	Naval, Biliran	21141	1907606	tl/21141.json	cited in the tables	stored		cited
+PH-MAD	reader	tl	Boac	21143	2176006	tl/21143.json	cited in the tables	stored		cited
+PH-CAT	reader	tl	Virac	21221	2087071	tl/21221.json	cited in the tables	stored		cited
+PH-BTN	reader	tl	Basco	21237	1908324	tl/21237.json	cited in the tables	stored		cited
+PH-MOU	reader	tl	Bontoc, Mountain Province	21466	1908385	tl/21466.json	cited in the tables	stored		cited
+PH-AUR	reader	tl	Baler	21933	2086944	tl/21933.json	cited in the tables	stored		cited
+PH-BTG	reader	tl	Lungsod ng Batangas	22025	2086621	tl/22025.json	cited in the tables	stored		cited
+PH-CAS	reader	tl	Pili, Camarines Sur	22479	2087003	tl/22479.json	cited in the tables	stored		cited
+PH-SOR	reader	tl	Lungsod ng Sorsogon	22501	2246476	tl/22501.json	cited in the tables	stored		cited
+PH-CAN	reader	tl	Daet	22562	1909022	tl/22562.json	cited in the tables	stored		cited
+PH-ZMB	reader	tl	Iba, Zambales	22621	1922589	tl/22621.json	cited in the tables	stored		cited
+PH-SLU	reader	tl	Jolo, Sulu	22692	2176915	tl/22692.json	cited in the tables	stored		cited
+PH-MDC	reader	tl	Mamburao	22728	1907461	tl/22728.json	cited in the tables	stored		cited
+PH-KAL	reader	tl	Tabuk	22762	2086735	tl/22762.json	cited in the tables	stored		cited
+PH-PAN	reader	tl	Lingayen	22799	2222417	tl/22799.json	cited in the tables	stored		cited
+PH-QUI	reader	tl	Cabarroguis	22861	2240554	tl/22861.json	cited in the tables	stored		cited
+PH-BAN	reader	tl	Balanga	22884	2235335	tl/22884.json	cited in the tables	stored		cited
+PH-LAG	reader	tl	Santa Cruz, Laguna	22929	2237459	tl/22929.json	cited in the tables	stored		cited
+PH-ISA	reader	tl	Ilagan	23223	1908544	tl/23223.json	cited in the tables	stored		cited
+PH-IFU	reader	tl	Lagawe	23433	1908664	tl/23433.json	cited in the tables	stored		cited
+PH-NSA	reader	tl	Catarman, Hilagang Samar	23708	2190941	tl/23708.json	cited in the tables	stored		cited
+PH-MGS	reader	tl	Buluan	24254	2204429	tl/24254.json	cited in the tables	stored		cited
+PH-DVO	reader	tl	Malita	24277	1907451	tl/24277.json	cited in the tables	stored		cited
+PH-ZSI	reader	tl	Ipil, Zamboanga Sibugay	35939	2140066	tl/35939.json	cited in the tables	stored		cited
+PH-BOH	reader	tl	Tagbilaran	38862	2197493	tl/38862.json	cited in the tables	stored		cited
+PH-BUK	reader	tl	Malaybalay	38863	2128064	tl/38863.json	cited in the tables	stored		cited
+PH-COM	reader	tl	Nabunturan	39589	1907588	tl/39589.json	cited in the tables	stored		cited
+PH-CAP	reader	tl	Roxas, Capiz	40662	1907799	tl/40662.json	cited in the tables	stored		cited
+PH-NUE	reader	tl	Palayan, Nueva Ecija	44260	1996596	tl/44260.json	cited in the tables	stored		cited
+PH-NCO	reader	tl	Kidapawan	45529	2086715	tl/45529.json	cited in the tables	stored		cited
+PH-DAV	reader	tl	Tagum	45533	2197238	tl/45533.json	cited in the tables	stored		cited
+PH-DAS	reader	tl	Digos	45534	2083505	tl/45534.json	cited in the tables	stored		cited
+PH-DAO	reader	tl	Mati	45535	2241720	tl/45535.json	cited in the tables	stored		cited
+PH-EAS	reader	tl	Borongan	45536	2204449	tl/45536.json	cited in the tables	stored		cited
+PH-ILS	reader	tl	Vigan	45539	2142719	tl/45539.json	cited in the tables	stored		cited
+PH-LAS	reader	tl	Marawi	45544	2169927	tl/45544.json	cited in the tables	stored		cited
+PH-MSC	reader	tl	Oroquieta	45548	2086737	tl/45548.json	cited in the tables	stored		cited
+PH-NER	reader	tl	Dumaguete	45569	2180895	tl/45569.json	cited in the tables	stored		cited
+PH-WSA	reader	tl	Catbalogan	45575	2240587	tl/45575.json	cited in the tables	stored		cited
+PH-SLE	reader	tl	Maasin	45579	2191287	tl/45579.json	cited in the tables	stored		cited
+PH-SUN	reader	tl	Lungsod ng Surigao	45581	1976930	tl/45581.json	cited in the tables	stored		cited
+PH-SUR	reader	tl	Tandag	45583	2082610	tl/45583.json	cited in the tables	stored		cited
+PH-ZAN	reader	tl	Dipolog	45585	2181695	tl/45585.json	cited in the tables	stored		cited
+PH-ROM	reader	tl	Romblon, Romblon	47297	1907790	tl/47297.json	cited in the tables	stored		cited
+PH-NUV	reader	tl	Bayombong	48097	1908349	tl/48097.json	cited in the tables	stored		cited
+PH-DIN	reader	tl	San Jose, Kapuluang Dinagat	48954	2214923	tl/48954.json	cited in the tables	stored		cited
+PH-TAW	reader	tl	Bongao	48962	2121787	tl/48962.json	cited in the tables	stored		cited
+PH-SAR	reader	tl	Alabel	49088	1908157	tl/49088.json	cited in the tables	stored		cited
+PH-SUK	reader	tl	Isulan	49171	2178361	tl/49171.json	cited in the tables	stored		cited
+PH-LAN	reader	tl	Tubod, Lanao del Norte	50452	2087120	tl/50452.json	cited in the tables	stored		cited
+PH-BAS	reader	tl	Lamitan	5275	2175957	tl/5275.json	cited in the tables	stored		cited
+PH-PLW	reader	tl	Puerto Princesa	9752	2086646	tl/9752.json	cited in the tables	stored		cited
+MA-TAR	reader	zghwiktionary	ⵜⴰⵔⵓⴷⴰⵏⵜ	268	1830	zghwiktionary/268@1830.json	cited in the tables	stored		cited

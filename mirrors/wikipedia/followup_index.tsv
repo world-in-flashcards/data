@@ -2768,7 +2768,7 @@ IT-25	capital	en	Milan	36511	1388211143	en/36511.json	sitelink of Q490: capital 
 IT-25	capital	it	Milano	1241244	153576459	it/1241244.json	sitelink of Q490: capital (P36) of Q1210	stored	cited
 IT-32	capital	de	Trient	102777	265776896	de/102777.json	sitelink of Q3376: capital (P36) of Q1237	stored	
 IT-32	capital	en	Trento	45882	1388893507	en/45882.json	sitelink of Q3376: capital (P36) of Q1237	stored	cited
-IT-32	capital	it	Trento	100137	153676371	it/100137.json	sitelink of Q3376: capital (P36) of Q1237	stored	
+IT-32	capital	it	Trento	100137	153676371	it/100137.json	sitelink of Q3376: capital (P36) of Q1237	stored	cited
 IT-34	capital	en	Venice	32616	1390206661	en/32616.json	sitelink of Q641: capital (P36) of Q1243	stored	cited
 IT-34	capital	it	Venezia	1141633	153574703	it/1141633.json	sitelink of Q641: capital (P36) of Q1243	stored	cited
 IT-36	capital	en	Trieste	56092	1387560755	en/56092.json	sitelink of Q546: capital (P36) of Q1250	stored	cited
@@ -2789,7 +2789,7 @@ IT-65	capital	en	L'Aquila	505955	1388366214	en/505955.json	sitelink of Q3476: ca
 IT-65	capital	it	L'Aquila	2419919	153609134	it/2419919.json	sitelink of Q3476: capital (P36) of Q1284	stored	cited
 IT-67	capital	en	Campobasso	79461	1379292799	en/79461.json	sitelink of Q3497: capital (P36) of Q1443	stored	cited
 IT-67	capital	it	Campobasso	108073	153550500	it/108073.json	sitelink of Q3497: capital (P36) of Q1443	stored	cited
-IT-72	capital	en	Naples	55880	1390200558	en/55880.json	sitelink of Q2634: capital (P36) of Q1438	stored	
+IT-72	capital	en	Naples	55880	1390200558	en/55880.json	sitelink of Q2634: capital (P36) of Q1438	stored	cited
 IT-72	capital	it	Napoli	2986	153720605	it/2986.json	sitelink of Q2634: capital (P36) of Q1438	stored	cited
 IT-75	capital	en	Bari	44784	1378543451	en/44784.json	sitelink of Q3519: capital (P36) of Q1447	stored	cited
 IT-75	capital	it	Bari	1861131	153583211	it/1861131.json	sitelink of Q3519: capital (P36) of Q1447	stored	cited
@@ -2799,7 +2799,7 @@ IT-78	capital	en	Catanzaro	1106712	1387937981	en/1106712.json	sitelink of Q3883:
 IT-78	capital	it	Catanzaro	1618766	153490104	it/1618766.json	sitelink of Q3883: capital (P36) of Q1458	stored	cited
 IT-82	capital	en	Palermo	38881	1389773121	en/38881.json	sitelink of Q2656: capital (P36) of Q1460	stored	cited
 IT-82	capital	it	Palermo	2151320	153641074	it/2151320.json	sitelink of Q2656: capital (P36) of Q1460	stored	cited
-IT-88	capital	en	Cagliari	44950	1385836366	en/44950.json	sitelink of Q1897: capital (P36) of Q1462	stored	
+IT-88	capital	en	Cagliari	44950	1385836366	en/44950.json	sitelink of Q1897: capital (P36) of Q1462	stored	cited
 IT-88	capital	it	Cagliari	2531459	153571568	it/2531459.json	sitelink of Q1897: capital (P36) of Q1462	stored	cited
 JAM JM-01	capital	en	Kingston, Jamaica	37408	1390774882	en/37408.json	sitelink of Q34692: capital (P36) of Q766 | sitelink of Q34692: capital (P36) of Q1473680	stored	cited
 JM-02	capital	en	Half Way Tree	14996507	1382252795	en/14996507.json	sitelink of Q1423367: capital (P36) of Q2212935	stored	cited
@@ -3498,29 +3498,29 @@ LY-WS	capital	ar	براك	36924	77612638	ar/36924.json	sitelink of Q1196877: cap
 LY-WS	capital	en	Brak, Libya	469541	1380596013	en/469541.json	sitelink of Q1196877: capital (P36) of Q48232	stored	cited
 LY-ZA	capital	ar	الزاوية (ليبيا)	7207	76001206	ar/7207.json	sitelink of Q221503: capital (P36) of Q26153	stored	cited
 LY-ZA	capital	en	Zawiya, Libya	3105551	1387342519	en/3105551.json	sitelink of Q221503: capital (P36) of Q26153	stored	cited
-MA-01	capital	ar	طنجة	11554	77490659	ar/11554.json	sitelink of Q126148: capital (P36) of Q19951300	stored	
+MA-01	capital	ar	طنجة	11554	77490659	ar/11554.json	sitelink of Q126148: capital (P36) of Q19951300	stored	cited
 MA-01	capital	en	Tangier	288204	1389248833	en/288204.json	sitelink of Q126148: capital (P36) of Q19951300	stored	cited
-MA-02	capital	ar	وجدة	51037	77147952	ar/51037.json	sitelink of Q193802: capital (P36) of Q23048167	stored	
+MA-02	capital	ar	وجدة	51037	77147952	ar/51037.json	sitelink of Q193802: capital (P36) of Q23048167	stored	cited
 MA-02	capital	en	Oujda	400674	1386925601	en/400674.json	sitelink of Q193802: capital (P36) of Q23048167	stored	cited
-MA-03	capital	ar	فاس	15304	77990115	ar/15304.json	sitelink of Q80985: capital (P36) of Q19951027	stored	
+MA-03	capital	ar	فاس	15304	77990115	ar/15304.json	sitelink of Q80985: capital (P36) of Q19951027	stored	cited
 MA-03	capital	en	Fez, Morocco	39760328	1390414562	en/39760328.json	sitelink of Q80985: capital (P36) of Q19951027	stored	cited
-MA-04 MAR	capital	ar	الرباط	6567	78027526	ar/6567.json	sitelink of Q3551: capital (P36) of Q19951239 | sitelink of Q3551: capital (P36) of Q1028	stored	
+MA-04 MAR	capital	ar	الرباط	6567	78027526	ar/6567.json	sitelink of Q3551: capital (P36) of Q19951239 | sitelink of Q3551: capital (P36) of Q1028	stored	cited
 MA-04 MAR	capital	en	Rabat	57400	1390426953	en/57400.json	sitelink of Q3551: capital (P36) of Q19951239 | sitelink of Q3551: capital (P36) of Q1028	stored	cited
-MA-05	capital	ar	بني ملال	51590	72099197	ar/51590.json	sitelink of Q817279: capital (P36) of Q19953016	stored	
+MA-05	capital	ar	بني ملال	51590	72099197	ar/51590.json	sitelink of Q817279: capital (P36) of Q19953016	stored	cited
 MA-05	capital	en	Beni Mellal	2709374	1388829566	en/2709374.json	sitelink of Q817279: capital (P36) of Q19953016	stored	cited
-MA-06	capital	ar	الدار البيضاء	12482	78514211	ar/12482.json	sitelink of Q7903: capital (P36) of Q19843788	stored	
+MA-06	capital	ar	الدار البيضاء	12482	78514211	ar/12482.json	sitelink of Q7903: capital (P36) of Q19843788	stored	cited
 MA-06	capital	en	Casablanca	7301	1390189285	en/7301.json	sitelink of Q7903: capital (P36) of Q19843788	stored	cited
-MA-07	capital	ar	مراكش	47823	78485082	ar/47823.json	sitelink of Q101625: capital (P36) of Q19951125	stored	
+MA-07	capital	ar	مراكش	47823	78485082	ar/47823.json	sitelink of Q101625: capital (P36) of Q19951125	stored	cited
 MA-07	capital	en	Marrakesh	20513	1390422835	en/20513.json	sitelink of Q101625: capital (P36) of Q19951125	stored	cited
-MA-08	capital	ar	الرشيدية (المغرب)	51737	74409845	ar/51737.json	sitelink of Q1980885: capital (P36) of Q19950954	stored	
+MA-08	capital	ar	الرشيدية (المغرب)	51737	74409845	ar/51737.json	sitelink of Q1980885: capital (P36) of Q19950954	stored	cited
 MA-08	capital	en	Errachidia	3879935	1389287185	en/3879935.json	sitelink of Q1980885: capital (P36) of Q19950954	stored	cited
-MA-09	capital	ar	أكادير	703830	77645577	ar/703830.json	sitelink of Q170525: capital (P36) of Q20652586	stored	
+MA-09	capital	ar	أكادير	703830	77645577	ar/703830.json	sitelink of Q170525: capital (P36) of Q20652586	stored	cited
 MA-09	capital	en	Agadir	273591	1390558932	en/273591.json	sitelink of Q170525: capital (P36) of Q20652586	stored	cited
-MA-10	capital	ar	كلميم	58980	78111280	ar/58980.json	sitelink of Q842806: capital (P36) of Q19951051	stored	
+MA-10	capital	ar	كلميم	58980	78111280	ar/58980.json	sitelink of Q842806: capital (P36) of Q19951051	stored	cited
 MA-10	capital	en	Guelmim	2459713	1389289002	en/2459713.json	sitelink of Q842806: capital (P36) of Q19951051	stored	cited
-MA-11	capital	ar	العيون (مدينة)	866526	78178182	ar/866526.json	sitelink of Q47837: capital (P36) of Q19951088	stored	
+MA-11	capital	ar	العيون (مدينة)	866526	78178182	ar/866526.json	sitelink of Q47837: capital (P36) of Q19951088	stored	cited
 MA-11	capital	en	Laayoune	402075	1389573946	en/402075.json	sitelink of Q47837: capital (P36) of Q19951088	stored	cited
-MA-12	capital	ar	الداخلة (مدينة)	51486	77091647	ar/51486.json	sitelink of Q345204: capital (P36) of Q21235104	stored	
+MA-12	capital	ar	الداخلة (مدينة)	51486	77091647	ar/51486.json	sitelink of Q345204: capital (P36) of Q21235104	stored	cited
 MA-12	capital	en	Dakhla, Western Sahara	402082	1389321126	en/402082.json	sitelink of Q345204: capital (P36) of Q21235104	stored	cited
 MAF	capital	en	Marigot, Saint Martin	9043149	1390134884	en/9043149.json	sitelink of Q200605: capital (P36) of Q126125	stored	cited
 MAF	capital	fr	Marigot (Saint-Martin)	1342080	242120456	fr/1342080.json	sitelink of Q200605: capital (P36) of Q126125	stored	cited
@@ -4566,13 +4566,13 @@ PG-WPD	capital	tpi	Daru	1689	79545	tpi/1689.json	sitelink of Q499375: capital (P
 PH-00 PHL	capital	en	Manila	184334	1390422531	en/184334.json	sitelink of Q1461: capital (P36) of Q13580 | sitelink of Q1461: capital (P36) of Q928	stored	cited
 PH-00 PHL	capital	tl	Maynila	585	2239348	tl/585.json	sitelink of Q1461: capital (P36) of Q13580 | sitelink of Q1461: capital (P36) of Q928	stored	cited
 PH-01	capital	en	San Fernando, La Union	420187	1390527453	en/420187.json	sitelink of Q40584: capital (P36) of Q12933	stored	cited
-PH-01	capital	tl	San Fernando, La Union	22499	2086658	tl/22499.json	sitelink of Q40584: capital (P36) of Q12933	stored	
+PH-01	capital	tl	San Fernando, La Union	22499	2086658	tl/22499.json	sitelink of Q40584: capital (P36) of Q12933	stored	cited
 PH-02	capital	en	Tuguegarao	47840643	1390408727	en/47840643.json	sitelink of Q2200: capital (P36) of Q13615	stored	cited
-PH-02	capital	tl	Tuguegarao	4351	2195950	tl/4351.json	sitelink of Q2200: capital (P36) of Q13615	stored	
+PH-02	capital	tl	Tuguegarao	4351	2195950	tl/4351.json	sitelink of Q2200: capital (P36) of Q13615	stored	cited
 PH-03	capital	en	San Fernando, Pampanga	2136433	1384766166	en/2136433.json	sitelink of Q55740: capital (P36) of Q13617	stored	cited
-PH-03	capital	tl	San Fernando, Pampanga	27656	2189680	tl/27656.json	sitelink of Q55740: capital (P36) of Q13617	stored	
+PH-03	capital	tl	San Fernando, Pampanga	27656	2189680	tl/27656.json	sitelink of Q55740: capital (P36) of Q13617	stored	cited
 PH-05	capital	en	Legazpi, Albay	358925	1390651310	en/358925.json	sitelink of Q1696: capital (P36) of Q13662	stored	cited
-PH-05	capital	tl	Legazpi, Albay	15680	2222798	tl/15680.json	sitelink of Q1696: capital (P36) of Q13662	stored	
+PH-05	capital	tl	Legazpi, Albay	15680	2222798	tl/15680.json	sitelink of Q1696: capital (P36) of Q13662	stored	cited
 PH-06	capital	en	Iloilo City	1356946	1390393400	en/1356946.json	sitelink of Q459787: capital (P36) of Q13665	stored	cited
 PH-06	capital	tl	Lungsod ng Iloilo	9757	2070383	tl/9757.json	sitelink of Q459787: capital (P36) of Q13665	stored	cited
 PH-07	capital	en	Cebu City	285868	1387125419	en/285868.json	sitelink of Q1467: capital (P36) of Q13669	stored	cited
@@ -4580,13 +4580,13 @@ PH-07	capital	tl	Lungsod ng Cebu	11197	2231859	tl/11197.json	sitelink of Q1467: 
 PH-08	capital	en	Tacloban	746499	1387506008	en/746499.json	sitelink of Q40626: capital (P36) of Q13675	stored	cited
 PH-08	capital	tl	Tacloban	45547	2197241	tl/45547.json	sitelink of Q40626: capital (P36) of Q13675	stored	
 PH-09	capital	en	Pagadian	1694645	1382803729	en/1694645.json	sitelink of Q874270: capital (P36) of Q13682	stored	cited
-PH-09	capital	tl	Pagadian	25414	2239645	tl/25414.json	sitelink of Q874270: capital (P36) of Q13682	stored	
+PH-09	capital	tl	Pagadian	25414	2239645	tl/25414.json	sitelink of Q874270: capital (P36) of Q13682	stored	cited
 PH-10	capital	en	Cagayan de Oro	25040821	1389150847	en/25040821.json	sitelink of Q1645: capital (P36) of Q13690	stored	cited
-PH-10	capital	tl	Cagayan de Oro	45551	2231283	tl/45551.json	sitelink of Q1645: capital (P36) of Q13690	stored	
+PH-10	capital	tl	Cagayan de Oro	45551	2231283	tl/45551.json	sitelink of Q1645: capital (P36) of Q13690	stored	cited
 PH-11	capital	en	Davao City	489401	1390389299	en/489401.json	sitelink of Q1473: capital (P36) of Q13694	stored	cited
 PH-11	capital	tl	Lungsod ng Dabaw	11198	2237460	tl/11198.json	sitelink of Q1473: capital (P36) of Q13694	stored	cited
 PH-12	capital	en	Koronadal	2105161	1390143737	en/2105161.json	sitelink of Q542154: capital (P36) of Q13701	stored	cited
-PH-12	capital	tl	Koronadal	45577	2196617	tl/45577.json	sitelink of Q542154: capital (P36) of Q13701	stored	
+PH-12	capital	tl	Koronadal	45577	2196617	tl/45577.json	sitelink of Q542154: capital (P36) of Q13701	stored	cited
 PH-13	capital	en	Butuan	1976373	1390075507	en/1976373.json	sitelink of Q1686: capital (P36) of Q13704	stored	cited
 PH-13	capital	tl	Butuan	10974	2197240	tl/10974.json	sitelink of Q1686: capital (P36) of Q13704	stored	
 PH-14	capital	en	Parang, Maguindanao del Norte	2172973	1386721140	en/2172973.json	sitelink of Q212748: capital (P36) of Q806550	stored	
@@ -4594,11 +4594,11 @@ PH-14	capital	tl	Parang, Maguindanao del Norte	49157	2199381	tl/49157.json	sitel
 PH-15	capital	en	Baguio	162480	1390100316	en/162480.json	sitelink of Q1822: capital (P36) of Q13606	stored	cited
 PH-15	capital	tl	Baguio	9726	2220222	tl/9726.json	sitelink of Q1822: capital (P36) of Q13606	stored	
 PH-18	capital	en	Bacolod	298840	1390667105	en/298840.json	sitelink of Q5217: capital (P36) of Q17081785	stored	cited
-PH-18	capital	tl	Bacolod	9130	2214270	tl/9130.json	sitelink of Q5217: capital (P36) of Q17081785	stored	
+PH-18	capital	tl	Bacolod	9130	2214270	tl/9130.json	sitelink of Q5217: capital (P36) of Q17081785	stored	cited
 PH-40	capital	en	Calamba, Laguna	459931	1390751205	en/459931.json	sitelink of Q75978: capital (P36) of Q13650	stored	cited
 PH-40	capital	tl	Calamba, Laguna	19886	2240558	tl/19886.json	sitelink of Q75978: capital (P36) of Q13650	stored	
 PH-41	capital	en	Calapan	2171944	1388002156	en/2171944.json	sitelink of Q107624: capital (P36) of Q13658	stored	cited
-PH-41	capital	tl	Calapan	22734	1921962	tl/22734.json	sitelink of Q107624: capital (P36) of Q13658	stored	
+PH-41	capital	tl	Calapan	22734	1921962	tl/22734.json	sitelink of Q107624: capital (P36) of Q13658	stored	cited
 PK-BA	capital	en	Quetta	93764	1388468616	en/93764.json	sitelink of Q185458: capital (P36) of Q163239	stored	cited
 PK-BA	capital	ur	کوئٹہ	10472	9383832	ur/10472.json	sitelink of Q185458: capital (P36) of Q163239	stored	cited
 PK-GB	capital	en	Gilgit	539185	1382002849	en/539185.json	sitelink of Q609024: capital (P36) of Q200697	stored	cited
@@ -8965,7 +8965,7 @@ NOR	flag-gallery	en	List of Norwegian flags	4061602	1382503506	en/4061602.json	l
 PAK	flag-gallery	en	List of Pakistani flags	2552443	1390573156	en/2552443.json	linked from en:Flag of Pakistan; linked from en:Flag of Balochistan, Pakistan; linked from en:Flag of Azad Kashmir; a section heading names subdivisions (`Provincial and territorial flags`) and the title `Pakistani`; neither title nor lead does	stored	
 PAN	flag-gallery	en	List of Panamanian flags	75252691	1357899616	en/75252691.json	linked from en:Flag of Panama; a section heading names subdivisions (`Indigenous regions`) and the title `Panamanian`; neither title nor lead does	stored	
 PER	flag-gallery	en	List of flags of Peru	7762915	1387064654	en/7762915.json	linked from en:Flag of Peru; reached through `Flags of Peru`; a section heading names subdivisions (`Subnational flags`) and the title `Peru`; neither title nor lead does | linked from en:Flag of Peru; sitelink of Q919123 (a list of Q14660, P17 of the country); a section heading names subdivisions (`Subnational flags`) and the title `Peru`; neither title nor lead does	stored	
-PHL	flag-gallery	en	Flags of the provinces of the Philippines	12664490	1389761374	en/12664490.json	linked from en:Flag of the Philippines; its title names subdivisions (`provinces`) and the title `The Philippines`	stored	
+PHL	flag-gallery	en	Flags of the provinces of the Philippines	12664490	1389761374	en/12664490.json	linked from en:Flag of the Philippines; its title names subdivisions (`provinces`) and the title `The Philippines`	stored	cited
 PHL	flag-gallery	en	List of Philippine flags	25395272	1390371325	en/25395272.json	linked from en:Flag of the Philippines; a section heading names subdivisions (`Regional flags`) and the title `Philippine`; neither title nor lead does | linked from en:Flag of the Philippines; reached through `List of flags of the Philippines`; a section heading names subdivisions (`Regional flags`) and the title `Philippine`; neither title nor lead does	stored	
 PLW	flag-gallery	en	Flags of the states of Palau	68251361	1323678123	en/68251361.json	linked from en:Flag of Palau; linked from en:Flag of Koror; sitelink of Q2738280 (a list of Q14660, P17 of the country); its title names subdivisions (`states`) and the title `Palau`	stored	
 PNG	flag-gallery	en	List of Papua New Guinean flags	56985466	1355041262	en/56985466.json	linked from en:Flag of Bougainville; linked from en:Flag of Papua New Guinea; a section heading names subdivisions (`Provincial flags`) and the title `Papua New Guinean`; neither title nor lead does	stored	cited
@@ -9270,7 +9270,7 @@ BEL	iso3166-2	en	ISO 3166-2:BE	222753	1385934081	en/222753.json	ISO 3166-2 entry
 BEN	iso3166-2	en	ISO 3166-2:BJ	290014	1385933079	en/290014.json	ISO 3166-2 entry for BJ, BEN's alpha-2 in the register; Wikidata files its item Q338817 as one (P31 Q17305522 or P361 Q133153)	stored	
 BES	iso3166-2	en	ISO 3166-2:BQ	30236416	1385933564	en/30236416.json	ISO 3166-2 entry for BQ, BES's alpha-2 in the register; Wikidata files its item Q1341210 as one (P31 Q17305522 or P361 Q133153)	stored	
 BFA	iso3166-2	en	ISO 3166-2:BF	21375171	1385932935	en/21375171.json	ISO 3166-2 entry for BF, BFA's alpha-2 in the register; Wikidata files its item Q1430467 as one (P31 Q17305522 or P361 Q133153)	stored	
-BGD	iso3166-2	en	ISO 3166-2:BD	290011	1385933541	en/290011.json	ISO 3166-2 entry for BD, BGD's alpha-2 in the register; Wikidata files its item Q1340857 as one (P31 Q17305522 or P361 Q133153)	stored	
+BGD	iso3166-2	en	ISO 3166-2:BD	290011	1385933541	en/290011.json	ISO 3166-2 entry for BD, BGD's alpha-2 in the register; Wikidata files its item Q1340857 as one (P31 Q17305522 or P361 Q133153)	stored	cited
 BGR	iso3166-2	en	ISO 3166-2:BG	290013	1385933385	en/290013.json	ISO 3166-2 entry for BG, BGR's alpha-2 in the register; Wikidata files its item Q735637 as one (P31 Q17305522 or P361 Q133153)	stored	
 BHR	iso3166-2	en	ISO 3166-2:BH	10749647	1385933646	en/10749647.json	ISO 3166-2 entry for BH, BHR's alpha-2 in the register; Wikidata files its item Q1430489 as one (P31 Q17305522 or P361 Q133153)	stored	
 BHS	iso3166-2	en	ISO 3166-2:BS	17417541	1354360765	en/17417541.json	ISO 3166-2 entry for BS, BHS's alpha-2 in the register; Wikidata files its item Q20988 as one (P31 Q17305522 or P361 Q133153)	stored	cited
@@ -9359,7 +9359,7 @@ IRN	iso3166-2	en	ISO 3166-2:IR	457354	1390226300	en/457354.json	ISO 3166-2 entry
 IRQ	iso3166-2	en	ISO 3166-2:IQ	17043355	1387897034	en/17043355.json	ISO 3166-2 entry for IQ, IRQ's alpha-2 in the register; Wikidata files its item Q1547797 as one (P31 Q17305522 or P361 Q133153)	stored	
 ISL	iso3166-2	en	ISO 3166-2:IS	868939	1385934234	en/868939.json	ISO 3166-2 entry for IS, ISL's alpha-2 in the register; Wikidata files its item Q742590 as one (P31 Q17305522 or P361 Q133153)	stored	
 ISR	iso3166-2	en	ISO 3166-2:IL	5323672	1385933510	en/5323672.json	ISO 3166-2 entry for IL, ISR's alpha-2 in the register; Wikidata files its item Q1477457 as one (P31 Q17305522 or P361 Q133153)	stored	
-ITA	iso3166-2	en	ISO 3166-2:IT	294802	1385933860	en/294802.json	ISO 3166-2 entry for IT, ITA's alpha-2 in the register; Wikidata files its item Q20760 as one (P31 Q17305522 or P361 Q133153)	stored	
+ITA	iso3166-2	en	ISO 3166-2:IT	294802	1385933860	en/294802.json	ISO 3166-2 entry for IT, ITA's alpha-2 in the register; Wikidata files its item Q20760 as one (P31 Q17305522 or P361 Q133153)	stored	cited
 JAM	iso3166-2	en	ISO 3166-2:JM	5991322	1385912135	en/5991322.json	ISO 3166-2 entry for JM, JAM's alpha-2 in the register; Wikidata files its item Q20975 as one (P31 Q17305522 or P361 Q133153)	stored	
 JEY	iso3166-2	en	ISO 3166-2:JE	10749842	1304942421	en/10749842.json	ISO 3166-2 entry for JE, JEY's alpha-2 in the register; Wikidata files its item Q1194743 as one (P31 Q17305522 or P361 Q133153)	stored	
 JOR	iso3166-2	en	ISO 3166-2:JO	17418957	1385932798	en/17418957.json	ISO 3166-2 entry for JO, JOR's alpha-2 in the register; Wikidata files its item Q665448 as one (P31 Q17305522 or P361 Q133153)	stored	
@@ -9385,7 +9385,7 @@ LUX	iso3166-2	en	ISO 3166-2:LU	453662	1385935167	en/453662.json	ISO 3166-2 entry
 LVA	iso3166-2	en	ISO 3166-2:LV	17419252	1385932109	en/17419252.json	ISO 3166-2 entry for LV, LVA's alpha-2 in the register; Wikidata files its item Q1430437 as one (P31 Q17305522 or P361 Q133153)	stored	
 MAC	iso3166-2	en	ISO 3166-2:MO	521503	1356908955	en/521503.json	ISO 3166-2 entry for MO, MAC's alpha-2 in the register; Wikidata files its item Q1634384 as one (P31 Q17305522 or P361 Q133153)	stored	
 MAF	iso3166-2	en	ISO 3166-2:MF	23810658	1192071312	en/23810658.json	ISO 3166-2 entry for MF, MAF's alpha-2 in the register; Wikidata files its item Q1194757 as one (P31 Q17305522 or P361 Q133153)	stored	
-MAR	iso3166-2	en	ISO 3166-2:MA	521501	1385933599	en/521501.json	ISO 3166-2 entry for MA, MAR's alpha-2 in the register; Wikidata files its item Q1430457 as one (P31 Q17305522 or P361 Q133153)	stored	
+MAR	iso3166-2	en	ISO 3166-2:MA	521501	1385933599	en/521501.json	ISO 3166-2 entry for MA, MAR's alpha-2 in the register; Wikidata files its item Q1430457 as one (P31 Q17305522 or P361 Q133153)	stored	cited
 MCO	iso3166-2	en	ISO 3166-2:MC	23725040	1385933143	en/23725040.json	ISO 3166-2 entry for MC, MCO's alpha-2 in the register; Wikidata files its item Q1369772 as one (P31 Q17305522 or P361 Q133153)	stored	
 MDA	iso3166-2	en	ISO 3166-2:MD	226016	1390142629	en/226016.json	ISO 3166-2 entry for MD, MDA's alpha-2 in the register; Wikidata files its item Q20759 as one (P31 Q17305522 or P361 Q133153)	stored	cited
 MDG	iso3166-2	en	ISO 3166-2:MG	17419455	1385934171	en/17419455.json	ISO 3166-2 entry for MG, MDG's alpha-2 in the register; Wikidata files its item Q1547878 as one (P31 Q17305522 or P361 Q133153)	stored	
@@ -10250,7 +10250,7 @@ ISR	subdivision-list	he	מחוזות ישראל	84246	44119828	he/84246.json	sit
 ITA	subdivision-list	en	List of Italian regions by highest point	48892614	1311700563	en/48892614.json	sitelink of Q3833940: list item Q3833940, a list of Q16110 (P360)	stored	
 ITA	subdivision-list	en	List of historic states of Italy	754102	1386484934	en/754102.json	linked from en:Italy; redirects to `List of historical states of Italy`	stored	
 ITA	subdivision-list	en	List of historical states of Italy	754102	1386484934	en/754102.json	linked from en:Italy	stored	
-ITA	subdivision-list	en	Provinces of Italy	316057	1373155163	en/316057.json	linked from en:Italy	stored	
+ITA	subdivision-list	en	Provinces of Italy	316057	1373155163	en/316057.json	linked from en:Italy	stored	cited
 ITA	subdivision-list	en	Regions of Italy	221250	1380609944	en/221250.json	sitelink of Q16110: Q16110, the P31 type of ITA's regions, names Q38 (P17/P1001)	stored	
 ITA	subdivision-list	it	Area vasta	627343	149146609	it/627343.json	sitelink of Q3622070: Q3622070, the P31 type of ITA's regions, names Q38 (P17/P1001)	stored	
 ITA	subdivision-list	it	Punti più elevati delle regioni italiane	1762497	153254696	it/1762497.json	sitelink of Q3833940: list item Q3833940, a list of Q16110 (P360)	stored	
@@ -10428,7 +10428,7 @@ PER	subdivision-list	es	Provincias del Perú	471244	175363276	es/471244.json	sit
 PHL	subdivision-list	en	List of Philippine provinces and regions by Human Development Index	26102924	1389760753	en/26102924.json	sitelink of Q6594071: list item Q6594071, a list of Q24698 (P360); the list names no country	stored	
 PHL	subdivision-list	en	List of Philippine provinces and regions by highest point	70259096	1272884499	en/70259096.json	sitelink of Q111949737: list item Q111949737, a list of Q24698 (P360); the list names no country	stored	
 PHL	subdivision-list	en	Municipalities of the Philippines	248694	1383806303	en/248694.json	linked from en:Philippines	stored	
-PHL	subdivision-list	en	Provinces of the Philippines	165100	1388390199	en/165100.json	linked from en:Philippines	stored	
+PHL	subdivision-list	en	Provinces of the Philippines	165100	1388390199	en/165100.json	linked from en:Philippines	stored	cited
 PHL	subdivision-list	en	Regions of the Philippines	216786	1389773853	en/216786.json	sitelink of Q24698: Q24698, the P31 type of PHL's regions, names Q928 (P17/P1001) | linked from en:Philippines	stored	cited
 PHL	subdivision-list	tl	Mga rehiyon ng Pilipinas	3147	2242463	tl/3147.json	sitelink of Q24698: Q24698, the P31 type of PHL's regions, names Q928 (P17/P1001)	stored	
 PLW	subdivision-list	en	States of Palau	689463	1329613435	en/689463.json	sitelink of Q1044181: Q1044181, the P31 type of PLW's regions, names Q695 (P17/P1001)	stored	cited
