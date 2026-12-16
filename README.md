@@ -100,9 +100,12 @@ edited by hand), **generated** (written by a generator tool from the project's o
 | file | kind | holds |
 |---|---|---|
 | `fetch_list.tsv` | generated | every map data file a deck build reads, boundaries, coasts and waters: its address, size, SHA-256, dataset and licence, and how it is got: `url` (a download), `member` (a file inside a listed zip) or `hand` (a person downloads it from the page named) |
-| `pictures.tsv` | generated | every flag and emblem the cards use: its address, size and SHA-256, the page it is from, its licence and its credit, and how it is got: `url` (a download; a Wikimedia file also has the time of the `version` used), `cut`, `cut-small`, `cut-plain` or `disc` (a piece cut out of the picture at the address) or `own` (the file is in `redraws/`) |
+| `pictures.tsv` | generated | every flag and emblem the cards use: its address, size and SHA-256, the page it is from, its licence and its credit, and how it is got: `url` (a download; a Wikimedia file also has the time of the `version` used), `cut`, `cut-small`, `cut-plain` or `disc` (a piece cut out of the picture at the address) or `own` (the file is in `redraws/`). Where Wikimedia Commons has replaced a file since, the version listed is only in the file's history, which Commons' robots.txt closes to tools, so a person downloads it |
 | `redraws/` | generated | the pictures this project drew or put together itself, which nobody else has: most are our own redraws, under CC0; the others are cut, cleaned up or composed from free files. `pictures.tsv` gives each one's licence, credit and recipe |
 | `mirrors/` | generated | the indexes of the pages, pictures and recordings the project keeps copies of: address, hash, revision and title, and why each was kept. The copies themselves are not published, nor is the index of Flags of the World's pictures. `needed` says `build` where a deck build opens the file and `cited` where a table here cites the page |
+
+The same holds for a recording in `mirrors/audio/sources.tsv` whose file Commons has replaced: a person downloads the
+version listed from the file's history.
 
 The generated files are written by a generator tool and never edited by hand. They have no byte-order mark, and a mirror's addresses, titles and credits are as their source gives them.
 
@@ -156,7 +159,8 @@ Each value's `#why` names its sources. Reuse of the tables must carry these attr
 - **OpenStreetMap**, via the Overture Maps Foundation - capital points (`capital_points.tsv` rows sourced
   `overture`, `capitalCoord` values citing `overture:`) and names: © OpenStreetMap contributors, ODbL 1.0,
   https://www.openstreetmap.org/copyright.
-- **GeoNames** - capital points and names: GeoNames (https://www.geonames.org/), CC BY 4.0.
+- **GeoNames** - capital points and names: GeoNames (https://www.geonames.org/), CC BY 4.0. Its robots.txt closes
+  it to every tool, so the dump is downloaded by hand.
 - **PCGN Toponymic Factfiles** - Contains public sector information licensed under the Open Government Licence
   v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 - **OCHA Common Operational Datasets (COD-AB)**, via HDX - CC BY-IGO.
