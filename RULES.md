@@ -254,6 +254,8 @@ Ruled 2026-09-30 by Jens Nordmark (@nordmarj); refined 2026-10-01.
   never part of the name.
 - **The title wins over the rule "Helmand, not Helmand Province"**, which once added a type word only as the
   country's other cards did.
+- A released name follows its article when the article is renamed: Laâyoune's two articles became `Laayoune
+  Province` and `Laayoune-Sakia El Hamra`, and the cards followed (ruled 2026-12-16 by Jens Nordmark (@nordmarj)).
 - **The Gambia ruling** (2026-10-03, by Jens Nordmark (@nordmarj)): for the Gambia, the country's constitution
   and law outrank the title. The card is `North Bank Region` (the Local Government Act's name), not `North Bank
   Division` or `Kerewan`; the old name and the council go in `note`.
@@ -1620,6 +1622,41 @@ a threshold worked out when the map is drawn.**
     though a court struck the name down; its note says so (ruled 2026-12-14 by Jens Nordmark (@nordmarj)).
   - West Herzegovina and Canton 10 show the flag and arms they use, though a court found both unconstitutional in
     1998; each card's note says so (ruled 2026-12-14 by Jens Nordmark (@nordmarj)).
+  - Italy's tier is its 109 provinces, metropolitan cities, free municipal consortia and autonomous provinces
+    (ruled 2026-12-14 by Jens Nordmark (@nordmarj)). The Aosta Valley has none and is a grey gap. The region cards
+    are drawn from Overture too, so that the provinces fit them exactly. Sulcis Iglesiente is keyed `IT-SU`, the
+    State's letters since 2026, though the register still gives `IT-SU` to South Sardinia, abolished in 2025.
+  - An Italian province with more than one capital names them all, `Barletta / Andria / Trani`; its note says where
+    the government sits (ruled 2026-12-15 by Jens Nordmark (@nordmarj)). Sardinia's provinces list Sardinian, and
+    Udine's, Pordenone's and Gorizia's Friulian, in `otherLanguages`, as their region cards do (ruled 2026-12-14 by
+    Jens Nordmark (@nordmarj)).
+  - A province's gonfalone, its upright ceremonial standard, is shown as a second flag wherever there is a file, and
+    as the only flag where there is no other (ruled 2026-12-14 by Jens Nordmark (@nordmarj)). Symbols proven only for
+    the province a unit replaced, on the same ground, are kept, and the note says so (ruled 2026-12-15 by Jens
+    Nordmark (@nordmarj)).
+  - The Philippines' tier is its 82 provinces (ruled 2026-12-15 by Jens Nordmark (@nordmarj)). A city that the Local
+    Government Code of 1991 makes independent of its province gets no card and is no part of the province: it is a
+    grey gap with an ordinary border, as is Bangsamoro's Special Geographic Area. Metro Manila holds no province and
+    is a grey gap with a heavy edge. Basilan is drawn whole, Isabela City with it.
+  - Apayao, Sulu and Basilan take their capitals in law, Kabugao, Jolo and Lamitan; the working seat is in the note
+    (ruled 2026-12-15 by Jens Nordmark (@nordmarj)).
+  - English Wikipedia's list of the provinces' current flags counts as a compiler's listing; a flag that ships
+    proves the seal it carries; a seal that rings the province's name is masked (ruled 2026-12-15 by Jens Nordmark
+    (@nordmarj)).
+  - Bangladesh's tier is its 64 districts (ruled 2026-12-15 by Jens Nordmark (@nordmarj)). Saint Martin's Island and
+    Bhasan Char are added from Overture to Cox's Bazar and Noakhali. The three hill districts are named in the
+    official form, `X পার্বত্য জেলা`, with the category `hill district`. No district shows an emblem: the councils'
+    common design has no terms and no source naming who adopted it.
+  - Morocco's tier is its 75 provinces and prefectures (ruled 2026-12-15 by Jens Nordmark (@nordmarj)). The four
+    provinces in Western Sahara get cards beside the Western Sahara cards of the same ground, the shared names
+    qualified `(Morocco)` and `(Western Sahara)`; Boujdour is a claiming unit, as its Western Sahara card is. Aousserd
+    and Oued Ed-Dahab, with a large part east of the wall, say in their notes that Morocco holds them west of it and
+    the Sahrawi Arab Democratic Republic east of it (ruled 2026-12-16 by Jens Nordmark (@nordmarj)).
+  - A Moroccan province's native name is Arabic and Tifinagh, as on the region cards: the Arabic its own Arabic
+    article's title, the Tifinagh English Wikipedia's, written as the source writes it (ruled 2026-12-15 by Jens
+    Nordmark (@nordmarj)). A prefecture with no English article is named `X Prefecture`.
+  - No Moroccan province shows a flag. Arms ship only where they match the government's page of the units' arms,
+    archived in 2004, which counts as use (ruled 2026-12-15 by Jens Nordmark (@nordmarj)).
 - <a id="repairs"></a>**Repairs are keyed on the defect, never on a region.** Each is guarded by a point from an
   independent source, and stops applying once the dataset is fixed. Examples:
   - Malta's MT-61/MT-63 swapped in geoBoundaries.
@@ -2169,3 +2206,5 @@ field the cell is about tells you which one applies.
 | 2026-12-08 | [second level](#second-level): cards for a region-like second tier, Belgium's provinces first; the fourth level's tag and captions; the region tag; the grey gap; first-level borders drawn like the tier's own; the qualifiers kept |
 | 2026-12-09 | [second level](#second-level): first-level borders drawn heavier on the tier's maps where the tier nests, replacing the rule of 2026-12-08 |
 | 2026-12-14 | [second level](#second-level): Bosnia and Herzegovina's ten cantons; the two-form native names; the symbols in use |
+| 2026-12-15 | [second level](#second-level): Italy's provinces, the Philippines' provinces, Bangladesh's districts, Morocco's provinces and prefectures; several capitals named; independent cities as grey gaps; the gonfalone as a second flag; Wikipedia's list of current flags as a compiler's listing |
+| 2026-12-16 | [second level](#second-level): the notes of Western Sahara provinces split by the wall; Laayoune spelt as its articles now are |
