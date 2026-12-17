@@ -745,7 +745,7 @@ BF-59	BFA	Q385973	fr	Djelgodji	588405	240789768	fr/588405.json	native:French=fr 
 BF-60	BFA	Q621983	en	Tapoa Province	2874597	1376950541	en/2874597.json	english + native:English=en (row language)	cited
 BF-60	BFA	Q621983	fr	Tapoa (région)	117861	236041988	fr/117861.json	native:French=fr (row language)	cited
 BFA	BFA	Q965	en	Burkina Faso	3470	1390738097	en/3470.json	english + native:English=en (row language)	cited
-BFA	BFA	Q965	fr	Burkina Faso	490	242157560	fr/490.json	native:French=fr (row language)	cited
+BFA	BFA	Q965	fr	Burkina Faso	490	242157560	fr/490.json	native:French=fr (row language)	
 BFA	BFA	Q965	mos	Burkina Faso	437	31395	mos/437.json	native:Mooré=mos (row language)	cited
 BG-01	BGR	Q804311	bg	Благоевград (област)	9627	13106013	bg/9627.json	native:Bulgarian=bg (row language)	cited
 BG-01	BGR	Q804311	en	Blagoevgrad Province	588991	1389888095	en/588991.json	english	cited
@@ -761,7 +761,7 @@ BG-06	BGR	Q2012785	bg	Враца (област)	9632	12897569	bg/9632.json	nativ
 BG-06	BGR	Q2012785	en	Vratsa Province	589055	1378261473	en/589055.json	english	cited
 BG-07	BGR	Q1007272	bg	Габрово (област)	9633	12897646	bg/9633.json	native:Bulgarian=bg (row language)	cited
 BG-07	BGR	Q1007272	en	Gabrovo Province	589063	1382073238	en/589063.json	english	cited
-BG-08	BGR	Q907395	bg	Добрич (област)	9634	12902070	bg/9634.json	native:Bulgarian=bg (row language)	
+BG-08	BGR	Q907395	bg	Добрич (област)	9634	12902070	bg/9634.json	native:Bulgarian=bg (row language)	cited
 BG-08	BGR	Q907395	en	Dobrich Province	590870	1378763718	en/590870.json	english	cited
 BG-09	BGR	Q1104675	bg	Кърджали (област)	9635	13106200	bg/9635.json	native:Bulgarian=bg (row language)	cited
 BG-09	BGR	Q1104675	en	Kardzhali Province	589009	1377806097	en/589009.json	english	cited
@@ -5463,7 +5463,7 @@ MT-67	MLT	Q44392	mt	Żejtun	17677	326766	mt/17677.json	native:Maltese=mt (row la
 MT-68	MLT	Q44417	en	Żurrieq	1329145	1378532303	en/1329145.json	english + native:English=en (row language)	cited
 MT-68	MLT	Q44417	mt	Iż-Żurrieq	20051	331951	mt/20051.json	native:Maltese=mt (row language)	cited
 MTQ	MTQ	Q17054	en	Martinique	19169	1390706716	en/19169.json	english	cited
-MTQ	MTQ	Q17054	fr	Martinique	3075409	242129275	fr/3075409.json	native:French=fr (row language)	
+MTQ	MTQ	Q17054	fr	Martinique	3075409	242129275	fr/3075409.json	native:French=fr (row language)	cited
 MTQ.1_1	MTQ	Q701213	en	Arrondissement of Fort-de-France	3313634	1376113254	en/3313634.json	english	cited
 MTQ.1_1	MTQ	Q701213	fr	Arrondissement de Fort-de-France	1248846	232324468	fr/1248846.json	native:French=fr (row language)	cited
 MTQ.2_1	MTQ	Q701446	en	Arrondissement of Le Marin	3313940	1376113563	en/3313940.json	english	cited
