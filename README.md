@@ -26,6 +26,7 @@ edited by hand), **generated** (written by a generator tool from the project's o
 | `defunct.tsv` | decided | units a boundary dataset still draws that no longer exist as drawn: their last values, successors and source; kept out of the deck |
 | `capital_points.tsv` | decided | each capital city's point, the source it was chosen from by rule R1, or the open question about it |
 | `audio.tsv`, `audio_eng.tsv` | decided | the one recording chosen for each half of a native or English place or capital name: the Commons file, its source, licence and author |
+| `currency_origin.tsv` | decided | what each currency is named after, one sentence per ISO 4217 code, from the currency's own English Wikipedia article |
 | `types.tsv` | decided | what each unit type is called in English, and the qualifier a card adds when two answers collide |
 | `type_words.tsv` | decided | the same type words in the country's own language, in their inflected forms |
 | `m49.tsv` | reference | UN M49 as the UN Statistics Division publishes it: each country's region, for the continent tags |
@@ -100,7 +101,7 @@ edited by hand), **generated** (written by a generator tool from the project's o
 | file | kind | holds |
 |---|---|---|
 | `fetch_list.tsv` | generated | every map data file a deck build reads, boundaries, coasts and waters: its address, size, SHA-256, dataset and licence, and how it is got: `url` (a download), `member` (a file inside a listed zip) or `hand` (a person downloads it from the page named) |
-| `pictures.tsv` | generated | every flag and emblem the cards use: its address, size and SHA-256, the page it is from, its licence and its credit, and how it is got: `url` (a download; a Wikimedia file also has the time of the `version` used), `cut`, `cut-small`, `cut-plain` or `disc` (a piece cut out of the picture at the address) or `own` (the file is in `redraws/`). Where Wikimedia Commons has replaced a file since, the version listed is only in the file's history, which Commons' robots.txt closes to tools, so a person downloads it |
+| `pictures.tsv` | generated | every flag and emblem the cards use: its address, size and SHA-256, the page it is from, its licence and its credit, and how it is got: `url` (a download; a Wikimedia file also has the time of the `version` used), `cut`, `cut-small`, `cut-plain` or `disc` (a piece cut out of the picture at the address), `page-disc` (a disc cut out of the one picture on the page of a PDF that the address names as `#page=N`) or `own` (the file is in `redraws/`). Where Wikimedia Commons has replaced a file since, the version listed is only in the file's history, which Commons' robots.txt closes to tools, so a person downloads it |
 | `redraws/` | generated | the pictures this project drew or put together itself, which nobody else has: most are our own redraws, under CC0; the others are cut, cleaned up or composed from free files. `pictures.tsv` gives each one's licence, credit and recipe |
 | `mirrors/` | generated | the indexes of the pages, pictures and recordings the project keeps copies of: address, hash, revision and title, and why each was kept. The copies themselves are not published, nor is the index of Flags of the World's pictures. `needed` says `build` where a deck build opens the file and `cited` where a table here cites the page |
 

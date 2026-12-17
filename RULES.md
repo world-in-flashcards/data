@@ -548,9 +548,40 @@ Ruled 2026-09-26 by Jens Nordmark (@nordmarj); narrowed 2026-10-01.
 - **Exceptions ruled by country** (each by Jens Nordmark (@nordmarj)):
   - **Mali's regions show `-`** (2026-10-13). No regional speaker figures exist for the 13 national languages
     that the 2023 constitution makes official.
-  - **Burkina Faso's regions and card show `-`** until the law listing its national languages is stored
-    (2026-10-20).
+  - **Burkina Faso's regions show `-`** until the law listing its national languages is stored (2026-10-20).
+    Its card takes Fula and Gourmanché by the 2006 census's native-speaker figures (2026-12-17).
   - Ghana's eleven government-sponsored languages do not count, because no law names them (2026-10-13).
+- <a id="recognition-rulings"></a>**What counts as official, and as a figure** (each ruled 2026-12-17 by Jens
+  Nordmark (@nordmarj)):
+  - **Official for some functions counts.** French in Manitoba, Ontario and Alberta (the legislature, the
+    courts, services) and Lebanon's French count, as Jersey's French does.
+  - **A recognition below the state counts.** A regional or local body's own act giving a language status
+    qualifies it there: a resolution (Martinique's Creole), a council's recognition (Catalan in
+    Pyrénées-Orientales), a recognising act (Nova Scotia's Mi'kmaq), an ordinance (La Union's Ilocano), a statute
+    naming a local language for public use (the Matsu dialect).
+  - **A national act giving a language status in a named region counts there**, like a regional act: a European
+    Charter ratification's declaration naming a Land or region, or a federal law naming a region's language.
+  - **The status must cover the whole region.** A language official or recognised in only some of a region's
+    municipalities is not official in it (Sweden's administrative areas, Poland's auxiliary languages, the East
+    Cantons' German in Wallonia).
+  - **A province's official languages carry to its districts** where the province uses them throughout
+    (Vojvodina's districts).
+  - **A policy document is not a law** (Nigeria's French, named in its National Policy on Education).
+  - **A national recognition stays on the country card.** Only official status carries to the regions; a
+    language a national law recognises without making it official (Panama's indigenous languages, Spain's and
+    Brazil's sign languages) is shown on the country card alone.
+  - **A recognition counts only for the languages it names.** An act that admits "Indigenous languages" without
+    naming any adds nothing (Yukon).
+  - **A national recognition counts only once its law or decree is stored.** Nigeria's French, Salvadoran Sign
+    Language and Northern Ireland's sign languages wait for the text of the instrument.
+  - **A scholarly atlas counts as a figure for the region.** One author's estimate does not, nor a count that
+    spans several regions. Varieties of Chinese with their own English Wikipedia article count as languages.
+  - **An undated or weakly sourced figure does not count**: an uncited table, an undated figure, a tourism or
+    hobby site.
+  - **A statement that (nearly) all the people speak a language natively stands in for the figure** (Cape
+    Verdean Creole, Nui's Gilbertese). "Predominant" does not.
+  - **Where no census ranks the official languages, the legal order stands** (Amapá, Zimbabwe).
+  - **A census share of languages used, where several could be named, is not a native figure** (Morocco, 2014).
 
 <a id="none-found-convention"></a>
 ### The none-found convention
@@ -1030,6 +1061,10 @@ registry assigns to the unit itself.**
   - Built as `place -> domain`: the place named as on `place -> capital`, the cell's whole value as the answer, the
     mnemonic and the fold, without the place's note.
   - In `World in Flashcards::Regions`, with the next release and its import steps, as the domain cards.
+- <a id="currency-origin"></a>**A currency's name origin** (ruled 2026-12-17 by Jens Nordmark (@nordmarj)): where
+  the currency's own English Wikipedia article says what it is named after, one sentence says so, in a field of its
+  own, written once per ISO 4217 code and shown beside the answer of `place -> currency` and on the fold's currency
+  line only: the quetzal is named after the resplendent quetzal, Guatemala's national bird.
 
 <a id="calling-code"></a>
 ### `callingCode`
@@ -1640,6 +1675,8 @@ a threshold worked out when the map is drawn.**
     is a grey gap with a heavy edge. Basilan is drawn whole, Isabela City with it.
   - Apayao, Sulu and Basilan take their capitals in law, Kabugao, Jolo and Lamitan; the working seat is in the note
     (ruled 2026-12-15 by Jens Nordmark (@nordmarj)).
+  - A province's native name is the title of its Tagalog Wikipedia article: a Filipino form on seven (Kabite,
+    Silangang Samar, ...), the official name on the rest (ruled 2026-12-17 by Jens Nordmark (@nordmarj)).
   - English Wikipedia's list of the provinces' current flags counts as a compiler's listing; a flag that ships
     proves the seal it carries; a seal that rings the province's name is masked (ruled 2026-12-15 by Jens Nordmark
     (@nordmarj)).
@@ -1654,7 +1691,9 @@ a threshold worked out when the map is drawn.**
     the Sahrawi Arab Democratic Republic east of it (ruled 2026-12-16 by Jens Nordmark (@nordmarj)).
   - A Moroccan province's native name is Arabic and Tifinagh, as on the region cards: the Arabic its own Arabic
     article's title, the Tifinagh English Wikipedia's, written as the source writes it (ruled 2026-12-15 by Jens
-    Nordmark (@nordmarj)). A prefecture with no English article is named `X Prefecture`.
+    Nordmark (@nordmarj)). A prefecture with no English article is named `X Prefecture`. Where only the capital
+    has a Tifinagh half, the card's language still names both, Arabic and Standard Moroccan Amazigh, as the
+    language rule says (ruled 2026-12-17 by Jens Nordmark (@nordmarj)).
   - No Moroccan province shows a flag. Arms ship only where they match the government's page of the units' arms,
     archived in 2004, which counts as use (ruled 2026-12-15 by Jens Nordmark (@nordmarj)).
 - <a id="repairs"></a>**Repairs are keyed on the defect, never on a region.** Each is guarded by a point from an
@@ -1794,6 +1833,8 @@ Ruled 2026-10-13 by Jens Nordmark (@nordmarj). **Natural Earth's Antarctic ice s
     of its own, sized and capped as the card's ring: Fernando de Noronha on Brazil, the Tuamotus on French
     Polynesia.
   - The rings are drawn over the map, never into its base.
+  - A ring the main map's edge cuts is left as drawn: Kastellorizo's on the South Aegean (ruled 2026-12-17 by Jens
+    Nordmark (@nordmarj)).
 - **Natural Earth's Pacific Groupings are not drawn** (2026-11-01).
 - <a id="panel-rings"></a>**The detail panel's rings** (ruled 2026-10-17 by Jens Nordmark (@nordmarj); the
   cards `panel_ring_cards.tsv` lists):
@@ -2208,3 +2249,4 @@ field the cell is about tells you which one applies.
 | 2026-12-14 | [second level](#second-level): Bosnia and Herzegovina's ten cantons; the two-form native names; the symbols in use |
 | 2026-12-15 | [second level](#second-level): Italy's provinces, the Philippines' provinces, Bangladesh's districts, Morocco's provinces and prefectures; several capitals named; independent cities as grey gaps; the gonfalone as a second flag; Wikipedia's list of current flags as a compiler's listing |
 | 2026-12-16 | [second level](#second-level): the notes of Western Sahara provinces split by the wall; Laayoune spelt as its articles now are |
+| 2026-12-17 | [second level](#second-level): a Moroccan card's language where only its capital has a Tifinagh half; the Philippine provinces' native names from their Tagalog articles; [part rings](#part-rings) cut by the map's edge; [a currency's name origin](#currency-origin) |
