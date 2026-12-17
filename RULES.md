@@ -1054,6 +1054,20 @@ registry assigns to the unit itself.**
   `Haitian gourde (HTG) / US dollar (USD)`.
 - **List One's fund codes (IsFund) are left out** (ruled 2026-10-05 by Jens Nordmark (@nordmarj)), such as
   Bolivia's Mvdol and Switzerland's WIR.
+- <a id="currency-own-article"></a>**Where List One assigns a country-level card no currency of its own, the
+  card takes the currencies its own English Wikipedia article names as official or in use** (ruled 2026-12-17 by
+  Jens Nordmark (@nordmarj)), read from a stored revision and cited by it. A commemorative or de jure-only issue
+  is left out. Kosovo `Euro (EUR)`, Northern Cyprus `Turkish lira (TRY)`, Abkhazia and South Ossetia `Russian ruble
+  (RUB)`, South Georgia and the South Sandwich Islands `Pound sterling (GBP)`.
+  - Palestine writes all three currencies its article lists, in its order: `Israeli new shekel (ILS) / Jordanian
+    dinar (JOD) / Egyptian pound (EGP)`.
+  - The Sahrawi Arab Democratic Republic writes the currencies in use in the territory it holds, `Algerian dinar
+    (DZD) / Mauritanian ouguiya (MRU)`, not the de jure Sahrawi peseta.
+  - **A currency with no ISO 4217 code is written by its English Wikipedia article title alone**, on the card it
+    was ruled for: Transnistria `Transnistrian ruble`, Somaliland `Somaliland shilling`.
+- **A subdivision takes a currency of its own only where it differs from its country card's** (ruled 2026-12-17
+  by Jens Nordmark (@nordmarj)): Tristan da Cunha `Pound sterling (GBP)`, where the Saint Helena pound of its
+  territory's card does not circulate.
 - **The currency card** (ruled 2026-12-06 by Jens Nordmark (@nordmarj)): one card type of the Region note type,
   `place -> currency`, appended after the domain cards so no card's ord moves; 246 cards on 2026-12-06, one per
   filled `currency` cell (country cards only; seven with several currencies, all written on the back).
@@ -1127,9 +1141,10 @@ registry assigns to the unit itself.**
 
 - **`-` is written wherever no registry assigns the unit a value of its own** (ruled 2026-10-05 by Jens
   Nordmark (@nordmarj); see [the none-found convention](#none-found-convention)). This covers most
-  subdivisions. Examples: no List One entry (Kosovo, Northern Cyprus, Somaliland); no ITU code or range (Åland,
-  the Crown Dependencies, Saint Helena).
+  subdivisions. Examples: no ITU code or range (Åland, the Crown Dependencies, Saint Helena).
 - A value the unit only shares with its country belongs on the country card.
+- A country-level card's currency, and a subdivision's that differs from its country's, have their own rules
+  ([currency](#currency-own-article)).
 
 ---
 
@@ -2249,4 +2264,4 @@ field the cell is about tells you which one applies.
 | 2026-12-14 | [second level](#second-level): Bosnia and Herzegovina's ten cantons; the two-form native names; the symbols in use |
 | 2026-12-15 | [second level](#second-level): Italy's provinces, the Philippines' provinces, Bangladesh's districts, Morocco's provinces and prefectures; several capitals named; independent cities as grey gaps; the gonfalone as a second flag; Wikipedia's list of current flags as a compiler's listing |
 | 2026-12-16 | [second level](#second-level): the notes of Western Sahara provinces split by the wall; Laayoune spelt as its articles now are |
-| 2026-12-17 | [second level](#second-level): a Moroccan card's language where only its capital has a Tifinagh half; the Philippine provinces' native names from their Tagalog articles; [part rings](#part-rings) cut by the map's edge; [a currency's name origin](#currency-origin) |
+| 2026-12-17 | [second level](#second-level): a Moroccan card's language where only its capital has a Tifinagh half; the Philippine provinces' native names from their Tagalog articles; [part rings](#part-rings) cut by the map's edge; [a currency's name origin](#currency-origin); [a country-level card's currency from its own article](#currency-own-article), currencies without a code, Tristan da Cunha's sterling |
