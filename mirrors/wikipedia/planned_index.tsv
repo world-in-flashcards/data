@@ -834,10 +834,10 @@ Q16303761	GRC	Q16303761	el	Ιθάκη	19470	11888629	el/19470.json	native:Greek=
 Q16303761	GRC	Q16303761	en	Ithaca (regional unit)	73275043	1375806390	en/73275043.json	english	
 Q16332718	GRC	Q16332718	el	Περιφερειακή Ενότητα Χίου	191630	11543288	el/191630.json	native:Greek=el (country row language)	
 Q16332718	GRC	Q16332718	en	Chios (regional unit)	2445730	1375796378	en/2445730.json	english	
-Q16525480	CIV	Q16525480	en	Agnéby-Tiassa	48703762	1384665804	en/48703762.json	english	
-Q16525480	CIV	Q16525480	fr	Agnéby-Tiassa	7076499	241076387	fr/7076499.json	native:French=fr (parent row language)	
-Q16643482	CIV	Q16643482	en	Indénié-Djuablin	44165792	1379123706	en/44165792.json	english	
-Q16643482	CIV	Q16643482	fr	Indénié-Djuablin	7114192	239526422	fr/7114192.json	native:French=fr (parent row language)	
+Q16525480	CIV	Q16525480	en	Agnéby-Tiassa	48703762	1384665804	en/48703762.json	english	cited
+Q16525480	CIV	Q16525480	fr	Agnéby-Tiassa	7076499	241076387	fr/7076499.json	native:French=fr (parent row language)	cited
+Q16643482	CIV	Q16643482	en	Indénié-Djuablin	44165792	1379123706	en/44165792.json	english	cited
+Q16643482	CIV	Q16643482	fr	Indénié-Djuablin	7114192	239526422	fr/7114192.json	native:French=fr (parent row language)	cited
 Q1673142	SLE	Q1673142	en	Western Area Urban District	7447447	1378377638	en/7447447.json	english + native:English=en (parent row language)	
 Q168159	GBR	Q168159	cy	Ynys Môn	1539	14890363	cy/1539.json	native:Welsh=cy (parent row language)	
 Q168159	GBR	Q168159	en	Anglesey	18932156	1389049717	en/18932156.json	english + native:English=en (parent row language)	
@@ -850,15 +850,15 @@ Q17317934	GRC	Q17317934	en	Rethymno (regional unit)	2307703	1375874711	en/230770
 Q17320461	GRC	Q17320461	el	Περιφερειακή Ενότητα Τρικάλων	18964	11670117	el/18964.json	native:Greek=el (country row language)	
 Q17320461	GRC	Q17320461	en	Trikala (regional unit)	2306732	1375878729	en/2306732.json	english	
 Q17320465	GRC	Q17320465	el	Νομός Κεφαλληνίας	154930	11497958	el/154930.json	native:Greek=el (country row language)	
-Q17355494	CIV	Q17355494	en	Gontougo	48704114	1378969224	en/48704114.json	english	
-Q17355494	CIV	Q17355494	fr	Gontougo	8055845	239683826	fr/8055845.json	native:French=fr (parent row language)	
-Q17355495	CIV	Q17355495	en	Tchologo	48703974	1379266691	en/48703974.json	english	
-Q17355495	CIV	Q17355495	fr	Tchologo	8071536	239583431	fr/8071536.json	native:French=fr (parent row language)	
-Q17355578	CIV	Q17355578	en	Tonkpi	48703901	1379272757	en/48703901.json	english	
-Q17355578	CIV	Q17355578	fr	Tonkpi	8056202	241050440	fr/8056202.json	native:French=fr (parent row language)	
+Q17355494	CIV	Q17355494	en	Gontougo	48704114	1378969224	en/48704114.json	english	cited
+Q17355494	CIV	Q17355494	fr	Gontougo	8055845	239683826	fr/8055845.json	native:French=fr (parent row language)	cited
+Q17355495	CIV	Q17355495	en	Tchologo	48703974	1379266691	en/48703974.json	english	cited
+Q17355495	CIV	Q17355495	fr	Tchologo	8071536	239583431	fr/8071536.json	native:French=fr (parent row language)	cited
+Q17355578	CIV	Q17355578	en	Tonkpi	48703901	1379272757	en/48703901.json	english	cited
+Q17355578	CIV	Q17355578	fr	Tonkpi	8056202	241050440	fr/8056202.json	native:French=fr (parent row language)	cited
 Q1738741	SLE	Q1738741	en	Kenema District	7413988	1378376742	en/7413988.json	english + native:English=en (parent row language)	
-Q17638767	CIV	Q17638767	en	La Mé	48703820	1379453487	en/48703820.json	english	
-Q17638767	CIV	Q17638767	fr	Région de La Mé	8146142	239449625	fr/8146142.json	native:French=fr (parent row language)	
+Q17638767	CIV	Q17638767	en	La Mé	48703820	1379453487	en/48703820.json	english	cited
+Q17638767	CIV	Q17638767	fr	Région de La Mé	8146142	239449625	fr/8146142.json	native:French=fr (parent row language)	cited
 Q1778860	SLE	Q1778860	en	Koinadugu District	7172000	1389533867	en/7172000.json	english + native:English=en (parent row language)	
 Q1781849	SLE	Q1781849	en	Kono District	7093743	1389353647	en/7093743.json	english + native:English=en (parent row language)	
 Q1784863	GRC	Q1784863	el	Περιφερειακή Ενότητα Πειραιώς	213682	11838374	el/213682.json	native:Greek=el (country row language)	
@@ -904,12 +904,12 @@ Q189912	GBR	Q189912	gd	Comhairle Siorrachd Obar Dheathain	9289	571739	gd/9289.js
 Q189912	GBR	Q189912	sco	Aiberdeenshire	16605	897534	sco/16605.json	native:Scots=sco (parent row language)	
 Q191897	GRC	Q191897	el	Περιφερειακή Ενότητα Αργολίδας	7985	11916811	el/7985.json	native:Greek=el (country row language)	
 Q191897	GRC	Q191897	en	Argolis	461032	1375780381	en/461032.json	english	
-Q19677085	CIV	Q19677085	en	Bélier Region	48703594	1378949932	en/48703594.json	english	
-Q19677085	CIV	Q19677085	fr	Bélier (Côte d'Ivoire)	13467175	238922711	fr/13467175.json	native:French=fr (parent row language)	
+Q19677085	CIV	Q19677085	en	Bélier Region	48703594	1378949932	en/48703594.json	english	cited
+Q19677085	CIV	Q19677085	fr	Bélier (Côte d'Ivoire)	13467175	238922711	fr/13467175.json	native:French=fr (parent row language)	cited
 Q1976570	SEN	Q1976570	en	Louga department	9703740	1378739986	en/9703740.json	english	
 Q1976570	SEN	Q1976570	fr	Département de Louga	1202155	225062200	fr/1202155.json	native:French=fr (parent row language)	
-Q19830823	CIV	Q19830823	en	Bounkani	48704103	1378947140	en/48704103.json	english	
-Q19830823	CIV	Q19830823	fr	Bounkani	15570035	240982449	fr/15570035.json	native:French=fr (parent row language)	
+Q19830823	CIV	Q19830823	en	Bounkani	48704103	1378947140	en/48704103.json	english	cited
+Q19830823	CIV	Q19830823	fr	Bounkani	15570035	240982449	fr/15570035.json	native:French=fr (parent row language)	cited
 Q19890323	GRC	Q19890323	el	Περιφερειακή Ενότητα Φωκίδας	10600	11838377	el/10600.json	native:Greek=el (country row language)	
 Q19890323	GRC	Q19890323	en	Phocis	84259	1384733747	en/84259.json	english	
 Q19890743	GRC	Q19890743	el	Περιφερειακή Ενότητα Φλώρινας	8202	11872477	el/8202.json	native:Greek=el (country row language)	
@@ -942,8 +942,8 @@ Q2030876	SLE	Q2030876	en	Western Area Rural District	7447380	1389359269	en/74473
 Q204940	GBR	Q204940	en	West Lothian	143525	1390530789	en/143525.json	english + native:English=en (parent row language)	
 Q204940	GBR	Q204940	gd	Comhairle Lodainn an Iar	9280	543917	gd/9280.json	native:Scottish Gaelic=gd (parent row language)	
 Q204940	GBR	Q204940	sco	Wast Lowden	6309	919367	sco/6309.json	native:Scots=sco (parent row language)	
-Q20641894	CIV	Q20641894	en	Cavally Region	48703876	1378952142	en/48703876.json	english	
-Q20641894	CIV	Q20641894	fr	Région du Cavally	15570051	238879402	fr/15570051.json	native:French=fr (parent row language)	
+Q20641894	CIV	Q20641894	en	Cavally Region	48703876	1378952142	en/48703876.json	english	cited
+Q20641894	CIV	Q20641894	fr	Région du Cavally	15570051	238879402	fr/15570051.json	native:French=fr (parent row language)	cited
 Q2066068	SEN	Q2066068	en	Podor department	9703807	1377382783	en/9703807.json	english	
 Q2066068	SEN	Q2066068	fr	Département de Podor	1324745	234902646	fr/1324745.json	native:French=fr (parent row language)	
 Q2066134	SEN	Q2066134	en	Saint-Louis department	9703808	1377555633	en/9703808.json	english	
@@ -991,8 +991,8 @@ Q207257	GBR	Q207257	sco	East Lowden	6311	860376	sco/6311.json	native:Scots=sco (
 Q207268	GBR	Q207268	en	Clackmannanshire	52281	1389405006	en/52281.json	english + native:English=en (parent row language)	
 Q207268	GBR	Q207268	gd	Comhairle Siorrachd Chlach Mhanann	9284	556406	gd/9284.json	native:Scottish Gaelic=gd (parent row language)	
 Q207268	GBR	Q207268	sco	Clackmannanshire	6312	842418	sco/6312.json	native:Scots=sco (parent row language)	
-Q20743904	CIV	Q20743904	en	Nawa Region	48703393	1378950972	en/48703393.json	english	
-Q20743904	CIV	Q20743904	fr	Région de la Nawa	8710539	241017510	fr/8710539.json	native:French=fr (parent row language)	
+Q20743904	CIV	Q20743904	en	Nawa Region	48703393	1378950972	en/48703393.json	english	cited
+Q20743904	CIV	Q20743904	fr	Région de la Nawa	8710539	241017510	fr/8710539.json	native:French=fr (parent row language)	cited
 Q2075437	SEN	Q2075437	en	Malem Hodar department	21846770	1382527843	en/21846770.json	english	
 Q2075437	SEN	Q2075437	fr	Département de Malem Hodar	4094341	212787053	fr/4094341.json	native:French=fr (parent row language)	
 Q2075446	SEN	Q2075446	en	Salémata department	21846977	1377558118	en/21846977.json	english	
@@ -1076,14 +1076,14 @@ Q210450	GRC	Q210450	el	Περιφερειακή Ενότητα Λασιθίου	
 Q210450	GRC	Q210450	en	Lasithi	314208	1375811144	en/314208.json	english	
 Q210487	GRC	Q210487	el	Περιφερειακή Ενότητα Χανίων	191406	11916839	el/191406.json	native:Greek=el (country row language)	
 Q210487	GRC	Q210487	en	Chania (regional unit)	2266898	1375796209	en/2266898.json	english	
-Q21082912	CIV	Q21082912	en	Guémon	48703879	1378970934	en/48703879.json	english	
-Q21082912	CIV	Q21082912	fr	Guémon	15570047	239486782	fr/15570047.json	native:French=fr (parent row language)	
-Q21082919	CIV	Q21082919	en	Hambol	48704030	1378973020	en/48704030.json	english	
-Q21082919	CIV	Q21082919	fr	Hambol	15570062	225116279	fr/15570062.json	native:French=fr (parent row language)	
-Q21082947	CIV	Q21082947	en	Iffou	48703619	1379121769	en/48703619.json	english	
-Q21082947	CIV	Q21082947	fr	Iffou	12720130	238927236	fr/12720130.json	native:French=fr (parent row language)	
-Q21084295	CIV	Q21084295	en	Lôh-Djiboua	47939328	1379556874	en/47939328.json	english	
-Q21084295	CIV	Q21084295	fr	Lôh-Djiboua	11559826	240084203	fr/11559826.json	native:French=fr (parent row language)	
+Q21082912	CIV	Q21082912	en	Guémon	48703879	1378970934	en/48703879.json	english	cited
+Q21082912	CIV	Q21082912	fr	Guémon	15570047	239486782	fr/15570047.json	native:French=fr (parent row language)	cited
+Q21082919	CIV	Q21082919	en	Hambol	48704030	1378973020	en/48704030.json	english	cited
+Q21082919	CIV	Q21082919	fr	Hambol	15570062	225116279	fr/15570062.json	native:French=fr (parent row language)	cited
+Q21082947	CIV	Q21082947	en	Iffou	48703619	1379121769	en/48703619.json	english	cited
+Q21082947	CIV	Q21082947	fr	Iffou	12720130	238927236	fr/12720130.json	native:French=fr (parent row language)	cited
+Q21084295	CIV	Q21084295	en	Lôh-Djiboua	47939328	1379556874	en/47939328.json	english	cited
+Q21084295	CIV	Q21084295	fr	Lôh-Djiboua	11559826	240084203	fr/11559826.json	native:French=fr (parent row language)	cited
 Q211091	GBR	Q211091	en	Renfrewshire	143523	1388694433	en/143523.json	english + native:English=en (parent row language)	
 Q211091	GBR	Q211091	gd	Comhairle Siorrachd Rinn Friù	9274	544775	gd/9274.json	native:Scottish Gaelic=gd (parent row language)	
 Q211091	GBR	Q211091	sco	Renfrewshire	10741	842434	sco/10741.json	native:Scots=sco (parent row language)	
@@ -1128,22 +1128,22 @@ Q217838	GBR	Q217838	gd	Comhairle Shruighlea	9297	561223	gd/9297.json	native:Scot
 Q217838	GBR	Q217838	sco	Stirlin (cooncil area)	19039	842438	sco/19039.json	native:Scots=sco (parent row language)	
 Q217840	GBR	Q217840	cy	Sir Gaerfyrddin	1588	14892443	cy/1588.json	native:Welsh=cy (parent row language)	
 Q217840	GBR	Q217840	en	Carmarthenshire	154250	1390686125	en/154250.json	english + native:English=en (parent row language)	
-Q22080454	CIV	Q22080454	en	Moronou Region	48703631	1379586507	en/48703631.json	english	
-Q22080454	CIV	Q22080454	fr	Moronou (région)	8690583	240507344	fr/8690583.json	native:French=fr (parent row language)	
-Q22080753	CIV	Q22080753	en	Béré Region	48704067	1378949938	en/48704067.json	english	
-Q22080753	CIV	Q22080753	fr	Béré (Côte d'Ivoire)	15570041	232227801	fr/15570041.json	native:French=fr (parent row language)	
-Q22080826	CIV	Q22080826	en	Gbêkê	48704012	1378968005	en/48704012.json	english	
-Q22080826	CIV	Q22080826	fr	Gbêkê	13886803	239685886	fr/13886803.json	native:French=fr (parent row language)	
-Q22080829	CIV	Q22080829	en	Gbôklé	48703364	1378968008	en/48703364.json	english	
-Q22080829	CIV	Q22080829	fr	Gbôklé	10245935	240091681	fr/10245935.json	native:French=fr (parent row language)	
-Q22080838	CIV	Q22080838	en	Grands-Ponts	48703801	1378969731	en/48703801.json	english	
-Q22080838	CIV	Q22080838	fr	Grands-Ponts	15570065	239934437	fr/15570065.json	native:French=fr (parent row language)	
-Q22080918	CIV	Q22080918	en	N'Zi Region	48703643	1378950128	en/48703643.json	english	
-Q22080918	CIV	Q22080918	fr	N'Zi (région)	14136753	238794547	fr/14136753.json	native:French=fr (parent row language)	
-Q22080932	CIV	Q22080932	en	Poro Region	48703965	1378966411	en/48703965.json	english	
-Q22080932	CIV	Q22080932	fr	Poro (Côte d'Ivoire)	12307849	233140644	fr/12307849.json	native:French=fr (parent row language)	
-Q22080959	CIV	Q22080959	en	San-Pédro Region	48703403	1378979122	en/48703403.json	english	
-Q22080959	CIV	Q22080959	fr	Région de San-Pédro	13211414	239007779	fr/13211414.json	native:French=fr (parent row language)	
+Q22080454	CIV	Q22080454	en	Moronou Region	48703631	1379586507	en/48703631.json	english	cited
+Q22080454	CIV	Q22080454	fr	Moronou (région)	8690583	240507344	fr/8690583.json	native:French=fr (parent row language)	cited
+Q22080753	CIV	Q22080753	en	Béré Region	48704067	1378949938	en/48704067.json	english	cited
+Q22080753	CIV	Q22080753	fr	Béré (Côte d'Ivoire)	15570041	232227801	fr/15570041.json	native:French=fr (parent row language)	cited
+Q22080826	CIV	Q22080826	en	Gbêkê	48704012	1378968005	en/48704012.json	english	cited
+Q22080826	CIV	Q22080826	fr	Gbêkê	13886803	239685886	fr/13886803.json	native:French=fr (parent row language)	cited
+Q22080829	CIV	Q22080829	en	Gbôklé	48703364	1378968008	en/48703364.json	english	cited
+Q22080829	CIV	Q22080829	fr	Gbôklé	10245935	240091681	fr/10245935.json	native:French=fr (parent row language)	cited
+Q22080838	CIV	Q22080838	en	Grands-Ponts	48703801	1378969731	en/48703801.json	english	cited
+Q22080838	CIV	Q22080838	fr	Grands-Ponts	15570065	239934437	fr/15570065.json	native:French=fr (parent row language)	cited
+Q22080918	CIV	Q22080918	en	N'Zi Region	48703643	1378950128	en/48703643.json	english	cited
+Q22080918	CIV	Q22080918	fr	N'Zi (région)	14136753	238794547	fr/14136753.json	native:French=fr (parent row language)	cited
+Q22080932	CIV	Q22080932	en	Poro Region	48703965	1378966411	en/48703965.json	english	cited
+Q22080932	CIV	Q22080932	fr	Poro (Côte d'Ivoire)	12307849	233140644	fr/12307849.json	native:French=fr (parent row language)	cited
+Q22080959	CIV	Q22080959	en	San-Pédro Region	48703403	1378979122	en/48703403.json	english	cited
+Q22080959	CIV	Q22080959	fr	Région de San-Pédro	13211414	239007779	fr/13211414.json	native:French=fr (parent row language)	cited
 Q2239575	NPL	Q2239575	en	Mustang District	2919303	1390261343	en/2919303.json	english	
 Q2239575	NPL	Q2239575	ne	मुस्ताङ जिल्ला	2758	1389189	ne/2758.json	native:Nepali=ne (parent row language)	
 Q2284812	NPL	Q2284812	en	Bhojpur District, Nepal	2918903	1378740551	en/2918903.json	english	
@@ -1197,10 +1197,10 @@ Q23311	GBR	Q23311	en	City of London	6883	1389224510	en/6883.json	english + nativ
 Q23436	GBR	Q23436	en	Edinburgh	9602	1390764723	en/9602.json	english + native:English=en (parent row language)	cited
 Q23436	GBR	Q23436	gd	Dùn Èideann	989	582058	gd/989.json	native:Scottish Gaelic=gd (parent row language)	
 Q23436	GBR	Q23436	sco	Edinburgh	7	901757	sco/7.json	native:Scots=sco (parent row language)	
-Q24754296	CIV	Q24754296	en	Gôh	47939329	1378971363	en/47939329.json	english	
-Q24754296	CIV	Q24754296	fr	Gôh	1775572	240262144	fr/1775572.json	native:French=fr (parent row language)	
-Q24756897	CIV	Q24756897	en	Kabadougou	48703487	1379133733	en/48703487.json	english	
-Q24756897	CIV	Q24756897	fr	Kabadougou	6676543	220858645	fr/6676543.json	native:French=fr (parent row language)	
+Q24754296	CIV	Q24754296	en	Gôh	47939329	1378971363	en/47939329.json	english	cited
+Q24754296	CIV	Q24754296	fr	Gôh	1775572	240262144	fr/1775572.json	native:French=fr (parent row language)	cited
+Q24756897	CIV	Q24756897	en	Kabadougou	48703487	1379133733	en/48703487.json	english	cited
+Q24756897	CIV	Q24756897	fr	Kabadougou	6676543	220858645	fr/6676543.json	native:French=fr (parent row language)	cited
 Q2495811	GRC	Q2495811	el	Περιφερειακή Ενότητα Αχαΐας	7988	11845106	el/7988.json	native:Greek=el (country row language)	
 Q2495811	GRC	Q2495811	en	Achaea	83711	1389834284	en/83711.json	english	
 Q255486	SEN	Q255486	en	Pikine department	9703763	1382523879	en/9703763.json	english	
@@ -1333,8 +1333,8 @@ Q28624	NPL	Q28624	en	Myagdi District	2919305	1373619084	en/2919305.json	english
 Q28624	NPL	Q28624	ne	म्याग्दी जिल्ला	2781	1325355	ne/2781.json	native:Nepali=ne (parent row language)	
 Q28625	NPL	Q28625	en	Parsa District	2919351	1383719114	en/2919351.json	english	
 Q28625	NPL	Q28625	ne	पर्सा जिल्ला	2748	1325261	ne/2748.json	native:Nepali=ne (parent row language)	
-Q2879161	CIV	Q2879161	en	Bagoué	48703945	1378926985	en/48703945.json	english	
-Q2879161	CIV	Q2879161	fr	Bagoué (Côte d'Ivoire)	15570058	240450115	fr/15570058.json	native:French=fr (parent row language)	
+Q2879161	CIV	Q2879161	en	Bagoué	48703945	1378926985	en/48703945.json	english	cited
+Q2879161	CIV	Q2879161	fr	Bagoué (Côte d'Ivoire)	15570058	240450115	fr/15570058.json	native:French=fr (parent row language)	cited
 Q28981	NPL	Q28981	en	Kanchanpur District	2919052	1379137158	en/2919052.json	english	
 Q28981	NPL	Q28981	ne	कञ्चनपुर जिल्ला	2793	1383997	ne/2793.json	native:Nepali=ne (parent row language)	
 Q29016	NPL	Q29016	en	Ilam District	2919031	1376237504	en/2919031.json	english	
@@ -1349,8 +1349,8 @@ Q29430	NPL	Q29430	en	Jajarkot District	2919032	1378846780	en/2919032.json	englis
 Q29430	NPL	Q29430	ne	जाजरकोट जिल्ला	2776	1397492	ne/2776.json	native:Nepali=ne (parent row language)	
 Q3044632	SEN	Q3044632	en	Dagana department, Senegal	3419313	1382528655	en/3419313.json	english	
 Q3044632	SEN	Q3044632	fr	Département de Dagana	1324750	213520524	fr/1324750.json	native:French=fr (parent row language)	
-Q3075118	CIV	Q3075118	en	Folon Region	48703463	1378966531	en/48703463.json	english	
-Q3075118	CIV	Q3075118	fr	Folon (Côte d'Ivoire)	490188	238853126	fr/490188.json	native:French=fr (parent row language)	
+Q3075118	CIV	Q3075118	en	Folon Region	48703463	1378966531	en/48703463.json	english	cited
+Q3075118	CIV	Q3075118	fr	Folon (Côte d'Ivoire)	490188	238853126	fr/490188.json	native:French=fr (parent row language)	cited
 Q3195628	SEN	Q3195628	en	Keur Massar department	70928281	1382523969	en/70928281.json	english	
 Q3195628	SEN	Q3195628	fr	Département de Keur Massar	15718284	234902621	fr/15718284.json	native:French=fr (country row language)	
 Q3306663	GBR	Q3306663	cy	Merthyr Tudful (prif ardal)	1605	14781719	cy/1605.json	native:Welsh=cy (parent row language)	
@@ -1429,8 +1429,8 @@ Q7780449	GRC	Q7780449	el	Περιφερειακή Ενότητα Πρέβεζα�
 Q7780449	GRC	Q7780449	en	Preveza (regional unit)	2322220	1375872638	en/2322220.json	english	
 Q797472	NPL	Q797472	en	Kathmandu District	2919212	1390274628	en/2919212.json	english	
 Q797472	NPL	Q797472	ne	काठमाडौँ जिल्ला	1846	1366308	ne/1846.json	native:Nepali=ne (parent row language)	
-Q799800	CIV	Q799800	en	Bafing Region	2373041	1378926946	en/2373041.json	english	
-Q799800	CIV	Q799800	fr	Bafing (Côte d'Ivoire)	2496776	241409697	fr/2496776.json	native:French=fr (parent row language)	
+Q799800	CIV	Q799800	en	Bafing Region	2373041	1378926946	en/2373041.json	english	cited
+Q799800	CIV	Q799800	fr	Bafing (Côte d'Ivoire)	2496776	241409697	fr/2496776.json	native:French=fr (parent row language)	cited
 Q80967	GBR	Q80967	en	Outer Hebrides	40410	1390650646	en/40410.json	english + native:English=en (parent row language)	
 Q80967	GBR	Q80967	gd	Na h-Eileanan Siar	1285	540350	gd/1285.json	native:Scottish Gaelic=gd (parent row language)	
 Q80967	GBR	Q80967	sco	The Waster Isles	7238	905558	sco/7238.json	native:Scots=sco (parent row language)	
@@ -1440,20 +1440,20 @@ Q817971	GBR	Q817971	cy	Conwy (prif ardal)	2589	14781731	cy/2589.json	native:Wels
 Q817971	GBR	Q817971	en	Conwy County Borough	353258	1374536003	en/353258.json	english + native:English=en (parent row language)	
 Q8257871	GRC	Q8257871	el	Περιφερειακή Ενότητα Βοιωτίας	16674	11916816	el/16674.json	native:Greek=el (country row language)	
 Q8257871	GRC	Q8257871	en	Boeotia	79607	1386921949	en/79607.json	english	
-Q839083	CIV	Q839083	en	Marahoué	2373178	1379580615	en/2373178.json	english	
-Q839083	CIV	Q839083	fr	Marahoué	2496742	236140063	fr/2496742.json	native:French=fr (parent row language)	
+Q839083	CIV	Q839083	en	Marahoué	2373178	1379580615	en/2373178.json	english	cited
+Q839083	CIV	Q839083	fr	Marahoué	2496742	236140063	fr/2496742.json	native:French=fr (parent row language)	cited
 Q842235	GRC	Q842235	el	Περιφερειακή Ενότητα Κέρκυρας	18996	11475629	el/18996.json	native:Greek=el (country row language)	
 Q842235	GRC	Q842235	en	Corfu (regional unit)	2445711	1375796697	en/2445711.json	english	
-Q842495	CIV	Q842495	en	Sud-Comoé	2373331	1379141401	en/2373331.json	english	
-Q842495	CIV	Q842495	fr	Sud-Comoé	2496757	238959505	fr/2496757.json	native:French=fr (parent row language)	
+Q842495	CIV	Q842495	en	Sud-Comoé	2373331	1379141401	en/2373331.json	english	cited
+Q842495	CIV	Q842495	fr	Sud-Comoé	2496757	238959505	fr/2496757.json	native:French=fr (parent row language)	cited
 Q843868	GBR	Q843868	cy	Bwrdeistref Sirol Wrecsam	1597	14338497	cy/1597.json	native:Welsh=cy (parent row language)	
 Q843868	GBR	Q843868	en	Wrexham County Borough	654560	1385761054	en/654560.json	english + native:English=en (parent row language)	
 Q844784	GBR	Q844784	cy	Bro Morgannwg	1550	15923832	cy/1550.json	native:Welsh=cy (parent row language)	
 Q844784	GBR	Q844784	en	Vale of Glamorgan	52519	1390204060	en/52519.json	english + native:English=en (parent row language)	
-Q845709	CIV	Q845709	en	Haut-Sassandra	2373221	1378975411	en/2373221.json	english	
-Q845709	CIV	Q845709	fr	Haut-Sassandra	2496771	238919384	fr/2496771.json	native:French=fr (parent row language)	
-Q846056	CIV	Q846056	en	Worodougou	2373368	1379650139	en/2373368.json	english	
-Q846056	CIV	Q846056	fr	Worodougou	1348000	239661954	fr/1348000.json	native:French=fr (parent row language)	
+Q845709	CIV	Q845709	en	Haut-Sassandra	2373221	1378975411	en/2373221.json	english	cited
+Q845709	CIV	Q845709	fr	Haut-Sassandra	2496771	238919384	fr/2496771.json	native:French=fr (parent row language)	cited
+Q846056	CIV	Q846056	en	Worodougou	2373368	1379650139	en/2373368.json	english	cited
+Q846056	CIV	Q846056	fr	Worodougou	1348000	239661954	fr/1348000.json	native:French=fr (parent row language)	cited
 Q887317	SLE	Q887317	en	Bo District	2175811	1389349463	en/2175811.json	english + native:English=en (parent row language)	
 Q891767	SLE	Q891767	en	Bombali District	2961771	1373622812	en/2961771.json	english + native:English=en (parent row language)	
 Q892889	SLE	Q892889	en	Bonthe District	3353958	1373622818	en/3353958.json	english + native:English=en (parent row language)	

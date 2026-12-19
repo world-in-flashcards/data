@@ -2597,14 +2597,14 @@ NPL	reader	en	Liwang	20293769	932967935	en/20293769.json	the seat of the distric
 NPL	reader	en	Kapilvastu Municipality	2264231	1376395623	en/2264231.json	the seat of the district NP-549 as the List of districts of Nepal names it, for capitalEng and capitalOri	stored	Taulihawa	
 NPL	reader	ne	कपिलवस्तु नगरपालिका	6643	1396066	ne/6643.json	the seat of the district NP-549 as the List of districts of Nepal names it, for capitalEng and capitalOri	stored	तौलिहवा	
 NPL	reader	ne	अमरगढी नगरपालिका	6381	1395997	ne/6381.json	the seat of the district NP-773 as the List of districts of Nepal names it, for capitalEng and capitalOri	stored		
-CIV	reader	fr	Régions de Côte d'Ivoire	5822801	239714648	fr/5822801.json	the list of regions: count, seats, government	stored		
+CIV	reader	fr	Régions de Côte d'Ivoire	5822801	239714648	fr/5822801.json	the list of regions: count, seats, government	stored		cited
 GIN	reader	fr	Préfecture de la Guinée	15417050	238845476	fr/15417050.json	the French list of prefectures, their seats and regions after 20 August 2026	stored		
-CIV	reader	en	Bongouanou	9735512	1377123018	en/9735512.json	the seat of Moronou Region (Wikidata Q20743715, P36 Q2910064)	stored		
-CIV	reader	fr	Bongouanou	2004577	241919760	fr/2004577.json	the seat of Moronou Region (Wikidata Q20743715, P36 Q2910064)	stored		
-CIV	reader	en	Soubré	9735494	1376882270	en/9735494.json	the seat of Nawa Region (Wikidata Q22080902, P36 Q1587131)	stored		
-CIV	reader	fr	Soubré	491905	242135651	fr/491905.json	the seat of Nawa Region (Wikidata Q22080902, P36 Q1587131)	stored		
-CIV	reader	en	Toumodi	21825715	1377953110	en/21825715.json	the seat of Bélier Region by Wikidata's P36 and French Wikipedia's list	stored		
-CIV	reader	en	Mankono	46579512	1378542629	en/46579512.json	the seat of Béré Region (the town; P36 names the department)	stored		
+CIV	reader	en	Bongouanou	9735512	1377123018	en/9735512.json	the seat of Moronou Region (Wikidata Q20743715, P36 Q2910064)	stored		cited
+CIV	reader	fr	Bongouanou	2004577	241919760	fr/2004577.json	the seat of Moronou Region (Wikidata Q20743715, P36 Q2910064)	stored		cited
+CIV	reader	en	Soubré	9735494	1376882270	en/9735494.json	the seat of Nawa Region (Wikidata Q22080902, P36 Q1587131)	stored		cited
+CIV	reader	fr	Soubré	491905	242135651	fr/491905.json	the seat of Nawa Region (Wikidata Q22080902, P36 Q1587131)	stored		cited
+CIV	reader	en	Toumodi	21825715	1377953110	en/21825715.json	the seat of Bélier Region by Wikidata's P36 and French Wikipedia's list	stored		cited
+CIV	reader	en	Mankono	46579512	1378542629	en/46579512.json	the seat of Béré Region (the town; P36 names the department)	stored		cited
 FJI	reader	en	Local government in Fiji	670527	1257930662	en/670527.json	the provinces' councils, the divisions and Rotuma's status, for the second-level survey	stored		cited
 FJI	reader	en	Roko Tui	10453543	1381543798	en/10453543.json	the executive head of a provincial council, for the second-level survey	stored		
 FJ-R	reader	en	Council of Rotuma	1742682	1388745098	en/1742682.json	Rotuma's council, for the second-level survey (Rotuma is no province)	stored		cited
@@ -3739,23 +3739,54 @@ FJ-08	reader	en	Sigatoka	3221299	1384993373	en/3221299.json	cited in the tables	
 FJ-05	reader	en	Tubou	3318254	1377955445	en/3318254.json	cited in the tables	stored		cited
 FJ-13	reader	en	Navua	55941243	1377784957	en/55941243@1377784957.json	cited in the tables	stored		cited
 FJ-08	reader	hi	सिन्गातोका	789232	4802987	hi/789232.json	cited in the tables	stored		cited
-CI-R07	reader	fr	Mankono	562179	242077152	fr/562179.json	the seat of the Béré region: the town's French article	stored		
-CI-R03	reader	en	File:Agnéby-Tiassa Region (Ivory Coast) logo.png	49517421	762640680	en/49517421.json	the region council's logo: its file page, licence and history	stored		
-CI-R06	reader	en	File:Bélier Region (Ivory Coast) logo.png	49517404	1053244595	en/49517404.json	the region council's logo: its file page, licence and history	stored		
-CI-R08	reader	en	File:Bounkani Region (Ivory Coast) logo.png	49517389	813780481	en/49517389.json	the region council's logo: its file page, licence and history	stored		
-CI-R09	reader	en	File:Cavally Region (Ivory Coast) logo.png	49517466	706432962	en/49517466.json	the region council's logo: its file page, licence and history	stored		
-CI-R10	reader	en	File:Folon Region (Ivory Coast) logo.png	49517354	706433075	en/49517354.json	the region council's logo: its file page, licence and history	stored		
-CI-R14	reader	en	File:Gontougo Region (Ivory Coast) logo.jpg	49723599	782019067	en/49723599.json	the region council's logo: its file page, licence and history	stored		
-CI-R17	reader	en	File:Hambol Region (Ivory Coast) logo.jpg	49723363	1241948095	en/49723363.json	the region council's logo: its file page, licence and history	stored		
-CI-R18	reader	en	File:Haut-Sassandra Region (Ivory Coast) logo.jpg	49723120	757056131	en/49723120.json	the region council's logo: its file page, licence and history	stored		
-CI-R21	reader	en	File:Kabadougou Region (Ivory Coast) logo.png	49722544	1181513767	en/49722544.json	the region council's logo: its file page, licence and history	stored		
-CI-R22	reader	en	File:Lôh-Djiboua Region (Ivory Coast) logo.png	49722192	709442133	en/49722192.json	the region council's logo: its file page, licence and history	stored		
-CI-R24	reader	en	File:La Mé Region (Ivory Coast) logo.png	49541540	706791475	en/49541540.json	the region council's logo: its file page, licence and history	stored		
-CI-R25	reader	en	File:Moronou Region (Ivory Coast) logo.jpeg	49722648	808789286	en/49722648.json	the region council's logo: its file page, licence and history	stored		
-CI-R26	reader	en	File:Nawa Region (Ivory Coast) logo.jpg	49517331	706433055	en/49517331.json	the region council's logo: its file page, licence and history	stored		
-CI-R27	reader	en	File:N'Zi Region (Ivory Coast) logo.png	49722782	709446155	en/49722782.json	the region council's logo: its file page, licence and history	stored		
-CI-R28	reader	en	File:Poro Region (Ivory Coast) logo.jpg	49517311	706433109	en/49517311.json	the region council's logo: its file page, licence and history	stored		
-CI-R29	reader	en	File:San-Pédro Region (Ivory Coast) logo.jpg	49722366	998120432	en/49722366.json	the region council's logo: its file page, licence and history	stored		
-CI-R30	reader	en	File:Sud-Comoé Region (Ivory Coast) logo.png	49517286	706433066	en/49517286.json	the region council's logo: its file page, licence and history	stored		
-CI-R32	reader	en	File:Tonkpi Region (Ivory Coast) logo.jpg	49517235	706432974	en/49517235.json	the region council's logo: its file page, licence and history	stored		
-CI-R33	reader	en	File:Worodougou Region (Ivory Coast) logo.png	49723521	709453981	en/49723521.json	the region council's logo: its file page, licence and history	stored		
+CI-R07	reader	fr	Mankono	562179	242077152	fr/562179.json	the seat of the Béré region: the town's French article	stored		cited
+CI-R03	reader	en	File:Agnéby-Tiassa Region (Ivory Coast) logo.png	49517421	762640680	en/49517421.json	the region council's logo: its file page, licence and history	stored		cited
+CI-R06	reader	en	File:Bélier Region (Ivory Coast) logo.png	49517404	1053244595	en/49517404.json	the region council's logo: its file page, licence and history	stored		cited
+CI-R08	reader	en	File:Bounkani Region (Ivory Coast) logo.png	49517389	813780481	en/49517389.json	the region council's logo: its file page, licence and history	stored		cited
+CI-R09	reader	en	File:Cavally Region (Ivory Coast) logo.png	49517466	706432962	en/49517466.json	the region council's logo: its file page, licence and history	stored		cited
+CI-R10	reader	en	File:Folon Region (Ivory Coast) logo.png	49517354	706433075	en/49517354.json	the region council's logo: its file page, licence and history	stored		cited
+CI-R14	reader	en	File:Gontougo Region (Ivory Coast) logo.jpg	49723599	782019067	en/49723599.json	the region council's logo: its file page, licence and history	stored		cited
+CI-R17	reader	en	File:Hambol Region (Ivory Coast) logo.jpg	49723363	1241948095	en/49723363.json	the region council's logo: its file page, licence and history	stored		cited
+CI-R18	reader	en	File:Haut-Sassandra Region (Ivory Coast) logo.jpg	49723120	757056131	en/49723120.json	the region council's logo: its file page, licence and history	stored		cited
+CI-R21	reader	en	File:Kabadougou Region (Ivory Coast) logo.png	49722544	1181513767	en/49722544.json	the region council's logo: its file page, licence and history	stored		cited
+CI-R22	reader	en	File:Lôh-Djiboua Region (Ivory Coast) logo.png	49722192	709442133	en/49722192.json	the region council's logo: its file page, licence and history	stored		cited
+CI-R24	reader	en	File:La Mé Region (Ivory Coast) logo.png	49541540	706791475	en/49541540.json	the region council's logo: its file page, licence and history	stored		cited
+CI-R25	reader	en	File:Moronou Region (Ivory Coast) logo.jpeg	49722648	808789286	en/49722648.json	the region council's logo: its file page, licence and history	stored		cited
+CI-R26	reader	en	File:Nawa Region (Ivory Coast) logo.jpg	49517331	706433055	en/49517331.json	the region council's logo: its file page, licence and history	stored		cited
+CI-R27	reader	en	File:N'Zi Region (Ivory Coast) logo.png	49722782	709446155	en/49722782.json	the region council's logo: its file page, licence and history	stored		cited
+CI-R28	reader	en	File:Poro Region (Ivory Coast) logo.jpg	49517311	706433109	en/49517311.json	the region council's logo: its file page, licence and history	stored		cited
+CI-R29	reader	en	File:San-Pédro Region (Ivory Coast) logo.jpg	49722366	998120432	en/49722366.json	the region council's logo: its file page, licence and history	stored		cited
+CI-R30	reader	en	File:Sud-Comoé Region (Ivory Coast) logo.png	49517286	706433066	en/49517286.json	the region council's logo: its file page, licence and history	stored		cited
+CI-R32	reader	en	File:Tonkpi Region (Ivory Coast) logo.jpg	49517235	706432974	en/49517235.json	the region council's logo: its file page, licence and history	stored		cited
+CI-R33	reader	en	File:Worodougou Region (Ivory Coast) logo.png	49723521	709453981	en/49723521.json	the region council's logo: its file page, licence and history	stored		cited
+CI-R31	reader	en	Ferkessédougou	1234033	1383219782	en/1234033.json	cited in the tables	stored		cited
+CI-R08	reader	en	Bouna, Ivory Coast	1505404	1383163241	en/1505404.json	cited in the tables	stored		cited
+CI-R12	reader	en	Sassandra	1505422	1377573227	en/1505422.json	cited in the tables	stored		cited
+CI-R05	reader	en	Boundiali	1505467	1377124424	en/1505467.json	cited in the tables	stored		cited
+CI-R03	reader	en	Agboville	1613030	1377045071	en/1613030.json	cited in the tables	stored		cited
+CI-R04	reader	en	Touba, Ivory Coast	19294111	1377952988	en/19294111.json	cited in the tables	stored		cited
+CI-R10	reader	en	Minignan	21824351	1377763328	en/21824351.json	cited in the tables	stored		cited
+CI-R09	reader	en	Guiglo	2459804	1377367813	en/2459804.json	cited in the tables	stored		cited
+CI-R19	reader	en	Daoukro	29658915	1377163740	en/29658915.json	cited in the tables	stored		cited
+CI-R30	reader	en	Aboisso	3497764	1377042877	en/3497764.json	cited in the tables	stored		cited
+CI-R17	reader	en	Katiola	4593633	1378258969	en/4593633.json	cited in the tables	stored		cited
+CI-R24	reader	en	Adzopé	5316043	1377044547	en/5316043.json	cited in the tables	stored		cited
+CI-R23	reader	en	Bouaflé	9735516	1377124244	en/9735516.json	cited in the tables	stored		cited
+CI-R16	reader	en	Duékoué	9735542	1377183851	en/9735542.json	cited in the tables	stored		cited
+CI-R22	reader	en	Divo, Ivory Coast	9736013	1378246944	en/9736013.json	cited in the tables	stored		cited
+CI-R24	reader	fr	Adzopé	1020359	241880774	fr/1020359.json	cited in the tables	stored		cited
+CI-R22	reader	fr	Divo	1213643	242037447	fr/1213643.json	cited in the tables	stored		cited
+CI-R19	reader	fr	Daoukro	1274228	242036898	fr/1274228.json	cited in the tables	stored		cited
+CI-R16	reader	fr	Duékoué	1766777	242035411	fr/1766777.json	cited in the tables	stored		cited
+CI-R06	reader	fr	Toumodi	1946274	238545321	fr/1946274.json	cited in the tables	stored		cited
+CI-R09	reader	fr	Guiglo	1994811	242038925	fr/1994811.json	cited in the tables	stored		cited
+CI-R23	reader	fr	Bouaflé	2005423	241921197	fr/2005423.json	cited in the tables	stored		cited
+CI-R08	reader	fr	Bouna (ville en Côte d'Ivoire)	2353866	241973644	fr/2353866.json	cited in the tables	stored		cited
+CI-R10	reader	fr	Minignan	2497111	239630378	fr/2497111.json	cited in the tables	stored		cited
+CI-R30	reader	fr	Aboisso	295249	241879540	fr/295249.json	cited in the tables	stored		cited
+CI-R05	reader	fr	Boundiali (ville)	3146859	241974381	fr/3146859.json	cited in the tables	stored		cited
+CI-R31	reader	fr	Ferkessédougou	316206	242037806	fr/316206.json	cited in the tables	stored		cited
+CI-R12	reader	fr	Sassandra	316212	242133942	fr/316212.json	cited in the tables	stored		cited
+CI-R04	reader	fr	Touba (Côte d'Ivoire)	496963	242136129	fr/496963.json	cited in the tables	stored		cited
+CI-R17	reader	fr	Katiola	66095	242039144	fr/66095.json	cited in the tables	stored		cited
+CI-R03	reader	fr	Agboville	710548	241881642	fr/710548.json	cited in the tables	stored		cited

@@ -975,30 +975,30 @@ CH-ZH	capital	de	Zürich	11449	272657110	de/11449.json	sitelink of Q72: capital 
 CH-ZH	capital	en	Zurich	40334603	1387073398	en/40334603.json	sitelink of Q72: capital (P36) of Q11943	stored	
 CHL CL-RM	capital	en	Santiago	51572	1388748361	en/51572.json	sitelink of Q2887: capital (P36) of Q298 | sitelink of Q2887: capital (P36) of Q2131	stored	cited
 CHL CL-RM	capital	es	Santiago de Chile	16139	176426448	es/16139.json	sitelink of Q2887: capital (P36) of Q298 | sitelink of Q2887: capital (P36) of Q2131	stored	cited
-CI-BS	capital	en	San-Pédro, Ivory Coast	1505430	1378314390	en/1505430.json	sitelink of Q609831: capital (P36) of Q20980352	stored	
-CI-BS	capital	fr	San-Pédro	316196	242124163	fr/316196.json	sitelink of Q609831: capital (P36) of Q20980352	stored	
-CI-CM	capital	en	Abengourou	3497710	1377042526	en/3497710.json	sitelink of Q1044225: capital (P36) of Q16629374	stored	
-CI-CM	capital	fr	Abengourou	106919	241975693	fr/106919.json	sitelink of Q1044225: capital (P36) of Q16629374	stored	
+CI-BS	capital	en	San-Pédro, Ivory Coast	1505430	1378314390	en/1505430.json	sitelink of Q609831: capital (P36) of Q20980352	stored	cited
+CI-BS	capital	fr	San-Pédro	316196	242124163	fr/316196.json	sitelink of Q609831: capital (P36) of Q20980352	stored	cited
+CI-CM	capital	en	Abengourou	3497710	1377042526	en/3497710.json	sitelink of Q1044225: capital (P36) of Q16629374	stored	cited
+CI-CM	capital	fr	Abengourou	106919	241975693	fr/106919.json	sitelink of Q1044225: capital (P36) of Q16629374	stored	cited
 CI-DN	capital	en	Odienné	1505384	1377543608	en/1505384.json	sitelink of Q506811: capital (P36) of Q20980374	stored	cited
-CI-DN	capital	fr	Odienné	316211	242096017	fr/316211.json	sitelink of Q506811: capital (P36) of Q20980374	stored	
+CI-DN	capital	fr	Odienné	316211	242096017	fr/316211.json	sitelink of Q506811: capital (P36) of Q20980374	stored	cited
 CI-GD	capital	en	Gagnoa	44559780	1378098817	en/44559780.json	sitelink of Q18592055: capital (P36) of Q21003640	stored	cited
-CI-GD	capital	fr	Gagnoa	290871	242038181	fr/290871.json	sitelink of Q18592055: capital (P36) of Q21003640	stored	
+CI-GD	capital	fr	Gagnoa	290871	242038181	fr/290871.json	sitelink of Q18592055: capital (P36) of Q21003640	stored	cited
 CI-LC	capital	en	Dimbokro	4591142	1375778520	en/4591142.json	sitelink of Q678980: capital (P36) of Q20980363	stored	cited
-CI-LC	capital	fr	Dimbokro	1092541	242037196	fr/1092541.json	sitelink of Q678980: capital (P36) of Q20980363	stored	
+CI-LC	capital	fr	Dimbokro	1092541	242037196	fr/1092541.json	sitelink of Q678980: capital (P36) of Q20980363	stored	cited
 CI-LG	capital	en	Dabou	4593654	1377162024	en/4593654.json	sitelink of Q1588249: capital (P36) of Q20980365	stored	cited
-CI-LG	capital	fr	Dabou	58102	241975822	fr/58102.json	sitelink of Q1588249: capital (P36) of Q20980365	stored	
-CI-MG	capital	en	Man, Ivory Coast	371479	1378774591	en/371479.json	sitelink of Q1191011: capital (P36) of Q20980366	stored	
-CI-MG	capital	fr	Man (Côte d'Ivoire)	316197	242151882	fr/316197.json	sitelink of Q1191011: capital (P36) of Q20980366	stored	
+CI-LG	capital	fr	Dabou	58102	241975822	fr/58102.json	sitelink of Q1588249: capital (P36) of Q20980365	stored	cited
+CI-MG	capital	en	Man, Ivory Coast	371479	1378774591	en/371479.json	sitelink of Q1191011: capital (P36) of Q20980366	stored	cited
+CI-MG	capital	fr	Man (Côte d'Ivoire)	316197	242151882	fr/316197.json	sitelink of Q1191011: capital (P36) of Q20980366	stored	cited
 CI-SM	capital	en	Daloa	2156488	1377969533	en/2156488.json	sitelink of Q860304: capital (P36) of Q20365127	stored	cited
-CI-SM	capital	fr	Daloa	595815	242034872	fr/595815.json	sitelink of Q860304: capital (P36) of Q20365127	stored	
+CI-SM	capital	fr	Daloa	595815	242034872	fr/595815.json	sitelink of Q860304: capital (P36) of Q20365127	stored	cited
 CI-SV	capital	en	Korhogo	875120	1379292409	en/875120.json	sitelink of Q985627: capital (P36) of Q21002161	stored	cited
-CI-SV	capital	fr	Korhogo	316207	242075887	fr/316207.json	sitelink of Q985627: capital (P36) of Q21002161	stored	
-CI-VB	capital	en	Bouaké	1132332	1373632048	en/1132332.json	sitelink of Q271000: capital (P36) of Q21002356	stored	
-CI-VB	capital	fr	Bouaké	142329	241956754	fr/142329.json	sitelink of Q271000: capital (P36) of Q21002356	stored	
+CI-SV	capital	fr	Korhogo	316207	242075887	fr/316207.json	sitelink of Q985627: capital (P36) of Q21002161	stored	cited
+CI-VB	capital	en	Bouaké	1132332	1373632048	en/1132332.json	sitelink of Q271000: capital (P36) of Q21002356	stored	cited
+CI-VB	capital	fr	Bouaké	142329	241956754	fr/142329.json	sitelink of Q271000: capital (P36) of Q21002356	stored	cited
 CI-WR	capital	en	Séguéla	48725058	1384164467	en/48725058.json	sitelink of Q952665: capital (P36) of Q20980371	stored	cited
-CI-WR	capital	fr	Séguéla	949806	242134526	fr/949806.json	sitelink of Q952665: capital (P36) of Q20980371	stored	
+CI-WR	capital	fr	Séguéla	949806	242134526	fr/949806.json	sitelink of Q952665: capital (P36) of Q20980371	stored	cited
 CI-ZZ	capital	en	Bondoukou	3050744	1378503112	en/3050744.json	sitelink of Q892276: capital (P36) of Q21003689	stored	cited
-CI-ZZ	capital	fr	Bondoukou	756358	241919115	fr/756358.json	sitelink of Q892276: capital (P36) of Q21003689	stored	
+CI-ZZ	capital	fr	Bondoukou	756358	241919115	fr/756358.json	sitelink of Q892276: capital (P36) of Q21003689	stored	cited
 CL-AI	capital	en	Coyhaique	1690704	1381210263	en/1690704.json	sitelink of Q3810: capital (P36) of Q2181	stored	cited
 CL-AI	capital	es	Coyhaique	74150	176460000	es/74150.json	sitelink of Q3810: capital (P36) of Q2181	stored	
 CL-AN	capital	en	Antofagasta	901189	1389722943	en/901189.json	sitelink of Q3612: capital (P36) of Q2118	stored	cited
@@ -9304,7 +9304,7 @@ CCK	iso3166-2	en	ISO 3166-2:CC	21759532	1192065412	en/21759532.json	ISO 3166-2 e
 CHE	iso3166-2	en	ISO 3166-2:CH	223403	1307983029	en/223403.json	ISO 3166-2 entry for CH, CHE's alpha-2 in the register; Wikidata files its item Q688891 as one (P31 Q17305522 or P361 Q133153)	stored	
 CHL	iso3166-2	en	ISO 3166-2:CL	896589	1385933129	en/896589.json	ISO 3166-2 entry for CL, CHL's alpha-2 in the register; Wikidata files its item Q21069 as one (P31 Q17305522 or P361 Q133153)	stored	
 CHN	iso3166-2	en	ISO 3166-2:CN	290024	1385933612	en/290024.json	ISO 3166-2 entry for CN, CHN's alpha-2 in the register; Wikidata files its item Q1365994 as one (P31 Q17305522 or P361 Q133153)	stored	cited
-CIV	iso3166-2	en	ISO 3166-2:CI	10749733	1390362538	en/10749733.json	ISO 3166-2 entry for CI, CIV's alpha-2 in the register; Wikidata files its item Q203496 as one (P31 Q17305522 or P361 Q133153)	stored	
+CIV	iso3166-2	en	ISO 3166-2:CI	10749733	1390362538	en/10749733.json	ISO 3166-2 entry for CI, CIV's alpha-2 in the register; Wikidata files its item Q203496 as one (P31 Q17305522 or P361 Q133153)	stored	cited
 CMR	iso3166-2	en	ISO 3166-2:CM	17417847	1385933199	en/17417847.json	ISO 3166-2 entry for CM, CMR's alpha-2 in the register; Wikidata files its item Q1477545 as one (P31 Q17305522 or P361 Q133153)	stored	
 COD	iso3166-2	en	ISO 3166-2:CD	290023	1385934347	en/290023.json	ISO 3166-2 entry for CD, COD's alpha-2 in the register; Wikidata files its item Q769342 as one (P31 Q17305522 or P361 Q133153)	stored	
 COG	iso3166-2	en	ISO 3166-2:CG	17417992	1385932476	en/17417992.json	ISO 3166-2 entry for CG, COG's alpha-2 in the register; Wikidata files its item Q221837 as one (P31 Q17305522 or P361 Q133153)	stored	
@@ -9922,7 +9922,7 @@ CHN	subdivision-list	zh	自治区 (中华人民共和国)	214595	94962856	zh/214
 CIV	subdivision-list	en	Communes of Ivory Coast	21723090	1190641125	en/21723090.json	sitelink of Q2679157: Q2679157, the P31 type of CIV's regions, names Q1008 (P17/P1001) | linked from en:Ivory Coast	stored	
 CIV	subdivision-list	en	Departments of Ivory Coast	673520	1336176023	en/673520.json	linked from en:Ivory Coast	stored	
 CIV	subdivision-list	en	Districts of Ivory Coast	47063538	1361100966	en/47063538.json	sitelink of Q20717263: Q20717263, the P31 type of CIV's regions, names Q1008 (P17/P1001) | linked from en:Ivory Coast	stored	
-CIV	subdivision-list	en	Regions of Ivory Coast	2372980	1320355654	en/2372980.json	linked from en:Ivory Coast	stored	
+CIV	subdivision-list	en	Regions of Ivory Coast	2372980	1320355654	en/2372980.json	linked from en:Ivory Coast	stored	cited
 CIV	subdivision-list	en	Subdivisions of Ivory Coast	22432882	1384947682	en/22432882.json	linked from en:Ivory Coast	stored	
 CIV	subdivision-list	fr	Commune (Côte d'Ivoire)	3201026	234683555	fr/3201026.json	sitelink of Q2679157: Q2679157, the P31 type of CIV's regions, names Q1008 (P17/P1001)	stored	
 CIV	subdivision-list	fr	Districts de Côte d'Ivoire	10245905	239817035	fr/10245905.json	sitelink of Q20717263: Q20717263, the P31 type of CIV's regions, names Q1008 (P17/P1001)	stored	

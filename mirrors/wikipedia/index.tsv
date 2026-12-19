@@ -1325,68 +1325,68 @@ CI-LG	CIV	Q20980365	en	Lagunes District	44166038	1376594200	en/44166038.json	eng
 CI-LG	CIV	Q20980365	fr	District des Lagunes	9832538	229387763	fr/9832538.json	native:French=fr (row language)	cited
 CI-MG	CIV	Q20980366	en	Montagnes District	47071358	1376839540	en/47071358.json	english	cited
 CI-MG	CIV	Q20980366	fr	District des Montagnes	13775275	237989589	fr/13775275.json	native:French=fr (row language)	cited
-CI-R03	CIV	Q16525480	en	Agnéby-Tiassa	48703762	1384665804	en/48703762.json	english	
-CI-R03	CIV	Q16525480	fr	Agnéby-Tiassa	7076499	241076387	fr/7076499.json	native:French=fr (row language)	
-CI-R04	CIV	Q799800	en	Bafing Region	2373041	1378926946	en/2373041.json	english	
-CI-R04	CIV	Q799800	fr	Bafing (Côte d'Ivoire)	2496776	241409697	fr/2496776.json	native:French=fr (row language)	
-CI-R05	CIV	Q2879161	en	Bagoué	48703945	1378926985	en/48703945.json	english	
-CI-R05	CIV	Q2879161	fr	Bagoué (Côte d'Ivoire)	15570058	240450115	fr/15570058.json	native:French=fr (row language)	
-CI-R06	CIV	Q19677085	en	Bélier Region	48703594	1378949932	en/48703594.json	english	
-CI-R06	CIV	Q19677085	fr	Bélier (Côte d'Ivoire)	13467175	238922711	fr/13467175.json	native:French=fr (row language)	
-CI-R07	CIV	Q22080753	en	Béré Region	48704067	1378949938	en/48704067.json	english	
-CI-R07	CIV	Q22080753	fr	Béré (Côte d'Ivoire)	15570041	232227801	fr/15570041.json	native:French=fr (row language)	
-CI-R08	CIV	Q19830823	en	Bounkani	48704103	1378947140	en/48704103.json	english	
-CI-R08	CIV	Q19830823	fr	Bounkani	15570035	240982449	fr/15570035.json	native:French=fr (row language)	
-CI-R09	CIV	Q20641894	en	Cavally Region	48703876	1378952142	en/48703876.json	english	
-CI-R09	CIV	Q20641894	fr	Région du Cavally	15570051	238879402	fr/15570051.json	native:French=fr (row language)	
-CI-R10	CIV	Q3075118	en	Folon Region	48703463	1378966531	en/48703463.json	english	
-CI-R10	CIV	Q3075118	fr	Folon (Côte d'Ivoire)	490188	238853126	fr/490188.json	native:French=fr (row language)	
-CI-R11	CIV	Q22080826	en	Gbêkê	48704012	1378968005	en/48704012.json	english	
-CI-R11	CIV	Q22080826	fr	Gbêkê	13886803	239685886	fr/13886803.json	native:French=fr (row language)	
-CI-R12	CIV	Q22080829	en	Gbôklé	48703364	1378968008	en/48703364.json	english	
-CI-R12	CIV	Q22080829	fr	Gbôklé	10245935	240091681	fr/10245935.json	native:French=fr (row language)	
-CI-R13	CIV	Q24754296	en	Gôh	47939329	1378971363	en/47939329.json	english	
-CI-R13	CIV	Q24754296	fr	Gôh	1775572	240262144	fr/1775572.json	native:French=fr (row language)	
-CI-R14	CIV	Q17355494	en	Gontougo	48704114	1378969224	en/48704114.json	english	
-CI-R14	CIV	Q17355494	fr	Gontougo	8055845	239683826	fr/8055845.json	native:French=fr (row language)	
-CI-R15	CIV	Q22080838	en	Grands-Ponts	48703801	1378969731	en/48703801.json	english	
-CI-R15	CIV	Q22080838	fr	Grands-Ponts	15570065	239934437	fr/15570065.json	native:French=fr (row language)	
-CI-R16	CIV	Q21082912	en	Guémon	48703879	1378970934	en/48703879.json	english	
-CI-R16	CIV	Q21082912	fr	Guémon	15570047	239486782	fr/15570047.json	native:French=fr (row language)	
-CI-R17	CIV	Q21082919	en	Hambol	48704030	1378973020	en/48704030.json	english	
-CI-R17	CIV	Q21082919	fr	Hambol	15570062	225116279	fr/15570062.json	native:French=fr (row language)	
-CI-R18	CIV	Q845709	en	Haut-Sassandra	2373221	1378975411	en/2373221.json	english	
-CI-R18	CIV	Q845709	fr	Haut-Sassandra	2496771	238919384	fr/2496771.json	native:French=fr (row language)	
-CI-R19	CIV	Q21082947	en	Iffou	48703619	1379121769	en/48703619.json	english	
-CI-R19	CIV	Q21082947	fr	Iffou	12720130	238927236	fr/12720130.json	native:French=fr (row language)	
-CI-R20	CIV	Q16643482	en	Indénié-Djuablin	44165792	1379123706	en/44165792.json	english	
-CI-R20	CIV	Q16643482	fr	Indénié-Djuablin	7114192	239526422	fr/7114192.json	native:French=fr (row language)	
-CI-R21	CIV	Q24756897	en	Kabadougou	48703487	1379133733	en/48703487.json	english	
-CI-R21	CIV	Q24756897	fr	Kabadougou	6676543	220858645	fr/6676543.json	native:French=fr (row language)	
-CI-R22	CIV	Q21084295	en	Lôh-Djiboua	47939328	1379556874	en/47939328.json	english	
-CI-R22	CIV	Q21084295	fr	Lôh-Djiboua	11559826	240084203	fr/11559826.json	native:French=fr (row language)	
-CI-R23	CIV	Q839083	en	Marahoué	2373178	1379580615	en/2373178.json	english	
-CI-R23	CIV	Q839083	fr	Marahoué	2496742	236140063	fr/2496742.json	native:French=fr (row language)	
-CI-R24	CIV	Q17638767	en	La Mé	48703820	1379453487	en/48703820.json	english	
-CI-R24	CIV	Q17638767	fr	Région de La Mé	8146142	239449625	fr/8146142.json	native:French=fr (row language)	
-CI-R25	CIV	Q20743715	en	Moronou Region	48703631	1379586507	en/48703631.json	english	
-CI-R25	CIV	Q20743715	fr	Moronou (région)	8690583	240507344	fr/8690583.json	native:French=fr (row language)	
-CI-R26	CIV	Q22080902	en	Nawa Region	48703393	1378950972	en/48703393.json	english	
-CI-R26	CIV	Q22080902	fr	Région de la Nawa	8710539	241017510	fr/8710539.json	native:French=fr (row language)	
-CI-R27	CIV	Q22080918	en	N'Zi Region	48703643	1378950128	en/48703643.json	english	
-CI-R27	CIV	Q22080918	fr	N'Zi (région)	14136753	238794547	fr/14136753.json	native:French=fr (row language)	
-CI-R28	CIV	Q22080932	en	Poro Region	48703965	1378966411	en/48703965.json	english	
-CI-R28	CIV	Q22080932	fr	Poro (Côte d'Ivoire)	12307849	233140644	fr/12307849.json	native:French=fr (row language)	
-CI-R29	CIV	Q22080959	en	San-Pédro Region	48703403	1378979122	en/48703403.json	english	
-CI-R29	CIV	Q22080959	fr	Région de San-Pédro	13211414	239007779	fr/13211414.json	native:French=fr (row language)	
-CI-R30	CIV	Q842495	en	Sud-Comoé	2373331	1379141401	en/2373331.json	english	
-CI-R30	CIV	Q842495	fr	Sud-Comoé	2496757	238959505	fr/2496757.json	native:French=fr (row language)	
-CI-R31	CIV	Q17355495	en	Tchologo	48703974	1379266691	en/48703974.json	english	
-CI-R31	CIV	Q17355495	fr	Tchologo	8071536	239583431	fr/8071536.json	native:French=fr (row language)	
-CI-R32	CIV	Q17355578	en	Tonkpi	48703901	1379272757	en/48703901.json	english	
-CI-R32	CIV	Q17355578	fr	Tonkpi	8056202	241050440	fr/8056202.json	native:French=fr (row language)	
-CI-R33	CIV	Q846056	en	Worodougou	2373368	1379650139	en/2373368.json	english	
-CI-R33	CIV	Q846056	fr	Worodougou	1348000	239661954	fr/1348000.json	native:French=fr (row language)	
+CI-R03	CIV	Q16525480	en	Agnéby-Tiassa	48703762	1384665804	en/48703762.json	english	cited
+CI-R03	CIV	Q16525480	fr	Agnéby-Tiassa	7076499	241076387	fr/7076499.json	native:French=fr (row language)	cited
+CI-R04	CIV	Q799800	en	Bafing Region	2373041	1378926946	en/2373041.json	english	cited
+CI-R04	CIV	Q799800	fr	Bafing (Côte d'Ivoire)	2496776	241409697	fr/2496776.json	native:French=fr (row language)	cited
+CI-R05	CIV	Q2879161	en	Bagoué	48703945	1378926985	en/48703945.json	english	cited
+CI-R05	CIV	Q2879161	fr	Bagoué (Côte d'Ivoire)	15570058	240450115	fr/15570058.json	native:French=fr (row language)	cited
+CI-R06	CIV	Q19677085	en	Bélier Region	48703594	1378949932	en/48703594.json	english	cited
+CI-R06	CIV	Q19677085	fr	Bélier (Côte d'Ivoire)	13467175	238922711	fr/13467175.json	native:French=fr (row language)	cited
+CI-R07	CIV	Q22080753	en	Béré Region	48704067	1378949938	en/48704067.json	english	cited
+CI-R07	CIV	Q22080753	fr	Béré (Côte d'Ivoire)	15570041	232227801	fr/15570041.json	native:French=fr (row language)	cited
+CI-R08	CIV	Q19830823	en	Bounkani	48704103	1378947140	en/48704103.json	english	cited
+CI-R08	CIV	Q19830823	fr	Bounkani	15570035	240982449	fr/15570035.json	native:French=fr (row language)	cited
+CI-R09	CIV	Q20641894	en	Cavally Region	48703876	1378952142	en/48703876.json	english	cited
+CI-R09	CIV	Q20641894	fr	Région du Cavally	15570051	238879402	fr/15570051.json	native:French=fr (row language)	cited
+CI-R10	CIV	Q3075118	en	Folon Region	48703463	1378966531	en/48703463.json	english	cited
+CI-R10	CIV	Q3075118	fr	Folon (Côte d'Ivoire)	490188	238853126	fr/490188.json	native:French=fr (row language)	cited
+CI-R11	CIV	Q22080826	en	Gbêkê	48704012	1378968005	en/48704012.json	english	cited
+CI-R11	CIV	Q22080826	fr	Gbêkê	13886803	239685886	fr/13886803.json	native:French=fr (row language)	cited
+CI-R12	CIV	Q22080829	en	Gbôklé	48703364	1378968008	en/48703364.json	english	cited
+CI-R12	CIV	Q22080829	fr	Gbôklé	10245935	240091681	fr/10245935.json	native:French=fr (row language)	cited
+CI-R13	CIV	Q24754296	en	Gôh	47939329	1378971363	en/47939329.json	english	cited
+CI-R13	CIV	Q24754296	fr	Gôh	1775572	240262144	fr/1775572.json	native:French=fr (row language)	cited
+CI-R14	CIV	Q17355494	en	Gontougo	48704114	1378969224	en/48704114.json	english	cited
+CI-R14	CIV	Q17355494	fr	Gontougo	8055845	239683826	fr/8055845.json	native:French=fr (row language)	cited
+CI-R15	CIV	Q22080838	en	Grands-Ponts	48703801	1378969731	en/48703801.json	english	cited
+CI-R15	CIV	Q22080838	fr	Grands-Ponts	15570065	239934437	fr/15570065.json	native:French=fr (row language)	cited
+CI-R16	CIV	Q21082912	en	Guémon	48703879	1378970934	en/48703879.json	english	cited
+CI-R16	CIV	Q21082912	fr	Guémon	15570047	239486782	fr/15570047.json	native:French=fr (row language)	cited
+CI-R17	CIV	Q21082919	en	Hambol	48704030	1378973020	en/48704030.json	english	cited
+CI-R17	CIV	Q21082919	fr	Hambol	15570062	225116279	fr/15570062.json	native:French=fr (row language)	cited
+CI-R18	CIV	Q845709	en	Haut-Sassandra	2373221	1378975411	en/2373221.json	english	cited
+CI-R18	CIV	Q845709	fr	Haut-Sassandra	2496771	238919384	fr/2496771.json	native:French=fr (row language)	cited
+CI-R19	CIV	Q21082947	en	Iffou	48703619	1379121769	en/48703619.json	english	cited
+CI-R19	CIV	Q21082947	fr	Iffou	12720130	238927236	fr/12720130.json	native:French=fr (row language)	cited
+CI-R20	CIV	Q16643482	en	Indénié-Djuablin	44165792	1379123706	en/44165792.json	english	cited
+CI-R20	CIV	Q16643482	fr	Indénié-Djuablin	7114192	239526422	fr/7114192.json	native:French=fr (row language)	cited
+CI-R21	CIV	Q24756897	en	Kabadougou	48703487	1379133733	en/48703487.json	english	cited
+CI-R21	CIV	Q24756897	fr	Kabadougou	6676543	220858645	fr/6676543.json	native:French=fr (row language)	cited
+CI-R22	CIV	Q21084295	en	Lôh-Djiboua	47939328	1379556874	en/47939328.json	english	cited
+CI-R22	CIV	Q21084295	fr	Lôh-Djiboua	11559826	240084203	fr/11559826.json	native:French=fr (row language)	cited
+CI-R23	CIV	Q839083	en	Marahoué	2373178	1379580615	en/2373178.json	english	cited
+CI-R23	CIV	Q839083	fr	Marahoué	2496742	236140063	fr/2496742.json	native:French=fr (row language)	cited
+CI-R24	CIV	Q17638767	en	La Mé	48703820	1379453487	en/48703820.json	english	cited
+CI-R24	CIV	Q17638767	fr	Région de La Mé	8146142	239449625	fr/8146142.json	native:French=fr (row language)	cited
+CI-R25	CIV	Q20743715	en	Moronou Region	48703631	1379586507	en/48703631.json	english	cited
+CI-R25	CIV	Q20743715	fr	Moronou (région)	8690583	240507344	fr/8690583.json	native:French=fr (row language)	cited
+CI-R26	CIV	Q22080902	en	Nawa Region	48703393	1378950972	en/48703393.json	english	cited
+CI-R26	CIV	Q22080902	fr	Région de la Nawa	8710539	241017510	fr/8710539.json	native:French=fr (row language)	cited
+CI-R27	CIV	Q22080918	en	N'Zi Region	48703643	1378950128	en/48703643.json	english	cited
+CI-R27	CIV	Q22080918	fr	N'Zi (région)	14136753	238794547	fr/14136753.json	native:French=fr (row language)	cited
+CI-R28	CIV	Q22080932	en	Poro Region	48703965	1378966411	en/48703965.json	english	cited
+CI-R28	CIV	Q22080932	fr	Poro (Côte d'Ivoire)	12307849	233140644	fr/12307849.json	native:French=fr (row language)	cited
+CI-R29	CIV	Q22080959	en	San-Pédro Region	48703403	1378979122	en/48703403.json	english	cited
+CI-R29	CIV	Q22080959	fr	Région de San-Pédro	13211414	239007779	fr/13211414.json	native:French=fr (row language)	cited
+CI-R30	CIV	Q842495	en	Sud-Comoé	2373331	1379141401	en/2373331.json	english	cited
+CI-R30	CIV	Q842495	fr	Sud-Comoé	2496757	238959505	fr/2496757.json	native:French=fr (row language)	cited
+CI-R31	CIV	Q17355495	en	Tchologo	48703974	1379266691	en/48703974.json	english	cited
+CI-R31	CIV	Q17355495	fr	Tchologo	8071536	239583431	fr/8071536.json	native:French=fr (row language)	cited
+CI-R32	CIV	Q17355578	en	Tonkpi	48703901	1379272757	en/48703901.json	english	cited
+CI-R32	CIV	Q17355578	fr	Tonkpi	8056202	241050440	fr/8056202.json	native:French=fr (row language)	cited
+CI-R33	CIV	Q846056	en	Worodougou	2373368	1379650139	en/2373368.json	english	cited
+CI-R33	CIV	Q846056	fr	Worodougou	1348000	239661954	fr/1348000.json	native:French=fr (row language)	cited
 CI-SM	CIV	Q20365127	en	Sassandra-Marahoué District	47071512	1376839413	en/47071512.json	english	cited
 CI-SM	CIV	Q20365127	fr	District du Sassandra-Marahoué	13775532	239772038	fr/13775532.json	native:French=fr (row language)	cited
 CI-SV	CIV	Q21002161	en	Savanes District	47889846	1376840282	en/47889846.json	english	cited
