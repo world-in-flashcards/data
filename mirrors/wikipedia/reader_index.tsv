@@ -2492,25 +2492,25 @@ BFA	reader	fr	Karo-Peli	16973865	235263586	fr/16973865.json	a province of 2025 (
 BFA	reader	fr	Dyamongou	16880873	234888158	fr/16880873.json	a province of 2025 (Wikidata Q135588024's sitelink): its name, seat and creation	stored		
 BFA	reader	fr	Gobnangou	16973757	235063650	fr/16973757.json	a province of 2025 (Wikidata Q135676827's sitelink): its name, seat and creation	stored		
 NPL	reader	en	Susta territory	63470708	1384673639	en/63470708.json		stored		
-IRQ	reader	en	Kurdistan Region	3949386	1391461426	en/3949386.json	the Kurdistan Region: legal basis, government, extent, names, capital	stored		
-IRQ	reader	en	Disputed territories of northern Iraq	33670368	1389375600	en/33670368.json	the Article 140 territories: which districts, who holds them	stored	Disputed territories of Northern Iraq	
-IRQ	reader	en	Flag of Kurdistan	1335973	1389067103	en/1335973.json	the Kurdistan Region's flag in law	stored		
+IRQ	reader	en	Kurdistan Region	3949386	1391461426	en/3949386.json	the Kurdistan Region: legal basis, government, extent, names, capital	stored		cited
+IRQ	reader	en	Disputed territories of northern Iraq	33670368	1389375600	en/33670368.json	the Article 140 territories: which districts, who holds them	stored	Disputed territories of Northern Iraq	cited
+IRQ	reader	en	Flag of Kurdistan	1335973	1389067103	en/1335973.json	the Kurdistan Region's flag in law	stored		cited
 IRQ	reader	en	Government of the Kurdistan Region	1330553	1370070985	en/1330553.json	the Kurdistan Region's government and its seat	stored	Kurdistan Regional Government	
-IRQ	reader	ckb	ھەرێمی کوردستان	29	1593390	ckb/29.json	the Kurdistan Region's native (Sorani) name	stored		
+IRQ	reader	ckb	ھەرێمی کوردستان	29	1593390	ckb/29.json	the Kurdistan Region's native (Sorani) name	stored		cited
 IRQ	reader	ar	إقليم كردستان العراق	38168	78505151	ar/38168.json	the Kurdistan Region's Arabic name	stored		
-TZA	reader	en	Zanzibar	34414	1390209126	en/34414.json	Zanzibar: legal basis, government, extent, names, capital	stored		
+TZA	reader	en	Zanzibar	34414	1390209126	en/34414.json	Zanzibar: legal basis, government, extent, names, capital	stored		cited
 TZA	reader	en	Revolutionary Government of Zanzibar	9628786	1374692681	en/9628786.json	Zanzibar's government	stored		
-TZA	reader	en	Flag of Zanzibar	13652289	1386710154	en/13652289.json	Zanzibar's flag in law	stored		
-TZA	reader	sw	Zanzibar	2705	1540854	sw/2705.json	Zanzibar's Swahili name	stored		
-SRB	reader	en	Vojvodina	176801	1389381860	en/176801.json	Vojvodina: legal basis, government, extent, names, capital	stored		
-SRB	reader	en	Flag of Vojvodina	670328	1386709053	en/670328.json	Vojvodina's flag in law	stored		
-SRB	reader	en	Coat of arms of Vojvodina	1775827	1383265728	en/1775827.json	Vojvodina's coat of arms in law	stored		
+TZA	reader	en	Flag of Zanzibar	13652289	1386710154	en/13652289.json	Zanzibar's flag in law	stored		cited
+TZA	reader	sw	Zanzibar	2705	1540854	sw/2705.json	Zanzibar's Swahili name	stored		cited
+SRB	reader	en	Vojvodina	176801	1389381860	en/176801.json	Vojvodina: legal basis, government, extent, names, capital	stored		cited
+SRB	reader	en	Flag of Vojvodina	670328	1386709053	en/670328.json	Vojvodina's flag in law	stored		cited
+SRB	reader	en	Coat of arms of Vojvodina	1775827	1383265728	en/1775827.json	Vojvodina's coat of arms in law	stored		cited
 SRB	reader	en	Government of Vojvodina	25467470	1354113911	en/25467470.json	Vojvodina's government	stored		
-SRB	reader	sr	Војводина	975	31954885	sr/975.json	Vojvodina's Serbian name	stored		
-SRB	reader	hu	Vajdaság Autonóm Tartomány	7238	29438535	hu/7238.json	Vojvodina's Hungarian name	stored		
-IRQ	reader	en	Territory of the Kurdistan Region	82828512	1379008769	en/82828512.json	the Kurdistan Region's extent: the Green Line, the governorates, the administered area	stored		
-IRQ	reader	en	Federal regions of Iraq	78653380	1378015257	en/78653380.json	the legal basis of a federal region	stored		
-IRQ	reader	en	Emblem of the Kurdistan Region	5641179	1372196200	en/5641179.json	the Kurdistan Region's emblem	stored	Emblem of Kurdistan	
+SRB	reader	sr	Војводина	975	31954885	sr/975.json	Vojvodina's Serbian name	stored		cited
+SRB	reader	hu	Vajdaság Autonóm Tartomány	7238	29438535	hu/7238.json	Vojvodina's Hungarian name	stored		cited
+IRQ	reader	en	Territory of the Kurdistan Region	82828512	1379008769	en/82828512.json	the Kurdistan Region's extent: the Green Line, the governorates, the administered area	stored		cited
+IRQ	reader	en	Federal regions of Iraq	78653380	1378015257	en/78653380.json	the legal basis of a federal region	stored		cited
+IRQ	reader	en	Emblem of the Kurdistan Region	5641179	1372196200	en/5641179.json	the Kurdistan Region's emblem	stored	Emblem of Kurdistan	cited
 NPL	reader	en	Phungling Municipality	1269829	1384684637	en/1269829.json	the seat of the district NP-101 as its infobox links it, for capitalEng and capitalOri	stored		
 NPL	reader	ne	फुङलिङ नगरपालिका	35438	1396531	ne/35438.json	the seat of the district NP-101 as its infobox links it, for capitalEng and capitalOri	stored		
 NPL	reader	en	Phidim Municipality	20670532	1384683324	en/20670532.json	the seat of the district NP-102 as its infobox links it, for capitalEng and capitalOri	stored	Phidim	
@@ -2605,9 +2605,9 @@ CIV	reader	en	Soubré	9735494	1376882270	en/9735494.json	the seat of Nawa Region
 CIV	reader	fr	Soubré	491905	242135651	fr/491905.json	the seat of Nawa Region (Wikidata Q22080902, P36 Q1587131)	stored		
 CIV	reader	en	Toumodi	21825715	1377953110	en/21825715.json	the seat of Bélier Region by Wikidata's P36 and French Wikipedia's list	stored		
 CIV	reader	en	Mankono	46579512	1378542629	en/46579512.json	the seat of Béré Region (the town; P36 names the department)	stored		
-FJI	reader	en	Local government in Fiji	670527	1257930662	en/670527.json	the provinces' councils, the divisions and Rotuma's status, for the second-level survey	stored		
+FJI	reader	en	Local government in Fiji	670527	1257930662	en/670527.json	the provinces' councils, the divisions and Rotuma's status, for the second-level survey	stored		cited
 FJI	reader	en	Roko Tui	10453543	1381543798	en/10453543.json	the executive head of a provincial council, for the second-level survey	stored		
-FJ-R	reader	en	Council of Rotuma	1742682	1388745098	en/1742682.json	Rotuma's council, for the second-level survey (Rotuma is no province)	stored		
+FJ-R	reader	en	Council of Rotuma	1742682	1388745098	en/1742682.json	Rotuma's council, for the second-level survey (Rotuma is no province)	stored		cited
 MA-BOM	reader	ar	ميسور	108782	77159732	ar/108782.json	cited in the tables	stored		cited
 MA-CHT	reader	ar	بيوكرى	1190968	76389373	ar/1190968.json	cited in the tables	stored		cited
 MA-DRI	reader	ar	الدريوش	142861	74690029	ar/142861.json	cited in the tables	stored		cited
@@ -3735,3 +3735,27 @@ BRA	reader	en	Shawi language	9961467	1391364605	en/9961467.json	English article 
 BRA	reader	en	Kichwa language	4317471	1391360214	en/4317471.json	English article title of a language given status in a region (sweep 2026-12-17)	stored		
 BRA	reader	en	Shuar language	4021852	1391359924	en/4021852.json	English article title of a language given status in a region (sweep 2026-12-17)	stored		
 BD-33	reader	enwiktionary	মানিকগঞ্জ জেলা	2231742	87689771	enwiktionary/2231742@87689771.json	cited in the tables	stored		cited
+FJ-08	reader	en	Sigatoka	3221299	1384993373	en/3221299.json	cited in the tables	stored		cited
+FJ-05	reader	en	Tubou	3318254	1377955445	en/3318254.json	cited in the tables	stored		cited
+FJ-13	reader	en	Navua	55941243	1377784957	en/55941243@1377784957.json	cited in the tables	stored		cited
+FJ-08	reader	hi	सिन्गातोका	789232	4802987	hi/789232.json	cited in the tables	stored		cited
+CI-R07	reader	fr	Mankono	562179	242077152	fr/562179.json	the seat of the Béré region: the town's French article	stored		
+CI-R03	reader	en	File:Agnéby-Tiassa Region (Ivory Coast) logo.png	49517421	762640680	en/49517421.json	the region council's logo: its file page, licence and history	stored		
+CI-R06	reader	en	File:Bélier Region (Ivory Coast) logo.png	49517404	1053244595	en/49517404.json	the region council's logo: its file page, licence and history	stored		
+CI-R08	reader	en	File:Bounkani Region (Ivory Coast) logo.png	49517389	813780481	en/49517389.json	the region council's logo: its file page, licence and history	stored		
+CI-R09	reader	en	File:Cavally Region (Ivory Coast) logo.png	49517466	706432962	en/49517466.json	the region council's logo: its file page, licence and history	stored		
+CI-R10	reader	en	File:Folon Region (Ivory Coast) logo.png	49517354	706433075	en/49517354.json	the region council's logo: its file page, licence and history	stored		
+CI-R14	reader	en	File:Gontougo Region (Ivory Coast) logo.jpg	49723599	782019067	en/49723599.json	the region council's logo: its file page, licence and history	stored		
+CI-R17	reader	en	File:Hambol Region (Ivory Coast) logo.jpg	49723363	1241948095	en/49723363.json	the region council's logo: its file page, licence and history	stored		
+CI-R18	reader	en	File:Haut-Sassandra Region (Ivory Coast) logo.jpg	49723120	757056131	en/49723120.json	the region council's logo: its file page, licence and history	stored		
+CI-R21	reader	en	File:Kabadougou Region (Ivory Coast) logo.png	49722544	1181513767	en/49722544.json	the region council's logo: its file page, licence and history	stored		
+CI-R22	reader	en	File:Lôh-Djiboua Region (Ivory Coast) logo.png	49722192	709442133	en/49722192.json	the region council's logo: its file page, licence and history	stored		
+CI-R24	reader	en	File:La Mé Region (Ivory Coast) logo.png	49541540	706791475	en/49541540.json	the region council's logo: its file page, licence and history	stored		
+CI-R25	reader	en	File:Moronou Region (Ivory Coast) logo.jpeg	49722648	808789286	en/49722648.json	the region council's logo: its file page, licence and history	stored		
+CI-R26	reader	en	File:Nawa Region (Ivory Coast) logo.jpg	49517331	706433055	en/49517331.json	the region council's logo: its file page, licence and history	stored		
+CI-R27	reader	en	File:N'Zi Region (Ivory Coast) logo.png	49722782	709446155	en/49722782.json	the region council's logo: its file page, licence and history	stored		
+CI-R28	reader	en	File:Poro Region (Ivory Coast) logo.jpg	49517311	706433109	en/49517311.json	the region council's logo: its file page, licence and history	stored		
+CI-R29	reader	en	File:San-Pédro Region (Ivory Coast) logo.jpg	49722366	998120432	en/49722366.json	the region council's logo: its file page, licence and history	stored		
+CI-R30	reader	en	File:Sud-Comoé Region (Ivory Coast) logo.png	49517286	706433066	en/49517286.json	the region council's logo: its file page, licence and history	stored		
+CI-R32	reader	en	File:Tonkpi Region (Ivory Coast) logo.jpg	49517235	706432974	en/49517235.json	the region council's logo: its file page, licence and history	stored		
+CI-R33	reader	en	File:Worodougou Region (Ivory Coast) logo.png	49723521	709453981	en/49723521.json	the region council's logo: its file page, licence and history	stored		

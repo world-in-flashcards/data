@@ -1880,12 +1880,12 @@ FI-19	capital	sv	Åbo	5745	59868032	sv/5745.json	sitelink of Q38511: capital (P3
 FJ-C FJI	capital	en	Suva	42904	1380653319	en/42904.json	sitelink of Q38807: capital (P36) of Q1053789 | sitelink of Q38807: capital (P36) of Q712	stored	cited
 FJ-C FJI	capital	hi	सुवा	102486	5597001	hi/102486.json	sitelink of Q38807: capital (P36) of Q1053789 | sitelink of Q38807: capital (P36) of Q712	stored	
 FJ-E	capital	en	Levuka	2024680	1387682748	en/2024680.json	sitelink of Q26692: capital (P36) of Q182169	stored	cited
-FJ-E	capital	hi	लेवुका	788674	4794596	hi/788674.json	sitelink of Q26692: capital (P36) of Q182169	reused	
+FJ-E	capital	hi	लेवुका	788674	4794596	hi/788674.json	sitelink of Q26692: capital (P36) of Q182169	reused	cited
 FJ-N	capital	en	Labasa	886623	1379454740	en/886623.json	sitelink of Q579556: capital (P36) of Q1062430	stored	cited
-FJ-N	capital	hi	लम्बासा	787635	4793640	hi/787635.json	sitelink of Q579556: capital (P36) of Q1062430	reused	
+FJ-N	capital	hi	लम्बासा	787635	4793640	hi/787635.json	sitelink of Q579556: capital (P36) of Q1062430	reused	cited
 FJ-R	capital	en	Motusa	8354653	1379479358	en/8354653.json	sitelink of Q1950120: capital (P36) of Q459763	stored	
 FJ-W	capital	en	Lautoka	712713	1374528833	en/712713.json	sitelink of Q856662: capital (P36) of Q1062451	stored	cited
-FJ-W	capital	hi	लउतोका	787636	4793317	hi/787636.json	sitelink of Q856662: capital (P36) of Q1062451	reused	
+FJ-W	capital	hi	लउतोका	787636	4793317	hi/787636.json	sitelink of Q856662: capital (P36) of Q1062451	reused	cited
 FJI	capital	fj	Suva	6253	38846	fj/6253.json	sitelink of Q38807: capital (P36) of Q712	stored	
 FLK	capital	en	Stanley, Falkland Islands	191436	1390136464	en/191436.json	sitelink of Q12245: capital (P36) of Q9648	stored	cited
 FM-PNI	capital	en	Kolonia	7528264	1378311427	en/7528264.json	sitelink of Q514165: capital (P36) of Q7771127	stored	cited
@@ -2692,6 +2692,9 @@ IN-UP	capital	ur	لکھنؤ	5196	12262452	ur/5196.json	sitelink of Q47916: capit
 IN-WB	capital	bn	কলকাতা	2730	9290092	bn/2730.json	sitelink of Q1348: capital (P36) of Q1356	stored	cited
 IN-WB	capital	en	Kolkata	47905	1388327088	en/47905.json	sitelink of Q1348: capital (P36) of Q1356	stored	cited
 IOT	capital	en	Diego Garcia	8630	1385962951	en/8630.json	sitelink of Q184851: capital (P36) of Q43448	stored	cited
+IQ-KR	capital	ar	أربيل	282427	78538022	ar/282427.json	sitelink of Q132754: capital (P36) of Q205047	stored	cited
+IQ-KR	capital	en	Erbil	24534207	1387076215	en/24534207.json	sitelink of Q132754: capital (P36) of Q205047	reused	cited
+IQ-KR	capital	ku	Hewlêr (paytext)	5342	2083332	ku/5342.json	sitelink of Q132754: capital (P36) of Q205047	reused	
 IR-00	capital	en	Arak, Iran	1131360	1390408696	en/1131360.json	sitelink of Q212628: capital (P36) of Q134417	stored	cited
 IR-00	capital	fa	اراک	5967	45128466	fa/5967.json	sitelink of Q212628: capital (P36) of Q134417	stored	cited
 IR-01	capital	en	Rasht	867128	1390061947	en/867128.json	sitelink of Q178373: capital (P36) of Q928828	stored	cited
@@ -4895,8 +4898,8 @@ RS-04	capital	en	Pančevo	219108	1389747861	en/219108.json	sitelink of Q205432: 
 RS-04	capital	sr	Панчево	17596	31948189	sr/17596.json	sitelink of Q205432: capital (P36) of Q720030	stored	cited
 RS-05	capital	en	Sombor	283951	1380010513	en/283951.json	sitelink of Q204475: capital (P36) of Q735169	stored	cited
 RS-05	capital	sr	Сомбор	62375	31823655	sr/62375.json	sitelink of Q204475: capital (P36) of Q735169	stored	cited
-RS-06	capital	en	Novi Sad	113288	1390528823	en/113288.json	sitelink of Q55630: capital (P36) of Q648718	stored	cited
-RS-06	capital	sr	Нови Сад	4160352	31957475	sr/4160352.json	sitelink of Q55630: capital (P36) of Q648718	stored	cited
+RS-06 RS-VO	capital	en	Novi Sad	113288	1392144194	en/113288.json	sitelink of Q55630: capital (P36) of Q648718 | sitelink of Q55630: capital (P36) of Q44749	stored	cited
+RS-06 RS-VO	capital	sr	Нови Сад	4160352	31987264	sr/4160352.json	sitelink of Q55630: capital (P36) of Q648718 | sitelink of Q55630: capital (P36) of Q44749	stored	cited
 RS-07	capital	en	Sremska Mitrovica	283953	1379752476	en/283953.json	sitelink of Q242733: capital (P36) of Q217331	stored	cited
 RS-07	capital	sr	Сремска Митровица	8669	31854119	sr/8669.json	sitelink of Q242733: capital (P36) of Q217331	stored	cited
 RS-08	capital	en	Šabac	163027	1386921080	en/163027.json	sitelink of Q204472: capital (P36) of Q867803	stored	cited
@@ -4933,6 +4936,7 @@ RS-23	capital	en	Leskovac	283915	1389588999	en/283915.json	sitelink of Q192606: 
 RS-23	capital	sr	Лесковац	21447	31939942	sr/21447.json	sitelink of Q192606: capital (P36) of Q876541	stored	cited
 RS-24	capital	en	Vranje	283960	1379755019	en/283960.json	sitelink of Q211645: capital (P36) of Q1061099	stored	cited
 RS-24	capital	sr	Врање	30895	31958749	sr/30895.json	sitelink of Q211645: capital (P36) of Q1061099	stored	cited
+RS-VO	capital	hu	Újvidék	19477	28570356	hu/19477.json	sitelink of Q55630: capital (P36) of Q44749	stored	
 RU-AD	capital	ady	Мыекъуапэ	354	10848	ady/354.json	sitelink of Q3752: capital (P36) of Q3734	stored	
 RU-AD	capital	en	Maykop	496938	1379385130	en/496938.json	sitelink of Q3752: capital (P36) of Q3734	stored	cited
 RU-AD	capital	ru	Майкоп	25168	155472674	ru/25168.json	sitelink of Q3752: capital (P36) of Q3734	stored	
@@ -5980,8 +5984,8 @@ TZ-13	capital	en	Musoma	2339835	1377777237	en/2339835.json	sitelink of Q847315: 
 TZ-13	capital	sw	Musoma (mji)	20097	1567133	sw/20097.json	sitelink of Q847315: capital (P36) of Q458406	stored	cited
 TZ-14	capital	en	Mbeya	2339800	1376420810	en/2339800.json	sitelink of Q335548: capital (P36) of Q458382	stored	cited
 TZ-14	capital	sw	Mbeya (mji)	3026	1567166	sw/3026.json	sitelink of Q335548: capital (P36) of Q458382	stored	cited
-TZ-15	capital	en	Zanzibar City	6934693	1388519459	en/6934693.json	sitelink of Q2222874: capital (P36) of Q180822	stored	cited
-TZ-15	capital	sw	Zanzibar (Jiji)	2273	1567256	sw/2273.json	sitelink of Q2222874: capital (P36) of Q180822	stored	cited
+TZ-15 TZ-ZN	capital	en	Zanzibar City	6934693	1388519459	en/6934693.json	sitelink of Q2222874: capital (P36) of Q180822 | sitelink of Q2222874: capital (P36) of Q1774	stored	cited
+TZ-15 TZ-ZN	capital	sw	Zanzibar (Jiji)	2273	1567256	sw/2273.json	sitelink of Q2222874: capital (P36) of Q180822 | sitelink of Q2222874: capital (P36) of Q1774	stored	cited
 TZ-16	capital	en	Morogoro	1669315	1377771380	en/1669315.json	sitelink of Q243319: capital (P36) of Q458388	stored	cited
 TZ-16	capital	sw	Morogoro (mji)	5811	1567186	sw/5811.json	sitelink of Q243319: capital (P36) of Q458388	stored	cited
 TZ-17	capital	en	Mtwara	2639614	1386973820	en/2639614.json	sitelink of Q646684: capital (P36) of Q499465	stored	cited
@@ -6922,6 +6926,9 @@ IMN	coat-of-arms	gv	Armys Vannin	12039	319906	gv/12039.json	sitelink of Q459128:
 IND	coat-of-arms	en	State Emblem of India	155887	1388073461	en/155887.json	sitelink of Q171869: coat of arms (P237) of Q668	stored	
 IND	coat-of-arms	hi	भारत का राजकीय प्रतीक	35492	6466150	hi/35492.json	sitelink of Q171869: coat of arms (P237) of Q668	stored	
 IOT	coat-of-arms	en	Coat of arms of the British Indian Ocean Territory	3910926	1381993249	en/3910926.json	sitelink of Q435431: coat of arms (P237) of Q43448	stored	
+IQ-KR	coat-of-arms	ar	شعار كردستان العراق	5281509	73435243	ar/5281509.json	sitelink of Q1938052: coat of arms (P237) of Q205047	stored	
+IQ-KR	coat-of-arms	en	Emblem of the Kurdistan Region	5641179	1372196200	en/5641179.json	sitelink of Q1938052: coat of arms (P237) of Q205047	reused	cited
+IQ-KR	coat-of-arms	ku	Nîşana Herêma Kurdistanê	40779	1753543	ku/40779.json	sitelink of Q1938052: coat of arms (P237) of Q205047	stored	
 IRL	coat-of-arms	en	Coat of arms of Ireland	1716116	1390492729	en/1716116.json	sitelink of Q187385: coat of arms (P237) of Q27	stored	
 IRN	coat-of-arms	en	Emblem of Iran	4011035	1388390380	en/4011035.json	sitelink of Q188028: coat of arms (P237) of Q794	stored	
 IRN	coat-of-arms	fa	نشان رسمی ایران	146465	45159109	fa/146465.json	sitelink of Q188028: coat of arms (P237) of Q794	stored	
@@ -8042,6 +8049,9 @@ IMN	flag	gv	Brattagh Vannin	9827	362765	gv/9827.json	sitelink of Q186226: flag (
 IND	flag	en	Flag of India	978203	1386709110	en/978203.json	sitelink of Q41673: flag (P163) of Q668	stored	cited
 IND	flag	hi	भारत का ध्वज	20510	6600448	hi/20510.json	sitelink of Q41673: flag (P163) of Q668	stored	
 IOT	flag	en	Flag of the British Indian Ocean Territory	418779	1386708196	en/418779.json	sitelink of Q329280: flag (P163) of Q43448	stored	
+IQ-KR	flag	ar	علم كردستان	38221	75927882	ar/38221.json	sitelink of Q208671: flag (P163) of Q205047	stored	
+IQ-KR	flag	en	Flag of Kurdistan	1335973	1389067103	en/1335973.json	sitelink of Q208671: flag (P163) of Q205047	reused	cited
+IQ-KR	flag	ku	Alaya Kurdistanê	783	2094038	ku/783.json	sitelink of Q208671: flag (P163) of Q205047	stored	
 IRL	flag	en	Flag of Ireland	36284662	1389634248	en/36284662.json	sitelink of Q82205: flag (P163) of Q27	stored	
 IRL	flag	ga	Bratach na hÉireann	3896	1299589	ga/3896.json	sitelink of Q82205: flag (P163) of Q27	stored	
 IRN	flag	en	Flag of Iran	412823	1390646103	en/412823.json	sitelink of Q126622: flag (P163) of Q794	stored	cited
@@ -8686,6 +8696,8 @@ TW-TXG	flag	en	Flag of Taichung	81047770	1386713759	en/81047770.json	sitelink of
 TW-TXG	flag	zh	臺中市市旗	9246634	93816644	zh/9246634.json	sitelink of Q135992817: flag (P163) of Q245023	stored	
 TWN	flag	en	Flag of the Republic of China	184224	1388592789	en/184224.json	sitelink of Q173535: flag (P163) of Q865	stored	
 TWN	flag	zh	中華民國國旗	583	95990471	zh/583.json	sitelink of Q173535: flag (P163) of Q865	stored	
+TZ-ZN	flag	en	Flag of Zanzibar	13652289	1386710154	en/13652289.json	sitelink of Q1135849: flag (P163) of Q1774	reused	cited
+TZ-ZN	flag	sw	Bendera ya Zanzibar	4173	1139077	sw/4173.json	sitelink of Q1135849: flag (P163) of Q1774	stored	
 TZA	flag	en	Flag of Tanzania	459332	1386708634	en/459332.json	sitelink of Q170809: flag (P163) of Q924	stored	
 TZA	flag	sw	Bendera ya Tanzania	1968	1391310	sw/1968.json	sitelink of Q170809: flag (P163) of Q924	stored	
 UA-05	flag	en	Flag of Vinnytsia Oblast	70511571	1386712891	en/70511571.json	sitelink of Q2205158: flag (P163) of Q166709	stored	
@@ -9321,7 +9333,7 @@ ESP	iso3166-2	en	ISO 3166-2:ES	225944	1385932704	en/225944.json	ISO 3166-2 entry
 EST	iso3166-2	en	ISO 3166-2:EE	396551	1385934218	en/396551.json	ISO 3166-2 entry for EE, EST's alpha-2 in the register; Wikidata files its item Q691199 as one (P31 Q17305522 or P361 Q133153)	stored	
 ETH	iso3166-2	en	ISO 3166-2:ET	225966	1385933096	en/225966.json	ISO 3166-2 entry for ET, ETH's alpha-2 in the register; Wikidata files its item Q1430417 as one (P31 Q17305522 or P361 Q133153)	stored	
 FIN	iso3166-2	en	ISO 3166-2:FI	222758	1385913663	en/222758.json	ISO 3166-2 entry for FI, FIN's alpha-2 in the register; Wikidata files its item Q225979 as one (P31 Q17305522 or P361 Q133153)	stored	
-FJI	iso3166-2	en	ISO 3166-2:FJ	17418688	1385913540	en/17418688.json	ISO 3166-2 entry for FJ, FJI's alpha-2 in the register; Wikidata files its item Q1482217 as one (P31 Q17305522 or P361 Q133153)	stored	
+FJI	iso3166-2	en	ISO 3166-2:FJ	17418688	1385913540	en/17418688.json	ISO 3166-2 entry for FJ, FJI's alpha-2 in the register; Wikidata files its item Q1482217 as one (P31 Q17305522 or P361 Q133153)	stored	cited
 FLK	iso3166-2	en	ISO 3166-2:FK	22433942	1369827215	en/22433942.json	ISO 3166-2 entry for FK, FLK's alpha-2 in the register; Wikidata files its item Q1654752 as one (P31 Q17305522 or P361 Q133153)	stored	
 FRA	iso3166-2	en	ISO 3166-2:FR	290075	1385932814	en/290075.json	ISO 3166-2 entry for FR, FRA's alpha-2 in the register; Wikidata files its item Q20774 as one (P31 Q17305522 or P361 Q133153)	stored	cited
 FRO	iso3166-2	en	ISO 3166-2:FO	22486037	1143592335	en/22486037.json	ISO 3166-2 entry for FO, FRO's alpha-2 in the register; Wikidata files its item Q1654754 as one (P31 Q17305522 or P361 Q133153)	stored	

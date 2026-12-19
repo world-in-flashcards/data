@@ -1309,8 +1309,8 @@ CHL	CHL	Q298	en	Chile	5489	1390187263	en/5489.json	english	cited
 CHL	CHL	Q298	es	Chile	276780	176688734	es/276780.json	native:Spanish=es (row language)	cited
 CHN	CHN	Q148	en	China	5405	1390540268	en/5405.json	english	cited
 CHN	CHN	Q148	zh	中华人民共和国	118	95948025	zh/118.json	native:Mandarin Chinese=zh (row language)	
-CI-AB	CIV	Q1515	en	Abidjan	21371767	1390544829	en/21371767.json	english	cited
-CI-AB	CIV	Q1515	fr	Abidjan	53382	242120488	fr/53382.json	native:French=fr (row language)	cited
+CI-AB	CIV	Q1515	en	Abidjan	21371767	1391846856	en/21371767.json	english	cited
+CI-AB	CIV	Q1515	fr	Abidjan	53382	242410625	fr/53382.json	native:French=fr (row language)	cited
 CI-BS	CIV	Q20980352	en	Bas-Sassandra District	44165114	1374986119	en/44165114.json	english	cited
 CI-BS	CIV	Q20980352	fr	District du Bas-Sassandra	490875	237201969	fr/490875.json	native:French=fr (row language)	cited
 CI-CM	CIV	Q16629374	en	Comoé District	47077184	1375650983	en/47077184.json	english	cited
@@ -1325,6 +1325,68 @@ CI-LG	CIV	Q20980365	en	Lagunes District	44166038	1376594200	en/44166038.json	eng
 CI-LG	CIV	Q20980365	fr	District des Lagunes	9832538	229387763	fr/9832538.json	native:French=fr (row language)	cited
 CI-MG	CIV	Q20980366	en	Montagnes District	47071358	1376839540	en/47071358.json	english	cited
 CI-MG	CIV	Q20980366	fr	District des Montagnes	13775275	237989589	fr/13775275.json	native:French=fr (row language)	cited
+CI-R03	CIV	Q16525480	en	Agnéby-Tiassa	48703762	1384665804	en/48703762.json	english	
+CI-R03	CIV	Q16525480	fr	Agnéby-Tiassa	7076499	241076387	fr/7076499.json	native:French=fr (row language)	
+CI-R04	CIV	Q799800	en	Bafing Region	2373041	1378926946	en/2373041.json	english	
+CI-R04	CIV	Q799800	fr	Bafing (Côte d'Ivoire)	2496776	241409697	fr/2496776.json	native:French=fr (row language)	
+CI-R05	CIV	Q2879161	en	Bagoué	48703945	1378926985	en/48703945.json	english	
+CI-R05	CIV	Q2879161	fr	Bagoué (Côte d'Ivoire)	15570058	240450115	fr/15570058.json	native:French=fr (row language)	
+CI-R06	CIV	Q19677085	en	Bélier Region	48703594	1378949932	en/48703594.json	english	
+CI-R06	CIV	Q19677085	fr	Bélier (Côte d'Ivoire)	13467175	238922711	fr/13467175.json	native:French=fr (row language)	
+CI-R07	CIV	Q22080753	en	Béré Region	48704067	1378949938	en/48704067.json	english	
+CI-R07	CIV	Q22080753	fr	Béré (Côte d'Ivoire)	15570041	232227801	fr/15570041.json	native:French=fr (row language)	
+CI-R08	CIV	Q19830823	en	Bounkani	48704103	1378947140	en/48704103.json	english	
+CI-R08	CIV	Q19830823	fr	Bounkani	15570035	240982449	fr/15570035.json	native:French=fr (row language)	
+CI-R09	CIV	Q20641894	en	Cavally Region	48703876	1378952142	en/48703876.json	english	
+CI-R09	CIV	Q20641894	fr	Région du Cavally	15570051	238879402	fr/15570051.json	native:French=fr (row language)	
+CI-R10	CIV	Q3075118	en	Folon Region	48703463	1378966531	en/48703463.json	english	
+CI-R10	CIV	Q3075118	fr	Folon (Côte d'Ivoire)	490188	238853126	fr/490188.json	native:French=fr (row language)	
+CI-R11	CIV	Q22080826	en	Gbêkê	48704012	1378968005	en/48704012.json	english	
+CI-R11	CIV	Q22080826	fr	Gbêkê	13886803	239685886	fr/13886803.json	native:French=fr (row language)	
+CI-R12	CIV	Q22080829	en	Gbôklé	48703364	1378968008	en/48703364.json	english	
+CI-R12	CIV	Q22080829	fr	Gbôklé	10245935	240091681	fr/10245935.json	native:French=fr (row language)	
+CI-R13	CIV	Q24754296	en	Gôh	47939329	1378971363	en/47939329.json	english	
+CI-R13	CIV	Q24754296	fr	Gôh	1775572	240262144	fr/1775572.json	native:French=fr (row language)	
+CI-R14	CIV	Q17355494	en	Gontougo	48704114	1378969224	en/48704114.json	english	
+CI-R14	CIV	Q17355494	fr	Gontougo	8055845	239683826	fr/8055845.json	native:French=fr (row language)	
+CI-R15	CIV	Q22080838	en	Grands-Ponts	48703801	1378969731	en/48703801.json	english	
+CI-R15	CIV	Q22080838	fr	Grands-Ponts	15570065	239934437	fr/15570065.json	native:French=fr (row language)	
+CI-R16	CIV	Q21082912	en	Guémon	48703879	1378970934	en/48703879.json	english	
+CI-R16	CIV	Q21082912	fr	Guémon	15570047	239486782	fr/15570047.json	native:French=fr (row language)	
+CI-R17	CIV	Q21082919	en	Hambol	48704030	1378973020	en/48704030.json	english	
+CI-R17	CIV	Q21082919	fr	Hambol	15570062	225116279	fr/15570062.json	native:French=fr (row language)	
+CI-R18	CIV	Q845709	en	Haut-Sassandra	2373221	1378975411	en/2373221.json	english	
+CI-R18	CIV	Q845709	fr	Haut-Sassandra	2496771	238919384	fr/2496771.json	native:French=fr (row language)	
+CI-R19	CIV	Q21082947	en	Iffou	48703619	1379121769	en/48703619.json	english	
+CI-R19	CIV	Q21082947	fr	Iffou	12720130	238927236	fr/12720130.json	native:French=fr (row language)	
+CI-R20	CIV	Q16643482	en	Indénié-Djuablin	44165792	1379123706	en/44165792.json	english	
+CI-R20	CIV	Q16643482	fr	Indénié-Djuablin	7114192	239526422	fr/7114192.json	native:French=fr (row language)	
+CI-R21	CIV	Q24756897	en	Kabadougou	48703487	1379133733	en/48703487.json	english	
+CI-R21	CIV	Q24756897	fr	Kabadougou	6676543	220858645	fr/6676543.json	native:French=fr (row language)	
+CI-R22	CIV	Q21084295	en	Lôh-Djiboua	47939328	1379556874	en/47939328.json	english	
+CI-R22	CIV	Q21084295	fr	Lôh-Djiboua	11559826	240084203	fr/11559826.json	native:French=fr (row language)	
+CI-R23	CIV	Q839083	en	Marahoué	2373178	1379580615	en/2373178.json	english	
+CI-R23	CIV	Q839083	fr	Marahoué	2496742	236140063	fr/2496742.json	native:French=fr (row language)	
+CI-R24	CIV	Q17638767	en	La Mé	48703820	1379453487	en/48703820.json	english	
+CI-R24	CIV	Q17638767	fr	Région de La Mé	8146142	239449625	fr/8146142.json	native:French=fr (row language)	
+CI-R25	CIV	Q20743715	en	Moronou Region	48703631	1379586507	en/48703631.json	english	
+CI-R25	CIV	Q20743715	fr	Moronou (région)	8690583	240507344	fr/8690583.json	native:French=fr (row language)	
+CI-R26	CIV	Q22080902	en	Nawa Region	48703393	1378950972	en/48703393.json	english	
+CI-R26	CIV	Q22080902	fr	Région de la Nawa	8710539	241017510	fr/8710539.json	native:French=fr (row language)	
+CI-R27	CIV	Q22080918	en	N'Zi Region	48703643	1378950128	en/48703643.json	english	
+CI-R27	CIV	Q22080918	fr	N'Zi (région)	14136753	238794547	fr/14136753.json	native:French=fr (row language)	
+CI-R28	CIV	Q22080932	en	Poro Region	48703965	1378966411	en/48703965.json	english	
+CI-R28	CIV	Q22080932	fr	Poro (Côte d'Ivoire)	12307849	233140644	fr/12307849.json	native:French=fr (row language)	
+CI-R29	CIV	Q22080959	en	San-Pédro Region	48703403	1378979122	en/48703403.json	english	
+CI-R29	CIV	Q22080959	fr	Région de San-Pédro	13211414	239007779	fr/13211414.json	native:French=fr (row language)	
+CI-R30	CIV	Q842495	en	Sud-Comoé	2373331	1379141401	en/2373331.json	english	
+CI-R30	CIV	Q842495	fr	Sud-Comoé	2496757	238959505	fr/2496757.json	native:French=fr (row language)	
+CI-R31	CIV	Q17355495	en	Tchologo	48703974	1379266691	en/48703974.json	english	
+CI-R31	CIV	Q17355495	fr	Tchologo	8071536	239583431	fr/8071536.json	native:French=fr (row language)	
+CI-R32	CIV	Q17355578	en	Tonkpi	48703901	1379272757	en/48703901.json	english	
+CI-R32	CIV	Q17355578	fr	Tonkpi	8056202	241050440	fr/8056202.json	native:French=fr (row language)	
+CI-R33	CIV	Q846056	en	Worodougou	2373368	1379650139	en/2373368.json	english	
+CI-R33	CIV	Q846056	fr	Worodougou	1348000	239661954	fr/1348000.json	native:French=fr (row language)	
 CI-SM	CIV	Q20365127	en	Sassandra-Marahoué District	47071512	1376839413	en/47071512.json	english	cited
 CI-SM	CIV	Q20365127	fr	District du Sassandra-Marahoué	13775532	239772038	fr/13775532.json	native:French=fr (row language)	cited
 CI-SV	CIV	Q21002161	en	Savanes District	47889846	1376840282	en/47889846.json	english	cited
@@ -1337,8 +1399,8 @@ CI-YM	CIV	Q3768	en	Yamoussoukro	34395	1382831748	en/34395.json	english	cited
 CI-YM	CIV	Q3768	fr	Yamoussoukro	5027	242140570	fr/5027.json	native:French=fr (row language)	cited
 CI-ZZ	CIV	Q21003689	en	Zanzan District	47889892	1378492104	en/47889892.json	english	cited
 CI-ZZ	CIV	Q21003689	fr	Zanzan	2496761	240052492	fr/2496761.json	native:French=fr (row language)	
-CIV	CIV	Q1008	en	Ivory Coast	57744	1390326867	en/57744.json	english	cited
-CIV	CIV	Q1008	fr	Côte d'Ivoire	786	242125265	fr/786.json	native:French=fr (row language)	
+CIV	CIV	Q1008	en	Ivory Coast	57744	1392193212	en/57744.json	english	cited
+CIV	CIV	Q1008	fr	Côte d'Ivoire	786	242160252	fr/786.json	native:French=fr (row language)	
 CL-AI	CHL	Q2181	en	Aysén Region	730703	1386631939	en/730703.json	english	cited
 CL-AI	CHL	Q2181	es	Región de Aysén del General Carlos Ibáñez del Campo	1984281	176091104	es/1984281.json	native:Spanish=es (row language)	
 CL-AN	CHL	Q2118	en	Antofagasta Region	72842	1374626825	en/72842.json	english	cited
@@ -2374,17 +2436,47 @@ FI-19	FIN	Q5712	sv	Egentliga Finland	20637	59740169	sv/20637.json	native:Swedish
 FIN	FIN	Q33	en	Finland	10577	1390119437	en/10577.json	english	cited
 FIN	FIN	Q33	fi	Suomi	1065	24424057	fi/1065.json	native:Finnish=fi (row language)	
 FIN	FIN	Q33	sv	Finland	526	59975079	sv/526.json	native:Swedish=sv (row language)	
+FJ-01	FJI	Q797434	en	Ba Province	6508708	1377751119	en/6508708.json	english + native:English=en (parent row language)	cited
+FJ-01	FJI	Q797434	fj	Ba Yasana	10081	36590	fj/10081.json	native:Fijian=fj (parent row language)	cited
+FJ-01	FJI	Q797434	hi	बा प्रान्त	787145	4776676	hi/787145.json	native:Hindi=hi (parent row language)	cited
+FJ-02	FJI	Q1365265	en	Bua Province	3352080	1377765315	en/3352080.json	english + native:English=en (parent row language)	cited
+FJ-02	FJI	Q1365265	hi	बुआ प्रान्त	787627	4778254	hi/787627.json	native:Hindi=hi (parent row language)	cited
+FJ-03	FJI	Q676046	en	Cakaudrove Province	3352198	1377766609	en/3352198.json	english + native:English=en (parent row language)	cited
+FJ-03	FJI	Q676046	fj	Cakaudrove	2852	36584	fj/2852.json	native:Fijian=fj (parent row language)	cited
+FJ-03	FJI	Q676046	hi	थकाउन्द्रोवे प्रान्त	787149	4763280	hi/787149.json	native:Hindi=hi (parent row language)	cited
+FJ-04	FJI	Q1196481	en	Kadavu Province	28231233	1377801188	en/28231233.json	english + native:English=en (parent row language)	cited
+FJ-04	FJI	Q1196481	hi	कन्दावु प्रान्त	788662	5650827	hi/788662.json	native:Hindi=hi (parent row language)	cited
+FJ-05	FJI	Q513104	en	Lau Province	28231796	1379465591	en/28231796.json	english + native:English=en (parent row language)	cited
+FJ-05	FJI	Q513104	hi	लाउ प्रान्त	788665	4793816	hi/788665.json	native:Hindi=hi (parent row language)	cited
+FJ-06	FJI	Q2144922	en	Lomaiviti Province	28231843	1378736315	en/28231843.json	english + native:English=en (parent row language)	cited
+FJ-06	FJI	Q2144922	hi	लोमइवीती प्रान्त	788668	4794843	hi/788668.json	native:Hindi=hi (parent row language)	cited
+FJ-07	FJI	Q1365304	en	Macuata Province	3352291	1376440279	en/3352291.json	english + native:English=en (parent row language)	cited
+FJ-07	FJI	Q1365304	hi	माथउआता प्रान्त	787630	4784962	hi/787630.json	native:Hindi=hi (parent row language)	cited
+FJ-08	FJI	Q952528	en	Nadroga-Navosa Province	3352436	1373589396	en/3352436.json	english + native:English=en (parent row language)	cited
+FJ-08	FJI	Q952528	hi	नान्द्रोगा-नावोसा प्रान्त	787727	4767759	hi/787727.json	native:Hindi=hi (parent row language)	cited
+FJ-09	FJI	Q1365284	en	Naitasiri Province	3352550	1382197753	en/3352550.json	english + native:English=en (parent row language)	cited
+FJ-09	FJI	Q1365284	hi	नाइतासीरी प्रान्त	787383	4767456	hi/787383.json	native:Hindi=hi (parent row language)	cited
+FJ-10	FJI	Q1365295	en	Namosi Province	3352691	1378110527	en/3352691.json	english + native:English=en (parent row language)	cited
+FJ-10	FJI	Q1365295	hi	नमोसी प्रान्त	787565	4766984	hi/787565.json	native:Hindi=hi (parent row language)	cited
+FJ-11	FJI	Q1208350	en	Ra Province	3352778	1377925119	en/3352778.json	english + native:English=en (parent row language)	cited
+FJ-11	FJI	Q1208350	hi	रा प्रान्त	788672	4789896	hi/788672.json	native:Hindi=hi (parent row language)	cited
+FJ-12	FJI	Q1365257	en	Rewa Province	3352927	1388224118	en/3352927.json	english + native:English=en (parent row language)	cited
+FJ-12	FJI	Q1365257	hi	रेवा प्रान्त	787567	4792823	hi/787567.json	native:Hindi=hi (parent row language)	cited
+FJ-13	FJI	Q1208362	en	Serua Province	3352997	1377941538	en/3352997.json	english + native:English=en (parent row language)	cited
+FJ-13	FJI	Q1208362	hi	सेरुआ प्रान्त	787571	4804970	hi/787571.json	native:Hindi=hi (parent row language)	cited
+FJ-14	FJI	Q1365322	en	Tailevu Province	3353139	1377947132	en/3353139.json	english + native:English=en (parent row language)	cited
+FJ-14	FJI	Q1365322	hi	ताइलेवु प्रान्त	787623	4762089	hi/787623.json	native:Hindi=hi (parent row language)	cited
 FJ-C	FJI	Q1053789	en	Central Division, Fiji	2225072	1375462660	en/2225072.json	english + native:English=en (row language)	cited
 FJ-C	FJI	Q1053789	hi	मध्य विभाग, फ़िजी	787040	4783184	hi/787040.json	native:Hindi=hi (row language)	
 FJ-E	FJI	Q182169	en	Eastern Division, Fiji	2225103	1375809245	en/2225103.json	english + native:English=en (row language)	cited
 FJ-E	FJI	Q182169	hi	पूर्वी विभाग, फ़िजी	787092	4772521	hi/787092.json	native:Hindi=hi (row language)	
 FJ-N	FJI	Q1062430	en	Northern Division, Fiji	1937147	1376938794	en/1937147.json	english + native:English=en (row language)	cited
 FJ-N	FJI	Q1062430	hi	उत्तरी विभाग, फ़िजी	787072	4819540	hi/787072.json	native:Hindi=hi (row language)	
-FJ-R	FJI	Q459763	en	Rotuma	327097	1390360575	en/327097.json	english + native:English=en (row language)	cited
+FJ-R	FJI	Q459763	en	Rotuma	327097	1391198778	en/327097.json	english + native:English=en (row language)	cited
 FJ-R	FJI	Q459763	fj	Rotuma	9045	34955	fj/9045.json	native:Fijian=fj (row language)	cited
 FJ-W	FJI	Q1062451	en	Western Division, Fiji	2225074	1377169965	en/2225074.json	english + native:English=en (row language)	cited
 FJ-W	FJI	Q1062451	hi	पश्चिमी विभाग, फ़िजी	787093	4770826	hi/787093.json	native:Hindi=hi (row language)	
-FJI	FJI	Q712	en	Fiji	10707	1388678910	en/10707.json	english + native:English=en (row language)	cited
+FJI	FJI	Q712	en	Fiji	10707	1391516118	en/10707.json	english + native:English=en (row language)	cited
 FJI	FJI	Q712	fj	Viti	1460	36585	fj/1460.json	native:Fijian=fj (row language)	cited
 FJI	FJI	Q712	hi	फ़िजी	3270	6624902	hi/3270.json	native:Hindi=hi (row language)	
 FLK	FLK	Q9648	en	Falkland Islands	7550182	1388840102	en/7550182.json	english + native:English=en (row language)	cited
@@ -3359,6 +3451,9 @@ IN-WB	IND	Q1356	en	West Bengal	34040	1390768648	en/34040.json	english + native:E
 IND	IND	Q668	en	India	14533	1390746946	en/14533.json	english + native:English=en (row language)	cited
 IND	IND	Q668	hi	भारत	59	6653257	hi/59.json	native:Hindi=hi (row language)	cited
 IOT	IOT	Q43448	en	British Indian Ocean Territory	18950601	1389598625	en/18950601.json	english + native:English=en (row language)	cited
+IQ-KR	IRQ	Q205047	ar	إقليم كردستان العراق	38168	78505151	ar/38168.json	native:Arabic=ar (row language)	
+IQ-KR	IRQ	Q205047	en	Kurdistan Region	3949386	1391461426	en/3949386.json	english	cited
+IQ-KR	IRQ	Q205047	ku	Herêma Kurdistanê	1116	2108263	ku/1116.json	native:Kurdish=ku (row language)	
 IR-00	IRN	Q134417	en	Markazi province	448084	1376412738	en/448084.json	english	cited
 IR-00	IRN	Q134417	fa	استان مرکزی	898	45023574	fa/898.json	native:Persian=fa (row language)	cited
 IR-01	IRN	Q928828	en	Gilan province	210689	1375439737	en/210689.json	english	cited
@@ -6872,6 +6967,9 @@ RS-23	SRB	Q876541	en	Jablanica District	696682	1376243990	en/696682.json	english
 RS-23	SRB	Q876541	sr	Јабланички управни округ	14856	31177999	sr/14856.json	native:Serbian=sr (row language)	cited
 RS-24	SRB	Q1061099	en	Pčinja District	698671	1377115773	en/698671.json	english	cited
 RS-24	SRB	Q1061099	sr	Пчињски управни округ	14858	31957081	sr/14858.json	native:Serbian=sr (row language)	cited
+RS-VO	SRB	Q44749	en	Vojvodina	176801	1389381860	en/176801.json	english	cited
+RS-VO	SRB	Q44749	hu	Vajdaság Autonóm Tartomány	7238	29438535	hu/7238.json	native:Hungarian=hu (row language)	cited
+RS-VO	SRB	Q44749	sr	Војводина	975	31954885	sr/975.json	native:Serbian=sr (row language)	cited
 RU-AD	RUS	Q3734	ady	Адыгэй	1081	15477	ady/1081.json	native:Adyghe=ady (row language)	
 RU-AD	RUS	Q3734	en	Adygea	407750	1390337969	en/407750.json	english	cited
 RU-AD	RUS	Q3734	ru	Адыгея	3663	156228464	ru/3663.json	native:Russian=ru (row language)	cited
@@ -8144,6 +8242,8 @@ TZ-30	TZA	Q2787568	en	Simiyu Region	36944255	1381701839	en/36944255.json	english
 TZ-30	TZA	Q2787568	sw	Mkoa wa Simiyu	64422	1618334	sw/64422.json	native:Swahili=sw (row language)	cited
 TZ-31	TZA	Q25618976	en	Songwe Region	53264717	1379070236	en/53264717.json	english + native:English=en (row language)	cited
 TZ-31	TZA	Q25618976	sw	Mkoa wa Songwe	82419	1566914	sw/82419.json	native:Swahili=sw (row language)	cited
+TZ-ZN	TZA	Q1774	en	Zanzibar	34414	1390209126	en/34414.json	english + native:English=en (row language)	cited
+TZ-ZN	TZA	Q1774	sw	Zanzibar	2705	1540854	sw/2705.json	native:Swahili=sw (row language)	cited
 TZA	TZA	Q924	en	Tanzania	30118	1390610853	en/30118.json	english + native:English=en (row language)	cited
 TZA	TZA	Q924	sw	Tanzania	1191	1606359	sw/1191.json	native:Swahili=sw (row language)	cited
 UA-05	UKR	Q166709	en	Vinnytsia Oblast	494934	1390680914	en/494934.json	english	cited

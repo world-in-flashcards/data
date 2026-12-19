@@ -214,11 +214,11 @@ BF-ZOU	capital	fr	Manga (Manga)	610246	234197992	fr/610246.json	sitelink of Q999
 FJ-01	capital	fj	Ba	6492	36594	fj/6492.json	sitelink of Q26713: capital (P36) of Q797434	stored	
 FJ-01 FJ-04	capital	en	Ba (town)	2507738	1388268904	en/2507738.json	sitelink of Q26713: capital (P36) of Q797434 | sitelink of Q26713: capital (P36) of Q1196481	stored	
 FJ-01 FJ-04	capital	hi	बा (नगर)	789228	4776675	hi/789228.json	sitelink of Q26713: capital (P36) of Q797434 | sitelink of Q26713: capital (P36) of Q1196481	stored	
-FJ-05	capital	en	Tubou	3318254	1377955445	en/3318254.json	sitelink of Q1809825: capital (P36) of Q513104	stored	
+FJ-05	capital	en	Tubou	3318254	1377955445	en/3318254.json	sitelink of Q1809825: capital (P36) of Q513104	stored	cited
 FJ-06	capital	en	Levuka	2024680	1387682748	en/2024680.json	sitelink of Q26692: capital (P36) of Q2144922	reused	cited
-FJ-06	capital	hi	लेवुका	788674	4794596	hi/788674.json	sitelink of Q26692: capital (P36) of Q2144922	reused	
-FJ-08	capital	en	Sigatoka	3221299	1384993373	en/3221299.json	sitelink of Q26720: capital (P36) of Q952528	stored	
-FJ-08	capital	hi	सिन्गातोका	789232	4802987	hi/789232.json	sitelink of Q26720: capital (P36) of Q952528	stored	
+FJ-06	capital	hi	लेवुका	788674	4794596	hi/788674.json	sitelink of Q26692: capital (P36) of Q2144922	reused	cited
+FJ-08	capital	en	Sigatoka	3221299	1384993373	en/3221299.json	sitelink of Q26720: capital (P36) of Q952528	stored	cited
+FJ-08	capital	hi	सिन्गातोका	789232	4802987	hi/789232.json	sitelink of Q26720: capital (P36) of Q952528	stored	cited
 FJ-11	capital	en	Vaileka	3322985	1377971828	en/3322985.json	sitelink of Q2705079: capital (P36) of Q1208350	stored	
 IT-AL	capital	en	Alessandria	453172	1390176202	en/453172.json	sitelink of Q6088: capital (P36) of Q15097	stored	cited
 IT-AL	capital	it	Alessandria (Italia)	2504741	153509183	it/2504741.json	sitelink of Q6088: capital (P36) of Q15097	stored	cited

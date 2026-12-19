@@ -636,11 +636,6 @@ ER-DU	ERI.5_1	agreed	the geometry crosswalk: agreed key ER-DU from geoBoundaries
 ER-GB	ERI.4_1	agreed	the geometry crosswalk: agreed key ER-GB from geoBoundaries, Natural Earth and Overture
 ER-MA	ERI.1_1	agreed	the geometry crosswalk: agreed key ER-MA from geoBoundaries, Natural Earth and Overture
 ER-SK	ERI.2_1	agreed	the geometry crosswalk: agreed key ER-SK from geoBoundaries, Natural Earth and Overture
-FJ-C	FJI.1_1	agreed	the geometry crosswalk: agreed key FJ-C from geoBoundaries, Natural Earth and Overture
-FJ-E	FJI.2_1	agreed	the geometry crosswalk: agreed key FJ-E from geoBoundaries, Natural Earth and Overture
-FJ-N	FJI.3_1	agreed	the geometry crosswalk: agreed key FJ-N from geoBoundaries, Natural Earth and Overture
-FJ-R	FJI.4_1	agreed	the geometry crosswalk: agreed key FJ-R from ne ovt
-FJ-W	FJI.5_1	agreed	the geometry crosswalk: agreed key FJ-W from geoBoundaries, Natural Earth and Overture
 FR-20R	FRA.5_1	agreed	agreed key FR-20R from geoBoundaries and Overture, matched on geometry
 FR-ARA	FRA.1_1	agreed	agreed key FR-ARA from geoBoundaries and Overture, matched on geometry
 FR-BFC	FRA.2_1	agreed	agreed key FR-BFC from geoBoundaries and Overture, matched on geometry
@@ -1764,31 +1759,6 @@ SO-SH	SOM.15_1	agreed	the geometry crosswalk: agreed key SO-SH from geoBoundarie
 SO-SO	SOM.16_1	agreed	agreed key SO-SO from geoBoundaries and Overture, matched on geometry
 SO-TO	SOM.17_1	agreed	agreed key SO-TO from geoBoundaries and Overture, matched on geometry
 SO-WO	SOM.18_1	confirmed	the geometry crosswalk's confirmed keys: one-source gb key SO-WO, confirmed by a reading
-RS-00	SRB.3_1	agreed	geometry crosswalk: agreed key RS-00 from gb ne
-RS-01	SRB.17_1	agreed	geometry crosswalk: agreed key RS-01 from gb ne
-RS-02	SRB.19_1	agreed	geometry crosswalk: agreed key RS-02 from gb ne
-RS-03	SRB.18_1	agreed	geometry crosswalk: agreed key RS-03 from gb ne
-RS-04	SRB.6_1	agreed	geometry crosswalk: agreed key RS-04 from gb ne
-RS-05	SRB.24_1	agreed	geometry crosswalk: agreed key RS-05 from gb ne
-RS-06	SRB.5_1	agreed	geometry crosswalk: agreed key RS-06 from gb ne
-RS-07	SRB.20_1	agreed	geometry crosswalk: agreed key RS-07 from gb ne
-RS-08	SRB.8_1	agreed	geometry crosswalk: agreed key RS-08 from gb ne
-RS-09	SRB.7_1	agreed	geometry crosswalk: agreed key RS-09 from gb ne
-RS-10	SRB.13_1	agreed	geometry crosswalk: agreed key RS-10 from gb ne
-RS-11	SRB.2_1	agreed	geometry crosswalk: agreed key RS-11 from gb ne
-RS-12	SRB.21_1	agreed	geometry crosswalk: agreed key RS-12 from gb ne
-RS-13	SRB.14_1	agreed	geometry crosswalk: agreed key RS-13 from gb ne
-RS-14	SRB.1_1	agreed	geometry crosswalk: agreed key RS-14 from gb ne
-RS-15	SRB.23_1	agreed	geometry crosswalk: agreed key RS-15 from gb ne
-RS-16	SRB.25_1	agreed	geometry crosswalk: agreed key RS-16 from gb ne
-RS-17	SRB.9_1	agreed	geometry crosswalk: agreed key RS-17 from gb ne
-RS-18	SRB.16_1	agreed	geometry crosswalk: agreed key RS-18 from gb ne
-RS-19	SRB.15_1	agreed	geometry crosswalk: agreed key RS-19 from gb ne
-RS-20	SRB.10_1	agreed	geometry crosswalk: agreed key RS-20 from gb ne
-RS-21	SRB.22_1	agreed	geometry crosswalk: agreed key RS-21 from gb ne
-RS-22	SRB.12_1	agreed	geometry crosswalk: agreed key RS-22 from gb ne
-RS-23	SRB.4_1	agreed	geometry crosswalk: agreed key RS-23 from gb ne
-RS-24	SRB.11_1	agreed	geometry crosswalk: agreed key RS-24 from gb ne
 SR-BR	SUR.1_1	agreed	the geometry crosswalk: agreed key SR-BR from geoBoundaries, Natural Earth and Overture
 SR-CM	SUR.2_1	agreed	the geometry crosswalk: agreed key SR-CM from geoBoundaries, Natural Earth and Overture
 SR-CR	SUR.3_1	agreed	the geometry crosswalk: agreed key SR-CR from geoBoundaries, Natural Earth and Overture
