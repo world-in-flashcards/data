@@ -1,16 +1,19 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!-- VN-69 Thai Nguyen, emblem1: the province's logo redrawn - a red disc with a yellow ring, standing on a
-     red base edged yellow whose top is crenellated; in yellow line work, a tea tree: a diamond holding a
-     star, a V-shaped crown of fishbone branches, a trunk of vertical bars, and stepped tea-hill terraces
-     on both sides. The province's name on the base is left out (it names the region); the base is kept
-     blank. Colours: red #d82418, yellow #fcf000. Transparent ground. Drawn by World in Flashcards Map Renderer, CC0. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 492 512" width="492" height="512">
-<circle cx="246" cy="246" r="241" fill="#d82418"/>
-<circle cx="246" cy="246" r="224" fill="none" stroke="#fcf000" stroke-width="8"/>
-<path d="M245 62 L304 124 L245 186 L186 124 Z M118 150 L206 236 M372 150 L284 236 M186 124 L150 160 M304 124 L340 160 M245 186 L222 210 M245 186 L268 210 M233.2 74.4 L218.7 60.6 M223.5 55.5 L213.9 65.7 M214.0 94.5 L199.5 80.8 M204.4 75.7 L194.7 85.8 M194.9 114.7 L180.4 100.9 M185.2 95.8 L175.5 106.0 M256.8 74.4 L271.3 60.6 M266.5 55.5 L276.1 65.7 M276.0 94.5 L290.5 80.8 M285.6 75.7 L295.3 85.8 M295.1 114.7 L309.6 100.9 M304.8 95.8 L314.5 106.0 M126.8 158.6 L140.8 144.3 M135.8 139.4 L145.8 149.2 M145.9 177.2 L159.8 162.9 M154.8 158.0 L164.9 167.8 M164.9 195.9 L178.9 181.6 M173.9 176.7 L183.9 186.5 M184.0 214.5 L198.0 200.2 M193.0 195.3 L203.0 205.1 M363.2 158.6 L349.2 144.3 M354.2 139.4 L344.2 149.2 M344.1 177.2 L330.2 162.9 M335.2 158.0 L325.1 167.8 M325.1 195.9 L311.1 181.6 M316.1 176.7 L306.1 186.5 M306.0 214.5 L292.0 200.2 M297.0 195.3 L287.0 205.1 M148.8 180.1 L137.6 191.5 M132.6 186.7 L142.6 196.4 M175.2 205.9 L164.0 217.3 M159.0 212.5 L169.0 222.2 M341.2 180.1 L352.4 191.5 M357.4 186.7 L347.4 196.4 M314.8 205.9 L326.0 217.3 M331.0 212.5 L321.0 222.2" fill="none" stroke="#fcf000" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter"/>
-<path d="M245.0 92.0 L252.6 113.5 L275.4 114.1 L257.4 128.0 L263.8 149.9 L245.0 137.0 L226.2 149.9 L232.6 128.0 L214.6 114.1 L237.4 113.5 Z" fill="#fcf000"/>
-<g fill="#fcf000"><rect x="200" y="226" width="7" height="160"/><rect x="213" y="214" width="7" height="172"/><rect x="226" y="214" width="7" height="172"/><rect x="239" y="214" width="7" height="172"/><rect x="252" y="214" width="7" height="172"/><rect x="265" y="214" width="7" height="172"/><rect x="278" y="214" width="7" height="172"/><rect x="291" y="226" width="7" height="160"/></g>
-<path d="M186.0 250 L160.0 250 L149.4 270 L186.0 270 L186.0 290 L138.8 290 L128.2 310 L186.0 310 L186.0 330 L117.6 330 L107.0 350 L186.0 350 L186.0 370 L96.4 370" fill="none" stroke="#fcf000" stroke-width="7" stroke-linejoin="miter"/>
-<path d="M306.0 250 L332.0 250 L342.6 270 L306.0 270 L306.0 290 L353.2 290 L363.8 310 L306.0 310 L306.0 330 L374.4 330 L385.0 350 L306.0 350 L306.0 370 L395.6 370" fill="none" stroke="#fcf000" stroke-width="7" stroke-linejoin="miter"/>
-<path d="M98 404 H150 L160 382 H198 L206 404 H226 L234 382 H258 L266 404 H286 L294 382 H332 L342 404 H394 L452 506 H40 Z" fill="#d82418" stroke="#fcf000" stroke-width="7" stroke-linejoin="miter"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><g stroke="#1E2B47" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+<path d="M256 14C122 14 22 112 22 240C22 320 60 384 112 424L76 498H436L400 424C452 384 490 320 490 240C490 112 390 14 256 14Z" fill="#D8322F"/>
+<path d="M137.3 409.4A202 202 0 1 1 374.7 409.4" fill="none" stroke="#1E2B47" stroke-width="26"/><path d="M137.3 409.4A202 202 0 1 1 374.7 409.4" fill="none" stroke="#FFD92E" stroke-width="10"/>
+<g transform="translate(256 0) scale(1 1)"><path d="M58 262L76 262L94 282L58 282Z" fill="#FFD92E"/></g>
+<g transform="translate(256 0) scale(-1 1)"><path d="M58 262L76 262L94 282L58 282Z" fill="#FFD92E"/></g>
+<g transform="translate(256 0) scale(1 1)"><path d="M58 294L94 294L112 314L58 314Z" fill="#FFD92E"/></g>
+<g transform="translate(256 0) scale(-1 1)"><path d="M58 294L94 294L112 314L58 314Z" fill="#FFD92E"/></g>
+<g transform="translate(256 0) scale(1 1)"><path d="M58 326L112 326L130 346L58 346Z" fill="#FFD92E"/></g>
+<g transform="translate(256 0) scale(-1 1)"><path d="M58 326L112 326L130 346L58 346Z" fill="#FFD92E"/></g>
+<g transform="translate(256 0) scale(1 1)"><path d="M58 358L130 358L148 378L58 378Z" fill="#FFD92E"/></g>
+<g transform="translate(256 0) scale(-1 1)"><path d="M58 358L130 358L148 378L58 378Z" fill="#FFD92E"/></g>
+<g transform="translate(256 0) scale(1 1)"><path d="M0 190L96 94" fill="none" stroke="#1E2B47" stroke-width="26"/><path d="M30 244L130 144" fill="none" stroke="#1E2B47" stroke-width="26"/><path d="M60 130L46 116M86 104L72 90M74 200L60 186M100 174L86 160M124 150L110 136" fill="none" stroke="#1E2B47" stroke-width="26"/><path d="M0 190L96 94" fill="none" stroke="#FFD92E" stroke-width="10"/><path d="M30 244L130 144" fill="none" stroke="#FFD92E" stroke-width="10"/><path d="M60 130L46 116M86 104L72 90M74 200L60 186M100 174L86 160M124 150L110 136" fill="none" stroke="#FFD92E" stroke-width="10"/></g>
+<g transform="translate(256 0) scale(-1 1)"><path d="M0 190L96 94" fill="none" stroke="#1E2B47" stroke-width="26"/><path d="M30 244L130 144" fill="none" stroke="#1E2B47" stroke-width="26"/><path d="M60 130L46 116M86 104L72 90M74 200L60 186M100 174L86 160M124 150L110 136" fill="none" stroke="#1E2B47" stroke-width="26"/><path d="M0 190L96 94" fill="none" stroke="#FFD92E" stroke-width="10"/><path d="M30 244L130 144" fill="none" stroke="#FFD92E" stroke-width="10"/><path d="M60 130L46 116M86 104L72 90M74 200L60 186M100 174L86 160M124 150L110 136" fill="none" stroke="#FFD92E" stroke-width="10"/></g>
+<path d="M256 56L322 122L256 188L190 122Z" fill="#D8322F" stroke="#1E2B47" stroke-width="26"/><path d="M256 56L322 122L256 188L190 122Z" fill="none" stroke="#FFD92E" stroke-width="10"/>
+<path d="M256 90L265.5 112.9L290.2 114.9L271.4 131L277.2 155.1L256 142.2L234.8 155.1L240.6 131L221.8 114.9L246.5 112.9Z" fill="#FFD92E" stroke="none"/>
+<path d="M212 386V232L256 188L300 232V386Z" fill="#FFD92E"/>
+<path d="M234 214V386M256 196V386M278 214V386" fill="none" stroke="#1E2B47" stroke-width="8"/>
+<path d="M140 400H196L208 424H232L244 400H268L280 424H304L316 400H372L404 474H108Z" fill="#D8322F" stroke="#1E2B47" stroke-width="26"/><path d="M140 400H196L208 424H232L244 400H268L280 424H304L316 400H372L404 474H108Z" fill="none" stroke="#FFD92E" stroke-width="10"/>
+</g></svg>

@@ -1,69 +1,16 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!-- VN-01 Lai Chau, emblem1: the province's logo redrawn - a blue disc of a mountain triangle between two
-     pairs of lotus-petal leaves, a white rock pillar standing in it, a red-and-white brocade diamond of
-     three crenellated squares across the pillar, red stripes on its foot, and a band of water with blue
-     waves across the bottom. The province's name in red below the disc is left out (it names the region).
-     Colours: blue #0a10c2, water #c4d0dc, red #e8202a, white. Transparent ground.
-     Drawn by World in Flashcards Map Renderer, CC0. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 632 572" width="632" height="572">
-  <defs>
-    <clipPath id="disc"><circle cx="316" cy="335" r="302"/></clipPath>
-    <clipPath id="foot"><rect x="0" y="0" width="632" height="558"/></clipPath>
-    <mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="632" height="572">
-      <rect width="632" height="572" fill="#ffffff"/>
-      <path d="M316 4 L594 474 H38 Z" fill="#000000" stroke="#000000" stroke-width="20" stroke-linejoin="miter"/>
-    </mask>
-    <g id="petals">
-      <!-- outer petal -->
-      <path d="M106 150 C52 210 16 290 16 360 C16 400 26 440 44 474 L58 474 C52 360 66 250 106 150 Z"/>
-      <!-- inner petal; its inner edge runs under the triangle's white border -->
-      <path d="M204 100 C130 170 78 300 70 474 L240 474 L240 160 C226 140 214 120 204 100 Z"/>
-    </g>
-    <g id="sq">
-      <!-- one crenellated square of the brocade, drawn upright and turned 45 degrees in use -->
-      
-      <path d="M-26 -26 H-14 V-20 H-6 V-26 H6 V-20 H14 V-26 H26 V-14 H20 V-6 H26 V6 H20 V14 H26 V26 H14 V20 H6 V26 H-6 V20 H-14 V26 H-26 V14 H-20 V6 H-26 V-6 H-20 V-14 H-26 Z
-               M-16 -12 V12 H16 V-12 Z" fill="#e8202a" fill-rule="evenodd"/>
-      <rect x="-5" y="-5" width="10" height="10" fill="#e8202a"/>
-    </g>
-  </defs>
-
-  <g clip-path="url(#foot)"><g clip-path="url(#disc)">
-    <g fill="#0a10c2" mask="url(#gap)">
-      <use href="#petals"/>
-      <use href="#petals" transform="translate(632 0) scale(-1 1)"/>
-    </g>
-    <!-- water band and the disc's foot -->
-    <rect x="0" y="472" width="632" height="74" fill="#c4d0dc"/>
-    <rect x="0" y="546" width="632" height="40" fill="#0a10c2"/>
-    <rect x="0" y="472" width="632" height="6" fill="#ffffff"/>
-    <g fill="none" stroke="#0a10c2" stroke-width="7" stroke-linecap="round">
-      <path d="M70 494 C100 482 130 506 160 494 C190 482 215 502 250 492"/>
-      <path d="M88 522 C118 510 148 534 178 522 C208 510 230 530 250 522"/>
-      <path d="M382 492 C415 482 440 504 470 494 C500 482 530 506 562 494"/>
-      <path d="M382 522 C402 512 425 534 455 522 C485 510 515 534 545 522"/>
-    </g>
-  </g></g>
-  <!-- the mountain triangle; its apex rises above the disc -->
-  <path d="M316 4 L594 474 H38 Z" fill="#0a10c2"/>
-  <rect x="38" y="472" width="556" height="6" fill="#ffffff"/>
-
-  <!-- the rock pillar -->
-  <path d="M276 108 C284 98 300 100 312 102 C330 98 350 104 356 116 C362 140 360 200 366 280 L368 558 H262 L264 300 C268 230 262 160 276 108 Z" fill="#ffffff"/>
-  <g stroke="#0a10c2" stroke-width="7" fill="none">
-    <path d="M288 140 V270"/>
-    <path d="M330 150 V250"/>
-    <path d="M344 190 V250"/>
-    <path d="M300 200 V250"/>
-  </g>
-  <g stroke="#e8202a" stroke-width="7">
-    <path d="M296 452 V558 M318 444 V558 M340 452 V558"/>
-  </g>
-  <path d="M284 466 V558 M352 466 V558" stroke="#0a10c2" stroke-width="5"/>
-
-  <!-- the brocade diamond: three crenellated squares -->
-  <path d="M316 248 L414 346 L316 444 L218 346 Z" fill="#ffffff"/>
-  <use href="#sq" transform="translate(316 294) rotate(45) scale(1.12)"/>
-  <use href="#sq" transform="translate(264 348) rotate(45) scale(1.12)"/>
-  <use href="#sq" transform="translate(368 348) rotate(45) scale(1.12)"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><g stroke="#1E2B47" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(256 0) scale(1 1)"><path d="M190 400C250 330 252 220 176 120L120 240Z" fill="#3452D6"/><path d="M176 400C214 320 190 180 92 84L60 200Z" fill="#3452D6"/></g>
+<g transform="translate(256 0) scale(-1 1)"><path d="M190 400C250 330 252 220 176 120L120 240Z" fill="#3452D6"/><path d="M176 400C214 320 190 180 92 84L60 200Z" fill="#3452D6"/></g>
+<path d="M66 398H446C430 440 402 470 372 486H140C110 470 82 440 66 398Z" fill="#CFE3EE"/>
+<g transform="translate(256 0) scale(1 1)"><path d="M66 428q15 -14 30 0q15 14 30 0q15 -14 30 0" fill="none" stroke="#3452D6" stroke-width="9"/><path d="M66 460q15 -14 30 0q15 14 30 0" fill="none" stroke="#3452D6" stroke-width="9"/></g>
+<g transform="translate(256 0) scale(-1 1)"><path d="M66 428q15 -14 30 0q15 14 30 0q15 -14 30 0" fill="none" stroke="#3452D6" stroke-width="9"/><path d="M66 460q15 -14 30 0q15 14 30 0" fill="none" stroke="#3452D6" stroke-width="9"/></g>
+<path d="M256 20L456 398L56 398Z" fill="#3452D6"/>
+<path d="M206 486V190C206 160 220 150 220 130C222 106 290 106 292 130C292 150 306 160 306 190V486Z" fill="#FFFFFF"/>
+<path d="M232 160V232M256 140V214M280 170V232" fill="none" stroke="#3452D6" stroke-width="10"/>
+<path d="M224 440V482M288 440V482" fill="none" stroke="#3452D6" stroke-width="10"/>
+<path d="M246 424V482M266 424V482" fill="none" stroke="#D8322F" stroke-width="10"/>
+<path d="M256 212L356 312L256 412L156 312Z" fill="#FFFFFF"/>
+<g transform="translate(256 266) rotate(45) scale(0.98)"><path d="M-18 -18H18V18H-18ZM-18 -18V-31M0 -18V-31M18 -18V-31M-18 -18H-31M-18 0H-31M-18 18H-31" fill="none" stroke="#D8322F" stroke-width="9" stroke-linecap="butt" stroke-linejoin="miter"/><rect x="-6" y="-6" width="12" height="12" fill="#D8322F" stroke="none"/></g>
+<g transform="translate(205 317) rotate(45) scale(0.98)"><path d="M-18 -18H18V18H-18ZM-18 -18V-31M0 -18V-31M18 -18V-31M-18 -18H-31M-18 0H-31M-18 18H-31" fill="none" stroke="#D8322F" stroke-width="9" stroke-linecap="butt" stroke-linejoin="miter"/><rect x="-6" y="-6" width="12" height="12" fill="#D8322F" stroke="none"/></g>
+<g transform="translate(307 317) rotate(45) scale(0.98)"><path d="M-18 -18H18V18H-18ZM-18 -18V-31M0 -18V-31M18 -18V-31M-18 -18H-31M-18 0H-31M-18 18H-31" fill="none" stroke="#D8322F" stroke-width="9" stroke-linecap="butt" stroke-linejoin="miter"/><rect x="-6" y="-6" width="12" height="12" fill="#D8322F" stroke="none"/></g>
+</g></svg>

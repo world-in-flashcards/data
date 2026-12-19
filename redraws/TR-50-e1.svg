@@ -1,23 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!-- TR-50 Nevsehir, emblem1: the governorship's logo redrawn - a gold calligraphic brush stroke (a zigzag rising from the left into a loop, a stem falling from the loop into a swash to the right) on a maroon disc in a gold ring; gradients flattened to two golds. Left out: the wordmark 'T.C. NEVSEHIR VALILIGI' in the lower half (names the region), the disc left plain. Colours: maroon #74211d, golds #d7aa48 / #b4842a / #ecc86e. Drawn by World in Flashcards Map Renderer, CC0. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-
-  <circle cx="256" cy="256" r="254" fill="#d7aa48"/>
-  <circle cx="256" cy="256" r="246" fill="none" stroke="#ecc86e" stroke-width="3"/>
-  <circle cx="256" cy="256" r="236" fill="#74211d"/>
-  <circle cx="256" cy="256" r="228" fill="none" stroke="#d7aa48" stroke-width="2.5"/>
-  <g transform="translate(60 80) scale(0.5)">
-    <!-- the zigzag rising from the left -->
-    <path d="M20 332 L184 202 C200 190 216 196 214 214 L212 274 L252 214 C260 204 274 206 277 218 L290 246 L338 176
-             L352 110 L380 118 L356 192 L304 270 C296 282 282 282 278 270 L264 244 L226 302 C214 318 194 312 194 296
-             L192 232 Z" fill="#b4842a"/>
-    <!-- the loop -->
-    <path d="M405 38 C440 38 470 58 468 86 C466 112 446 126 420 122 L392 124 C380 126 362 120 352 110 C344 100 346 76 360 58
-             C372 44 388 38 405 38 Z M405 62 C388 62 378 76 380 92 C382 106 398 112 412 108 C428 104 432 90 430 80
-             C428 68 418 62 405 62 Z" fill="#ecc86e" fill-rule="evenodd"/>
-    <!-- the stem and the swash to the right -->
-    <path d="M410 110 L442 112 C436 170 436 250 446 300 C452 322 470 326 500 312 C580 280 680 280 746 254
-             C690 292 600 322 520 346 C480 358 440 362 426 340 C410 310 404 240 410 160 Z" fill="#ecc86e"/>
-  </g>
-
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><g stroke="#1E2B47" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="256" cy="256" r="246" fill="#E9BD55"/>
+<circle cx="256" cy="256" r="216" fill="#7E2723"/>
+<circle cx="256" cy="256" r="202" fill="none" style="stroke:#E9BD55;stroke-width:5"/>
+<path d="M78 250C104 230 122 206 144 190C160 180 172 190 177 203C181 214 188 211 194 200C202 184 216 178 227 187C234 190 239 180 243 168L248 152C212 138 222 90 268 90C314 90 322 138 290 152C286 180 288 204 295 222C302 236 318 228 330 214C346 198 360 198 375 208C392 212 410 204 428 192C416 214 398 230 376 232C360 228 350 226 340 238C322 260 300 270 283 258C264 242 264 196 275 150L277 137C290 128 286 110 268 110C250 110 246 128 259 137L260 150C257 176 248 206 231 211C219 212 212 208 206 218C196 236 172 240 161 223C155 212 149 214 140 222C122 234 102 242 78 250Z" fill="#E9BD55" stroke-width="7"/>
+<g fill="none" stroke="#E9BD55" stroke-width="8.5"><path d="M0 0H20.4M10.2 0V32" transform="translate(225 302)"/><path d="M0 32V31.9" transform="translate(252.5 302)"/><path d="M20.4 5.3A12.5 16 0 1 0 20.4 26.7" transform="translate(259.5 302)"/><path d="M0 32V31.9" transform="translate(287 302)"/></g>
+<g fill="none" stroke="#E9BD55" stroke-width="8.5"><path d="M0 0L11.3 32L22.7 0" transform="translate(168 368)"/><path d="M0 32L11.3 0L22.7 32M4.5 20H18.1" transform="translate(202.2 368)"/><path d="M0 0V32H13.6" transform="translate(236.4 368)"/><path d="M0 0V32M0 -12V-12.1" transform="translate(261.6 368)"/><path d="M0 0V32H13.6" transform="translate(273.1 368)"/><path d="M0 0V32M0 -12V-12.1" transform="translate(298.2 368)"/><path d="M20.4 5.3A12.5 16 0 1 0 22.7 18.7H13.6M5.7 -13.3C9.1 -8 15.9 -8 19.3 -13.3" transform="translate(309.8 368)"/><path d="M0 0V32M0 -12V-12.1" transform="translate(344 368)"/></g>
+</g></svg>

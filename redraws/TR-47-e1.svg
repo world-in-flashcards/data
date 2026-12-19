@@ -1,33 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!-- TR-47 Mardin, emblem1: the governorship's logo redrawn - an eight-pointed star with a round lobe looped over each notch, point to point, one woven band, white on a teal disc. "T.C. MARDIN VALILIGI" under the device is left out (it names the region); the device is centred. Constructed geometrically (batches/B0/gen/tr47.py). Teal #12695c, white. Drawn by World in Flashcards Map Renderer, CC0. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <circle cx="256" cy="256" r="252" fill="#12695c"/>
-  <g fill="none" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt">
-    <path d="M256.00 174.00 L300.39 148.83 A47.94 47.94 0 1 1 363.17 211.61 L338.00 256.00" stroke="#12695c" stroke-width="31"/>
-    <path d="M256.00 174.00 L300.39 148.83 A47.94 47.94 0 1 1 363.17 211.61 L338.00 256.00" stroke="#ffffff" stroke-width="19"/>
-    <path d="M313.98 198.02 L363.17 211.61 A47.94 47.94 0 1 1 363.17 300.39 L313.98 313.98" stroke="#12695c" stroke-width="31"/>
-    <path d="M313.98 198.02 L363.17 211.61 A47.94 47.94 0 1 1 363.17 300.39 L313.98 313.98" stroke="#ffffff" stroke-width="19"/>
-    <path d="M338.00 256.00 L363.17 300.39 A47.94 47.94 0 1 1 300.39 363.17 L256.00 338.00" stroke="#12695c" stroke-width="31"/>
-    <path d="M338.00 256.00 L363.17 300.39 A47.94 47.94 0 1 1 300.39 363.17 L256.00 338.00" stroke="#ffffff" stroke-width="19"/>
-    <path d="M313.98 313.98 L300.39 363.17 A47.94 47.94 0 1 1 211.61 363.17 L198.02 313.98" stroke="#12695c" stroke-width="31"/>
-    <path d="M313.98 313.98 L300.39 363.17 A47.94 47.94 0 1 1 211.61 363.17 L198.02 313.98" stroke="#ffffff" stroke-width="19"/>
-    <path d="M256.00 338.00 L211.61 363.17 A47.94 47.94 0 1 1 148.83 300.39 L174.00 256.00" stroke="#12695c" stroke-width="31"/>
-    <path d="M256.00 338.00 L211.61 363.17 A47.94 47.94 0 1 1 148.83 300.39 L174.00 256.00" stroke="#ffffff" stroke-width="19"/>
-    <path d="M198.02 313.98 L148.83 300.39 A47.94 47.94 0 1 1 148.83 211.61 L198.02 198.02" stroke="#12695c" stroke-width="31"/>
-    <path d="M198.02 313.98 L148.83 300.39 A47.94 47.94 0 1 1 148.83 211.61 L198.02 198.02" stroke="#ffffff" stroke-width="19"/>
-    <path d="M174.00 256.00 L148.83 211.61 A47.94 47.94 0 1 1 211.61 148.83 L256.00 174.00" stroke="#12695c" stroke-width="31"/>
-    <path d="M174.00 256.00 L148.83 211.61 A47.94 47.94 0 1 1 211.61 148.83 L256.00 174.00" stroke="#ffffff" stroke-width="19"/>
-    <path d="M198.02 198.02 L211.61 148.83 A47.94 47.94 0 1 1 300.39 148.83 L313.98 198.02" stroke="#12695c" stroke-width="31"/>
-    <path d="M198.02 198.02 L211.61 148.83 A47.94 47.94 0 1 1 300.39 148.83 L313.98 198.02" stroke="#ffffff" stroke-width="19"/>
-    <path d="M256.00 174.00 L300.39 148.83 A47.94 47.94 0 1 1 363.17 211.61 L338.00 256.00" stroke="#12695c" stroke-width="31"/>
-    <path d="M256.00 174.00 L300.39 148.83 A47.94 47.94 0 1 1 363.17 211.61 L338.00 256.00" stroke="#ffffff" stroke-width="19"/>
-  </g>
-  <circle cx="313.98" cy="198.02" r="10.0" fill="#ffffff"/>
-  <circle cx="338.00" cy="256.00" r="10.0" fill="#ffffff"/>
-  <circle cx="313.98" cy="313.98" r="10.0" fill="#ffffff"/>
-  <circle cx="256.00" cy="338.00" r="10.0" fill="#ffffff"/>
-  <circle cx="198.02" cy="313.98" r="10.0" fill="#ffffff"/>
-  <circle cx="174.00" cy="256.00" r="10.0" fill="#ffffff"/>
-  <circle cx="198.02" cy="198.02" r="10.0" fill="#ffffff"/>
-  <circle cx="256.00" cy="174.00" r="10.0" fill="#ffffff"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><clipPath id="x"><circle cx="44" cy="-106.2" r="30" fill="none"/><circle cx="106.2" cy="44" r="30" fill="none"/><circle cx="-44" cy="106.2" r="30" fill="none"/><circle cx="-106.2" cy="-44" r="30" fill="none"/></clipPath></defs><g stroke="#1E2B47" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="256" cy="256" r="246" fill="#0F6B69"/>
+<g transform="translate(256 212) scale(.9)"><g fill="none" transform="rotate(0)"><path d="M46 -46V-98A46 46 0 0 0 -46 -98V-46H-98A46 46 0 0 0 -98 46H-46V98A46 46 0 0 0 46 98V46H98A46 46 0 0 0 98 -46Z" stroke-width="34"/><path d="M46 -46V-98A46 46 0 0 0 -46 -98V-46H-98A46 46 0 0 0 -98 46H-46V98A46 46 0 0 0 46 98V46H98A46 46 0 0 0 98 -46Z" stroke="#FFFFFF" stroke-width="20"/></g><g fill="none" transform="rotate(45)"><path d="M46 -46V-98A46 46 0 0 0 -46 -98V-46H-98A46 46 0 0 0 -98 46H-46V98A46 46 0 0 0 46 98V46H98A46 46 0 0 0 98 -46Z" stroke-width="34"/><path d="M46 -46V-98A46 46 0 0 0 -46 -98V-46H-98A46 46 0 0 0 -98 46H-46V98A46 46 0 0 0 46 98V46H98A46 46 0 0 0 98 -46Z" stroke="#FFFFFF" stroke-width="20"/></g><g clip-path="url(#x)"><g fill="none" transform="rotate(0)"><path d="M46 -46V-98A46 46 0 0 0 -46 -98V-46H-98A46 46 0 0 0 -98 46H-46V98A46 46 0 0 0 46 98V46H98A46 46 0 0 0 98 -46Z" stroke-width="34"/><path d="M46 -46V-98A46 46 0 0 0 -46 -98V-46H-98A46 46 0 0 0 -98 46H-46V98A46 46 0 0 0 46 98V46H98A46 46 0 0 0 98 -46Z" stroke="#FFFFFF" stroke-width="20"/></g></g></g>
+<g fill="none" stroke="#FFFFFF" stroke-width="7"><path d="M0 0H16.8M8.4 0V28" transform="translate(229 380)"/><path d="M0 28V27.9" transform="translate(252.6 380)"/><path d="M16.8 4.7A10.3 14 0 1 0 16.8 23.3" transform="translate(259.4 380)"/><path d="M0 28V27.9" transform="translate(283 380)"/></g>
+<g fill="none" stroke="#FFFFFF" stroke-width="7"><path d="M0 0L9.3 28L18.7 0" transform="translate(181 428)"/><path d="M0 28L9.3 0L18.7 28M3.7 17.5H14.9" transform="translate(209.9 428)"/><path d="M0 0V28H11.2" transform="translate(238.8 428)"/><path d="M0 0V28M0 -10.5V-10.6" transform="translate(260.2 428)"/><path d="M0 0V28H11.2" transform="translate(270.4 428)"/><path d="M0 0V28M0 -10.5V-10.6" transform="translate(291.9 428)"/><path d="M16.8 4.7A10.3 14 0 1 0 18.7 16.3H11.2M4.7 -11.7C7.5 -7 13.1 -7 15.9 -11.7" transform="translate(302.1 428)"/><path d="M0 0V28M0 -10.5V-10.6" transform="translate(331 428)"/></g>
+</g></svg>

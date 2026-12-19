@@ -1430,10 +1430,12 @@ non-commercially.**
       Rivers State logo.
     - Moldova's Law 230/2022 art. 8(c) frees the districts' arms and flags.
     - Cameroon's Law 2000/011 s. 3(4)(c) frees the regional emblems.
+    - Cambodia's Law on Copyright of 2003 art. 10 leaves official orders unprotected; we read the provincial seals they
+      set as free (ruled 2026-12-19 by Jens Nordmark (@nordmarj)).
   - **A free re-interpretation of a pictorial device is no free file.** There is no "too simple to copyright"
     route.
   - The Turkish governorships' shared terms forbid copying, so their logos are redrawn where FOTW has no
-    drawing.
+    drawing of the logo in use (ruled 2026-12-19 by Jens Nordmark (@nordmarj)).
 - <a id="redraws"></a>**Our own redraws** (ruled 2026-10-23 by Jens Nordmark (@nordmarj)):
   - **Licence and credit**: hand-written SVG under CC0, credited "drawn by World in Flashcards Map Renderer".
     Each carries a recipe: the design source and its cite, the colours, the simplifications and the lettering.
@@ -2269,4 +2271,5 @@ field the cell is about tells you which one applies.
 | 2026-12-15 | [second level](#second-level): Italy's provinces, the Philippines' provinces, Bangladesh's districts, Morocco's provinces and prefectures; several capitals named; independent cities as grey gaps; the gonfalone as a second flag; Wikipedia's list of current flags as a compiler's listing |
 | 2026-12-16 | [second level](#second-level): the notes of Western Sahara provinces split by the wall; Laayoune spelt as its articles now are |
 | 2026-12-17 | [second level](#second-level): a Moroccan card's language where only its capital has a Tifinagh half; the Philippine provinces' native names from their Tagalog articles; [part rings](#part-rings) cut by the map's edge; [a currency's name origin](#currency-origin); [a country-level card's currency from its own article](#currency-own-article), currencies without a code, Tristan da Cunha's sterling |
+| 2026-12-19 | [licences](#licence-ruling): the provincial seals Cambodia sets by official order read as free; the Turkish governorships' logos redrawn where FOTW has no drawing of the logo in use |
 | 2026-12-19 | [the sea tint left off](#tint-background) where it would be a background colour |

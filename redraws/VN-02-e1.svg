@@ -1,24 +1,12 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!-- VN-02 Lao Cai, emblem1: the province's logo redrawn - a thin blue ring on a white disc holding a
-     blue mountain triangle; cut into it a thick blue letter-C opening to the right inside a white
-     crescent, double rail lines running through the C and out of its mouth, and a white band along
-     the triangle's foot carrying two blue rails. The stylised lettering of the province's name under the triangle is left out
-     (it names the region); its place is left blank. One colour, slate blue #3d558a, on white.
-     Drawn by World in Flashcards Map Renderer, CC0. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <circle cx="256" cy="256" r="250" fill="#ffffff" stroke="#3d558a" stroke-width="6"/>
-  <clipPath id="tri"><path d="M256 32 L446 336 H66 Z"/></clipPath>
-  <g clip-path="url(#tri)">
-    <path d="M256 32 L446 336 H66 Z" fill="#3d558a"/>
-    <!-- the white band wrapping the C, running on along the foot; the C's open mouth -->
-    <path d="M400 120 L326 144 A88 88 0 0 0 185 237 C176 250 155 258 120 261 V291 H362 C376 291 384 282 388 266 L400 266 Z" fill="#ffffff"/>
-    <rect x="270" y="181" width="190" height="52" fill="#ffffff"/>
-    <!-- the blue C: a thick ring open to the right, its arms reaching the triangle's edge -->
-    <path d="M450 146 H270 A57 57 0 0 0 270 260 H450 V233 H270 A26 26 0 0 1 270 181 H450 Z" fill="#3d558a"/>
-    <!-- rails: white across the C's wall, blue across its hole and mouth -->
-    <path d="M178 194 H252 M178 201 H252" stroke="#ffffff" stroke-width="3"/>
-    <path d="M244 194 C268 194 272 211 296 212.5 H450 M244 201 C262 201 268 219 296 220.5 H450" fill="none" stroke="#3d558a" stroke-width="3.5"/>
-    <!-- the two rails in the band along the foot, turning up at its end -->
-    <path d="M132 274.5 H350 C362 274.5 368 268 370 260 M126 283.5 H354 C374 283.5 380 274 383 260" fill="none" stroke="#3d558a" stroke-width="4.5"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><clipPath id="c"><path d="M256 62L454 388L58 388Z"/></clipPath></defs><g stroke="#1E2B47" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="256" cy="256" r="236" fill="#FFFFFF"/>
+<path d="M256 62L454 388L58 388Z" fill="#4468B8"/>
+<g clip-path="url(#c)">
+<path d="M520 162H300C262 130 224 146 204 184L122 326C114 340 120 350 134 350H520Z" fill="#FFFFFF"/>
+<path d="M520 198H286C214 198 214 290 286 290H520" fill="none" stroke="#1E2B47" stroke-width="48"/><path d="M520 198H286C214 198 214 290 286 290H520" fill="none" stroke="#4468B8" stroke-width="32"/>
+<path d="M168 244H206M284 238C308 238 308 246 330 246H520" fill="none" stroke="#4468B8" stroke-width="8"/>
+<path d="M146 332H372C392 332 402 326 408 310" fill="none" stroke="#4468B8" stroke-width="8"/>
+</g>
+<path d="M256 62L454 388L58 388Z" fill="none"/>
+<path d="M256 20A236 236 0 1 1 256 492A236 236 0 1 1 256 20Z" fill="none" stroke="#1E2B47" stroke-width="24"/><path d="M256 20A236 236 0 1 1 256 492A236 236 0 1 1 256 20Z" fill="none" stroke="#4468B8" stroke-width="8"/>
+</g></svg>

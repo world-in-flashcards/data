@@ -1,49 +1,31 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!-- VN-59 Ca Mau, emblem1: the province's logo redrawn - two green rings round a sky-blue disc; the
-     province's map in white under green mainland at the top, its east coast a broad green band that
-     sweeps down and hooks round the pale glow at the cape; small white clouds, a yellow sun, blue and
-     white waves at the foot with a leaping fish. Gradients flattened. The province's name in green on
-     the map is left out (it names the region). Colours: green #18a048, sky #78c4e4, glow #d4eef8,
-     wave blues #1e5aa8 / #3c8ccc, sun #f4b400, white. Drawn by World in Flashcards Map Renderer, CC0. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <g transform="translate(-52.9 -52.9) scale(1.179)">
-    <circle cx="262" cy="262" r="212" fill="#18a048"/>
-    <circle cx="262" cy="262" r="201.5" fill="#ffffff"/>
-    <circle cx="262" cy="262" r="188.5" fill="#18a048"/>
-    <clipPath id="disc"><circle cx="262" cy="262" r="180.5"/></clipPath>
-    <g clip-path="url(#disc)">
-      <rect x="60" y="60" width="404" height="404" fill="#78c4e4"/>
-      <circle cx="300" cy="280" r="110" fill="#94d0ea"/>
-      <!-- the mainland to the north -->
-      <path d="M200 60 H470 V200 L398 186 L400 166 L360 160 L345 148 L340 126 L305 118 L290 120 L278 134 L250 138 L230 130 L212 132 L200 140 Z" fill="#18a048"/>
-      <!-- the glow inside the cape's hook -->
-      <circle cx="180" cy="290" r="26" fill="#d4eef8"/>
-      <!-- the province, white -->
-      <path d="M200 140 L212 132 L230 130 L250 138 L278 134 L290 120 L305 118 L340 126 L345 148 L360 160 L400 166
-               L398 178 L390 186 L378 196 L352 212 L330 232 L314 258 L298 282 L276 298 L254 306 L236 318 L210 326
-               L186 324 L174 318 L180 306 L188 296 L186 288 L198 280 L200 260 Z" fill="#ffffff"/>
-      <path d="M182 157 H202 M190 150 V160" stroke="#18a048" stroke-width="3"/>
-      <!-- the east coast: a broad green band hooking round the cape -->
-      <path d="M415 200 C380 204 352 216 334 236 C318 254 310 280 290 296 C272 310 258 318 240 326
-               C214 336 180 336 160 322 C140 306 138 280 150 266 C160 254 172 252 186 254"
-            fill="none" stroke="#18a048" stroke-width="13" stroke-linecap="round"/>
-      <!-- clouds -->
-      <g fill="#ffffff" stroke="#3c8ccc" stroke-width="1">
-        <path d="M114 232 C116 226 124 224 128 228 C132 223 140 224 142 230 C146 230 148 232 148 234 H114 Z"/>
-        <path d="M204 354 C206 348 214 346 218 350 C224 344 234 346 236 352 C242 351 248 353 250 356 H204 Z"/>
-      </g>
-      <path d="M110 238 H150 M200 360 H252 M225 354 V340" stroke="#18a048" stroke-width="1.5"/>
-      <!-- the sun -->
-      <path d="M372 250 V246 M372 274 V278 M360 262 H356 M384 262 H388 M364 254 L361 251 M380 254 L383 251 M364 270 L361 273 M380 270 L383 273" stroke="#f4b400" stroke-width="1.5"/>
-      <circle cx="372" cy="262" r="7" fill="#f4b400"/>
-      <!-- the waves at the foot -->
-      <path d="M90 322 C104 318 116 326 124 340 C134 356 150 364 176 366 C220 368 280 372 330 380 C370 386 410 386 450 380 V470 H60 V330 Z" fill="#3c8ccc"/>
-      <path d="M60 350 C80 342 100 350 112 364 C126 380 156 388 196 390 C250 392 320 396 380 402 C410 404 440 402 470 398 V470 H60 Z" fill="#ffffff"/>
-      <path d="M60 356 C80 350 98 358 110 372 C126 390 158 398 198 400 C252 402 320 406 380 412 C412 414 440 412 470 408 V470 H60 Z" fill="#1e5aa8"/>
-      <path d="M60 392 C110 404 170 414 240 418 C310 422 380 424 470 420" fill="none" stroke="#ffffff" stroke-width="5"/>
-      <!-- the leaping fish -->
-      <path d="M314 384 C316 372 324 362 336 362 C332 366 330 372 330 376 C336 372 344 372 348 376 C340 378 334 384 330 390 Z" fill="#1e5aa8" stroke="#ffffff" stroke-width="1.5"/>
-      <path d="M324 362 C328 356 336 354 342 358" fill="none" stroke="#1e5aa8" stroke-width="2.5"/>
-    </g>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><clipPath id="c"><path d="M256 68A188 188 0 1 1 256 444A188 188 0 1 1 256 68Z"/></clipPath></defs><g stroke="#1E2B47" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="256" cy="256" r="246" fill="#35A455"/>
+<circle cx="256" cy="256" r="226" fill="#FFFFFF"/>
+<circle cx="256" cy="256" r="204" fill="#35A455"/>
+<circle cx="256" cy="256" r="188" fill="#A9DCF2"/>
+<g clip-path="url(#c)">
+<path d="M198 40V220L470 226V40Z" fill="#35A455"/>
+<path d="M196 226C120 226 120 340 214 338C300 336 320 270 350 240C376 214 410 206 460 200" fill="none" stroke="#1E2B47" stroke-width="34"/><path d="M196 226C120 226 120 340 214 338C300 336 320 270 350 240C376 214 410 206 460 200" fill="none" stroke="#35A455" stroke-width="18"/>
+<circle cx="184" cy="284" r="40" fill="#FFFFFF"/>
+<path d="M204 128C209.3 109 222.3 115 232 116C241.7 117 252 128.3 262 134C272 139.7 286 154.3 292 150C298 145.7 288.3 114.7 298 108C307.7 101.3 339.7 103 350 110C360.3 117 348.3 141.7 360 150C371.7 158.3 409.3 153.3 420 160C430.7 166.7 434 179.7 424 190C414 200.3 377 210 360 222C343 234 334 248 322 262C310 276 301.7 295.7 288 306C274.3 316.3 255.3 322.7 240 324C224.7 325.3 201 320.7 196 314C191 307.3 209.3 298 210 284C210.7 270 201 256 200 230C199 204 198.7 147 204 128Z" fill="#FFFFFF"/>
+<path d="M196 262V116" fill="none" stroke="#1E2B47" stroke-width="24"/><path d="M196 262V116" fill="none" stroke="#35A455" stroke-width="8"/>
+<path d="M176 134H196M176 158H196" fill="none" stroke="#1E2B47" stroke-width="10"/>
+<path d="M0 -25V-31" stroke="#FFC933" stroke-width="8" transform="translate(396 280) rotate(0)"/>
+<path d="M0 -25V-31" stroke="#FFC933" stroke-width="8" transform="translate(396 280) rotate(45)"/>
+<path d="M0 -25V-31" stroke="#FFC933" stroke-width="8" transform="translate(396 280) rotate(90)"/>
+<path d="M0 -25V-31" stroke="#FFC933" stroke-width="8" transform="translate(396 280) rotate(135)"/>
+<path d="M0 -25V-31" stroke="#FFC933" stroke-width="8" transform="translate(396 280) rotate(180)"/>
+<path d="M0 -25V-31" stroke="#FFC933" stroke-width="8" transform="translate(396 280) rotate(225)"/>
+<path d="M0 -25V-31" stroke="#FFC933" stroke-width="8" transform="translate(396 280) rotate(270)"/>
+<path d="M0 -25V-31" stroke="#FFC933" stroke-width="8" transform="translate(396 280) rotate(315)"/>
+<circle cx="396" cy="280" r="16" fill="#FFC933"/>
+<g transform="translate(116 214)"><path d="M-30 4C-22 -8 -14 -4 -8 -12C2 -24 12 -8 30 4Z" fill="#35A455"/><path d="M-36 4H36M-22 16H22" fill="none" stroke="#1E2B47" stroke-width="8"/></g>
+<g transform="translate(246 372)"><path d="M-30 4C-22 -8 -14 -4 -8 -12C2 -24 12 -8 30 4Z" fill="#35A455"/><path d="M-36 4H36M-22 16H22" fill="none" stroke="#1E2B47" stroke-width="8"/></g>
+<path d="M374 352C372 326 336 326 330 350M382 354C384 308 330 306 316 336" fill="none" stroke="#1E2B47" stroke-width="7"/>
+<path d="M322 412L376 350L386 364L394 412Z" fill="#3F8FCB"/>
+<circle cx="370" cy="378" r="5" fill="#FFFFFF" stroke="none"/>
+<path d="M40 344C84 322 112 330 138 358C182 404 246 404 312 406C372 408 420 400 470 376V480H40Z" fill="#3F8FCB"/>
+<path d="M66 366C112 426 196 418 262 432S384 438 444 412" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+</g>
+<circle cx="256" cy="256" r="188" fill="none"/>
+</g></svg>

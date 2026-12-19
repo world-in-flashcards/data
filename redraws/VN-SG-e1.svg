@@ -1,20 +1,22 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!-- VN-SG Ho Chi Minh City, emblem1: the city's logo redrawn - a broad red ring sweeping round from a
-     pointed end at the upper right; inside it a red star-like lotus with curling points and a yellow
-     shadow, hollowed by a white disc holding the red City Hall (People's Committee building) with its
-     spire, gabled roof and two rows of windows; a red pennant with a yellow star running out to the
-     right. The city's name under the building is left out (it names the region).
-     Colours: red #d80024, yellow #f0d800, white. Transparent ground. Drawn by World in Flashcards Map Renderer, CC0. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 517 512" width="517" height="512">
-<circle cx="258" cy="258" r="240" fill="#ffffff"/>
-<path d="M496.1 166.6 A255 255 0 1 0 511.6 284.7 L481.8 281.5 A225 225 0 1 1 430.4 113.4 C450.4 127.4 490.1 150.6 496.1 166.6 Z" fill="#d80024"/>
-<path d="M27 260 L145 232 L100 117 L233 143 L273 83 L307 160 L340 250 L330 330 L400 338 C340 352 260 356 200 346 C140 334 80 300 27 260 Z" fill="#f0d800" transform="translate(-14 8) translate(270 260) scale(1.06) translate(-270 -260)"/>
-<path d="M27 260 L145 232 L100 117 L233 143 L273 83 L307 160 L340 250 L330 330 L400 338 C340 352 260 356 200 346 C140 334 80 300 27 260 Z" fill="#d80024"/>
-<circle cx="268" cy="252" r="108" fill="#ffffff"/>
-<path d="M378 262 L500 254 L497 282 C468 302 436 324 400 338 L360 344 C356 320 360 292 378 262 Z" fill="#d80024"/>
-<path d="M210 346 C270 350 330 346 400 338 L392 346 C330 354 268 356 210 352 Z" fill="#d80024"/>
-<path d="M445.8 273.8 L455.7 288.7 L473.1 284.6 L462.0 298.6 L471.2 314.0 L454.5 307.7 L442.8 321.2 L443.5 303.3 L427.1 296.4 L444.3 291.6 Z" fill="#f0d800"/>
-<g fill="#d80024"><path d="M263 196 L266 196 L267 222 H262 Z"/><path d="M160 254 L176 238 L210 222 L322 226 L356 240 L374 256 C366 252 360 252 356 254 H176 C172 252 166 252 160 254 Z"/><path d="M210 222 L226 236 L196 236 Z" fill="#ffffff"/><rect x="216" y="262" width="164" height="72"/></g>
-<g fill="#ffffff"><rect x="222.0" y="268" width="6" height="18"/><path d="M221.0 330 V302 C221.0 296 230.0 296 230.0 302 V330 Z"/><rect x="237.6" y="268" width="6" height="18"/><path d="M236.6 330 V302 C236.6 296 245.6 296 245.6 302 V330 Z"/><rect x="253.2" y="268" width="6" height="18"/><path d="M252.2 330 V302 C252.2 296 261.2 296 261.2 302 V330 Z"/><rect x="268.8" y="268" width="6" height="18"/><path d="M267.8 330 V302 C267.8 296 276.8 296 276.8 302 V330 Z"/><rect x="284.4" y="268" width="6" height="18"/><path d="M283.4 330 V302 C283.4 296 292.4 296 292.4 302 V330 Z"/><rect x="300.0" y="268" width="6" height="18"/><path d="M299.0 330 V302 C299.0 296 308.0 296 308.0 302 V330 Z"/><rect x="315.6" y="268" width="6" height="18"/><path d="M314.6 330 V302 C314.6 296 323.6 296 323.6 302 V330 Z"/><rect x="331.2" y="268" width="6" height="18"/><path d="M330.2 330 V302 C330.2 296 339.2 296 339.2 302 V330 Z"/><rect x="346.8" y="268" width="6" height="18"/><path d="M345.8 330 V302 C345.8 296 354.8 296 354.8 302 V330 Z"/><rect x="362.4" y="268" width="6" height="18"/><path d="M361.4 330 V302 C361.4 296 370.4 296 370.4 302 V330 Z"/></g>
-<path d="M206 228 L226 244 H188 Z" fill="none" stroke="#ffffff" stroke-width="2.5"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><g stroke="#1E2B47" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="256" cy="256" r="244" fill="#FFFFFF" stroke="none"/>
+<path d="M484 170C448 70 360 10 256 10C120 10 10 120 10 256S120 502 256 502C390 502 490 400 500 262C470 250 440 256 400 262C430 300 420 350 390 390C356 434 310 458 250 458C136 458 48 370 48 256S140 50 256 50C350 50 430 92 484 170Z" fill="#D8322F"/>
+<path d="M62 264C100 238 130 232 146 236C122 200 110 160 106 116C154 112 192 122 226 142C232 118 252 96 278 78C304 104 314 136 312 170C280 190 230 300 420 330C390 366 330 380 256 378C170 376 100 330 62 264Z" fill="#FFC933"/>
+<path d="M100 264C130 250 150 250 168 252C146 214 136 176 134 142C168 140 204 148 236 166C242 144 256 126 276 112C290 130 294 150 292 172C240 180 230 290 300 314C350 320 380 290 404 262C440 250 470 250 498 260C490 300 470 330 432 344C370 366 290 366 230 352C160 336 118 306 100 264Z" fill="#D8322F"/>
+<circle cx="266" cy="254" r="92" fill="#FFFFFF"/>
+<rect x="196" y="246" width="190" height="34" fill="#FFFFFF"/>
+<rect x="196" y="280" width="190" height="40" fill="#FFFFFF"/>
+<rect x="208" y="254" width="20" height="22" fill="#D8322F" stroke="none"/>
+<path d="M208 318V298A10 10 0 0 1 228 298V318Z" fill="#D8322F" stroke="none"/>
+<rect x="244" y="254" width="20" height="22" fill="#D8322F" stroke="none"/>
+<path d="M244 318V298A10 10 0 0 1 264 298V318Z" fill="#D8322F" stroke="none"/>
+<rect x="280" y="254" width="20" height="22" fill="#D8322F" stroke="none"/>
+<path d="M280 318V298A10 10 0 0 1 300 298V318Z" fill="#D8322F" stroke="none"/>
+<rect x="316" y="254" width="20" height="22" fill="#D8322F" stroke="none"/>
+<path d="M316 318V298A10 10 0 0 1 336 298V318Z" fill="#D8322F" stroke="none"/>
+<rect x="352" y="254" width="20" height="22" fill="#D8322F" stroke="none"/>
+<path d="M352 318V298A10 10 0 0 1 372 298V318Z" fill="#D8322F" stroke="none"/>
+<path d="M172 248C196 244 210 226 222 212H358C370 226 386 244 410 248Z" fill="#D8322F"/>
+<path d="M290 210V186" fill="none" stroke="#1E2B47" stroke-width="8"/>
+<path d="M443.8 270.3L454.3 288.1L475 286.8L461.3 302.3L468.8 321.6L449.9 313.4L433.9 326.5L435.9 305.9L418.5 294.8L438.6 290.3Z" fill="#FFC933" stroke="none"/>
+</g></svg>
