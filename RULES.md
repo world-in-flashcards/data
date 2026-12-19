@@ -962,6 +962,9 @@ native name, chosen in `audio.tsv`.
   - **The exception is a script written without its vowels** (Arabic, Persian, Dari, Urdu, Pashto, Hebrew,
     Sindhi, Kurdish, Kashmiri, in an Arabic or Hebrew script). There, only a recording that Wikidata ties to
     the card's own item counts.
+  - A French recording is joined whatever the case of its title: `toumodi` says Toumodi (ruled 2026-12-19 by Jens
+    Nordmark (@nordmarj)). It is refused where the lower-case word may be another word, as `buta` is.
+  - Two cards with the same capital play the same recording (ruled 2026-12-19 by Jens Nordmark (@nordmarj)).
 - **Refused**: a recording over 10 s, one with no MP3 transcode, and four recordings in the wrong language.
 - **Order of choice**:
   1. tied to the item before spelling-only;
@@ -1713,6 +1716,12 @@ a threshold worked out when the map is drawn.**
     language rule says (ruled 2026-12-17 by Jens Nordmark (@nordmarj)).
   - No Moroccan province shows a flag. Arms ship only where they match the government's page of the units' arms,
     archived in 2004, which counts as use (ruled 2026-12-15 by Jens Nordmark (@nordmarj)).
+  - Côte d'Ivoire's tier is its 31 regions, each with an elected council (ruled 2026-12-15 by Jens Nordmark
+    (@nordmarj)). ISO 3166-2 dropped the regions' codes in 2015, so they are keyed provisionally `CI-R03` to
+    `CI-R33`, by the numbers of OCHA's codes. Abidjan and Yamoussoukro hold no region and are grey gaps with a
+    heavy edge. The district cards stay, though a decree of 2026-01-07 abolished the districts; their notes say so.
+  - An Ivorian region's native name carries the type word only where its English title does: `Région de la Nawa`,
+    but `Gbêkê` (ruled 2026-12-19 by Jens Nordmark (@nordmarj)).
 - <a id="repairs"></a>**Repairs are keyed on the defect, never on a region.** Each is guarded by a point from an
   independent source, and stops applying once the dataset is fixed. Examples:
   - Malta's MT-61/MT-63 swapped in geoBoundaries.
@@ -2269,7 +2278,9 @@ field the cell is about tells you which one applies.
 | 2026-12-09 | [second level](#second-level): first-level borders drawn heavier on the tier's maps where the tier nests, replacing the rule of 2026-12-08 |
 | 2026-12-14 | [second level](#second-level): Bosnia and Herzegovina's ten cantons; the two-form native names; the symbols in use |
 | 2026-12-15 | [second level](#second-level): Italy's provinces, the Philippines' provinces, Bangladesh's districts, Morocco's provinces and prefectures; several capitals named; independent cities as grey gaps; the gonfalone as a second flag; Wikipedia's list of current flags as a compiler's listing |
+| 2026-12-15 | [second level](#second-level): Côte d'Ivoire's regions |
 | 2026-12-16 | [second level](#second-level): the notes of Western Sahara provinces split by the wall; Laayoune spelt as its articles now are |
 | 2026-12-17 | [second level](#second-level): a Moroccan card's language where only its capital has a Tifinagh half; the Philippine provinces' native names from their Tagalog articles; [part rings](#part-rings) cut by the map's edge; [a currency's name origin](#currency-origin); [a country-level card's currency from its own article](#currency-own-article), currencies without a code, Tristan da Cunha's sterling |
 | 2026-12-19 | [licences](#licence-ruling): the provincial seals Cambodia sets by official order read as free; the Turkish governorships' logos redrawn where FOTW has no drawing of the logo in use |
 | 2026-12-19 | [the sea tint left off](#tint-background) where it would be a background colour |
+| 2026-12-19 | [recordings](#audio-rule): French titles joined whatever their case, one recording for a shared capital; [second level](#second-level): the type word in an Ivorian region's native name |
