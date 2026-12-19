@@ -1787,6 +1787,10 @@ a threshold worked out when the map is drawn.**
   - <a id="subdivision-zones"></a>**A subdivision card tints its nation's whole sea zones or none**, never a
     share of them. The one listed exception is Oecusse (`TL-OE`), whose own outlying zone is tinted on its card
     (ruled 2026-10-16 by Jens Nordmark (@nordmarj)).
+  - <a id="tint-background"></a>**The tint is never a background colour**: where the tinted waters take more than
+    70% of the main map's edge, the main map is drawn without the tint (ruled 2026-12-19 by Jens Nordmark
+    (@nordmarj)). The zone's outline is then hardly seen, and the tint shows nothing. `sea_tint_cards.tsv` lists the
+    cards. The maritime borders stay.
 - **A contested or joint sea is tinted on the card that holds it**, as on land (ruled 2026-11-12 by Jens
   Nordmark (@nordmarj)). `disputed_seas.tsv` names each zone's holder. Where no one state holds it (the South
   China Sea), no card tints it.
@@ -2265,3 +2269,4 @@ field the cell is about tells you which one applies.
 | 2026-12-15 | [second level](#second-level): Italy's provinces, the Philippines' provinces, Bangladesh's districts, Morocco's provinces and prefectures; several capitals named; independent cities as grey gaps; the gonfalone as a second flag; Wikipedia's list of current flags as a compiler's listing |
 | 2026-12-16 | [second level](#second-level): the notes of Western Sahara provinces split by the wall; Laayoune spelt as its articles now are |
 | 2026-12-17 | [second level](#second-level): a Moroccan card's language where only its capital has a Tifinagh half; the Philippine provinces' native names from their Tagalog articles; [part rings](#part-rings) cut by the map's edge; [a currency's name origin](#currency-origin); [a country-level card's currency from its own article](#currency-own-article), currencies without a code, Tristan da Cunha's sterling |
+| 2026-12-19 | [the sea tint left off](#tint-background) where it would be a background colour |
