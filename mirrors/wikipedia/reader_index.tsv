@@ -693,7 +693,7 @@ XNI	reader	en	Null Island	40678171	1383317012	en/40678171.json	Null Island easte
 	reader	en	Quartier-Militaire	11039987	1376580284	en/11039987.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		
 	reader	en	Saint Philip	511949	1333931717	en/511949.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored	São Filipe	
 	reader	en	Saint-Aubin	675256	1180298676	en/675256.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored	Saint Aubin	
-	reader	en	Saint Helena	26945	1386775363	en/26945.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		
+	reader	en	Saint Helena	26945	1386775363	en/26945.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		cited
 	reader	en	Saint Peter Parish	1580487	1121713129	en/1580487.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		
 	reader	en	Sal	1636268	1366456504	en/1636268.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		
 	reader	en	Santa Cruz	89788	1383921659	en/89788.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		
@@ -3790,3 +3790,5 @@ CI-R12	reader	fr	Sassandra	316212	242133942	fr/316212.json	cited in the tables	s
 CI-R04	reader	fr	Touba (Côte d'Ivoire)	496963	242136129	fr/496963.json	cited in the tables	stored		cited
 CI-R17	reader	fr	Katiola	66095	242039144	fr/66095.json	cited in the tables	stored		cited
 CI-R03	reader	fr	Agboville	710548	241881642	fr/710548.json	cited in the tables	stored		cited
+SH-HL SH-AC BQ-BO BQ-SA BQ-SE SH-TA	reader	en	List of circulating currencies	1315426	1386079884	en/1315426.json	which subdivisions the list of circulating currencies treats as places of their own, and their currencies	stored		cited
+SH-HL SH-AC BQ-BO BQ-SA BQ-SE SH-TA	reader	en	Ascension Island	18962604	1391200938	en/18962604.json	which subdivisions the list of circulating currencies treats as places of their own, and their currencies	stored		cited
