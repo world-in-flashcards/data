@@ -1068,9 +1068,19 @@ registry assigns to the unit itself.**
     (DZD) / Mauritanian ouguiya (MRU)`, not the de jure Sahrawi peseta.
   - **A currency with no ISO 4217 code is written by its English Wikipedia article title alone**, on the card it
     was ruled for: Transnistria `Transnistrian ruble`, Somaliland `Somaliland shilling`.
+  - Akrotiri and Dhekelia `Euro (EUR)`, read the same way (2026-12-21).
+  - **A country-level card with no permanent inhabitants takes no currency from its article** (ruled 2026-12-21
+    by Jens Nordmark (@nordmarj)): the Antarctic claims stay `-`, though the articles of Adélie Land, the British
+    and Australian Antarctic Territories and the Ross Dependency name the currency of the state that claims them.
 - **A subdivision takes a currency of its own only where it differs from its country card's** (ruled 2026-12-17
   by Jens Nordmark (@nordmarj)): Tristan da Cunha `Pound sterling (GBP)`, where the Saint Helena pound of its
   territory's card does not circulate.
+- **A subdivision that the English Wikipedia's List of circulating currencies treats as a place of its own takes
+  the currencies listed for it there, in that order, even where they are its country card's** (ruled 2026-12-21 by
+  Jens Nordmark (@nordmarj)): Saint Helena `Saint Helena pound (SHP) / Pound sterling (GBP)`, Ascension Island
+  `Saint Helena pound (SHP)`, and Bonaire, Saba and Sint Eustatius `United States dollar (USD)`. A place named only
+  in brackets after its country, as Åland after Finland, is not listed as a place of its own. Every other
+  subdivision follows the rule above.
 - **The currency card** (ruled 2026-12-06 by Jens Nordmark (@nordmarj)): one card type of the Region note type,
   `place -> currency`, appended after the domain cards so no card's ord moves; 246 cards on 2026-12-06, one per
   filled `currency` cell (country cards only; seven with several currencies, all written on the back).
