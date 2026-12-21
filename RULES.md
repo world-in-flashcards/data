@@ -236,7 +236,7 @@ only a map and a name gives one card.
 ### The naming policy
 
 Settled 2026-09-07, with later rulings below. No source wins by rule: a disagreement is settled per value, in
-`notes.tsv`.
+`regions.tsv`.
 
 <a id="title-rule"></a>
 #### The English name: the title rule
@@ -302,7 +302,7 @@ Conventions of 2026-09-15, as amended since.
 - <a id="several-native-names"></a>**Where a dataset stores several native names in one cell, the card's seed
   takes the first**, unless the country or code is listed: Armenia's Armenian, Korea's Hangul, China's
   Simplified (the second), Heilongjiang's first, its cell being Simplified-first (2026-09-11). A cell in
-  `notes.tsv` wins over the seed.
+  `regions.tsv` wins over the seed.
 - <a id="short-form"></a>**The short-form convention** (2026-09-15; **overturned in part on 2026-10-01**). A
   native name used to be written without its type word (`Шумен`, not `Област Шумен`). It still is, wherever
   `placeEng` carries no type word. Where `placeEng` carries one, [the type-word rule](#type-word-rule) now
@@ -747,7 +747,7 @@ Ruled 2026-09-15, with the later rulings marked.
 ### The capital's coordinate: rule R1
 
 Ruled 2026-10-19 by Jens Nordmark (@nordmarj). `capital_points.tsv` holds R1's choice for each city.
-`capitalCoord` in `notes.tsv` holds the decided value, as `lat, lon` to six decimals.
+`capitalCoord` in `regions.tsv` holds the decided value, as `lat, lon` to six decimals.
 
 - **Only a point that names the capital counts.** Its name folds to the city's name, or is a near-spelling of
   it, or the point lies within 5 km of a point that does. Two sources agreeing on another place never count.
@@ -1744,7 +1744,7 @@ a threshold worked out when the map is drawn.**
 - <a id="repair-undoes-defect"></a>**A repair undoes only its defect** (2026-09-07): a truncated name is extended
   to its full form as the dataset spells it, a misspelt type word corrected and nothing else, a separator made
   the column's own. Where another authority spells the name differently, that is a naming decision for
-  `notes.tsv`, not for the repair.
+  `regions.tsv`, not for the repair.
 - <a id="physical-feature"></a>**A physical feature is not a unit** (2026-09-07): a dataset's first-level row
   typed as one (GADM's water body, Lake Ohrid) gets no card, keyed on the type, never a name. A national park
   that tiles its country's territory (Northeast Greenland) is a unit and stays.

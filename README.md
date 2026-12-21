@@ -19,7 +19,7 @@ edited by hand), **generated** (written by a generator tool from the project's o
 
 | file | kind | holds |
 |---|---|---|
-| `notes.tsv` | decided | each card's hand-entered fields (English and native names, capital, IPA, captions, languages, status, category, codes, currency, calling code, domain, capital coordinates) and `#why`, the reason for each value |
+| `regions.tsv` (named `notes.tsv` until 2026-12-21) | decided | each card's hand-entered fields (English and native names, capital, IPA, captions, languages, status, category, codes, currency, calling code, domain, capital coordinates) and `#why`, the reason for each value |
 | `entities.tsv` | decided | the stable identity of every card: project key, code, the note GUID Anki uses, live or defunct |
 | `code_history.tsv` | decided | every card code ever changed: old and new code, date, reason, ruling, evidence |
 | `gadm_iso.tsv` | decided | which GADM unit each ISO-keyed card is drawn from, and the basis for the key (identifiers only) |
