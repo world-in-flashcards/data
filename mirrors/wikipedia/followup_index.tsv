@@ -6381,33 +6381,123 @@ YE-SU	capital	ar	حديبو	1482076	78083568	ar/1482076.json	sitelink of Q101591
 YE-SU	capital	en	Hadibu	3967456	1377370170	en/3967456.json	sitelink of Q1015916: capital (P36) of Q15728745	stored	cited
 YE-TA	capital	ar	تعز	221338	78505230	ar/221338.json	sitelink of Q466216: capital (P36) of Q388330	stored	
 YE-TA	capital	en	Taiz	545270	1387962703	en/545270.json	sitelink of Q466216: capital (P36) of Q388330	stored	
+ZA-BUF ZA-DC12	capital	af	Oos-Londen	240	3401077	af/240.json	sitelink of Q209537: capital (P36) of Q1002006 | sitelink of Q209537: capital (P36) of Q455705	stored	
+ZA-BUF ZA-DC12	capital	en	East London, South Africa	313635	1391170317	en/313635.json	sitelink of Q209537: capital (P36) of Q1002006 | sitelink of Q209537: capital (P36) of Q455705	stored	cited
+ZA-CPT ZA-WC	capital	af	Kaapstad	167	3392910	af/167.json	sitelink of Q5465: capital (P36) of Q1185115 | sitelink of Q5465: capital (P36) of Q127167	stored	cited
+ZA-CPT ZA-WC ZAF	capital	en	Cape Town	6653	1392794963	en/6653.json	sitelink of Q5465: capital (P36) of Q1185115 | sitelink of Q5465: capital (P36) of Q127167 | sitelink of Q5465: capital (P36) of Q258	stored	cited
+ZA-CPT ZA-WC ZAF	capital	xh	IKapa	2345	41637	xh/2345.json	sitelink of Q5465: capital (P36) of Q1185115 | sitelink of Q5465: capital (P36) of Q127167 | sitelink of Q5465: capital (P36) of Q258	stored	
+ZA-DC1	capital	af	Moorreesburg	16324	3233691	af/16324.json	sitelink of Q1003332: capital (P36) of Q2562901	stored	cited
+ZA-DC1	capital	en	Moorreesburg	11592776	1379567335	en/11592776.json	sitelink of Q1003332: capital (P36) of Q2562901	stored	cited
+ZA-DC10 ZA-NMA	capital	af	Gqeberha	260	3394211	af/260.json	sitelink of Q125434: capital (P36) of Q1024985 | sitelink of Q125434: capital (P36) of Q1856565	stored	cited
+ZA-DC10 ZA-NMA	capital	en	Gqeberha	2013184	1392798537	en/2013184.json	sitelink of Q125434: capital (P36) of Q1024985 | sitelink of Q125434: capital (P36) of Q1856565	stored	cited
+ZA-DC13	capital	af	Komani	10732	3401202	af/10732.json	sitelink of Q610600: capital (P36) of Q1077283	stored	cited
+ZA-DC13	capital	en	Queenstown, South Africa	2273634	1376580619	en/2273634.json	sitelink of Q610600: capital (P36) of Q1077283	stored	cited
+ZA-DC14	capital	af	Barkly-Oos	21374	3401500	af/21374.json	sitelink of Q808291: capital (P36) of Q654849	stored	
+ZA-DC14	capital	en	Ekhephini	3920476	1376039084	en/3920476.json	sitelink of Q808291: capital (P36) of Q654849	stored	cited
+ZA-DC15	capital	af	Mthatha	23503	3288763	af/23503.json	sitelink of Q1020914: capital (P36) of Q2007299	stored	cited
+ZA-DC15	capital	en	Mthatha	2659528	1392482246	en/2659528.json	sitelink of Q1020914: capital (P36) of Q2007299	stored	cited
+ZA-DC16	capital	af	Trompsburg	15558	2064175	af/15558.json	sitelink of Q2426070: capital (P36) of Q2006764	stored	cited
+ZA-DC16	capital	en	Trompsburg	17219947	1392525999	en/17219947.json	sitelink of Q2426070: capital (P36) of Q2006764	stored	cited
+ZA-DC18	capital	af	Welkom	372	3401069	af/372.json	sitelink of Q1015631: capital (P36) of Q1816477	stored	cited
+ZA-DC18	capital	en	Welkom	1370450	1388967318	en/1370450.json	sitelink of Q1015631: capital (P36) of Q1816477	stored	cited
+ZA-DC19	capital	af	Phuthaditjhaba	17606	3401439	af/17606.json	sitelink of Q1437581: capital (P36) of Q1437719	stored	cited
+ZA-DC19	capital	en	Phuthaditjhaba	209911	1392525678	en/209911.json	sitelink of Q1437581: capital (P36) of Q1437719	stored	cited
+ZA-DC19	capital	st	Phuthaditjhaba	9312	41524	st/9312.json	sitelink of Q1437581: capital (P36) of Q1437719	stored	cited
+ZA-DC2	capital	af	Worcester	20118	3288212	af/20118.json	sitelink of Q1025649: capital (P36) of Q1974486	stored	cited
+ZA-DC2	capital	en	Worcester, South Africa	2013108	1384712250	en/2013108.json	sitelink of Q1025649: capital (P36) of Q1974486	stored	cited
+ZA-DC20	capital	af	Sasolburg	301	3401067	af/301.json	sitelink of Q963786: capital (P36) of Q1410315	stored	cited
+ZA-DC20	capital	en	Sasolburg	1433644	1392525924	en/1433644.json	sitelink of Q963786: capital (P36) of Q1410315	stored	cited
+ZA-DC20	capital	st	Sasolburg	4416	36077	st/4416.json	sitelink of Q963786: capital (P36) of Q1410315	stored	cited
+ZA-DC21	capital	af	Port Shepstone	37453	3401907	af/37453.json	sitelink of Q121395: capital (P36) of Q2091235	stored	cited
+ZA-DC21	capital	en	Port Shepstone	1381231	1392749982	en/1381231.json	sitelink of Q121395: capital (P36) of Q2091235	stored	cited
+ZA-DC21	capital	zu	IPort Shepstone	11416	58110	zu/11416.json	sitelink of Q121395: capital (P36) of Q2091235	stored	cited
+ZA-DC22 ZA-KZN	capital	af	Pietermaritzburg	258	3285455	af/258.json	sitelink of Q185591: capital (P36) of Q311803 | sitelink of Q185591: capital (P36) of Q81725	stored	cited
+ZA-DC22 ZA-KZN	capital	en	Pietermaritzburg	364786	1389276527	en/364786.json	sitelink of Q185591: capital (P36) of Q311803 | sitelink of Q185591: capital (P36) of Q81725	stored	cited
+ZA-DC22 ZA-KZN	capital	zu	UMgundundlovu (idolobha)	4081	119704	zu/4081.json	sitelink of Q185591: capital (P36) of Q311803 | sitelink of Q185591: capital (P36) of Q81725	stored	
+ZA-DC23	capital	af	Ladysmith	17574	3287831	af/17574.json	sitelink of Q874262: capital (P36) of Q1324549	stored	
+ZA-DC23	capital	en	Ladysmith, KwaZulu-Natal	537153	1392222841	en/537153.json	sitelink of Q874262: capital (P36) of Q1324549	stored	cited
+ZA-DC23	capital	zu	ILadysmith	11461	116675	zu/11461.json	sitelink of Q874262: capital (P36) of Q1324549	stored	
+ZA-DC24	capital	af	Dundee	55282	3402520	af/55282.json	sitelink of Q1265538: capital (P36) of Q2226837	stored	cited
+ZA-DC24	capital	en	Dundee, KwaZulu-Natal	849517	1375803953	en/849517.json	sitelink of Q1265538: capital (P36) of Q2226837	stored	cited
+ZA-DC24	capital	zu	IDundee	11450	66543	zu/11450.json	sitelink of Q1265538: capital (P36) of Q2226837	stored	cited
+ZA-DC25	capital	af	Newcastle, KwaZulu-Natal	31457	2825326	af/31457.json	sitelink of Q1027294: capital (P36) of Q452565	stored	cited
+ZA-DC25	capital	en	Newcastle, KwaZulu-Natal	1404377	1389214482	en/1404377.json	sitelink of Q1027294: capital (P36) of Q452565	stored	cited
+ZA-DC25	capital	zu	INewcastle	11391	58057	zu/11391.json	sitelink of Q1027294: capital (P36) of Q452565	stored	cited
+ZA-DC26	capital	af	Ulundi	50285	3293639	af/50285.json	sitelink of Q1013421: capital (P36) of Q2309262	stored	cited
+ZA-DC26	capital	en	Ulundi	185078	1379293668	en/185078.json	sitelink of Q1013421: capital (P36) of Q2309262	stored	cited
+ZA-DC26	capital	zu	Ulundi	11472	110436	zu/11472.json	sitelink of Q1013421: capital (P36) of Q2309262	stored	cited
+ZA-DC28	capital	af	Richardsbaai	45485	3402094	af/45485.json	sitelink of Q1471757: capital (P36) of Q311668	stored	cited
+ZA-DC28	capital	en	Richards Bay	1410698	1388750726	en/1410698.json	sitelink of Q1471757: capital (P36) of Q311668	stored	cited
+ZA-DC28	capital	zu	Echwebeni/Mandlazini/KwaBhuquza (Richards Bay)	31940	132353	zu/31940.json	sitelink of Q1471757: capital (P36) of Q311668	stored	cited
+ZA-DC29	capital	af	KwaDukuza	37470	3401908	af/37470.json	sitelink of Q10676708: capital (P36) of Q311794	stored	cited
+ZA-DC29	capital	en	KwaDukuza	1005248	1387086178	en/1005248.json	sitelink of Q10676708: capital (P36) of Q311794	stored	cited
+ZA-DC29	capital	zu	KwaDukuza	11402	72352	zu/11402.json	sitelink of Q10676708: capital (P36) of Q311794	stored	cited
+ZA-DC3	capital	af	Bredasdorp	16653	3401396	af/16653.json	sitelink of Q1640898: capital (P36) of Q1899307	stored	cited
+ZA-DC3	capital	en	Bredasdorp	9894318	1375154830	en/9894318.json	sitelink of Q1640898: capital (P36) of Q1899307	stored	cited
+ZA-DC30	capital	en	Ermelo, South Africa	1455421	1375865514	en/1455421.json	sitelink of Q1027521: capital (P36) of Q1515346	stored	cited
+ZA-DC31	capital	en	Middelburg, Mpumalanga	1481265	1387311823	en/1481265.json	sitelink of Q1931836: capital (P36) of Q1856181	stored	cited
+ZA-DC32 ZA-MP	capital	en	Mbombela	509924	1381988623	en/509924.json	sitelink of Q170313: capital (P36) of Q1244497 | sitelink of Q170313: capital (P36) of Q132410	stored	cited
+ZA-DC32 ZA-MP	capital	ss	Mbombela	4019	42209	ss/4019.json	sitelink of Q170313: capital (P36) of Q1244497 | sitelink of Q170313: capital (P36) of Q132410	stored	cited
+ZA-DC33	capital	en	Giyani	2458573	1389650164	en/2458573.json	sitelink of Q1528852: capital (P36) of Q611074	stored	cited
+ZA-DC33	capital	nso	Giyani	2350	45605	nso/2350.json	sitelink of Q1528852: capital (P36) of Q611074	stored	cited
+ZA-DC33	capital	ve	Giyani	2116	19488	ve/2116.json	sitelink of Q1528852: capital (P36) of Q611074	stored	
+ZA-DC34	capital	en	Thohoyandou	1529696	1376964326	en/1529696.json	sitelink of Q1025654: capital (P36) of Q2305610	stored	cited
+ZA-DC34	capital	nso	Thohoyandou	5112	48020	nso/5112.json	sitelink of Q1025654: capital (P36) of Q2305610	stored	cited
+ZA-DC34	capital	ve	Thohoyanḓou	1897	22517	ve/1897.json	sitelink of Q1025654: capital (P36) of Q2305610	stored	
+ZA-DC35 ZA-LP	capital	en	Polokwane	44680	1392552419	en/44680.json	sitelink of Q131662: capital (P36) of Q692290 | sitelink of Q131662: capital (P36) of Q134907	stored	cited
+ZA-DC35 ZA-LP	capital	nso	Polokwane	2289	55619	nso/2289.json	sitelink of Q131662: capital (P36) of Q692290 | sitelink of Q131662: capital (P36) of Q134907	stored	cited
+ZA-DC35 ZA-LP	capital	ve	Polokwane (Pietersburg)	1902	16803	ve/1902.json	sitelink of Q131662: capital (P36) of Q692290 | sitelink of Q131662: capital (P36) of Q134907	stored	
+ZA-DC36	capital	en	Modimolle	951582	1392123256	en/951582.json	sitelink of Q1111613: capital (P36) of Q2096830	stored	cited
+ZA-DC36	capital	nso	Modimolle	2348	46880	nso/2348.json	sitelink of Q1111613: capital (P36) of Q2096830	stored	cited
+ZA-DC36	capital	ve	Modimolle (Nylstroom)	2460	16669	ve/2460.json	sitelink of Q1111613: capital (P36) of Q2096830	stored	
+ZA-DC37	capital	en	Rustenburg	1518440	1391283638	en/1518440.json	sitelink of Q182049: capital (P36) of Q891165	stored	cited
+ZA-DC37	capital	tn	Rustenburg	4534	37853	tn/4534.json	sitelink of Q182049: capital (P36) of Q891165	stored	
+ZA-DC38 ZA-NW	capital	en	Mafikeng	44514	1392129872	en/44514.json	sitelink of Q211055: capital (P36) of Q1984191 | sitelink of Q211055: capital (P36) of Q165956	stored	cited
+ZA-DC38 ZA-NW	capital	tn	Mahikeng	4535	37525	tn/4535.json	sitelink of Q211055: capital (P36) of Q1984191 | sitelink of Q211055: capital (P36) of Q165956	stored	cited
+ZA-DC39	capital	en	Vryburg	1553648	1386053640	en/1553648.json	sitelink of Q1027291: capital (P36) of Q1254171	stored	cited
+ZA-DC4	capital	af	George	7894	3394463	af/7894.json	sitelink of Q370456: capital (P36) of Q220249	stored	cited
+ZA-DC4	capital	en	George, South Africa	2303828	1392145349	en/2303828.json	sitelink of Q370456: capital (P36) of Q220249	stored	cited
+ZA-DC40	capital	en	Klerksdorp	918887	1390390738	en/918887.json	sitelink of Q1015647: capital (P36) of Q1150452	stored	cited
+ZA-DC40	capital	tn	Klerksdorp	4537	37265	tn/4537.json	sitelink of Q1015647: capital (P36) of Q1150452	stored	
+ZA-DC42	capital	en	Vereeniging	1091769	1391143303	en/1091769.json	sitelink of Q503056: capital (P36) of Q2038939	stored	cited
+ZA-DC42	capital	st	Vereeniging	9368	31639	st/9368.json	sitelink of Q503056: capital (P36) of Q2038939	stored	cited
+ZA-DC43	capital	af	Ixopo	27249	2571673	af/27249.json	sitelink of Q827279: capital (P36) of Q549746	stored	cited
+ZA-DC43	capital	en	Ixopo	1407204	1376242873	en/1407204.json	sitelink of Q827279: capital (P36) of Q549746	stored	cited
+ZA-DC43	capital	zu	Ixopo	11397	58092	zu/11397.json	sitelink of Q827279: capital (P36) of Q549746	stored	cited
+ZA-DC44	capital	af	Mount Ayliff	53558	3402419	af/53558.json	sitelink of Q3642301: capital (P36) of Q1664120	stored	
+ZA-DC44	capital	en	Mount Ayliff	31637194	1378778232	en/31637194.json	sitelink of Q3642301: capital (P36) of Q1664120	stored	cited
+ZA-DC45	capital	af	Kuruman	34262	3401794	af/34262.json	sitelink of Q1025965: capital (P36) of Q384731	stored	cited
+ZA-DC45	capital	en	Kuruman	1036933	1389918388	en/1036933.json	sitelink of Q1025965: capital (P36) of Q384731	stored	cited
+ZA-DC47	capital	en	Groblersdal	1481006	1375955997	en/1481006.json	sitelink of Q2082031: capital (P36) of Q1544445	stored	cited
+ZA-DC47	capital	nso	Groblersdal	2349	45657	nso/2349.json	sitelink of Q2082031: capital (P36) of Q1544445	stored	cited
+ZA-DC47	capital	ve	Groblersdal	4301	17783	ve/4301.json	sitelink of Q2082031: capital (P36) of Q1544445	stored	
+ZA-DC48	capital	en	Randfontein	1414254	1381542095	en/1414254.json	sitelink of Q744437: capital (P36) of Q1789890	stored	cited
+ZA-DC5	capital	af	Beaufort-Wes	6817	3401131	af/6817.json	sitelink of Q813395: capital (P36) of Q1053888	stored	cited
+ZA-DC5	capital	en	Beaufort West	4820901	1375846249	en/4820901.json	sitelink of Q813395: capital (P36) of Q1053888	stored	cited
+ZA-DC6	capital	af	Springbok, Noord-Kaap	20156	3361571	af/20156.json	sitelink of Q2301363: capital (P36) of Q617646	stored	cited
+ZA-DC6	capital	en	Springbok, South Africa	5479937	1389172949	en/5479937.json	sitelink of Q2301363: capital (P36) of Q617646	stored	cited
+ZA-DC7	capital	af	De Aar	37533	3401913	af/37533.json	sitelink of Q743069: capital (P36) of Q1886098	stored	cited
+ZA-DC7	capital	en	De Aar	3580302	1375757192	en/3580302.json	sitelink of Q743069: capital (P36) of Q1886098	stored	cited
+ZA-DC8	capital	af	Upington	347	3103048	af/347.json	sitelink of Q575780: capital (P36) of Q1773268	stored	cited
+ZA-DC8	capital	en	Upington	668766	1387822556	en/668766.json	sitelink of Q575780: capital (P36) of Q1773268	stored	cited
+ZA-DC9 ZA-NC	capital	af	Kimberley	171	3359578	af/171.json	sitelink of Q125905: capital (P36) of Q1263830 | sitelink of Q125905: capital (P36) of Q132418	stored	cited
+ZA-DC9 ZA-NC	capital	en	Kimberley, South Africa	313628	1387821553	en/313628.json	sitelink of Q125905: capital (P36) of Q1263830 | sitelink of Q125905: capital (P36) of Q132418	stored	cited
 ZA-EC	capital	af	Bhisho	35	3285360	af/35.json	sitelink of Q209533: capital (P36) of Q130840	stored	cited
 ZA-EC	capital	en	Bhisho	313642	1375120109	en/313642.json	sitelink of Q209533: capital (P36) of Q130840	stored	
 ZA-EC	capital	xh	IBhisho	4879	30898	xh/4879.json	sitelink of Q209533: capital (P36) of Q130840	stored	
-ZA-FS	capital	af	Bloemfontein	32	3362139	af/32.json	sitelink of Q37701: capital (P36) of Q160284	stored	
+ZA-EKU	capital	en	Germiston	1413782	1388079712	en/1413782.json	sitelink of Q993721: capital (P36) of Q326891	stored	cited
+ZA-ETH	capital	af	Durban	62	3392907	af/62.json	sitelink of Q5468: capital (P36) of Q311544	stored	cited
+ZA-ETH	capital	en	Durban	313650	1392206307	en/313650.json	sitelink of Q5468: capital (P36) of Q311544	stored	cited
+ZA-ETH	capital	zu	ITheku	2368	131950	zu/2368.json	sitelink of Q5468: capital (P36) of Q311544	stored	cited
 ZA-FS	capital	st	Mangaung	3779	36308	st/3779.json	sitelink of Q37701: capital (P36) of Q160284	stored	cited
-ZA-FS ZAF	capital	en	Bloemfontein	44552	1387965056	en/44552.json	sitelink of Q37701: capital (P36) of Q160284 | sitelink of Q37701: capital (P36) of Q258	stored	cited
-ZA-GP	capital	en	Johannesburg	58893	1390557606	en/58893.json	sitelink of Q34647: capital (P36) of Q133083	stored	
+ZA-FS ZA-MAN	capital	af	Bloemfontein	32	3362139	af/32.json	sitelink of Q37701: capital (P36) of Q160284 | sitelink of Q37701: capital (P36) of Q1159185	stored	cited
+ZA-FS ZA-MAN ZAF	capital	en	Bloemfontein	44552	1387965056	en/44552.json	sitelink of Q37701: capital (P36) of Q160284 | sitelink of Q37701: capital (P36) of Q1159185 | sitelink of Q37701: capital (P36) of Q258	stored	cited
 ZA-GP	capital	zu	IGoli (idolobha)	1590	131953	zu/1590.json	sitelink of Q34647: capital (P36) of Q133083	stored	cited
-ZA-KZN	capital	af	Pietermaritzburg	258	3285455	af/258.json	sitelink of Q185591: capital (P36) of Q81725	stored	cited
-ZA-KZN	capital	en	Pietermaritzburg	364786	1389276527	en/364786.json	sitelink of Q185591: capital (P36) of Q81725	stored	
-ZA-KZN	capital	zu	UMgundundlovu (idolobha)	4081	119704	zu/4081.json	sitelink of Q185591: capital (P36) of Q81725	stored	
-ZA-LP	capital	en	Polokwane	44680	1377703136	en/44680.json	sitelink of Q131662: capital (P36) of Q134907	stored	cited
-ZA-LP	capital	nso	Polokwane	2289	55619	nso/2289.json	sitelink of Q131662: capital (P36) of Q134907	stored	cited
-ZA-LP	capital	ve	Polokwane (Pietersburg)	1902	16803	ve/1902.json	sitelink of Q131662: capital (P36) of Q134907	stored	
-ZA-MP	capital	en	Mbombela	509924	1381988623	en/509924.json	sitelink of Q170313: capital (P36) of Q132410	stored	cited
+ZA-GP ZA-JHB	capital	en	Johannesburg	58893	1392498104	en/58893.json	sitelink of Q34647: capital (P36) of Q133083 | sitelink of Q34647: capital (P36) of Q2346838	stored	cited
 ZA-MP	capital	nr	Mbombela	950	5938	nr/950.json	sitelink of Q170313: capital (P36) of Q132410	stored	
-ZA-MP	capital	ss	Mbombela	4019	42209	ss/4019.json	sitelink of Q170313: capital (P36) of Q132410	stored	cited
-ZA-NC	capital	af	Kimberley	171	3359578	af/171.json	sitelink of Q125905: capital (P36) of Q132418	stored	cited
-ZA-NC	capital	en	Kimberley, South Africa	313628	1387821553	en/313628.json	sitelink of Q125905: capital (P36) of Q132418	stored	
 ZA-NC	capital	tn	Kimberley	4524	38351	tn/4524.json	sitelink of Q125905: capital (P36) of Q132418	reused	cited
-ZA-NW	capital	en	Mafikeng	44514	1377712191	en/44514.json	sitelink of Q211055: capital (P36) of Q165956	stored	cited
 ZA-NW	capital	st	Mahikeng	4401	36925	st/4401.json	sitelink of Q211055: capital (P36) of Q165956	stored	
-ZA-NW	capital	tn	Mahikeng	4535	37525	tn/4535.json	sitelink of Q211055: capital (P36) of Q165956	stored	cited
-ZA-WC	capital	af	Kaapstad	167	3392910	af/167.json	sitelink of Q5465: capital (P36) of Q127167	stored	cited
-ZA-WC ZAF	capital	en	Cape Town	6653	1390513120	en/6653.json	sitelink of Q5465: capital (P36) of Q127167 | sitelink of Q5465: capital (P36) of Q258	stored	cited
-ZA-WC ZAF	capital	xh	IKapa	2345	41637	xh/2345.json	sitelink of Q5465: capital (P36) of Q127167 | sitelink of Q5465: capital (P36) of Q258	stored	
-ZAF	capital	en	Pretoria	25002	1390440680	en/25002.json	sitelink of Q3926: capital (P36) of Q258	stored	cited
+ZA-TSH ZAF	capital	en	Pretoria	25002	1392067686	en/25002.json	sitelink of Q3926: capital (P36) of Q1094207 | sitelink of Q3926: capital (P36) of Q258	stored	cited
 ZAF	capital	xh	E-Pitoli	4113	39839	xh/4113.json	sitelink of Q3926: capital (P36) of Q258	stored	
 ZAF	capital	xh	EBloemfontein	4131	33695	xh/4131.json	sitelink of Q37701: capital (P36) of Q258	stored	
 ZAF	capital	zu	IBloemfontein	3768	132202	zu/3768.json	sitelink of Q37701: capital (P36) of Q258	stored	cited
@@ -10206,7 +10296,7 @@ GTM	subdivision-list	es	Departamentos de Guatemala	914997	176485247	es/914997.js
 GUM	subdivision-list	en	Villages of Guam	2588674	1378381080	en/2588674.json	sitelink of Q1258753: list item Q1258753, a list of Q96857311 (P360); the list names no country	stored	cited
 GUY	subdivision-list	en	Administrative divisions of Guyana	689906	1365339772	en/689906.json	linked from en:Guyana; redirects to `Regions of Guyana`	stored	cited
 GUY	subdivision-list	en	Regions of Guyana	689906	1365339772	en/689906.json	sitelink of Q2087773: Q2087773, the P31 type of GUY's regions, names Q734 (P17/P1001) | linked from en:Guyana	stored	cited
-HKG	subdivision-list	en	Districts of Hong Kong	151994	1388106045	en/151994.json	linked from en:Hong Kong	stored	
+HKG	subdivision-list	en	Districts of Hong Kong	151994	1388106045	en/151994.json	linked from en:Hong Kong	stored	cited
 HND	subdivision-list	en	Departments of Honduras	317686	1367261802	en/317686.json	sitelink of Q728145: Q728145, the P31 type of HND's regions, names Q783 (P17/P1001) | linked from en:Honduras	stored	cited
 HRV	subdivision-list	en	Administrative divisions of Croatia	6996550	1367024811	en/6996550.json	linked from en:Croatia	stored	
 HRV	subdivision-list	en	Counties of Croatia	5746299	1371797833	en/5746299.json	sitelink of Q57053: Q57053, the P31 type of HRV's regions, names Q224 (P17/P1001) | linked from en:Croatia	stored	cited
@@ -10695,7 +10785,7 @@ WSM	subdivision-list	en	Districts of Samoa	3622167	1335844325	en/3622167.json	si
 YEM	subdivision-list	ar	محافظات اليمن	446102	74209550	ar/446102.json	sitelink of Q331130: Q331130, the P31 type of YEM's regions, names Q805 (P17/P1001)	stored	
 YEM	subdivision-list	en	Districts of Yemen	14274114	1298561532	en/14274114.json	linked from en:Yemen; redirects to `List of districts of Yemen`	stored	
 YEM	subdivision-list	en	Governorates of Yemen	690277	1379837294	en/690277.json	sitelink of Q331130: Q331130, the P31 type of YEM's regions, names Q805 (P17/P1001) | linked from en:Yemen	stored	cited
-ZAF	subdivision-list	en	Districts of South Africa	4762560	1319834803	en/4762560.json	linked from en:South Africa	stored	
+ZAF	subdivision-list	en	Districts of South Africa	4762560	1319834803	en/4762560.json	linked from en:South Africa	stored	cited
 ZAF	subdivision-list	en	Provinces of South Africa	53215	1365166680	en/53215.json	sitelink of Q191093: Q191093, the P31 type of ZAF's regions, names Q258 (P17/P1001) | linked from en:South Africa	stored	cited
 ZAF	subdivision-list	xh	Uluhlu lweendawo eMzantsi Afrika	1061	25444	xh/1061.json	sitelink of Q191093: Q191093, the P31 type of ZAF's regions, names Q258 (P17/P1001)	stored	
 ZAF	subdivision-list	zu	Izifundazwe zaseNingizimu Afrika	1865	132787	zu/1865.json	sitelink of Q191093: Q191093, the P31 type of ZAF's regions, names Q258 (P17/P1001)	stored	

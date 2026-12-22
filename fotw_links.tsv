@@ -2327,3 +2327,18 @@ BA-10	ba-10	high	Canton 10 (Bosnia and Herzegovina)	web:cb0fc65863c8d3ab	an agen
 IQ-KR	iq-krg	high	Kurdistan Regional Government (Iraq)	web:9de39bc65b225930	an agent	2026-12-18	the page of the Kurdistan Region's own government, by its title; its flag and emblem are the region's	
 TZ-ZN	tz-zan	high	Zanzibar (Tanzania)	web:479552e072c267e6	an agent	2026-12-18	the area's own page, by its title	
 RS-VO	rs-vojvo	high	Vojvodina (Autonomous Province, Serbia)	web:d97cb718fa421370	an agent	2026-12-18	the province's own page, by its title	
+ZA-BUF	za-ec-bc	high	The Buffalo City Municipality is	web:34795ab6fbdd9b10	an agent	2026-12-22	the page's unit: Buffalo City, established December 2000, East London, Bhisho and King William's Town; the metropolitan municipality's code BUF	
+ZA-NMA	za-ec-nm	high	Nelson Mandela Bay Metropolitian Municipality (South Africa)	web:b6036a18352133f4	an agent	2026-12-22	the page's title names the unit; flag and arms of the metro council adopted 2002-06-20	
+ZA-DC16	za-fs-xh	high	The Xhariep District Municipality is one of the five districts in the	web:7ecc1d11cc966917	an agent	2026-12-22	the page's unit: seat Trompsburg, as the stored list's	
+ZA-DC19	za-fs-tm	high	Thabo Mofutsanyana District Municipality (South Africa)	web:5ce62203edcd3888	an agent	2026-12-22	the page's title names the unit; seat Phuthaditjhaba	
+ZA-EKU	za-gt-ek	high	Ekurhuleni Metropolitan Municipality (South Africa)	web:b2ba82d9595b3655	an agent	2026-12-22	the page's title names the unit	
+ZA-JHB	za-gt-jb	medium	Greater Johannesburg Metropolitan flag (1997 - )	web:02b04bbd6dc377c5	an agent	2026-12-22	the page covers the city flag of 1970-1997 and the flag of the Greater Johannesburg Metropolitan Council of 1997, which the City of Johannesburg Metropolitan Municipality (2000) succeeded	
+ZA-DC42	za-gt-sd	high	Sedibeng District Municipality (South Africa)	web:cfc7bfb619134124	an agent	2026-12-22	the page's title names the unit; seat Vereeniging	
+ZA-ETH	za-kn-et	high	eThekwini Metropolitan Municipality (South Africa)	web:ed86f3fc8b387835	an agent	2026-12-22	the page's title names the unit	
+ZA-DC29	za-kn-il	high	iLembe District Municipality flag	web:b4451212557dbfd9	an agent	2026-12-22	the page's unit: headquarters KwaDukuza, local municipalities KwaDukuza, Ndwedwe, Mandeni and Maphumulo	
+ZA-DC21	za-kn-ug	high	Ugu District Municipality flag	web:25dc7f51a92a9b9b	an agent	2026-12-22	the page's unit: headquarters Port Shepstone	
+ZA-DC28	za-kn-ut	medium	uThungulu District Municipality (South Africa)	web:8b72547ba076a88c	an agent	2026-12-22	the unit under its name before 2016 (renamed King Cetshwayo District Municipality); the same council, seat Richards Bay; the page was last modified 2015-05-26	
+ZA-DC26	za-kn-zu	high	Zululand District Municipality (South Africa)	web:73ff99d05aa2e7c4	an agent	2026-12-22	the page's title names the unit; headquarters Ulundi	
+ZA-TSH	za-tshw	high	City of Tshwane flag (2012 - )	web:65d589a3a0b8417e	an agent	2026-12-22	the page's unit: the City of Tshwane Metropolitan Municipality, its flag of 2012	
+ZA-CPT	za-wc-ct	medium	Cape Town (South Africa)	web:9d15be0e03fc1fa2	an agent	2026-12-22	the page covers the city's flags before and after the City of Cape Town metropolitan municipality of 2000	
+NU-HK	nu-hak	high	Hakupu, Niue	web:879017817a093029	an agent	2026-12-22	the page's title names the village	

@@ -111,7 +111,7 @@ AO-CDO	wiktionary	enwiktionary	Cuando	9463131	92481695		exact title: AO-CDO plac
 AO-CNN	wiktionary	enwiktionary	Cunene	11113331	94533985	enwiktionary/11113331.json	exact title: AO-CNN placeOri half 1 less the type word `Província do`: `Cunene` (Portuguese)	stored	cited
 AO-BIE	wiktionary	enwiktionary	Cuíto	12851660	94595348	enwiktionary/12851660.json	exact title: AO-BIE capitalOri half 1 `Cuíto` (Portuguese)	stored	cited
 LV-022	wiktionary	enwiktionary	Cēsu	4032194	93296240		exact title: LV-022 placeOri half 1 less the type word `novads`: `Cēsu` (Latvian)	no-transcription	
-CI-SM	wiktionary	enwiktionary	Daloa	9981693	77560428		exact title: CI-SM capitalOri half 1 `Daloa` (French)	no-transcription	
+CI-R18 CI-SM	wiktionary	enwiktionary	Daloa	9981693	77560428		exact title: CI-SM capitalOri half 1 `Daloa` (French); CI-R18 capitalOri half 1 `Daloa` (French)	no-transcription	
 BZ-SC	wiktionary	enwiktionary	Dangriga	9215205	71362526		exact title: BZ-SC capitalOri half 1 `Dangriga` (English)	no-transcription	
 PG-WPD	wiktionary	enwiktionary	Daru	4312278	85413463		exact title: PG-WPD capitalOri half 1 `Daru` (Tok Pisin / English)	no-transcription	
 GY-DE	wiktionary	enwiktionary	Demerara-Mahaica	10720148	83697498		exact title: GY-DE placeOri half 1 `Demerara-Mahaica` (English)	no-transcription	
@@ -507,7 +507,7 @@ TD-BA	wiktionary	frwiktionary	Ati	5871630	36828026		exact title: TD-BA capitalOr
 BF-02	wiktionary	frwiktionary	Banfora	2812667	34626274		exact title: BF-02 capitalOri half 1 `Banfora` (French / English)	no-transcription	
 BF-58	wiktionary	frwiktionary	Bogandé	2813081	31497653		exact title: BF-58 capitalOri half 1 `Bogandé` (French / English)	no-transcription	
 TD-LC	wiktionary	frwiktionary	Bol	4970020	34627651		exact title: TD-LC capitalOri half 1 `Bol` (French)	no-transcription	
-CI-ZZ	wiktionary	frwiktionary	Bondoukou	7360620	36849936		exact title: CI-ZZ capitalOri half 1 `Bondoukou` (French)	no-transcription	
+CI-R14 CI-ZZ	wiktionary	frwiktionary	Bondoukou	7360620	36849936		exact title: CI-ZZ capitalOri half 1 `Bondoukou` (French); CI-R14 capitalOri half 1 `Bondoukou` (French)	no-transcription	
 CD-BU	wiktionary	frwiktionary	Buta	5903948	33949027		exact title: CD-BU capitalOri half 1 `Buta` (French)	no-transcription	
 MG-71	wiktionary	frwiktionary	Diana	1235552	39963054	frwiktionary/1235552.json	exact title: MG-71 placeOri half 1 less the type word `Faritra`: `Diana` (Malagasy); MG-71 placeOri half 2 less the type word `Région`: `Diana` (French)	stored	cited
 SN-DB	wiktionary	frwiktionary	Diourbel	4190924	39002866		exact title: SN-DB placeOri half 1 less the type word `Région de`: `Diourbel` (French); SN-DB capitalOri half 1 `Diourbel` (French)	no-transcription	
@@ -549,7 +549,7 @@ WF-AL	wiktionary	frwiktionary	Ono	2534824	39735795	frwiktionary/2534824.json	exa
 CG-12	wiktionary	frwiktionary	Pool	3415558	36022597	frwiktionary/3415558.json	exact title: CG-12 placeOri half 1 less the type word `Département du`: `Pool` (French)	stored	cited
 MU-CC	wiktionary	frwiktionary	Saint-Brandon	5662898	36645444		exact title: MU-CC placeOri half 1 `Saint-Brandon` (French / English)	no-transcription	
 TD-MC	wiktionary	frwiktionary	Sarh	6306608	35251418		exact title: TD-MC capitalOri half 1 `Sarh` (French)	no-transcription	
-CI-WR	wiktionary	frwiktionary	Séguéla	5471904	34660386		exact title: CI-WR capitalOri half 1 `Séguéla` (French)	no-transcription	
+CI-R33 CI-WR	wiktionary	frwiktionary	Séguéla	5471904	34660386		exact title: CI-WR capitalOri half 1 `Séguéla` (French); CI-R33 capitalOri half 1 `Séguéla` (French)	no-transcription	
 NE-5	wiktionary	frwiktionary	Tahoua	4233758	36056449		exact title: NE-5 placeOri half 1 less the type word `Yankin`: `Tahoua` (Hausa / French / English); NE-5 placeOri half 2 less the type word `Région de`: `Tahoua` (Hausa / French / English); NE-5 capitalOri half 1 `Tahoua` (Hausa / French / English)	no-transcription	
 TD-TA	wiktionary	frwiktionary	Tandjilé	4244567	34660732		exact title: TD-TA placeOri half 1 `Tandjilé` (French)	no-transcription	
 BF-04	wiktionary	frwiktionary	Tenkodogo	2812719	30810322		exact title: BF-04 capitalOri half 1 `Tenkodogo` (French / English)	no-transcription	
@@ -709,3 +709,15 @@ BD-59	wiktionary	bnwiktionary	সিরাজগঞ্জ	170628	514080	bnwiktio
 BD-61	wiktionary	bnwiktionary	সুনামগঞ্জ জেলা	12270	88482		exact title: BD-61 placeOri half 1 `সুনামগঞ্জ জেলা` (Bengali)	no-transcription	
 BD-61	wiktionary	bnwiktionary	সুনামগঞ্জ	170603	514051	bnwiktionary/170603.json	exact title: BD-61 placeOri half 1 less the type word `জেলা`: `সুনামগঞ্জ` (Bengali); BD-61 capitalOri half 1 `সুনামগঞ্জ` (Bengali)	stored	cited
 BD-62	wiktionary	bnwiktionary	শরীয়তপুর	170626	514078	bnwiktionary/170626.json	exact title: BD-62 placeOri half 1 less the type word `জেলা`: `শরীয়তপুর` (Bengali); BD-62 capitalOri half 1 `শরীয়তপুর` (Bengali)	stored	cited
+CI-R04	wiktionary	enwiktionary	Bafing	9981614	77560208		exact title: CI-R04 placeOri half 1 less the type word `Région du`: `Bafing` (French)	no-transcription	
+CI-R04	wiktionary	enwiktionary	Touba	6571730	87874545		exact title: CI-R04 capitalOri half 1 `Touba` (French)	no-transcription	
+CI-R06	wiktionary	enwiktionary	Bélier	1428198	90297521	enwiktionary/1428198.json	exact title: CI-R06 placeOri half 1 less the type word `Région du`: `Bélier` (French)	stored	
+CI-R11	wiktionary	enwiktionary	Gbêkê	9456923	75261055		exact title: CI-R11 placeOri half 1 `Gbêkê` (French)	no-transcription	
+CI-R13	wiktionary	enwiktionary	Gôh	8429114	83549130		exact title: CI-R13 placeOri half 1 `Gôh` (French)	no-transcription	
+CI-R28	wiktionary	enwiktionary	Poro	6608866	95989966	enwiktionary/6608866.json	exact title: CI-R28 placeOri half 1 less the type word `Région du`: `Poro` (French)	stored	
+CI-R04	wiktionary	frwiktionary	Bafing	7642918	38594412		exact title: CI-R04 placeOri half 1 less the type word `Région du`: `Bafing` (French)	no-transcription	
+CI-R04	wiktionary	frwiktionary	Touba	3701424	39162000	frwiktionary/3701424.json	exact title: CI-R04 capitalOri half 1 `Touba` (French)	stored	
+CI-R06	wiktionary	frwiktionary	Bélier	353590	39819723	frwiktionary/353590.json	exact title: CI-R06 placeOri half 1 less the type word `Région du`: `Bélier` (French)	stored	
+CI-R07	wiktionary	frwiktionary	Béré	2813073	39248119	frwiktionary/2813073.json	exact title: CI-R07 placeOri half 1 less the type word `Région du`: `Béré` (French)	stored	
+CI-R08	wiktionary	frwiktionary	Bouna	5402052	39729071		exact title: CI-R08 capitalOri half 1 `Bouna` (French)	no-transcription	
+NU-TO	wiktionary	enwiktionary	Toi	8215667	89199743		exact title: NU-TO placeOri half 1 `Toi` (Niuean / English)	no-transcription	

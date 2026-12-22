@@ -766,6 +766,8 @@ Ruled 2026-10-19 by Jens Nordmark (@nordmarj). `capital_points.tsv` holds R1's c
   - a lone point lies more than 2 km outside its region;
   - every point names another place.
 - **A point outside its region that two sources agree on stands.**
+- **Two cards with the same capital share one point where it lies inside both**: the one the order above puts
+  first (ruled 2026-12-21 by Jens Nordmark (@nordmarj); Labasa on Macuata and the Northern Division).
 - **A question is answered by writing the `capitalCoord` cell.** A row whose `#why` names a person is never
   overwritten.
 - A capital point is joined to its source by exact title or id, never by a search. A disambiguation page, or a
@@ -965,6 +967,14 @@ native name, chosen in `audio.tsv`.
   - A French recording is joined whatever the case of its title: `toumodi` says Toumodi (ruled 2026-12-19 by Jens
     Nordmark (@nordmarj)). It is refused where the lower-case word may be another word, as `buta` is.
   - Two cards with the same capital play the same recording (ruled 2026-12-19 by Jens Nordmark (@nordmarj)).
+  - Lucien Mahin's `Zgh …` series on Commons says a Standard Moroccan Amazigh half where its Tifinagh is the
+    half's spelling, also where a file is tagged Tachelhit or `tmz` as well (ruled 2026-12-21 by Jens Nordmark
+    (@nordmarj)). `Zgh adrar ⴰⴷⵔⴰⵔ.ogg` is refused on Algeria's Adrar Province: it is said in Morocco's standard,
+    and `adrar` is also the word for a mountain.
+  - A Commons title beginning `Yue-` is a Cantonese recording, and Cantonese and Taiwanese Hokkien recordings are
+    joined to the halves written in those languages (ruled 2026-12-22 by Jens Nordmark (@nordmarj)). Lingua
+    Libre's Afrikaans `welkom` and `springbok`, titled in lower case, were recorded as the words, not shown to name
+    the towns: Welkom and Springbok take no recording (ruled the same day).
 - **Refused**: a recording over 10 s, one with no MP3 transcode, and four recordings in the wrong language.
 - **Order of choice**:
   1. tied to the item before spelling-only;
@@ -1340,6 +1350,9 @@ geosiwk's maintainer notes there were dropped (2026-11-15).
     Nordmark (@nordmarj)).
 - <a id="addu-ruling"></a>**The Addu ruling** (2026-10-19, by Jens Nordmark (@nordmarj)). A brand mark on a plain
   field is no unit's flag. Auckland's and Waikato's council logos on white are examples (2026-10-28).
+  A council's arms on white are not a brand mark: where a source shows them flown as the council's flag, they are
+  its flag, the name masked; South Africa's Buffalo City, Nelson Mandela Bay, Xhariep and iLembe are examples
+  (ruled 2026-12-22 by Jens Nordmark (@nordmarj)).
 - <a id="generic-logo-ruling"></a>**The generic-logo ruling** (2026-10-13, by Jens Nordmark (@nordmarj)). A
   generic logo that every unit of a country shares, differing only in the name (the national arms with the
   province's name), is not the unit's emblem. A town's own arms are not covered by this ruling.
@@ -1732,6 +1745,19 @@ a threshold worked out when the map is drawn.**
     heavy edge. The district cards stay, though a decree of 2026-01-07 abolished the districts; their notes say so.
   - An Ivorian region's native name carries the type word only where its English title does: `Région de la Nawa`,
     but `Gbêkê` (ruled 2026-12-19 by Jens Nordmark (@nordmarj)).
+  - South Africa's tier is its 52 district and metropolitan municipalities, each with an elected council, keyed
+    on the Municipal Demarcation Board's codes (`ZA-DC21`, `ZA-ETH`) and drawn from the Board's lines (ruled
+    2026-12-21 by Jens Nordmark (@nordmarj)). A native name is written in the province's languages only where a
+    source writes it. A council that sits outside its district gives the district its capital, with a note.
+  - Hong Kong's 18 districts and Niue's 14 villages are first-level cards, each with a council of its own (ruled
+    2026-12-21 by Jens Nordmark (@nordmarj)). Hong Kong's are keyed on GADM's identifiers, its names written in
+    Traditional Chinese with 區, and a district's capital is its District Office's locality; Niue's are keyed on
+    provisional letters (`NU-AN`), no source giving a code. Monaco's wards are planning areas with no council and
+    get no cards.
+  - A Fijian province's capital is the town of its provincial council's office, named only where two sources agree
+    (ruled 2026-12-18 by Jens Nordmark (@nordmarj)); where the office stands in a village beside a town, the card
+    names it by the place the sources name it by, Lomanikoro for Rewa and Savusavu for Cakaudrove (ruled 2026-12-21
+    by Jens Nordmark (@nordmarj)). Ba, Bua and Namosi have none until two sources agree.
 - <a id="repairs"></a>**Repairs are keyed on the defect, never on a region.** Each is guarded by a point from an
   independent source, and stops applying once the dataset is fixed. Examples:
   - Malta's MT-61/MT-63 swapped in geoBoundaries.

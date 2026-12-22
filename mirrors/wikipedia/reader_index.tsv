@@ -3792,3 +3792,40 @@ CI-R17	reader	fr	Katiola	66095	242039144	fr/66095.json	cited in the tables	store
 CI-R03	reader	fr	Agboville	710548	241881642	fr/710548.json	cited in the tables	stored		cited
 SH-HL SH-AC BQ-BO BQ-SA BQ-SE SH-TA	reader	en	List of circulating currencies	1315426	1386079884	en/1315426.json	which subdivisions the list of circulating currencies treats as places of their own, and their currencies	stored		cited
 SH-HL SH-AC BQ-BO BQ-SA BQ-SE SH-TA	reader	en	Ascension Island	18962604	1391200938	en/18962604.json	which subdivisions the list of circulating currencies treats as places of their own, and their currencies	stored		cited
+FJ-14	reader	en	Nausori	3221300	1385068098	en/3221300.json	the capital's English article: its title, native name and IPA	stored		cited
+FJ-14	reader	hi	नउसोरी	789095	4766665	hi/789095.json	the capital's own Hindi page, from the English article's interlanguage link: the Hindi half of capitalOri	stored		cited
+FJ-03	reader	en	Savusavu	886611	1379554575	en/886611.json	the capital's English article: its title, native name and IPA	stored		cited
+FJ-03	reader	hi	सावूसावू	789234	4802542	hi/789234.json	the capital's own Hindi page, from the English article's interlanguage link: the Hindi half of capitalOri	stored		cited
+FJ-12	reader	en	Lomanikoro	53919909	1378736327	en/53919909.json	the capital's English article: its title, native name and IPA	stored		cited
+ZA-DC27	reader	en	Mkuze	1407749	1381015291	en/1407749.json	the seat of ZA-DC27, whose item has no P36	stored		cited
+HKG.1_1 HKG.3_1	reader	en	Central, Hong Kong	207371	1391573331	en/207371.json	the locality of the district's District Office (Home Affairs Department's list, web:810bf30e1573fc6b): capitalEng is its English article title	stored		cited
+HKG.2_1	reader	en	Sai Wan Ho	2222691	1376739360	en/2222691.json	the locality of the district's District Office (Home Affairs Department's list, web:810bf30e1573fc6b): capitalEng is its English article title	stored		cited
+HKG.11_1	reader	en	Aberdeen, Hong Kong	23910387	1385787200	en/23910387.json	the locality of the district's District Office (Home Affairs Department's list, web:810bf30e1573fc6b): capitalEng is its English article title	stored		cited
+HKG.15_1	reader	en	Wan Chai	165213	1384939655	en/165213.json	the locality of the district's District Office (Home Affairs Department's list, web:810bf30e1573fc6b): capitalEng is its English article title	stored		cited
+HKG.4_1	reader	en	Hung Hom	630533	1389883385	en/630533.json	the locality of the district's District Office (Home Affairs Department's list, web:810bf30e1573fc6b): capitalEng is its English article title	stored		cited
+HKG.6_1	reader	en	Kwun Tong	268906	1379436722	en/268906.json	the locality of the district's District Office (Home Affairs Department's list, web:810bf30e1573fc6b): capitalEng is its English article title	stored		cited
+HKG.10_1	reader	en	Sham Shui Po	268904	1361637284	en/268904.json	the locality of the district's District Office (Home Affairs Department's list, web:810bf30e1573fc6b): capitalEng is its English article title	stored		cited
+HKG.16_1	reader	en	Wong Tai Sin	375441	1386534910	en/375441.json	the locality of the district's District Office (Home Affairs Department's list, web:810bf30e1573fc6b): capitalEng is its English article title	stored		
+HKG.17_1	reader	en	Mong Kok	267218	1385784691	en/267218.json	the locality of the district's District Office (Home Affairs Department's list, web:810bf30e1573fc6b): capitalEng is its English article title	stored		cited
+HKG.5_1	reader	en	Kwai Chung	302181	1355407861	en/302181.json	the locality of the district's District Office (Home Affairs Department's list, web:810bf30e1573fc6b): capitalEng is its English article title	stored		cited
+HKG.7_1	reader	en	Fanling	1604730	1375872470	en/1604730.json	the locality of the district's District Office (Home Affairs Department's list, web:810bf30e1573fc6b): capitalEng is its English article title	stored		cited
+HKG.8_1	reader	en	Tseung Kwan O	486792	1385811324	en/486792.json	the locality of the district's District Office (Home Affairs Department's list, web:810bf30e1573fc6b): capitalEng is its English article title	stored		cited
+HKG.9_1	reader	en	Sha Tin	2185549	1379477407	en/2185549.json	the locality of the district's District Office (Home Affairs Department's list, web:810bf30e1573fc6b): capitalEng is its English article title	stored		cited
+HKG.12_1	reader	en	Tai Po	2970252	1385810473	en/2970252.json	the locality of the district's District Office (Home Affairs Department's list, web:810bf30e1573fc6b): capitalEng is its English article title	stored		cited
+HKG.13_1	reader	en	Tsuen Wan	2970260	1385808991	en/2970260.json	the locality of the district's District Office (Home Affairs Department's list, web:810bf30e1573fc6b): capitalEng is its English article title	stored		cited
+HKG.14_1	reader	en	Tuen Mun	2970235	1385810964	en/2970235.json	the locality of the district's District Office (Home Affairs Department's list, web:810bf30e1573fc6b): capitalEng is its English article title	stored		cited
+HKG.18_1	reader	en	Yuen Long	2970244	1385808198	en/2970244.json	the locality of the district's District Office (Home Affairs Department's list, web:810bf30e1573fc6b): capitalEng is its English article title	stored		cited
+HKG.16_1	reader	en	Wong Tai Sin, Hong Kong	2157416	1355416174	en/2157416.json	the locality of the district's District Office (Home Affairs Department's list, web:810bf30e1573fc6b): capitalEng is its English article title; the bare title Wong Tai Sin is the deity's	stored		cited
+SOL	reader	en	Somaliland shilling	1222675	1390445964	en/1222675.json	the currency's own article, read for its native name, symbol, subunit, issuer and dates	stored		
+XTR	reader	en	Transnistrian ruble	1216525	1390973370	en/1216525.json	the currency's own article, read for its native name, symbol, subunit, issuer and dates	stored		
+AGO	reader	pt	Kwanza	170299	73383121	pt/170299.json	the currency's article in the issuing country's language, read for the currency's native name	stored		
+LSO	reader	st	Loti ya Lesotho	11081	41641	st/11081.json	the currency's article in the issuing country's language, read for the currency's native name	stored		
+PNG	reader	tpi	Kina	6632	78805	tpi/6632.json	the currency's article in the issuing country's language, read for the currency's native name	stored		
+	reader	en	Aberdeen	1627	1389404921	en/1627.json	cited in the tables	stored		cited
+ISO4217:GBP	reader	en	Jersey pound	1629104	1385626309	en/1629104.json	a local issue of the currency and its unofficial code, for the currency's note	stored		
+ISO4217:GBP	reader	en	Guernsey pound	1092425	1374191007	en/1092425.json	a local issue of the currency and its unofficial code, for the currency's note	stored		
+ISO4217:GBP	reader	en	Manx pound	1629201	1344326675	en/1629201.json	a local issue of the currency and its unofficial code, for the currency's note	stored		
+ISO4217:DKK	reader	en	Faroese króna	1360061	1377363899	en/1360061.json	a local issue of the currency and its unofficial code, for the currency's note	stored		
+ISO4217:AUD	reader	en	Tuvaluan dollar	3470899	1376055447	en/3470899.json	a local issue of the currency and its unofficial code, for the currency's note	stored		
+ISO4217:AUD	reader	en	Kiribati dollar	3673212	1378840948	en/3673212.json	a local issue of the currency and its unofficial code, for the currency's note	stored		
+ISO4217:NZD	reader	en	Cook Islands dollar	3490434	1392762917	en/3490434.json	a local issue of the currency and its unofficial code, for the currency's note	stored		

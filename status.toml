@@ -1140,6 +1140,7 @@ category = "checked"
 status = "imported"
 facts = "imported"
 coordinates = "imported"
+free = "imported"
 
 [HMD]
 names = "checked"

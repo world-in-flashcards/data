@@ -1356,7 +1356,7 @@ Q3195628	SEN	Q3195628	fr	Département de Keur Massar	15718284	234902621	fr/15718
 Q3306663	GBR	Q3306663	cy	Merthyr Tudful (prif ardal)	1605	14781719	cy/1605.json	native:Welsh=cy (parent row language)	
 Q3306663	GBR	Q3306663	en	Merthyr Tydfil County Borough	39656905	1381181574	en/39656905.json	english + native:English=en (parent row language)	
 Q3410	GBR	Q3410	en	Hertfordshire	13986	1390002336	en/13986.json	english + native:English=en (parent row language)	
-Q36405	GBR	Q36405	en	Aberdeen	1627	1389404921	en/1627.json	english + native:English=en (parent row language)	
+Q36405	GBR	Q36405	en	Aberdeen	1627	1389404921	en/1627.json	english + native:English=en (parent row language)	cited
 Q36405	GBR	Q36405	gd	Obar Dheathain	8959	580973	gd/8959.json	native:Scottish Gaelic=gd (parent row language)	
 Q36405	GBR	Q36405	sco	Aiberdeen	2469	925812	sco/2469.json	native:Scots=sco (parent row language)	
 Q4093	GBR	Q4093	en	Glasgow	68736	1390770985	en/68736.json	english + native:English=en (parent row language)	

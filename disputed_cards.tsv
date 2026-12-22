@@ -1,1297 +1,1297 @@
 code	overlays	lines	measured
-AF-BAL		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-BAM		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-BDG		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-BDS		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-BGL		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-DAY		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-FRA		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-FYB		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-GHA		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-GHO		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-HEL		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-HER		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-JOW		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-KAB		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-KAN		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-KAP		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-KDZ		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-KHO		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-KNR		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-LAG		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-LOG		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-NAN		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-NIM		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-NUR		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-PAN		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-PAR		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-PIA		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-PKA		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-SAM		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-SAR		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-TAK		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-URU		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-WAR		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AF-ZAB		dashed 653 px (main); restyle 579 px (main)	2026-12-19
-AFG		dashed 688 px (main); restyle 526 px (main)	2026-12-19
-ALB		dashed 32 px (main); restyle 68 px (main)	2026-12-19
-AM-GR	O04 claimed/paint (main)		2026-12-19
-AR-V	B12 claimed (main); B12 claimed (detail)		2026-12-19
-ARG	B12 claimed (main)		2026-12-19
-ARM		dashed 156 px (main); restyle 114 px (main)	2026-12-19
-AUT		dashed 89 px (main)	2026-12-19
-AZ-ABS		dashed 297 px (main)	2026-12-19
-AZ-AGA		dashed 297 px (main)	2026-12-19
-AZ-AGC		dashed 297 px (main)	2026-12-19
-AZ-AGD		dashed 297 px (main)	2026-12-19
-AZ-AGM		dashed 297 px (main)	2026-12-19
-AZ-AGS		dashed 297 px (main)	2026-12-19
-AZ-AGU		dashed 297 px (main)	2026-12-19
-AZ-AST		dashed 297 px (main)	2026-12-19
-AZ-BA		dashed 297 px (main)	2026-12-19
-AZ-BAL		dashed 297 px (main)	2026-12-19
-AZ-BAR		dashed 297 px (main)	2026-12-19
-AZ-BEY		dashed 297 px (main)	2026-12-19
-AZ-BIL		dashed 297 px (main)	2026-12-19
-AZ-CAB		dashed 297 px (main)	2026-12-19
-AZ-CAL		dashed 297 px (main)	2026-12-19
-AZ-DAS		dashed 297 px (main)	2026-12-19
-AZ-FUZ		dashed 297 px (main)	2026-12-19
-AZ-GA		dashed 297 px (main)	2026-12-19
-AZ-GAD		dashed 297 px (main)	2026-12-19
-AZ-GOR		dashed 297 px (main)	2026-12-19
-AZ-GOY		dashed 297 px (main)	2026-12-19
-AZ-GYG		dashed 297 px (main)	2026-12-19
-AZ-HAC		dashed 297 px (main)	2026-12-19
-AZ-IMI		dashed 297 px (main)	2026-12-19
-AZ-ISM		dashed 297 px (main)	2026-12-19
-AZ-KAL		dashed 297 px (main)	2026-12-19
-AZ-KUR		dashed 297 px (main)	2026-12-19
-AZ-LA		dashed 297 px (main)	2026-12-19
-AZ-LAC		dashed 297 px (main)	2026-12-19
-AZ-LAN		dashed 297 px (main)	2026-12-19
-AZ-LER		dashed 297 px (main)	2026-12-19
-AZ-MAS		dashed 297 px (main)	2026-12-19
-AZ-MI		dashed 297 px (main)	2026-12-19
-AZ-NA		dashed 297 px (main)	2026-12-19
-AZ-NEF		dashed 297 px (main)	2026-12-19
-AZ-NX	O03 claimed/paint (main); O03 claimed/paint (detail)	dashed 297 px (main)	2026-12-19
-AZ-OGU		dashed 297 px (main)	2026-12-19
-AZ-QAB		dashed 297 px (main)	2026-12-19
-AZ-QAX		dashed 297 px (main)	2026-12-19
-AZ-QAZ	O01 claimed/paint (main); O02 claimed/paint (main); O01 claimed (detail); O02 claimed (detail)	dashed 297 px (main)	2026-12-19
-AZ-QBA		dashed 297 px (main)	2026-12-19
-AZ-QBI		dashed 297 px (main)	2026-12-19
-AZ-QOB		dashed 297 px (main)	2026-12-19
-AZ-QUS		dashed 297 px (main)	2026-12-19
-AZ-SA		dashed 297 px (main)	2026-12-19
-AZ-SAB		dashed 297 px (main)	2026-12-19
-AZ-SAK		dashed 297 px (main)	2026-12-19
-AZ-SAL		dashed 297 px (main)	2026-12-19
-AZ-SAT		dashed 297 px (main)	2026-12-19
-AZ-SBN		dashed 297 px (main)	2026-12-19
-AZ-SIY		dashed 297 px (main)	2026-12-19
-AZ-SKR		dashed 297 px (main)	2026-12-19
-AZ-SM		dashed 297 px (main)	2026-12-19
-AZ-SMI		dashed 297 px (main)	2026-12-19
-AZ-SMX		dashed 297 px (main)	2026-12-19
-AZ-SR		dashed 297 px (main)	2026-12-19
-AZ-SUS		dashed 297 px (main)	2026-12-19
-AZ-TAR		dashed 297 px (main)	2026-12-19
-AZ-TOV		dashed 297 px (main)	2026-12-19
-AZ-UCA		dashed 297 px (main)	2026-12-19
-AZ-XA		dashed 297 px (main)	2026-12-19
-AZ-XAC		dashed 297 px (main)	2026-12-19
-AZ-XCI		dashed 297 px (main)	2026-12-19
-AZ-XIZ		dashed 297 px (main)	2026-12-19
-AZ-XVD		dashed 297 px (main)	2026-12-19
-AZ-YAR		dashed 297 px (main)	2026-12-19
-AZ-YE		dashed 297 px (main)	2026-12-19
-AZ-YEV		dashed 297 px (main)	2026-12-19
-AZ-ZAN		dashed 297 px (main)	2026-12-19
-AZ-ZAQ		dashed 297 px (main)	2026-12-19
-AZ-ZAR		dashed 297 px (main)	2026-12-19
-AZE	O01 claimed/paint (main); O02 claimed/paint (main); O01 claimed/paint (detail); O02 claimed/paint (detail)	dashed 194 px (main); restyle 133 px (main); dashed 139 px (detail)	2026-12-19
-BD-01		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-02		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-03		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-04		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-05		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-06		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-07		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-08		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-09		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-10		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-11		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-12		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-13		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-14		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-15		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-16		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-17		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-18		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-19		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-20		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-21		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-22		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-23		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-24		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-25		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-26		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-27		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-28		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-29		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-30		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-31		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-32		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-33		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-34		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-35		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-36		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-37		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-38		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-39		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-40		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-41		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-42		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-43		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-44		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-45		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-46		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-47		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-48		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-49		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-50		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-51		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-52		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-53		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-54		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-55		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-56		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-57		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-58		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-59		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-60		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-61		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-62		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-63		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-64		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-A		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-B		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-C		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-D		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-E		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-F		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-G		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BD-H		dashed 241 px (main); restyle 22 px (main)	2026-12-19
-BDI		dashed 87 px (main); restyle 80 px (main)	2026-12-19
-BEN		dashed 67 px (main); restyle 87 px (main)	2026-12-19
-BFA		restyle 95 px (main)	2026-12-19
-BGD		solid 17 px (main); dashed 412 px (main); restyle 485 px (main); dashed 139 px (detail); restyle 57 px (detail)	2026-12-19
-BGR		dashed 157 px (main); restyle 153 px (main)	2026-12-19
-BHR		dashed 77 px (main); restyle 64 px (main)	2026-12-19
-BIH		dashed 42 px (main); restyle 103 px (main)	2026-12-19
-BLR		dashed 167 px (main); restyle 42 px (main)	2026-12-19
-BLZ	B51 held (main); B51 held (detail)		2026-12-19
-BRT		restyle 14 px (main); restyle 78 px (detail)	2026-12-19
-BT-11		solid 216 px (main); dashed 339 px (main); restyle 732 px (main); dashed 230 px (detail); restyle 90 px (detail)	2026-12-19
-BT-12		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-19
-BT-13		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-19
-BT-14		solid 216 px (main); dashed 339 px (main); restyle 732 px (main); dashed 154 px (detail); restyle 24 px (detail)	2026-12-19
-BT-15		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-19
-BT-21		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-19
-BT-22		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-19
-BT-23		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-19
-BT-24		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-19
-BT-31		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-19
-BT-32		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-19
-BT-33		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-19
-BT-34		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-19
-BT-41		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-19
-BT-42		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-19
-BT-43		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-19
-BT-44		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-19
-BT-45		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-19
-BT-GA		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-19
-BT-TY		solid 216 px (main); dashed 339 px (main); restyle 732 px (main); restyle 149 px (detail)	2026-12-19
-BTN	B75 held (main); B75 held (detail)	solid 33 px (main); dashed 779 px (main); restyle 910 px (main); solid 61 px (detail); dashed 113 px (detail); restyle 228 px (detail)	2026-12-19
-CAF		dashed 86 px (main); restyle 51 px (main)	2026-12-19
-CF-AC		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CF-BB		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CF-BGF		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CF-BK		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CF-HK		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CF-HM		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CF-HS		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CF-KB		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CF-KG		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CF-LB		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CF-LP		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CF-MB		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CF-MP		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CF-MR		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CF-NM		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CF-OF		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CF-OP		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CF-SE		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CF-UK		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CF-VK		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-19
-CHN	B00 claimed (main); B01 claimed/paint (main); B02 claimed/paint (main); B03 claimed/paint (main); B04 claimed/paint (main); B07 held (main); B75 claimed/paint (main); B77 claimed (main)	solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-AH		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-BJ		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-CQ		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-FJ		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-GD		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-GS		solid 11 px (main); dashed 372 px (main); restyle 325 px (main); dashed 10 px (detail); restyle 139 px (detail)	2026-12-19
-CN-GX		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-GZ		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-HA		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-HB		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-HE		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-HI		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-HL		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-HN		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-JL		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-JS		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-JX		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-LN		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-NM		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-NX		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-QH		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-SC		solid 11 px (main); dashed 372 px (main); restyle 325 px (main); dashed 59 px (detail); restyle 104 px (detail)	2026-12-19
-CN-SD		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-SH		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-SN		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-SX		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-TJ		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-TW	CN-TW own-claimed (main); CN-TW own-claimed (detail)	solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-XJ		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-XZ		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CN-YN		solid 11 px (main); dashed 372 px (main); restyle 325 px (main); dashed 68 px (detail); restyle 121 px (detail)	2026-12-19
-CN-ZJ		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-19
-CNM		dashed 37 px (main); restyle 154 px (main); restyle 454 px (detail)	2026-12-19
-COD		dashed 23 px (main); restyle 54 px (main)	2026-12-19
-COG		dashed 33 px (main); restyle 18 px (main)	2026-12-19
-COM		dashed 23 px (main); restyle 36 px (main)	2026-12-19
-CPV		dashed 107 px (main); restyle 297 px (main)	2026-12-19
-CU-14	B50 claimed/paint (main); B50 claimed (detail)		2026-12-19
-CUB	B50 claimed/paint (main)		2026-12-19
-CV-BR		restyle 280 px (main)	2026-12-19
-CV-BV		restyle 280 px (main)	2026-12-19
-CV-CA		restyle 280 px (main)	2026-12-19
-CV-CF		restyle 280 px (main)	2026-12-19
-CV-CR		restyle 280 px (main)	2026-12-19
-CV-MA		restyle 280 px (main)	2026-12-19
-CV-MO		restyle 280 px (main)	2026-12-19
-CV-PA		restyle 280 px (main)	2026-12-19
-CV-PN		restyle 280 px (main)	2026-12-19
-CV-PR		restyle 280 px (main)	2026-12-19
-CV-RB		restyle 280 px (main)	2026-12-19
-CV-RG		restyle 280 px (main)	2026-12-19
-CV-RS		restyle 280 px (main)	2026-12-19
-CV-SD		restyle 280 px (main)	2026-12-19
-CV-SF		restyle 280 px (main)	2026-12-19
-CV-SL		restyle 280 px (main)	2026-12-19
-CV-SM		restyle 280 px (main)	2026-12-19
-CV-SO		restyle 280 px (main)	2026-12-19
-CV-SS		restyle 280 px (main)	2026-12-19
-CV-SV		restyle 280 px (main)	2026-12-19
-CV-TA		restyle 280 px (main)	2026-12-19
-CV-TS		restyle 280 px (main)	2026-12-19
-CY-01	B20 claimed (main); B43 neutral (main)	restyle 981 px (main)	2026-12-19
-CY-02		restyle 1561 px (main)	2026-12-19
-CY-03	B43 neutral (main)	restyle 981 px (main)	2026-12-19
-CY-04	B20 claimed (main)	restyle 981 px (main)	2026-12-19
-CY-05		restyle 1561 px (main)	2026-12-19
-CY-06	B20 claimed (main)	restyle 981 px (main)	2026-12-19
-CYN		dashed 184 px (main); restyle 133 px (main); restyle 329 px (detail)	2026-12-19
-CYN.1_1		restyle 1347 px (main)	2026-12-19
-CYN.2_1		restyle 1347 px (main)	2026-12-19
-CYN.3_1		restyle 1347 px (main)	2026-12-19
-CYN.4_1		restyle 1347 px (main)	2026-12-19
-CYN.5_1		restyle 1347 px (main)	2026-12-19
-CYP	B20 claimed (main); B43 neutral/paint (main); B20 claimed (detail); B43 neutral (detail)	dashed 141 px (main); restyle 94 px (main); restyle 282 px (detail)	2026-12-19
-CZE		dashed 74 px (main); restyle 55 px (main)	2026-12-19
-DEU		dashed 24 px (main)	2026-12-19
-DJI		dashed 48 px (main); restyle 139 px (main)	2026-12-19
-DNK		dashed 60 px (main)	2026-12-19
-DZ-01		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-02		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-03		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-04		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-05		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-06		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-07		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-08		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-09		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-10		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-11		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-12		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-13		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-14		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-15		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-16		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-17		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-18		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-19		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-20		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-21		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-22		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-23		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-24		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-25		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-26		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-27		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-28		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-29		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-30		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-31		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-32		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-33		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-34		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-35		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-36		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-37		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-38		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-39		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-40		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-41		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-42		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-43		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-44		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-45		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-46		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-47		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-48		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-49		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-50		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-51		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-52		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-53		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-54		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-55		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-56		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-57		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-58		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-59		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-60		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-61		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-62		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-63		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-64		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-65		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-66		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-67		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-68		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZ-69		dashed 102 px (main); restyle 139 px (main)	2026-12-19
-DZA		dashed 114 px (main); restyle 167 px (main)	2026-12-19
-EG-ALX		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-ASN		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-AST		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-BA		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-BH		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-BNS		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-C		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-DK		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-DT		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-FYM		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-GH		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-GZ		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-IS		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-JS		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-KB		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-KFS		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-KN		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-LX		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-MN		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-MNF		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-MT		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-PTS		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-SHG		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-SHR		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-SIN		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-SUZ		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EG-WAD		dashed 36 px (main); restyle 41 px (main)	2026-12-19
-EGY	B93 held (main)	dashed 20 px (main); restyle 84 px (main)	2026-12-19
-ERI		dashed 107 px (main); restyle 207 px (main)	2026-12-19
-ES-CN		dashed 389 px (main); restyle 535 px (main)	2026-12-19
-ES-GC		dashed 267 px (main); restyle 521 px (main); dashed 44 px (detail)	2026-12-19
-ES-TF		dashed 248 px (main); restyle 465 px (main)	2026-12-19
-ESH		dashed 122 px (main); restyle 351 px (main)	2026-12-19
-ESH.1_1	B28 claimed (main)	dashed 313 px (main); restyle 903 px (main)	2026-12-19
-ESH.2_1	B28 claimed (main)	dashed 313 px (main); restyle 903 px (main)	2026-12-19
-ESH.3_1		dashed 313 px (main); restyle 903 px (main)	2026-12-19
-ESH.4_1	B28 claimed (main)	dashed 313 px (main); restyle 903 px (main)	2026-12-19
-ESP	B62 neutral/paint (main)		2026-12-19
-ET-AA		dashed 51 px (main); restyle 238 px (main)	2026-12-19
-ET-AF		dashed 51 px (main); restyle 238 px (main)	2026-12-19
-ET-AM		dashed 51 px (main); restyle 238 px (main)	2026-12-19
-ET-BE		dashed 51 px (main); restyle 238 px (main)	2026-12-19
-ET-CE		dashed 51 px (main); restyle 238 px (main)	2026-12-19
-ET-DD		dashed 51 px (main); restyle 238 px (main)	2026-12-19
-ET-GA		dashed 51 px (main); restyle 238 px (main)	2026-12-19
-ET-HA		dashed 51 px (main); restyle 238 px (main)	2026-12-19
-ET-OR		dashed 51 px (main); restyle 238 px (main)	2026-12-19
-ET-SE		dashed 51 px (main); restyle 238 px (main); dashed 49 px (detail); restyle 100 px (detail)	2026-12-19
-ET-SI		dashed 51 px (main); restyle 238 px (main)	2026-12-19
-ET-SO		dashed 51 px (main); restyle 238 px (main)	2026-12-19
-ET-SW		dashed 51 px (main); restyle 238 px (main); dashed 80 px (detail); restyle 127 px (detail)	2026-12-19
-ET-TI		dashed 51 px (main); restyle 238 px (main)	2026-12-19
-ETH		dashed 116 px (main); restyle 224 px (main)	2026-12-19
-FIN		dashed 20 px (main); restyle 25 px (main)	2026-12-19
-GE-AB	B35 claimed (main)	dashed 607 px (main)	2026-12-19
-GE-AJ		dashed 607 px (main)	2026-12-19
-GE-GU		dashed 607 px (main); dashed 41 px (detail)	2026-12-19
-GE-IM		dashed 607 px (main)	2026-12-19
-GE-KA		dashed 607 px (main)	2026-12-19
-GE-KK		dashed 607 px (main)	2026-12-19
-GE-MM	B37 claimed (main)	dashed 607 px (main)	2026-12-19
-GE-RL	B37 claimed (main)	dashed 607 px (main)	2026-12-19
-GE-SJ		dashed 607 px (main)	2026-12-19
-GE-SK	B37 claimed (main)	dashed 607 px (main)	2026-12-19
-GE-SZ		dashed 607 px (main)	2026-12-19
-GE-TB		dashed 607 px (main)	2026-12-19
-GEO	B35 claimed (main); B37 claimed (main)	dashed 241 px (main); restyle 158 px (main)	2026-12-19
-GHA		restyle 119 px (main)	2026-12-19
-GIB		dashed 113 px (main); restyle 241 px (main)	2026-12-19
-GRC		dashed 86 px (main); restyle 114 px (main)	2026-12-19
-GTM	B51 claimed (main); B51 claimed (detail)		2026-12-19
-GUF	B14 held (main); B14 held (detail)		2026-12-19
-GUY	B15 held (main); B56 held (main); B15 held (detail); B56 held (detail)		2026-12-19
-HR-16	B95 claimed/paint (main); B96 claimed/paint (main); B95 claimed/paint (detail); B96 claimed/paint (detail)		2026-12-19
-HRV		dashed 42 px (main); restyle 48 px (main)	2026-12-19
-HUN		dashed 71 px (main); restyle 52 px (main)	2026-12-19
-IL-D		dashed 93 px (main); restyle 68 px (main)	2026-12-19
-IL-HA		dashed 93 px (main); restyle 68 px (main)	2026-12-19
-IL-JM		dashed 93 px (main); restyle 68 px (main)	2026-12-19
-IL-M		dashed 93 px (main); restyle 68 px (main)	2026-12-19
-IL-TA		dashed 93 px (main); restyle 68 px (main)	2026-12-19
-IL-Z		dashed 93 px (main); restyle 68 px (main); dashed 172 px (detail); restyle 124 px (detail)	2026-12-19
-IN-AP		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-AR		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); solid 22 px (detail); dashed 262 px (detail); restyle 418 px (detail)	2026-12-19
-IN-AS		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); solid 32 px (detail); dashed 241 px (detail); restyle 391 px (detail)	2026-12-19
-IN-BR		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); dashed 24 px (detail); restyle 12 px (detail)	2026-12-19
-IN-CG		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-CH		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-DH		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-DL		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-GA		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-GJ		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-HP		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); solid 16 px (detail); dashed 522 px (detail); restyle 264 px (detail)	2026-12-19
-IN-HR		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-JH		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-JK	B09 claimed (main); B09 claimed (detail)	solid 15 px (main); dashed 489 px (main); restyle 462 px (main); dashed 694 px (detail); restyle 766 px (detail)	2026-12-19
-IN-KA		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-KL		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-LA	B06 claimed (main); B07 claimed (main); B08 claimed (main); B06 claimed (detail); B07 claimed (detail); B08 claimed (detail)	solid 15 px (main); dashed 489 px (main); restyle 462 px (main); dashed 767 px (detail); restyle 578 px (detail)	2026-12-19
-IN-LD		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-MH		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-ML		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); dashed 162 px (detail)	2026-12-19
-IN-MN		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-MP		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-MZ		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-NL		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); dashed 207 px (detail)	2026-12-19
-IN-OD		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-PB		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); dashed 348 px (detail); restyle 153 px (detail)	2026-12-19
-IN-PY		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-RJ		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-SK		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); dashed 131 px (detail); restyle 51 px (detail)	2026-12-19
-IN-TN		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-TR		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-TS		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IN-UK		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); dashed 84 px (detail); restyle 114 px (detail)	2026-12-19
-IN-UP		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); dashed 25 px (detail); restyle 43 px (detail)	2026-12-19
-IN-WB		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); solid 33 px (detail); dashed 19 px (detail); restyle 81 px (detail)	2026-12-19
-IND	B00 held (main); B05 held (main); B06 claimed (main); B07 claimed (main); B08 claimed (main); B09 claimed (main); C01 held (main)	solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-19
-IOT		restyle 47 px (main)	2026-12-19
-IR-00		dashed 88 px (main)	2026-12-19
-IR-01		dashed 88 px (main)	2026-12-19
-IR-02		dashed 88 px (main)	2026-12-19
-IR-03		dashed 88 px (main)	2026-12-19
-IR-04		dashed 88 px (main)	2026-12-19
-IR-05		dashed 88 px (main)	2026-12-19
-IR-06		dashed 88 px (main)	2026-12-19
-IR-07		dashed 88 px (main)	2026-12-19
-IR-08		dashed 88 px (main)	2026-12-19
-IR-09		dashed 88 px (main)	2026-12-19
-IR-10		dashed 88 px (main)	2026-12-19
-IR-11		dashed 88 px (main)	2026-12-19
-IR-12		dashed 88 px (main)	2026-12-19
-IR-13		dashed 88 px (main)	2026-12-19
-IR-14		dashed 88 px (main)	2026-12-19
-IR-15		dashed 88 px (main)	2026-12-19
-IR-16		dashed 88 px (main)	2026-12-19
-IR-17		dashed 88 px (main)	2026-12-19
-IR-18		dashed 88 px (main)	2026-12-19
-IR-19		dashed 88 px (main)	2026-12-19
-IR-20		dashed 88 px (main)	2026-12-19
-IR-21		dashed 88 px (main)	2026-12-19
-IR-22		dashed 88 px (main)	2026-12-19
-IR-23		dashed 88 px (main)	2026-12-19
-IR-24		dashed 88 px (main)	2026-12-19
-IR-25		dashed 88 px (main)	2026-12-19
-IR-26		dashed 88 px (main)	2026-12-19
-IR-27		dashed 88 px (main)	2026-12-19
-IR-28		dashed 88 px (main)	2026-12-19
-IR-29		dashed 88 px (main)	2026-12-19
-IR-30		dashed 88 px (main)	2026-12-19
-IRN		dashed 105 px (main)	2026-12-19
-IRQ		dashed 116 px (main); restyle 115 px (main)	2026-12-19
-ISR	B16 held (detail)	dashed 97 px (main); restyle 68 px (main); dashed 40 px (detail); restyle 29 px (detail)	2026-12-19
-ITA		dashed 37 px (main)	2026-12-19
-JO-AJ		dashed 87 px (main); restyle 63 px (main)	2026-12-19
-JO-AM		dashed 87 px (main); restyle 63 px (main)	2026-12-19
-JO-AQ		dashed 87 px (main); restyle 63 px (main)	2026-12-19
-JO-AT		dashed 87 px (main); restyle 63 px (main)	2026-12-19
-JO-AZ		dashed 87 px (main); restyle 63 px (main); dashed 44 px (detail); restyle 24 px (detail)	2026-12-19
-JO-BA		dashed 87 px (main); restyle 63 px (main)	2026-12-19
-JO-IR		dashed 87 px (main); restyle 63 px (main); dashed 86 px (detail); restyle 27 px (detail)	2026-12-19
-JO-JA		dashed 87 px (main); restyle 63 px (main)	2026-12-19
-JO-KA		dashed 87 px (main); restyle 63 px (main)	2026-12-19
-JO-MA		dashed 87 px (main); restyle 63 px (main)	2026-12-19
-JO-MD		dashed 87 px (main); restyle 63 px (main)	2026-12-19
-JO-MN		dashed 87 px (main); restyle 63 px (main)	2026-12-19
-JOR		dashed 106 px (main); restyle 88 px (main); dashed 37 px (detail); restyle 27 px (detail)	2026-12-19
-JP-01	B29 claimed (main); B29 claimed (detail)		2026-12-19
-KAB		dashed 508 px (main); restyle 381 px (main)	2026-12-19
-KAS		solid 30 px (main); dashed 798 px (main); restyle 665 px (main); dashed 313 px (detail); restyle 810 px (detail)	2026-12-19
-KAZ		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KE-01		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-02		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-03		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-04		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-05		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-06		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-07		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-08		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-09		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-10		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-11		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-12		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-13		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-14		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-15		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-16		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-17		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-18		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-19		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-20		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-21		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-22		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-23		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-24		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-25		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-26		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-27		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-28		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-29		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-30		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-31		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-32		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-33		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-34		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-35		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-36		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-37		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-38		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-39		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-40		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-41		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-42		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-43		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-44		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-45		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-46		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KE-47		dashed 65 px (main); restyle 103 px (main)	2026-12-19
-KEN	B17 held (main)	dashed 84 px (main); restyle 162 px (main)	2026-12-19
-KGZ		dashed 821 px (main); restyle 575 px (main)	2026-12-19
-KOS		dashed 56 px (main); restyle 107 px (main)	2026-12-19
-KWT		dashed 61 px (main); restyle 81 px (main)	2026-12-19
-KZ-10		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KZ-11		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KZ-15		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KZ-19		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KZ-23		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KZ-27		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KZ-31		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KZ-33		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KZ-35		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KZ-39		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KZ-43		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KZ-47		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KZ-55		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KZ-59		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KZ-61		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KZ-62		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KZ-63		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KZ-71		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KZ-75		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-KZ-79		dashed 355 px (main); restyle 87 px (main)	2026-12-19
-LAO		solid 19 px (main); dashed 135 px (main); restyle 233 px (main)	2026-12-19
-LB-AK		dashed 207 px (main); restyle 162 px (main)	2026-12-19
-LB-AS		dashed 207 px (main); restyle 162 px (main)	2026-12-19
-LB-BA		dashed 207 px (main); restyle 162 px (main)	2026-12-19
-LB-BH		dashed 207 px (main); restyle 162 px (main)	2026-12-19
-LB-BI		dashed 207 px (main); restyle 162 px (main)	2026-12-19
-LB-JA		dashed 207 px (main); restyle 162 px (main); dashed 180 px (detail); restyle 48 px (detail)	2026-12-19
-LB-JL		dashed 207 px (main); restyle 162 px (main)	2026-12-19
-LB-KJ		dashed 207 px (main); restyle 162 px (main)	2026-12-19
-LB-NA	B58 claimed/paint (main)	dashed 207 px (main); restyle 162 px (main)	2026-12-19
-LBN	B58 claimed/paint (main); B58 claimed/paint (detail)	dashed 121 px (main); restyle 96 px (main); dashed 95 px (detail); restyle 68 px (detail)	2026-12-19
-LBY		restyle 66 px (main)	2026-12-19
-LIE		dashed 29 px (main)	2026-12-19
-LKA		dashed 52 px (main)	2026-12-19
-LTU		dashed 93 px (main); restyle 45 px (main)	2026-12-19
-LVA		dashed 13 px (main)	2026-12-19
-MA-01	B60 claimed/paint (main); B60 claimed/paint (detail)	dashed 149 px (main); restyle 431 px (main)	2026-12-19
-MA-02		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-03		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-04		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-05		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-06		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-07		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-08		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-09		dashed 155 px (main); restyle 448 px (main); dashed 139 px (detail); restyle 28 px (detail)	2026-12-19
-MA-10		dashed 155 px (main); restyle 448 px (main); dashed 287 px (detail); restyle 323 px (detail)	2026-12-19
-MA-11	B28 claimed (main)	dashed 149 px (main); restyle 431 px (main)	2026-12-19
-MA-12	B28 claimed (main)	dashed 149 px (main); restyle 431 px (main)	2026-12-19
-MA-AGD		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-AOU	B28 claimed (main); B28 claimed (detail)	dashed 149 px (main); restyle 431 px (main); restyle 402 px (detail)	2026-12-19
-MA-ASZ		dashed 155 px (main); restyle 448 px (main); dashed 281 px (detail); restyle 378 px (detail)	2026-12-19
-MA-AZI		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-BEM		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-BER		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-BES		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-BOD	B28 claimed (main); B28 claimed (detail)	dashed 149 px (main); restyle 431 px (main); restyle 374 px (detail)	2026-12-19
-MA-BOM		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-BRR		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-CAS		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-CHE		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-CHI		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-CHT		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-DRI		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-ERR		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-ESI		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-ESM	B28 claimed (main); B28 claimed (detail)	dashed 149 px (main); restyle 431 px (main); dashed 269 px (detail); restyle 405 px (detail)	2026-12-19
-MA-FAH		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-FES		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-FIG		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-FQH		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-GUE		dashed 155 px (main); restyle 448 px (main); dashed 317 px (detail); restyle 32 px (detail)	2026-12-19
-MA-GUF		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-HAJ		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-HAO		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-HOC		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-IFR		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-INE		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-JDI		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-JRA		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-KEN		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-KES		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-KHE		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-KHN		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-KHO		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-LAA		dashed 155 px (main); restyle 448 px (main); dashed 226 px (detail); restyle 28 px (detail)	2026-12-19
-MA-LAR		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-MAR		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-MDF	B60 claimed/paint (main); B60 claimed (detail)	dashed 149 px (main); restyle 431 px (main)	2026-12-19
-MA-MED		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-MEK		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-MID		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-MOH		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-MOU		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-NAD		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-NOU		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-OUA		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-OUD	B28 claimed (main); B28 claimed (detail)	dashed 149 px (main); restyle 431 px (main); restyle 449 px (detail)	2026-12-19
-MA-OUJ		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-OUZ		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-RAB		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-REH		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-SAF		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-SAL		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-SEF		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-SET		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-SIB		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-SIF		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-SIK		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-SIL		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-SKH		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-TAF		dashed 155 px (main); restyle 448 px (main); dashed 302 px (detail); restyle 143 px (detail)	2026-12-19
-MA-TAI		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-TAO		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-TAR		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-TAT		dashed 155 px (main); restyle 448 px (main); dashed 95 px (detail); restyle 22 px (detail)	2026-12-19
-MA-TAZ		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-TET		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-TIN		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-TIZ		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-TNG		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-TNT		dashed 155 px (main); restyle 448 px (main); dashed 359 px (detail)	2026-12-19
-MA-YUS		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MA-ZAG		dashed 155 px (main); restyle 448 px (main)	2026-12-19
-MAR	B19 held (main); B28 claimed (main)	dashed 112 px (main); restyle 322 px (main)	2026-12-19
-MD-AN		dashed 409 px (main); dashed 693 px (detail)	2026-12-19
-MD-BA		dashed 409 px (main)	2026-12-19
-MD-BR		dashed 409 px (main)	2026-12-19
-MD-BS		dashed 409 px (main)	2026-12-19
-MD-CA		dashed 409 px (main)	2026-12-19
-MD-CL		dashed 409 px (main)	2026-12-19
-MD-CM		dashed 409 px (main)	2026-12-19
-MD-CR		dashed 409 px (main); dashed 667 px (detail)	2026-12-19
-MD-CS		dashed 409 px (main); dashed 332 px (detail)	2026-12-19
-MD-CT		dashed 409 px (main)	2026-12-19
-MD-CU		dashed 409 px (main); dashed 312 px (detail)	2026-12-19
-MD-DO		dashed 409 px (main)	2026-12-19
-MD-DR		dashed 409 px (main)	2026-12-19
-MD-ED		dashed 409 px (main)	2026-12-19
-MD-FA		dashed 409 px (main)	2026-12-19
-MD-FL		dashed 409 px (main); dashed 93 px (detail)	2026-12-19
-MD-GA		dashed 409 px (main); dashed 32 px (detail)	2026-12-19
-MD-GL		dashed 409 px (main)	2026-12-19
-MD-HI		dashed 409 px (main)	2026-12-19
-MD-IA		dashed 409 px (main); dashed 390 px (detail)	2026-12-19
-MD-LE		dashed 409 px (main)	2026-12-19
-MD-NI		dashed 409 px (main)	2026-12-19
-MD-OC		dashed 409 px (main)	2026-12-19
-MD-OR		dashed 409 px (main); dashed 428 px (detail)	2026-12-19
-MD-RE		dashed 409 px (main); dashed 215 px (detail)	2026-12-19
-MD-RI		dashed 409 px (main)	2026-12-19
-MD-SD		dashed 409 px (main); dashed 302 px (detail)	2026-12-19
-MD-SI		dashed 409 px (main); dashed 19 px (detail)	2026-12-19
-MD-SN	B36 claimed (main)	dashed 409 px (main)	2026-12-19
-MD-SO		dashed 409 px (main); dashed 75 px (detail)	2026-12-19
-MD-ST		dashed 409 px (main)	2026-12-19
-MD-SV		dashed 409 px (main); dashed 298 px (detail)	2026-12-19
-MD-TA		dashed 409 px (main)	2026-12-19
-MD-TE		dashed 409 px (main)	2026-12-19
-MD-UN		dashed 409 px (main)	2026-12-19
-MDA	B36 claimed/paint (main); B36 claimed (detail)	dashed 133 px (main); restyle 97 px (main); dashed 173 px (detail)	2026-12-19
-MDA.15_1	B36 claimed (main); B36 claimed (detail)	dashed 409 px (main); dashed 568 px (detail)	2026-12-19
-MDA.4_1		dashed 409 px (main); dashed 753 px (detail)	2026-12-19
-MKD		dashed 82 px (main); restyle 136 px (main)	2026-12-19
-ML-1		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-ML-10		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-ML-11		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-ML-12		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-ML-13		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-ML-14		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-ML-15		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-ML-16		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-ML-17		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-ML-18		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-ML-19		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-ML-2		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-ML-3		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-ML-4		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-ML-5		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-ML-6		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-ML-7		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-ML-8		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-ML-9		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-ML-BKO		dashed 125 px (main); restyle 379 px (main)	2026-12-19
-MLI		dashed 119 px (main); restyle 342 px (main)	2026-12-19
-MM-01		solid 23 px (main); dashed 174 px (main); restyle 283 px (main); dashed 236 px (detail); restyle 188 px (detail)	2026-12-19
-MM-02		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-19
-MM-03		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-19
-MM-04		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-19
-MM-05		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-19
-MM-06		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-19
-MM-07		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-19
-MM-11		solid 23 px (main); dashed 174 px (main); restyle 283 px (main); dashed 226 px (detail); restyle 316 px (detail)	2026-12-19
-MM-12		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-19
-MM-13		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-19
-MM-14		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-19
-MM-15		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-19
-MM-16		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-19
-MM-17		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-19
-MMR		solid 15 px (main); dashed 102 px (main); restyle 175 px (main)	2026-12-19
-MMR.10_1		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-19
-MNE		dashed 36 px (main); restyle 88 px (main)	2026-12-19
-MR-01		dashed 178 px (main); restyle 514 px (main)	2026-12-19
-MR-02		dashed 178 px (main); restyle 514 px (main)	2026-12-19
-MR-03		dashed 178 px (main); restyle 514 px (main)	2026-12-19
-MR-04		dashed 178 px (main); restyle 514 px (main)	2026-12-19
-MR-05		dashed 178 px (main); restyle 514 px (main)	2026-12-19
-MR-06		dashed 178 px (main); restyle 514 px (main)	2026-12-19
-MR-07		dashed 178 px (main); restyle 514 px (main)	2026-12-19
-MR-08		dashed 178 px (main); restyle 514 px (main); restyle 284 px (detail)	2026-12-19
-MR-09		dashed 178 px (main); restyle 514 px (main)	2026-12-19
-MR-10		dashed 178 px (main); restyle 514 px (main)	2026-12-19
-MR-11		dashed 178 px (main); restyle 514 px (main)	2026-12-19
-MR-12		dashed 178 px (main); restyle 514 px (main); restyle 259 px (detail)	2026-12-19
-MR-13		dashed 178 px (main); restyle 514 px (main)	2026-12-19
-MR-14		dashed 178 px (main); restyle 514 px (main)	2026-12-19
-MR-15		dashed 178 px (main); restyle 514 px (main)	2026-12-19
-MRT		dashed 104 px (main); restyle 301 px (main)	2026-12-19
-MUS		restyle 16 px (main)	2026-12-19
-MWI		dashed 21 px (main); restyle 34 px (main)	2026-12-19
-MYS	C04 held (main)		2026-12-19
-NP-P1		dashed 188 px (main); restyle 164 px (main)	2026-12-19
-NP-P2		dashed 188 px (main); restyle 164 px (main)	2026-12-19
-NP-P3		dashed 188 px (main); restyle 164 px (main)	2026-12-19
-NP-P4		dashed 188 px (main); restyle 164 px (main)	2026-12-19
-NP-P5		dashed 188 px (main); restyle 164 px (main)	2026-12-19
-NP-P6		dashed 188 px (main); restyle 164 px (main)	2026-12-19
-NP-P7	B88 claimed/paint (main)	dashed 188 px (main); restyle 164 px (main)	2026-12-19
-NPL	B88 claimed/paint (main)	solid 32 px (main); dashed 1094 px (main); restyle 1032 px (main)	2026-12-19
-OMN		restyle 80 px (main)	2026-12-19
-PAK	B05 claimed (main); B08 held (main); B09 held (main); C01 claimed (main)	dashed 578 px (main); restyle 442 px (main)	2026-12-19
-PHL	C04 claimed (main)		2026-12-19
-PK-BA		dashed 785 px (main); restyle 618 px (main)	2026-12-19
-PK-GB	B45 claimed (main); B45 claimed (detail)	dashed 842 px (main); restyle 635 px (main); dashed 814 px (detail); restyle 681 px (detail)	2026-12-19
-PK-IS		dashed 785 px (main); restyle 618 px (main)	2026-12-19
-PK-JK		dashed 785 px (main); restyle 618 px (main); dashed 655 px (detail); restyle 669 px (detail)	2026-12-19
-PK-KP		dashed 785 px (main); restyle 618 px (main)	2026-12-19
-PK-PB		dashed 785 px (main); restyle 618 px (main)	2026-12-19
-PK-SD		dashed 785 px (main); restyle 618 px (main)	2026-12-19
-POL		dashed 44 px (main); restyle 40 px (main)	2026-12-19
-PRT	B67 claimed/paint (detail)	dashed 75 px (main); restyle 206 px (main)	2026-12-19
-PS-BTH	B98 claimed/paint (main); B98 claimed (detail)	dashed 30 px (main)	2026-12-19
-PS-DEB		dashed 30 px (main)	2026-12-19
-PS-GZA		dashed 30 px (main)	2026-12-19
-PS-HBN		dashed 30 px (main)	2026-12-19
-PS-JEM	B98 claimed (main); B98 claimed (detail)	dashed 30 px (main)	2026-12-19
-PS-JEN		dashed 30 px (main)	2026-12-19
-PS-JRH		dashed 30 px (main)	2026-12-19
-PS-KYS		dashed 30 px (main)	2026-12-19
-PS-NBS		dashed 30 px (main)	2026-12-19
-PS-NGZ		dashed 30 px (main)	2026-12-19
-PS-QQA		dashed 30 px (main)	2026-12-19
-PS-RBH		dashed 30 px (main)	2026-12-19
-PS-RFH		dashed 30 px (main)	2026-12-19
-PS-SLT		dashed 30 px (main)	2026-12-19
-PS-TBS		dashed 30 px (main)	2026-12-19
-PS-TKM		dashed 30 px (main)	2026-12-19
-PSE	B98 claimed/paint (main); B98 claimed (detail)	dashed 105 px (main); restyle 104 px (main); dashed 30 px (detail)	2026-12-19
-PSE.1_1		dashed 30 px (main)	2026-12-19
-PSE.2_1	B98 claimed (main)	dashed 30 px (main)	2026-12-19
-PT-20		dashed 127 px (main); restyle 149 px (main)	2026-12-19
-PT-30		dashed 232 px (main); restyle 155 px (main)	2026-12-19
-QAT		dashed 77 px (main); restyle 64 px (main)	2026-12-19
-RO-AB		dashed 240 px (main)	2026-12-19
-RO-AG		dashed 240 px (main)	2026-12-19
-RO-AR		dashed 240 px (main)	2026-12-19
-RO-B		dashed 240 px (main)	2026-12-19
-RO-BC		dashed 240 px (main)	2026-12-19
-RO-BH		dashed 240 px (main)	2026-12-19
-RO-BN		dashed 240 px (main)	2026-12-19
-RO-BR		dashed 240 px (main)	2026-12-19
-RO-BT		dashed 240 px (main)	2026-12-19
-RO-BV		dashed 240 px (main)	2026-12-19
-RO-BZ		dashed 240 px (main)	2026-12-19
-RO-CJ		dashed 240 px (main)	2026-12-19
-RO-CL		dashed 240 px (main)	2026-12-19
-RO-CS		dashed 240 px (main)	2026-12-19
-RO-CT		dashed 240 px (main)	2026-12-19
-RO-CV		dashed 240 px (main)	2026-12-19
-RO-DB		dashed 240 px (main)	2026-12-19
-RO-DJ		dashed 240 px (main)	2026-12-19
-RO-GJ		dashed 240 px (main)	2026-12-19
-RO-GL		dashed 240 px (main)	2026-12-19
-RO-GR		dashed 240 px (main)	2026-12-19
-RO-HD		dashed 240 px (main)	2026-12-19
-RO-HR		dashed 240 px (main)	2026-12-19
-RO-IF		dashed 240 px (main)	2026-12-19
-RO-IL		dashed 240 px (main)	2026-12-19
-RO-IS		dashed 240 px (main)	2026-12-19
-RO-MH		dashed 240 px (main)	2026-12-19
-RO-MM		dashed 240 px (main)	2026-12-19
-RO-MS		dashed 240 px (main)	2026-12-19
-RO-NT		dashed 240 px (main)	2026-12-19
-RO-OT		dashed 240 px (main)	2026-12-19
-RO-PH		dashed 240 px (main)	2026-12-19
-RO-SB		dashed 240 px (main)	2026-12-19
-RO-SJ		dashed 240 px (main)	2026-12-19
-RO-SM		dashed 240 px (main)	2026-12-19
-RO-SV		dashed 240 px (main)	2026-12-19
-RO-TL		dashed 240 px (main)	2026-12-19
-RO-TM		dashed 240 px (main)	2026-12-19
-RO-TR		dashed 240 px (main)	2026-12-19
-RO-VL		dashed 240 px (main)	2026-12-19
-RO-VN		dashed 240 px (main)	2026-12-19
-RO-VS		dashed 240 px (main)	2026-12-19
-ROU		dashed 99 px (main); restyle 86 px (main)	2026-12-19
-RU-AD		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-AL		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-ALT		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-AMU		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-ARK		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-AST		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-BA		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-BEL		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-BRY		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-BU		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-CE		dashed 263 px (main); restyle 173 px (main); dashed 115 px (detail)	2026-12-19
-RU-CHE		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-CHU		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-CU		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-DA		dashed 263 px (main); restyle 173 px (main); dashed 157 px (detail)	2026-12-19
-RU-DON	RU-DON own-claimed (main); RU-DON own-claimed (detail)	dashed 147 px (main); restyle 76 px (main)	2026-12-19
-RU-HRS	RU-HRS own-claimed (main); RU-HRS own-claimed (detail)	dashed 147 px (main); restyle 76 px (main); restyle 121 px (detail)	2026-12-19
-RU-IN		dashed 263 px (main); restyle 173 px (main); dashed 80 px (detail)	2026-12-19
-RU-IRK		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-IVA		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-KAM		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-KB		dashed 263 px (main); restyle 173 px (main); dashed 160 px (detail)	2026-12-19
-RU-KC		dashed 263 px (main); restyle 173 px (main); dashed 90 px (detail)	2026-12-19
-RU-KDA		dashed 263 px (main); restyle 173 px (main); dashed 58 px (detail)	2026-12-19
-RU-KEM		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-KGD		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-KGN		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-KHA		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-KHM		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-KIR		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-KK		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-KL		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-KLU		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-KO		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-KOS		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-KR		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-KRS		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-KRY	RU-KRY own-held (main); RU-KRY own-held (detail)	dashed 147 px (main); restyle 76 px (main); restyle 108 px (detail)	2026-12-19
-RU-KYA		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-LEN		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-LIP		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-LUG	RU-LUG own-claimed (main); RU-LUG own-claimed (detail)	dashed 147 px (main); restyle 76 px (main)	2026-12-19
-RU-MAG		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-ME		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-MO		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-MOS		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-MOW		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-MUR		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-NEN		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-NGR		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-NIZ		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-NVS		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-OMS		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-ORE		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-ORL		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-PER		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-PNZ		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-PRI		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-PSK		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-ROS		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-RYA		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-SA		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-SAK		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-SAM		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-SAR		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-SE		dashed 263 px (main); restyle 173 px (main); dashed 199 px (detail)	2026-12-19
-RU-SMO		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-SPE		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-STA		dashed 263 px (main); restyle 173 px (main); dashed 114 px (detail)	2026-12-19
-RU-SVE		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-SVS	RU-SVS own-held (main); RU-SVS own-held (detail)	dashed 147 px (main); restyle 76 px (main)	2026-12-19
-RU-TA		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-TAM		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-TOM		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-TUL		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-TVE		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-TY		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-TYU		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-UD		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-ULY		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-VGG		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-VLA		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-VLG		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-VOR		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-YAN		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-YAR		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-YEV		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-ZAB		dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RU-ZAP	RU-ZAP own-claimed (main); RU-ZAP own-claimed (detail)	dashed 147 px (main); restyle 76 px (main); restyle 150 px (detail)	2026-12-19
-RUS	B89 held (main); K01 claimed (main); K02 claimed (main); K03 claimed (main); K04 claimed (main)	dashed 263 px (main); restyle 173 px (main)	2026-12-19
-RWA		dashed 107 px (main); restyle 98 px (main)	2026-12-19
-SA-01		dashed 22 px (main); restyle 41 px (main)	2026-12-19
-SA-02		dashed 22 px (main); restyle 41 px (main)	2026-12-19
-SA-03		dashed 22 px (main); restyle 41 px (main)	2026-12-19
-SA-04		dashed 22 px (main); restyle 41 px (main)	2026-12-19
-SA-05		dashed 22 px (main); restyle 41 px (main)	2026-12-19
-SA-06		dashed 22 px (main); restyle 41 px (main)	2026-12-19
-SA-07		dashed 22 px (main); restyle 41 px (main)	2026-12-19
-SA-08		dashed 22 px (main); restyle 41 px (main)	2026-12-19
-SA-09		dashed 22 px (main); restyle 41 px (main)	2026-12-19
-SA-10		dashed 22 px (main); restyle 41 px (main)	2026-12-19
-SA-11		dashed 22 px (main); restyle 41 px (main)	2026-12-19
-SA-12		dashed 22 px (main); restyle 41 px (main); restyle 26 px (detail)	2026-12-19
-SA-14		dashed 22 px (main); restyle 41 px (main)	2026-12-19
-SAU		dashed 21 px (main); restyle 89 px (main)	2026-12-19
-SC-01		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-02		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-03		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-04		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-05		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-06		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-07		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-08		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-09		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-10		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-11		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-12		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-13		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-14		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-15		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-16		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-17		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-18		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-19		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-20		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-21		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-22		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-23		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-24		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-25		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-26		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SC-27		dashed 35 px (main); restyle 55 px (main)	2026-12-19
-SD-DC		dashed 91 px (main); restyle 65 px (main)	2026-12-19
-SD-DE		dashed 91 px (main); restyle 65 px (main); solid 12 px (detail); dashed 156 px (detail); restyle 93 px (detail)	2026-12-19
-SD-DN		dashed 91 px (main); restyle 65 px (main)	2026-12-19
-SD-DS		dashed 91 px (main); restyle 65 px (main)	2026-12-19
-SD-DW		dashed 91 px (main); restyle 65 px (main)	2026-12-19
-SD-GD		dashed 91 px (main); restyle 65 px (main)	2026-12-19
-SD-GK	B13 neutral (main)	dashed 86 px (main); restyle 62 px (main)	2026-12-19
-SD-GZ		dashed 91 px (main); restyle 65 px (main)	2026-12-19
-SD-KA		dashed 91 px (main); restyle 65 px (main)	2026-12-19
-SD-KH		dashed 91 px (main); restyle 65 px (main)	2026-12-19
-SD-KN		dashed 91 px (main); restyle 65 px (main)	2026-12-19
-SD-KS		dashed 91 px (main); restyle 65 px (main)	2026-12-19
-SD-NB		dashed 91 px (main); restyle 65 px (main)	2026-12-19
-SD-NO		dashed 91 px (main); restyle 65 px (main)	2026-12-19
-SD-NR		dashed 91 px (main); restyle 65 px (main)	2026-12-19
-SD-NW		dashed 91 px (main); restyle 65 px (main)	2026-12-19
-SD-RS	B93 claimed (main)	dashed 86 px (main); restyle 62 px (main)	2026-12-19
-SD-SI		dashed 91 px (main); restyle 65 px (main)	2026-12-19
-SDN	B13 neutral (main); B93 claimed (main)	dashed 110 px (main); restyle 102 px (main)	2026-12-19
-SEN		restyle 245 px (main)	2026-12-19
-SLE		restyle 86 px (main)	2026-12-19
-SMR		dashed 41 px (main)	2026-12-19
-SO-AW	B30 claimed (main); B30 claimed (detail)	restyle 142 px (main)	2026-12-19
-SO-BK		restyle 142 px (main)	2026-12-19
-SO-BN		restyle 142 px (main)	2026-12-19
-SO-BR		restyle 142 px (main); restyle 224 px (detail)	2026-12-19
-SO-BY		restyle 142 px (main)	2026-12-19
-SO-GA		restyle 142 px (main)	2026-12-19
-SO-GE		restyle 142 px (main)	2026-12-19
-SO-HI		restyle 142 px (main)	2026-12-19
-SO-JD		restyle 142 px (main)	2026-12-19
-SO-JH		restyle 142 px (main)	2026-12-19
-SO-MU		restyle 142 px (main); restyle 40 px (detail)	2026-12-19
-SO-NU		restyle 142 px (main); restyle 221 px (detail)	2026-12-19
-SO-SA	B30 claimed (main); B30 claimed (detail)	restyle 142 px (main); restyle 269 px (detail)	2026-12-19
-SO-SD		restyle 142 px (main)	2026-12-19
-SO-SH		restyle 142 px (main)	2026-12-19
-SO-SO	B30 claimed (main); B30 claimed (detail)	restyle 142 px (main); restyle 269 px (detail)	2026-12-19
-SO-TO	B30 claimed (main); B30 claimed (detail)	restyle 142 px (main)	2026-12-19
-SO-WO	B30 claimed (main); B30 claimed (detail)	restyle 142 px (main)	2026-12-19
-SOL		dashed 46 px (main); restyle 217 px (main)	2026-12-19
-SOM	B30 claimed (main)	dashed 26 px (main); restyle 122 px (main)	2026-12-19
-SRB	B57 claimed (main); B57 claimed (detail)	dashed 39 px (main); restyle 94 px (main)	2026-12-19
-SS-BN		solid 11 px (main); dashed 201 px (main); restyle 185 px (main); dashed 161 px (detail); restyle 93 px (detail)	2026-12-19
-SS-BW		solid 11 px (main); dashed 201 px (main); restyle 185 px (main)	2026-12-19
-SS-EC		solid 11 px (main); dashed 201 px (main); restyle 185 px (main)	2026-12-19
-SS-EE		solid 11 px (main); dashed 201 px (main); restyle 185 px (main)	2026-12-19
-SS-EW		solid 11 px (main); dashed 201 px (main); restyle 185 px (main)	2026-12-19
-SS-GP		solid 11 px (main); dashed 201 px (main); restyle 185 px (main)	2026-12-19
-SS-JG		solid 11 px (main); dashed 201 px (main); restyle 185 px (main)	2026-12-19
-SS-LK		solid 11 px (main); dashed 201 px (main); restyle 185 px (main)	2026-12-19
-SS-NU		solid 11 px (main); dashed 201 px (main); restyle 185 px (main)	2026-12-19
-SS-RW		solid 11 px (main); dashed 201 px (main); restyle 185 px (main); solid 21 px (detail); dashed 144 px (detail); restyle 101 px (detail)	2026-12-19
-SS-UY		solid 11 px (main); dashed 201 px (main); restyle 185 px (main); solid 16 px (detail); dashed 200 px (detail); restyle 118 px (detail)	2026-12-19
-SS-WR		solid 11 px (main); dashed 201 px (main); restyle 185 px (main); solid 14 px (detail); dashed 79 px (detail); restyle 109 px (detail)	2026-12-19
-SSD	B13 neutral (main); B17 claimed (main)	dashed 119 px (main); restyle 109 px (main)	2026-12-19
-SUR	B14 claimed (main); B15 claimed (main); B14 claimed (detail); B15 claimed (detail)		2026-12-19
-SVK		dashed 92 px (main); restyle 60 px (main)	2026-12-19
-SVN		dashed 67 px (main); restyle 31 px (main)	2026-12-19
-SWE		dashed 20 px (main); restyle 25 px (main)	2026-12-19
-SY-DI		dashed 71 px (main); restyle 51 px (main)	2026-12-19
-SY-DR		dashed 71 px (main); restyle 51 px (main); dashed 164 px (detail); restyle 119 px (detail)	2026-12-19
-SY-DY		dashed 71 px (main); restyle 51 px (main)	2026-12-19
-SY-HA		dashed 71 px (main); restyle 51 px (main)	2026-12-19
-SY-HI		dashed 71 px (main); restyle 51 px (main)	2026-12-19
-SY-HL		dashed 71 px (main); restyle 51 px (main)	2026-12-19
-SY-HM		dashed 71 px (main); restyle 51 px (main)	2026-12-19
-SY-ID		dashed 71 px (main); restyle 51 px (main)	2026-12-19
-SY-LA		dashed 71 px (main); restyle 51 px (main)	2026-12-19
-SY-QU	B16 claimed (main); B49 claimed/paint (main); B16 claimed (detail); B49 claimed (detail)	dashed 70 px (main); restyle 51 px (main); dashed 213 px (detail); restyle 154 px (detail)	2026-12-19
-SY-RA		dashed 71 px (main); restyle 51 px (main)	2026-12-19
-SY-RD		dashed 71 px (main); restyle 51 px (main)	2026-12-19
-SY-SU		dashed 71 px (main); restyle 51 px (main)	2026-12-19
-SY-TA		dashed 71 px (main); restyle 51 px (main)	2026-12-19
-SYR	B16 claimed/paint (main); B49 claimed/paint (main)	dashed 163 px (main); restyle 119 px (main)	2026-12-19
-TCD		dashed 48 px (main); restyle 28 px (main)	2026-12-19
-TGO		dashed 76 px (main); restyle 119 px (main)	2026-12-19
-THA		solid 15 px (main); dashed 102 px (main); restyle 176 px (main)	2026-12-19
-TJ-DU		dashed 415 px (main); restyle 136 px (main)	2026-12-19
-TJ-GB		dashed 415 px (main); restyle 136 px (main)	2026-12-19
-TJ-KT		dashed 415 px (main); restyle 136 px (main)	2026-12-19
-TJ-RA		dashed 415 px (main); restyle 136 px (main)	2026-12-19
-TJ-SU		dashed 415 px (main); restyle 136 px (main)	2026-12-19
-TJK		dashed 739 px (main); restyle 557 px (main)	2026-12-19
-TKM		dashed 435 px (main); restyle 267 px (main)	2026-12-19
-TR-01		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-02		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-03		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-04		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-05		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-06		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-07		dashed 227 px (main); restyle 148 px (main); restyle 153 px (detail)	2026-12-19
-TR-08		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-09		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-10		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-11		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-12		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-13		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-14		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-15		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-16		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-17		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-18		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-19		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-20		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-21		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-22		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-23		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-24		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-25		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-26		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-27		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-28		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-29		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-30		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-31		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-32		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-33		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-34		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-35		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-36		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-37		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-38		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-39		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-40		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-41		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-42		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-43		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-44		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-45		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-46		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-47		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-48		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-49		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-50		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-51		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-52		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-53		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-54		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-55		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-56		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-57		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-58		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-59		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-60		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-61		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-62		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-63		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-64		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-65		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-66		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-67		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-68		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-69		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-70		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-71		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-72		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-73		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-74		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-75		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-76		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-77		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-78		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-79		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-80		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TR-81		dashed 227 px (main); restyle 148 px (main)	2026-12-19
-TUN		dashed 14 px (main)	2026-12-19
-TUR		dashed 210 px (main); restyle 198 px (main)	2026-12-19
-TZA		dashed 33 px (main); restyle 52 px (main)	2026-12-19
-UA-05		dashed 198 px (main); restyle 89 px (main); dashed 56 px (detail)	2026-12-19
-UA-07		dashed 198 px (main); restyle 89 px (main)	2026-12-19
-UA-09		dashed 198 px (main); restyle 89 px (main)	2026-12-19
-UA-12		dashed 198 px (main); restyle 89 px (main)	2026-12-19
-UA-14		dashed 198 px (main); restyle 89 px (main)	2026-12-19
-UA-18		dashed 198 px (main); restyle 89 px (main)	2026-12-19
-UA-21		dashed 198 px (main); restyle 89 px (main)	2026-12-19
-UA-23		dashed 198 px (main); restyle 89 px (main); restyle 150 px (detail)	2026-12-19
-UA-26		dashed 198 px (main); restyle 89 px (main)	2026-12-19
-UA-30		dashed 198 px (main); restyle 89 px (main)	2026-12-19
-UA-32		dashed 198 px (main); restyle 89 px (main)	2026-12-19
-UA-35		dashed 198 px (main); restyle 89 px (main); dashed 174 px (detail)	2026-12-19
-UA-40	B89 claimed (main); B89 claimed (detail)	dashed 195 px (main); restyle 83 px (main)	2026-12-19
-UA-43	B89 claimed (main); B89 claimed (detail)	dashed 195 px (main); restyle 83 px (main); restyle 108 px (detail)	2026-12-19
-UA-46		dashed 198 px (main); restyle 89 px (main)	2026-12-19
-UA-48		dashed 198 px (main); restyle 89 px (main); dashed 61 px (detail); restyle 31 px (detail)	2026-12-19
-UA-51		dashed 198 px (main); restyle 89 px (main)	2026-12-19
-UA-53		dashed 198 px (main); restyle 89 px (main)	2026-12-19
-UA-56		dashed 198 px (main); restyle 89 px (main)	2026-12-19
-UA-59		dashed 198 px (main); restyle 89 px (main)	2026-12-19
-UA-61		dashed 198 px (main); restyle 89 px (main)	2026-12-19
-UA-63		dashed 198 px (main); restyle 89 px (main)	2026-12-19
-UA-65		dashed 198 px (main); restyle 89 px (main); restyle 121 px (detail)	2026-12-19
-UA-68		dashed 198 px (main); restyle 89 px (main); dashed 21 px (detail)	2026-12-19
-UA-71		dashed 198 px (main); restyle 89 px (main); dashed 17 px (detail)	2026-12-19
-UA-74		dashed 198 px (main); restyle 89 px (main)	2026-12-19
-UA-77		dashed 198 px (main); restyle 89 px (main)	2026-12-19
-UG-C		dashed 111 px (main); restyle 176 px (main)	2026-12-19
-UG-E		dashed 111 px (main); restyle 176 px (main)	2026-12-19
-UG-N		dashed 111 px (main); restyle 176 px (main)	2026-12-19
-UG-W		dashed 111 px (main); restyle 176 px (main)	2026-12-19
-UGA		dashed 94 px (main); restyle 86 px (main)	2026-12-19
-UKR	B89 claimed (main)	dashed 209 px (main); restyle 53 px (main)	2026-12-19
-URY	B92 claimed/paint (main)		2026-12-19
-UY-AR	B85 claimed/paint (main)		2026-12-19
-UZ-AN		dashed 299 px (main); restyle 83 px (main)	2026-12-19
-UZ-BU		dashed 299 px (main); restyle 83 px (main)	2026-12-19
-UZ-FA		dashed 299 px (main); restyle 83 px (main)	2026-12-19
-UZ-JI		dashed 299 px (main); restyle 83 px (main)	2026-12-19
-UZ-NG		dashed 299 px (main); restyle 83 px (main)	2026-12-19
-UZ-NW		dashed 299 px (main); restyle 83 px (main)	2026-12-19
-UZ-QA		dashed 299 px (main); restyle 83 px (main)	2026-12-19
-UZ-QR		dashed 299 px (main); restyle 83 px (main)	2026-12-19
-UZ-SA		dashed 299 px (main); restyle 83 px (main)	2026-12-19
-UZ-SI		dashed 299 px (main); restyle 83 px (main)	2026-12-19
-UZ-SU		dashed 299 px (main); restyle 83 px (main)	2026-12-19
-UZ-TK		dashed 299 px (main); restyle 83 px (main)	2026-12-19
-UZ-TO		dashed 299 px (main); restyle 83 px (main)	2026-12-19
-UZ-XO		dashed 299 px (main); restyle 83 px (main)	2026-12-19
-UZB		dashed 767 px (main); restyle 578 px (main)	2026-12-19
-VAT		dashed 41 px (main)	2026-12-19
-VE-GE	VE-GE own-claimed (main)		2026-12-19
-VEN	B56 claimed (main)		2026-12-19
-VNM		dashed 102 px (main); restyle 159 px (main)	2026-12-19
-XAB		dashed 205 px (main); restyle 141 px (main); dashed 139 px (detail)	2026-12-19
-XAD		dashed 169 px (main); restyle 112 px (main); restyle 560 px (detail)	2026-12-19
-XSH	B19 claimed (main)	dashed 123 px (main); restyle 356 px (main)	2026-12-19
-XSO		dashed 164 px (main); restyle 119 px (main); dashed 742 px (detail)	2026-12-19
-XTR		dashed 104 px (main); restyle 73 px (main); dashed 327 px (detail)	2026-12-19
-YE-AB		restyle 68 px (main)	2026-12-19
-YE-AD		restyle 68 px (main)	2026-12-19
-YE-AM		restyle 68 px (main)	2026-12-19
-YE-BA		restyle 68 px (main)	2026-12-19
-YE-DA		restyle 68 px (main)	2026-12-19
-YE-DH		restyle 68 px (main)	2026-12-19
-YE-HD		restyle 68 px (main)	2026-12-19
-YE-HJ		restyle 68 px (main)	2026-12-19
-YE-HU		restyle 68 px (main)	2026-12-19
-YE-IB		restyle 68 px (main)	2026-12-19
-YE-JA		restyle 68 px (main)	2026-12-19
-YE-LA		restyle 68 px (main)	2026-12-19
-YE-MA		restyle 68 px (main)	2026-12-19
-YE-MR		restyle 68 px (main)	2026-12-19
-YE-MW		restyle 68 px (main)	2026-12-19
-YE-RA		restyle 68 px (main)	2026-12-19
-YE-SA		restyle 68 px (main)	2026-12-19
-YE-SD		restyle 68 px (main)	2026-12-19
-YE-SH		restyle 68 px (main)	2026-12-19
-YE-SN		restyle 68 px (main)	2026-12-19
-YE-SU		restyle 68 px (main)	2026-12-19
-YE-TA		restyle 68 px (main)	2026-12-19
-YEM		restyle 142 px (main)	2026-12-19
+AF-BAL		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-BAM		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-BDG		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-BDS		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-BGL		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-DAY		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-FRA		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-FYB		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-GHA		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-GHO		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-HEL		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-HER		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-JOW		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-KAB		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-KAN		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-KAP		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-KDZ		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-KHO		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-KNR		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-LAG		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-LOG		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-NAN		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-NIM		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-NUR		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-PAN		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-PAR		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-PIA		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-PKA		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-SAM		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-SAR		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-TAK		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-URU		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-WAR		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AF-ZAB		dashed 653 px (main); restyle 579 px (main)	2026-12-22
+AFG		dashed 688 px (main); restyle 526 px (main)	2026-12-22
+ALB		dashed 32 px (main); restyle 68 px (main)	2026-12-22
+AM-GR	O04 claimed/paint (main)		2026-12-22
+AR-V	B12 claimed (main); B12 claimed (detail)		2026-12-22
+ARG	B12 claimed (main)		2026-12-22
+ARM		dashed 156 px (main); restyle 114 px (main)	2026-12-22
+AUT		dashed 89 px (main)	2026-12-22
+AZ-ABS		dashed 297 px (main)	2026-12-22
+AZ-AGA		dashed 297 px (main)	2026-12-22
+AZ-AGC		dashed 297 px (main)	2026-12-22
+AZ-AGD		dashed 297 px (main)	2026-12-22
+AZ-AGM		dashed 297 px (main)	2026-12-22
+AZ-AGS		dashed 297 px (main)	2026-12-22
+AZ-AGU		dashed 297 px (main)	2026-12-22
+AZ-AST		dashed 297 px (main)	2026-12-22
+AZ-BA		dashed 297 px (main)	2026-12-22
+AZ-BAL		dashed 297 px (main)	2026-12-22
+AZ-BAR		dashed 297 px (main)	2026-12-22
+AZ-BEY		dashed 297 px (main)	2026-12-22
+AZ-BIL		dashed 297 px (main)	2026-12-22
+AZ-CAB		dashed 297 px (main)	2026-12-22
+AZ-CAL		dashed 297 px (main)	2026-12-22
+AZ-DAS		dashed 297 px (main)	2026-12-22
+AZ-FUZ		dashed 297 px (main)	2026-12-22
+AZ-GA		dashed 297 px (main)	2026-12-22
+AZ-GAD		dashed 297 px (main)	2026-12-22
+AZ-GOR		dashed 297 px (main)	2026-12-22
+AZ-GOY		dashed 297 px (main)	2026-12-22
+AZ-GYG		dashed 297 px (main)	2026-12-22
+AZ-HAC		dashed 297 px (main)	2026-12-22
+AZ-IMI		dashed 297 px (main)	2026-12-22
+AZ-ISM		dashed 297 px (main)	2026-12-22
+AZ-KAL		dashed 297 px (main)	2026-12-22
+AZ-KUR		dashed 297 px (main)	2026-12-22
+AZ-LA		dashed 297 px (main)	2026-12-22
+AZ-LAC		dashed 297 px (main)	2026-12-22
+AZ-LAN		dashed 297 px (main)	2026-12-22
+AZ-LER		dashed 297 px (main)	2026-12-22
+AZ-MAS		dashed 297 px (main)	2026-12-22
+AZ-MI		dashed 297 px (main)	2026-12-22
+AZ-NA		dashed 297 px (main)	2026-12-22
+AZ-NEF		dashed 297 px (main)	2026-12-22
+AZ-NX	O03 claimed/paint (main); O03 claimed/paint (detail)	dashed 297 px (main)	2026-12-22
+AZ-OGU		dashed 297 px (main)	2026-12-22
+AZ-QAB		dashed 297 px (main)	2026-12-22
+AZ-QAX		dashed 297 px (main)	2026-12-22
+AZ-QAZ	O01 claimed/paint (main); O02 claimed/paint (main); O01 claimed (detail); O02 claimed (detail)	dashed 297 px (main)	2026-12-22
+AZ-QBA		dashed 297 px (main)	2026-12-22
+AZ-QBI		dashed 297 px (main)	2026-12-22
+AZ-QOB		dashed 297 px (main)	2026-12-22
+AZ-QUS		dashed 297 px (main)	2026-12-22
+AZ-SA		dashed 297 px (main)	2026-12-22
+AZ-SAB		dashed 297 px (main)	2026-12-22
+AZ-SAK		dashed 297 px (main)	2026-12-22
+AZ-SAL		dashed 297 px (main)	2026-12-22
+AZ-SAT		dashed 297 px (main)	2026-12-22
+AZ-SBN		dashed 297 px (main)	2026-12-22
+AZ-SIY		dashed 297 px (main)	2026-12-22
+AZ-SKR		dashed 297 px (main)	2026-12-22
+AZ-SM		dashed 297 px (main)	2026-12-22
+AZ-SMI		dashed 297 px (main)	2026-12-22
+AZ-SMX		dashed 297 px (main)	2026-12-22
+AZ-SR		dashed 297 px (main)	2026-12-22
+AZ-SUS		dashed 297 px (main)	2026-12-22
+AZ-TAR		dashed 297 px (main)	2026-12-22
+AZ-TOV		dashed 297 px (main)	2026-12-22
+AZ-UCA		dashed 297 px (main)	2026-12-22
+AZ-XA		dashed 297 px (main)	2026-12-22
+AZ-XAC		dashed 297 px (main)	2026-12-22
+AZ-XCI		dashed 297 px (main)	2026-12-22
+AZ-XIZ		dashed 297 px (main)	2026-12-22
+AZ-XVD		dashed 297 px (main)	2026-12-22
+AZ-YAR		dashed 297 px (main)	2026-12-22
+AZ-YE		dashed 297 px (main)	2026-12-22
+AZ-YEV		dashed 297 px (main)	2026-12-22
+AZ-ZAN		dashed 297 px (main)	2026-12-22
+AZ-ZAQ		dashed 297 px (main)	2026-12-22
+AZ-ZAR		dashed 297 px (main)	2026-12-22
+AZE	O01 claimed/paint (main); O02 claimed/paint (main); O01 claimed/paint (detail); O02 claimed/paint (detail)	dashed 194 px (main); restyle 133 px (main); dashed 139 px (detail)	2026-12-22
+BD-01		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-02		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-03		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-04		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-05		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-06		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-07		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-08		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-09		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-10		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-11		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-12		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-13		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-14		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-15		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-16		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-17		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-18		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-19		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-20		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-21		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-22		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-23		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-24		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-25		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-26		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-27		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-28		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-29		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-30		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-31		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-32		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-33		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-34		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-35		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-36		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-37		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-38		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-39		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-40		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-41		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-42		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-43		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-44		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-45		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-46		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-47		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-48		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-49		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-50		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-51		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-52		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-53		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-54		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-55		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-56		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-57		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-58		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-59		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-60		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-61		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-62		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-63		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-64		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-A		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-B		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-C		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-D		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-E		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-F		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-G		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BD-H		dashed 241 px (main); restyle 22 px (main)	2026-12-22
+BDI		dashed 87 px (main); restyle 80 px (main)	2026-12-22
+BEN		dashed 67 px (main); restyle 87 px (main)	2026-12-22
+BFA		restyle 95 px (main)	2026-12-22
+BGD		solid 17 px (main); dashed 412 px (main); restyle 485 px (main); dashed 139 px (detail); restyle 57 px (detail)	2026-12-22
+BGR		dashed 157 px (main); restyle 153 px (main)	2026-12-22
+BHR		dashed 77 px (main); restyle 64 px (main)	2026-12-22
+BIH		dashed 42 px (main); restyle 103 px (main)	2026-12-22
+BLR		dashed 167 px (main); restyle 42 px (main)	2026-12-22
+BLZ	B51 held (main); B51 held (detail)		2026-12-22
+BRT		restyle 14 px (main); restyle 78 px (detail)	2026-12-22
+BT-11		solid 216 px (main); dashed 339 px (main); restyle 732 px (main); dashed 230 px (detail); restyle 90 px (detail)	2026-12-22
+BT-12		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-22
+BT-13		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-22
+BT-14		solid 216 px (main); dashed 339 px (main); restyle 732 px (main); dashed 154 px (detail); restyle 24 px (detail)	2026-12-22
+BT-15		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-22
+BT-21		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-22
+BT-22		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-22
+BT-23		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-22
+BT-24		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-22
+BT-31		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-22
+BT-32		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-22
+BT-33		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-22
+BT-34		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-22
+BT-41		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-22
+BT-42		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-22
+BT-43		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-22
+BT-44		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-22
+BT-45		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-22
+BT-GA		solid 216 px (main); dashed 339 px (main); restyle 732 px (main)	2026-12-22
+BT-TY		solid 216 px (main); dashed 339 px (main); restyle 732 px (main); restyle 149 px (detail)	2026-12-22
+BTN	B75 held (main); B75 held (detail)	solid 33 px (main); dashed 779 px (main); restyle 910 px (main); solid 61 px (detail); dashed 113 px (detail); restyle 228 px (detail)	2026-12-22
+CAF		dashed 86 px (main); restyle 51 px (main)	2026-12-22
+CF-AC		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CF-BB		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CF-BGF		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CF-BK		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CF-HK		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CF-HM		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CF-HS		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CF-KB		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CF-KG		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CF-LB		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CF-LP		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CF-MB		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CF-MP		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CF-MR		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CF-NM		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CF-OF		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CF-OP		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CF-SE		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CF-UK		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CF-VK		solid 10 px (main); dashed 130 px (main); restyle 77 px (main)	2026-12-22
+CHN	B00 claimed (main); B01 claimed/paint (main); B02 claimed/paint (main); B03 claimed/paint (main); B04 claimed/paint (main); B07 held (main); B75 claimed/paint (main); B77 claimed (main)	solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-AH		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-BJ		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-CQ		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-FJ		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-GD		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-GS		solid 11 px (main); dashed 372 px (main); restyle 325 px (main); dashed 10 px (detail); restyle 139 px (detail)	2026-12-22
+CN-GX		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-GZ		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-HA		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-HB		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-HE		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-HI		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-HL		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-HN		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-JL		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-JS		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-JX		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-LN		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-NM		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-NX		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-QH		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-SC		solid 11 px (main); dashed 372 px (main); restyle 325 px (main); dashed 59 px (detail); restyle 104 px (detail)	2026-12-22
+CN-SD		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-SH		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-SN		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-SX		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-TJ		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-TW	CN-TW own-claimed (main); CN-TW own-claimed (detail)	solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-XJ		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-XZ		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CN-YN		solid 11 px (main); dashed 372 px (main); restyle 325 px (main); dashed 68 px (detail); restyle 121 px (detail)	2026-12-22
+CN-ZJ		solid 11 px (main); dashed 372 px (main); restyle 325 px (main)	2026-12-22
+CNM		dashed 37 px (main); restyle 154 px (main); restyle 454 px (detail)	2026-12-22
+COD		dashed 23 px (main); restyle 54 px (main)	2026-12-22
+COG		dashed 33 px (main); restyle 18 px (main)	2026-12-22
+COM		dashed 23 px (main); restyle 36 px (main)	2026-12-22
+CPV		dashed 107 px (main); restyle 297 px (main)	2026-12-22
+CU-14	B50 claimed/paint (main); B50 claimed (detail)		2026-12-22
+CUB	B50 claimed/paint (main)		2026-12-22
+CV-BR		restyle 280 px (main)	2026-12-22
+CV-BV		restyle 280 px (main)	2026-12-22
+CV-CA		restyle 280 px (main)	2026-12-22
+CV-CF		restyle 280 px (main)	2026-12-22
+CV-CR		restyle 280 px (main)	2026-12-22
+CV-MA		restyle 280 px (main)	2026-12-22
+CV-MO		restyle 280 px (main)	2026-12-22
+CV-PA		restyle 280 px (main)	2026-12-22
+CV-PN		restyle 280 px (main)	2026-12-22
+CV-PR		restyle 280 px (main)	2026-12-22
+CV-RB		restyle 280 px (main)	2026-12-22
+CV-RG		restyle 280 px (main)	2026-12-22
+CV-RS		restyle 280 px (main)	2026-12-22
+CV-SD		restyle 280 px (main)	2026-12-22
+CV-SF		restyle 280 px (main)	2026-12-22
+CV-SL		restyle 280 px (main)	2026-12-22
+CV-SM		restyle 280 px (main)	2026-12-22
+CV-SO		restyle 280 px (main)	2026-12-22
+CV-SS		restyle 280 px (main)	2026-12-22
+CV-SV		restyle 280 px (main)	2026-12-22
+CV-TA		restyle 280 px (main)	2026-12-22
+CV-TS		restyle 280 px (main)	2026-12-22
+CY-01	B20 claimed (main); B43 neutral (main)	restyle 981 px (main)	2026-12-22
+CY-02		restyle 1561 px (main)	2026-12-22
+CY-03	B43 neutral (main)	restyle 981 px (main)	2026-12-22
+CY-04	B20 claimed (main)	restyle 981 px (main)	2026-12-22
+CY-05		restyle 1561 px (main)	2026-12-22
+CY-06	B20 claimed (main)	restyle 981 px (main)	2026-12-22
+CYN		dashed 184 px (main); restyle 133 px (main); restyle 329 px (detail)	2026-12-22
+CYN.1_1		restyle 1347 px (main)	2026-12-22
+CYN.2_1		restyle 1347 px (main)	2026-12-22
+CYN.3_1		restyle 1347 px (main)	2026-12-22
+CYN.4_1		restyle 1347 px (main)	2026-12-22
+CYN.5_1		restyle 1347 px (main)	2026-12-22
+CYP	B20 claimed (main); B43 neutral/paint (main); B20 claimed (detail); B43 neutral (detail)	dashed 141 px (main); restyle 94 px (main); restyle 282 px (detail)	2026-12-22
+CZE		dashed 74 px (main); restyle 55 px (main)	2026-12-22
+DEU		dashed 24 px (main)	2026-12-22
+DJI		dashed 48 px (main); restyle 139 px (main)	2026-12-22
+DNK		dashed 60 px (main)	2026-12-22
+DZ-01		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-02		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-03		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-04		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-05		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-06		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-07		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-08		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-09		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-10		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-11		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-12		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-13		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-14		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-15		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-16		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-17		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-18		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-19		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-20		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-21		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-22		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-23		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-24		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-25		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-26		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-27		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-28		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-29		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-30		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-31		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-32		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-33		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-34		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-35		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-36		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-37		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-38		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-39		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-40		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-41		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-42		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-43		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-44		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-45		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-46		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-47		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-48		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-49		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-50		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-51		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-52		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-53		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-54		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-55		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-56		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-57		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-58		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-59		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-60		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-61		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-62		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-63		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-64		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-65		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-66		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-67		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-68		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZ-69		dashed 102 px (main); restyle 139 px (main)	2026-12-22
+DZA		dashed 114 px (main); restyle 167 px (main)	2026-12-22
+EG-ALX		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-ASN		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-AST		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-BA		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-BH		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-BNS		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-C		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-DK		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-DT		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-FYM		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-GH		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-GZ		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-IS		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-JS		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-KB		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-KFS		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-KN		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-LX		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-MN		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-MNF		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-MT		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-PTS		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-SHG		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-SHR		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-SIN		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-SUZ		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EG-WAD		dashed 36 px (main); restyle 41 px (main)	2026-12-22
+EGY	B93 held (main)	dashed 20 px (main); restyle 84 px (main)	2026-12-22
+ERI		dashed 107 px (main); restyle 207 px (main)	2026-12-22
+ES-CN		dashed 389 px (main); restyle 535 px (main)	2026-12-22
+ES-GC		dashed 267 px (main); restyle 521 px (main); dashed 44 px (detail)	2026-12-22
+ES-TF		dashed 248 px (main); restyle 465 px (main)	2026-12-22
+ESH		dashed 122 px (main); restyle 351 px (main)	2026-12-22
+ESH.1_1	B28 claimed (main)	dashed 313 px (main); restyle 903 px (main)	2026-12-22
+ESH.2_1	B28 claimed (main)	dashed 313 px (main); restyle 903 px (main)	2026-12-22
+ESH.3_1		dashed 313 px (main); restyle 903 px (main)	2026-12-22
+ESH.4_1	B28 claimed (main)	dashed 313 px (main); restyle 903 px (main)	2026-12-22
+ESP	B62 neutral/paint (main)		2026-12-22
+ET-AA		dashed 51 px (main); restyle 238 px (main)	2026-12-22
+ET-AF		dashed 51 px (main); restyle 238 px (main)	2026-12-22
+ET-AM		dashed 51 px (main); restyle 238 px (main)	2026-12-22
+ET-BE		dashed 51 px (main); restyle 238 px (main)	2026-12-22
+ET-CE		dashed 51 px (main); restyle 238 px (main)	2026-12-22
+ET-DD		dashed 51 px (main); restyle 238 px (main)	2026-12-22
+ET-GA		dashed 51 px (main); restyle 238 px (main)	2026-12-22
+ET-HA		dashed 51 px (main); restyle 238 px (main)	2026-12-22
+ET-OR		dashed 51 px (main); restyle 238 px (main)	2026-12-22
+ET-SE		dashed 51 px (main); restyle 238 px (main); dashed 49 px (detail); restyle 100 px (detail)	2026-12-22
+ET-SI		dashed 51 px (main); restyle 238 px (main)	2026-12-22
+ET-SO		dashed 51 px (main); restyle 238 px (main)	2026-12-22
+ET-SW		dashed 51 px (main); restyle 238 px (main); dashed 80 px (detail); restyle 127 px (detail)	2026-12-22
+ET-TI		dashed 51 px (main); restyle 238 px (main)	2026-12-22
+ETH		dashed 116 px (main); restyle 224 px (main)	2026-12-22
+FIN		dashed 20 px (main); restyle 25 px (main)	2026-12-22
+GE-AB	B35 claimed (main)	dashed 607 px (main)	2026-12-22
+GE-AJ		dashed 607 px (main)	2026-12-22
+GE-GU		dashed 607 px (main); dashed 41 px (detail)	2026-12-22
+GE-IM		dashed 607 px (main)	2026-12-22
+GE-KA		dashed 607 px (main)	2026-12-22
+GE-KK		dashed 607 px (main)	2026-12-22
+GE-MM	B37 claimed (main)	dashed 607 px (main)	2026-12-22
+GE-RL	B37 claimed (main)	dashed 607 px (main)	2026-12-22
+GE-SJ		dashed 607 px (main)	2026-12-22
+GE-SK	B37 claimed (main)	dashed 607 px (main)	2026-12-22
+GE-SZ		dashed 607 px (main)	2026-12-22
+GE-TB		dashed 607 px (main)	2026-12-22
+GEO	B35 claimed (main); B37 claimed (main)	dashed 241 px (main); restyle 158 px (main)	2026-12-22
+GHA		restyle 119 px (main)	2026-12-22
+GIB		dashed 113 px (main); restyle 241 px (main)	2026-12-22
+GRC		dashed 86 px (main); restyle 114 px (main)	2026-12-22
+GTM	B51 claimed (main); B51 claimed (detail)		2026-12-22
+GUF	B14 held (main); B14 held (detail)		2026-12-22
+GUY	B15 held (main); B56 held (main); B15 held (detail); B56 held (detail)		2026-12-22
+HR-16	B95 claimed/paint (main); B96 claimed/paint (main); B95 claimed/paint (detail); B96 claimed/paint (detail)		2026-12-22
+HRV		dashed 42 px (main); restyle 48 px (main)	2026-12-22
+HUN		dashed 71 px (main); restyle 52 px (main)	2026-12-22
+IL-D		dashed 93 px (main); restyle 68 px (main)	2026-12-22
+IL-HA		dashed 93 px (main); restyle 68 px (main)	2026-12-22
+IL-JM		dashed 93 px (main); restyle 68 px (main)	2026-12-22
+IL-M		dashed 93 px (main); restyle 68 px (main)	2026-12-22
+IL-TA		dashed 93 px (main); restyle 68 px (main)	2026-12-22
+IL-Z		dashed 93 px (main); restyle 68 px (main); dashed 172 px (detail); restyle 124 px (detail)	2026-12-22
+IN-AP		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-AR		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); solid 22 px (detail); dashed 262 px (detail); restyle 418 px (detail)	2026-12-22
+IN-AS		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); solid 32 px (detail); dashed 241 px (detail); restyle 391 px (detail)	2026-12-22
+IN-BR		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); dashed 24 px (detail); restyle 12 px (detail)	2026-12-22
+IN-CG		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-CH		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-DH		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-DL		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-GA		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-GJ		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-HP		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); solid 16 px (detail); dashed 522 px (detail); restyle 264 px (detail)	2026-12-22
+IN-HR		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-JH		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-JK	B09 claimed (main); B09 claimed (detail)	solid 15 px (main); dashed 489 px (main); restyle 462 px (main); dashed 694 px (detail); restyle 766 px (detail)	2026-12-22
+IN-KA		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-KL		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-LA	B06 claimed (main); B07 claimed (main); B08 claimed (main); B06 claimed (detail); B07 claimed (detail); B08 claimed (detail)	solid 15 px (main); dashed 489 px (main); restyle 462 px (main); dashed 767 px (detail); restyle 578 px (detail)	2026-12-22
+IN-LD		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-MH		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-ML		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); dashed 162 px (detail)	2026-12-22
+IN-MN		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-MP		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-MZ		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-NL		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); dashed 207 px (detail)	2026-12-22
+IN-OD		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-PB		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); dashed 348 px (detail); restyle 153 px (detail)	2026-12-22
+IN-PY		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-RJ		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-SK		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); dashed 131 px (detail); restyle 51 px (detail)	2026-12-22
+IN-TN		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-TR		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-TS		solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IN-UK		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); dashed 84 px (detail); restyle 114 px (detail)	2026-12-22
+IN-UP		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); dashed 25 px (detail); restyle 43 px (detail)	2026-12-22
+IN-WB		solid 16 px (main); dashed 518 px (main); restyle 500 px (main); solid 33 px (detail); dashed 19 px (detail); restyle 81 px (detail)	2026-12-22
+IND	B00 held (main); B05 held (main); B06 claimed (main); B07 claimed (main); B08 claimed (main); B09 claimed (main); C01 held (main)	solid 16 px (main); dashed 518 px (main); restyle 500 px (main)	2026-12-22
+IOT		restyle 47 px (main)	2026-12-22
+IR-00		dashed 88 px (main)	2026-12-22
+IR-01		dashed 88 px (main)	2026-12-22
+IR-02		dashed 88 px (main)	2026-12-22
+IR-03		dashed 88 px (main)	2026-12-22
+IR-04		dashed 88 px (main)	2026-12-22
+IR-05		dashed 88 px (main)	2026-12-22
+IR-06		dashed 88 px (main)	2026-12-22
+IR-07		dashed 88 px (main)	2026-12-22
+IR-08		dashed 88 px (main)	2026-12-22
+IR-09		dashed 88 px (main)	2026-12-22
+IR-10		dashed 88 px (main)	2026-12-22
+IR-11		dashed 88 px (main)	2026-12-22
+IR-12		dashed 88 px (main)	2026-12-22
+IR-13		dashed 88 px (main)	2026-12-22
+IR-14		dashed 88 px (main)	2026-12-22
+IR-15		dashed 88 px (main)	2026-12-22
+IR-16		dashed 88 px (main)	2026-12-22
+IR-17		dashed 88 px (main)	2026-12-22
+IR-18		dashed 88 px (main)	2026-12-22
+IR-19		dashed 88 px (main)	2026-12-22
+IR-20		dashed 88 px (main)	2026-12-22
+IR-21		dashed 88 px (main)	2026-12-22
+IR-22		dashed 88 px (main)	2026-12-22
+IR-23		dashed 88 px (main)	2026-12-22
+IR-24		dashed 88 px (main)	2026-12-22
+IR-25		dashed 88 px (main)	2026-12-22
+IR-26		dashed 88 px (main)	2026-12-22
+IR-27		dashed 88 px (main)	2026-12-22
+IR-28		dashed 88 px (main)	2026-12-22
+IR-29		dashed 88 px (main)	2026-12-22
+IR-30		dashed 88 px (main)	2026-12-22
+IRN		dashed 105 px (main)	2026-12-22
+IRQ		dashed 116 px (main); restyle 115 px (main)	2026-12-22
+ISR	B16 held (detail)	dashed 97 px (main); restyle 68 px (main); dashed 40 px (detail); restyle 29 px (detail)	2026-12-22
+ITA		dashed 37 px (main)	2026-12-22
+JO-AJ		dashed 87 px (main); restyle 63 px (main)	2026-12-22
+JO-AM		dashed 87 px (main); restyle 63 px (main)	2026-12-22
+JO-AQ		dashed 87 px (main); restyle 63 px (main)	2026-12-22
+JO-AT		dashed 87 px (main); restyle 63 px (main)	2026-12-22
+JO-AZ		dashed 87 px (main); restyle 63 px (main); dashed 44 px (detail); restyle 24 px (detail)	2026-12-22
+JO-BA		dashed 87 px (main); restyle 63 px (main)	2026-12-22
+JO-IR		dashed 87 px (main); restyle 63 px (main); dashed 86 px (detail); restyle 27 px (detail)	2026-12-22
+JO-JA		dashed 87 px (main); restyle 63 px (main)	2026-12-22
+JO-KA		dashed 87 px (main); restyle 63 px (main)	2026-12-22
+JO-MA		dashed 87 px (main); restyle 63 px (main)	2026-12-22
+JO-MD		dashed 87 px (main); restyle 63 px (main)	2026-12-22
+JO-MN		dashed 87 px (main); restyle 63 px (main)	2026-12-22
+JOR		dashed 106 px (main); restyle 88 px (main); dashed 37 px (detail); restyle 27 px (detail)	2026-12-22
+JP-01	B29 claimed (main); B29 claimed (detail)		2026-12-22
+KAB		dashed 508 px (main); restyle 381 px (main)	2026-12-22
+KAS		solid 30 px (main); dashed 798 px (main); restyle 665 px (main); dashed 313 px (detail); restyle 810 px (detail)	2026-12-22
+KAZ		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KE-01		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-02		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-03		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-04		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-05		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-06		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-07		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-08		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-09		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-10		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-11		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-12		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-13		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-14		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-15		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-16		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-17		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-18		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-19		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-20		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-21		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-22		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-23		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-24		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-25		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-26		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-27		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-28		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-29		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-30		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-31		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-32		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-33		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-34		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-35		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-36		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-37		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-38		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-39		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-40		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-41		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-42		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-43		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-44		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-45		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-46		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KE-47		dashed 65 px (main); restyle 103 px (main)	2026-12-22
+KEN	B17 held (main)	dashed 84 px (main); restyle 162 px (main)	2026-12-22
+KGZ		dashed 821 px (main); restyle 575 px (main)	2026-12-22
+KOS		dashed 56 px (main); restyle 107 px (main)	2026-12-22
+KWT		dashed 61 px (main); restyle 81 px (main)	2026-12-22
+KZ-10		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KZ-11		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KZ-15		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KZ-19		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KZ-23		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KZ-27		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KZ-31		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KZ-33		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KZ-35		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KZ-39		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KZ-43		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KZ-47		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KZ-55		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KZ-59		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KZ-61		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KZ-62		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KZ-63		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KZ-71		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KZ-75		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+KZ-79		dashed 355 px (main); restyle 87 px (main)	2026-12-22
+LAO		solid 19 px (main); dashed 135 px (main); restyle 233 px (main)	2026-12-22
+LB-AK		dashed 207 px (main); restyle 162 px (main)	2026-12-22
+LB-AS		dashed 207 px (main); restyle 162 px (main)	2026-12-22
+LB-BA		dashed 207 px (main); restyle 162 px (main)	2026-12-22
+LB-BH		dashed 207 px (main); restyle 162 px (main)	2026-12-22
+LB-BI		dashed 207 px (main); restyle 162 px (main)	2026-12-22
+LB-JA		dashed 207 px (main); restyle 162 px (main); dashed 180 px (detail); restyle 48 px (detail)	2026-12-22
+LB-JL		dashed 207 px (main); restyle 162 px (main)	2026-12-22
+LB-KJ		dashed 207 px (main); restyle 162 px (main)	2026-12-22
+LB-NA	B58 claimed/paint (main)	dashed 207 px (main); restyle 162 px (main)	2026-12-22
+LBN	B58 claimed/paint (main); B58 claimed/paint (detail)	dashed 121 px (main); restyle 96 px (main); dashed 95 px (detail); restyle 68 px (detail)	2026-12-22
+LBY		restyle 66 px (main)	2026-12-22
+LIE		dashed 29 px (main)	2026-12-22
+LKA		dashed 52 px (main)	2026-12-22
+LTU		dashed 93 px (main); restyle 45 px (main)	2026-12-22
+LVA		dashed 13 px (main)	2026-12-22
+MA-01	B60 claimed/paint (main); B60 claimed/paint (detail)	dashed 149 px (main); restyle 431 px (main)	2026-12-22
+MA-02		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-03		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-04		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-05		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-06		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-07		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-08		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-09		dashed 155 px (main); restyle 448 px (main); dashed 139 px (detail); restyle 28 px (detail)	2026-12-22
+MA-10		dashed 155 px (main); restyle 448 px (main); dashed 287 px (detail); restyle 323 px (detail)	2026-12-22
+MA-11	B28 claimed (main)	dashed 149 px (main); restyle 431 px (main)	2026-12-22
+MA-12	B28 claimed (main)	dashed 149 px (main); restyle 431 px (main)	2026-12-22
+MA-AGD		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-AOU	B28 claimed (main); B28 claimed (detail)	dashed 149 px (main); restyle 431 px (main); restyle 402 px (detail)	2026-12-22
+MA-ASZ		dashed 155 px (main); restyle 448 px (main); dashed 281 px (detail); restyle 378 px (detail)	2026-12-22
+MA-AZI		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-BEM		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-BER		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-BES		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-BOD	B28 claimed (main); B28 claimed (detail)	dashed 149 px (main); restyle 431 px (main); restyle 374 px (detail)	2026-12-22
+MA-BOM		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-BRR		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-CAS		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-CHE		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-CHI		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-CHT		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-DRI		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-ERR		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-ESI		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-ESM	B28 claimed (main); B28 claimed (detail)	dashed 149 px (main); restyle 431 px (main); dashed 269 px (detail); restyle 405 px (detail)	2026-12-22
+MA-FAH		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-FES		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-FIG		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-FQH		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-GUE		dashed 155 px (main); restyle 448 px (main); dashed 317 px (detail); restyle 32 px (detail)	2026-12-22
+MA-GUF		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-HAJ		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-HAO		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-HOC		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-IFR		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-INE		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-JDI		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-JRA		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-KEN		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-KES		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-KHE		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-KHN		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-KHO		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-LAA		dashed 155 px (main); restyle 448 px (main); dashed 226 px (detail); restyle 28 px (detail)	2026-12-22
+MA-LAR		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-MAR		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-MDF	B60 claimed/paint (main); B60 claimed (detail)	dashed 149 px (main); restyle 431 px (main)	2026-12-22
+MA-MED		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-MEK		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-MID		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-MOH		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-MOU		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-NAD		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-NOU		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-OUA		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-OUD	B28 claimed (main); B28 claimed (detail)	dashed 149 px (main); restyle 431 px (main); restyle 449 px (detail)	2026-12-22
+MA-OUJ		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-OUZ		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-RAB		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-REH		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-SAF		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-SAL		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-SEF		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-SET		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-SIB		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-SIF		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-SIK		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-SIL		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-SKH		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-TAF		dashed 155 px (main); restyle 448 px (main); dashed 302 px (detail); restyle 143 px (detail)	2026-12-22
+MA-TAI		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-TAO		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-TAR		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-TAT		dashed 155 px (main); restyle 448 px (main); dashed 95 px (detail); restyle 22 px (detail)	2026-12-22
+MA-TAZ		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-TET		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-TIN		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-TIZ		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-TNG		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-TNT		dashed 155 px (main); restyle 448 px (main); dashed 359 px (detail)	2026-12-22
+MA-YUS		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MA-ZAG		dashed 155 px (main); restyle 448 px (main)	2026-12-22
+MAR	B19 held (main); B28 claimed (main)	dashed 112 px (main); restyle 322 px (main)	2026-12-22
+MD-AN		dashed 409 px (main); dashed 693 px (detail)	2026-12-22
+MD-BA		dashed 409 px (main)	2026-12-22
+MD-BR		dashed 409 px (main)	2026-12-22
+MD-BS		dashed 409 px (main)	2026-12-22
+MD-CA		dashed 409 px (main)	2026-12-22
+MD-CL		dashed 409 px (main)	2026-12-22
+MD-CM		dashed 409 px (main)	2026-12-22
+MD-CR		dashed 409 px (main); dashed 667 px (detail)	2026-12-22
+MD-CS		dashed 409 px (main); dashed 332 px (detail)	2026-12-22
+MD-CT		dashed 409 px (main)	2026-12-22
+MD-CU		dashed 409 px (main); dashed 312 px (detail)	2026-12-22
+MD-DO		dashed 409 px (main)	2026-12-22
+MD-DR		dashed 409 px (main)	2026-12-22
+MD-ED		dashed 409 px (main)	2026-12-22
+MD-FA		dashed 409 px (main)	2026-12-22
+MD-FL		dashed 409 px (main); dashed 93 px (detail)	2026-12-22
+MD-GA		dashed 409 px (main); dashed 32 px (detail)	2026-12-22
+MD-GL		dashed 409 px (main)	2026-12-22
+MD-HI		dashed 409 px (main)	2026-12-22
+MD-IA		dashed 409 px (main); dashed 390 px (detail)	2026-12-22
+MD-LE		dashed 409 px (main)	2026-12-22
+MD-NI		dashed 409 px (main)	2026-12-22
+MD-OC		dashed 409 px (main)	2026-12-22
+MD-OR		dashed 409 px (main); dashed 428 px (detail)	2026-12-22
+MD-RE		dashed 409 px (main); dashed 215 px (detail)	2026-12-22
+MD-RI		dashed 409 px (main)	2026-12-22
+MD-SD		dashed 409 px (main); dashed 302 px (detail)	2026-12-22
+MD-SI		dashed 409 px (main); dashed 19 px (detail)	2026-12-22
+MD-SN	B36 claimed (main)	dashed 409 px (main)	2026-12-22
+MD-SO		dashed 409 px (main); dashed 75 px (detail)	2026-12-22
+MD-ST		dashed 409 px (main)	2026-12-22
+MD-SV		dashed 409 px (main); dashed 298 px (detail)	2026-12-22
+MD-TA		dashed 409 px (main)	2026-12-22
+MD-TE		dashed 409 px (main)	2026-12-22
+MD-UN		dashed 409 px (main)	2026-12-22
+MDA	B36 claimed/paint (main); B36 claimed (detail)	dashed 133 px (main); restyle 97 px (main); dashed 173 px (detail)	2026-12-22
+MDA.15_1	B36 claimed (main); B36 claimed (detail)	dashed 409 px (main); dashed 568 px (detail)	2026-12-22
+MDA.4_1		dashed 409 px (main); dashed 753 px (detail)	2026-12-22
+MKD		dashed 82 px (main); restyle 136 px (main)	2026-12-22
+ML-1		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+ML-10		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+ML-11		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+ML-12		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+ML-13		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+ML-14		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+ML-15		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+ML-16		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+ML-17		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+ML-18		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+ML-19		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+ML-2		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+ML-3		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+ML-4		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+ML-5		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+ML-6		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+ML-7		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+ML-8		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+ML-9		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+ML-BKO		dashed 125 px (main); restyle 379 px (main)	2026-12-22
+MLI		dashed 119 px (main); restyle 342 px (main)	2026-12-22
+MM-01		solid 23 px (main); dashed 174 px (main); restyle 283 px (main); dashed 236 px (detail); restyle 188 px (detail)	2026-12-22
+MM-02		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-22
+MM-03		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-22
+MM-04		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-22
+MM-05		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-22
+MM-06		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-22
+MM-07		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-22
+MM-11		solid 23 px (main); dashed 174 px (main); restyle 283 px (main); dashed 226 px (detail); restyle 316 px (detail)	2026-12-22
+MM-12		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-22
+MM-13		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-22
+MM-14		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-22
+MM-15		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-22
+MM-16		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-22
+MM-17		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-22
+MMR		solid 15 px (main); dashed 102 px (main); restyle 175 px (main)	2026-12-22
+MMR.10_1		solid 23 px (main); dashed 174 px (main); restyle 283 px (main)	2026-12-22
+MNE		dashed 36 px (main); restyle 88 px (main)	2026-12-22
+MR-01		dashed 178 px (main); restyle 514 px (main)	2026-12-22
+MR-02		dashed 178 px (main); restyle 514 px (main)	2026-12-22
+MR-03		dashed 178 px (main); restyle 514 px (main)	2026-12-22
+MR-04		dashed 178 px (main); restyle 514 px (main)	2026-12-22
+MR-05		dashed 178 px (main); restyle 514 px (main)	2026-12-22
+MR-06		dashed 178 px (main); restyle 514 px (main)	2026-12-22
+MR-07		dashed 178 px (main); restyle 514 px (main)	2026-12-22
+MR-08		dashed 178 px (main); restyle 514 px (main); restyle 284 px (detail)	2026-12-22
+MR-09		dashed 178 px (main); restyle 514 px (main)	2026-12-22
+MR-10		dashed 178 px (main); restyle 514 px (main)	2026-12-22
+MR-11		dashed 178 px (main); restyle 514 px (main)	2026-12-22
+MR-12		dashed 178 px (main); restyle 514 px (main); restyle 259 px (detail)	2026-12-22
+MR-13		dashed 178 px (main); restyle 514 px (main)	2026-12-22
+MR-14		dashed 178 px (main); restyle 514 px (main)	2026-12-22
+MR-15		dashed 178 px (main); restyle 514 px (main)	2026-12-22
+MRT		dashed 104 px (main); restyle 301 px (main)	2026-12-22
+MUS		restyle 16 px (main)	2026-12-22
+MWI		dashed 21 px (main); restyle 34 px (main)	2026-12-22
+MYS	C04 held (main)		2026-12-22
+NP-P1		dashed 188 px (main); restyle 164 px (main)	2026-12-22
+NP-P2		dashed 188 px (main); restyle 164 px (main)	2026-12-22
+NP-P3		dashed 188 px (main); restyle 164 px (main)	2026-12-22
+NP-P4		dashed 188 px (main); restyle 164 px (main)	2026-12-22
+NP-P5		dashed 188 px (main); restyle 164 px (main)	2026-12-22
+NP-P6		dashed 188 px (main); restyle 164 px (main)	2026-12-22
+NP-P7	B88 claimed/paint (main)	dashed 188 px (main); restyle 164 px (main)	2026-12-22
+NPL	B88 claimed/paint (main)	solid 32 px (main); dashed 1094 px (main); restyle 1032 px (main)	2026-12-22
+OMN		restyle 80 px (main)	2026-12-22
+PAK	B05 claimed (main); B08 held (main); B09 held (main); C01 claimed (main)	dashed 578 px (main); restyle 442 px (main)	2026-12-22
+PHL	C04 claimed (main)		2026-12-22
+PK-BA		dashed 785 px (main); restyle 618 px (main)	2026-12-22
+PK-GB	B45 claimed (main); B45 claimed (detail)	dashed 842 px (main); restyle 635 px (main); dashed 814 px (detail); restyle 681 px (detail)	2026-12-22
+PK-IS		dashed 785 px (main); restyle 618 px (main)	2026-12-22
+PK-JK		dashed 785 px (main); restyle 618 px (main); dashed 655 px (detail); restyle 669 px (detail)	2026-12-22
+PK-KP		dashed 785 px (main); restyle 618 px (main)	2026-12-22
+PK-PB		dashed 785 px (main); restyle 618 px (main)	2026-12-22
+PK-SD		dashed 785 px (main); restyle 618 px (main)	2026-12-22
+POL		dashed 44 px (main); restyle 40 px (main)	2026-12-22
+PRT	B67 claimed/paint (detail)	dashed 75 px (main); restyle 206 px (main)	2026-12-22
+PS-BTH	B98 claimed/paint (main); B98 claimed (detail)	dashed 30 px (main)	2026-12-22
+PS-DEB		dashed 30 px (main)	2026-12-22
+PS-GZA		dashed 30 px (main)	2026-12-22
+PS-HBN		dashed 30 px (main)	2026-12-22
+PS-JEM	B98 claimed (main); B98 claimed (detail)	dashed 30 px (main)	2026-12-22
+PS-JEN		dashed 30 px (main)	2026-12-22
+PS-JRH		dashed 30 px (main)	2026-12-22
+PS-KYS		dashed 30 px (main)	2026-12-22
+PS-NBS		dashed 30 px (main)	2026-12-22
+PS-NGZ		dashed 30 px (main)	2026-12-22
+PS-QQA		dashed 30 px (main)	2026-12-22
+PS-RBH		dashed 30 px (main)	2026-12-22
+PS-RFH		dashed 30 px (main)	2026-12-22
+PS-SLT		dashed 30 px (main)	2026-12-22
+PS-TBS		dashed 30 px (main)	2026-12-22
+PS-TKM		dashed 30 px (main)	2026-12-22
+PSE	B98 claimed/paint (main); B98 claimed (detail)	dashed 105 px (main); restyle 104 px (main); dashed 30 px (detail)	2026-12-22
+PSE.1_1		dashed 30 px (main)	2026-12-22
+PSE.2_1	B98 claimed (main)	dashed 30 px (main)	2026-12-22
+PT-20		dashed 127 px (main); restyle 149 px (main)	2026-12-22
+PT-30		dashed 232 px (main); restyle 155 px (main)	2026-12-22
+QAT		dashed 77 px (main); restyle 64 px (main)	2026-12-22
+RO-AB		dashed 240 px (main)	2026-12-22
+RO-AG		dashed 240 px (main)	2026-12-22
+RO-AR		dashed 240 px (main)	2026-12-22
+RO-B		dashed 240 px (main)	2026-12-22
+RO-BC		dashed 240 px (main)	2026-12-22
+RO-BH		dashed 240 px (main)	2026-12-22
+RO-BN		dashed 240 px (main)	2026-12-22
+RO-BR		dashed 240 px (main)	2026-12-22
+RO-BT		dashed 240 px (main)	2026-12-22
+RO-BV		dashed 240 px (main)	2026-12-22
+RO-BZ		dashed 240 px (main)	2026-12-22
+RO-CJ		dashed 240 px (main)	2026-12-22
+RO-CL		dashed 240 px (main)	2026-12-22
+RO-CS		dashed 240 px (main)	2026-12-22
+RO-CT		dashed 240 px (main)	2026-12-22
+RO-CV		dashed 240 px (main)	2026-12-22
+RO-DB		dashed 240 px (main)	2026-12-22
+RO-DJ		dashed 240 px (main)	2026-12-22
+RO-GJ		dashed 240 px (main)	2026-12-22
+RO-GL		dashed 240 px (main)	2026-12-22
+RO-GR		dashed 240 px (main)	2026-12-22
+RO-HD		dashed 240 px (main)	2026-12-22
+RO-HR		dashed 240 px (main)	2026-12-22
+RO-IF		dashed 240 px (main)	2026-12-22
+RO-IL		dashed 240 px (main)	2026-12-22
+RO-IS		dashed 240 px (main)	2026-12-22
+RO-MH		dashed 240 px (main)	2026-12-22
+RO-MM		dashed 240 px (main)	2026-12-22
+RO-MS		dashed 240 px (main)	2026-12-22
+RO-NT		dashed 240 px (main)	2026-12-22
+RO-OT		dashed 240 px (main)	2026-12-22
+RO-PH		dashed 240 px (main)	2026-12-22
+RO-SB		dashed 240 px (main)	2026-12-22
+RO-SJ		dashed 240 px (main)	2026-12-22
+RO-SM		dashed 240 px (main)	2026-12-22
+RO-SV		dashed 240 px (main)	2026-12-22
+RO-TL		dashed 240 px (main)	2026-12-22
+RO-TM		dashed 240 px (main)	2026-12-22
+RO-TR		dashed 240 px (main)	2026-12-22
+RO-VL		dashed 240 px (main)	2026-12-22
+RO-VN		dashed 240 px (main)	2026-12-22
+RO-VS		dashed 240 px (main)	2026-12-22
+ROU		dashed 99 px (main); restyle 86 px (main)	2026-12-22
+RU-AD		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-AL		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-ALT		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-AMU		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-ARK		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-AST		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-BA		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-BEL		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-BRY		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-BU		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-CE		dashed 263 px (main); restyle 173 px (main); dashed 115 px (detail)	2026-12-22
+RU-CHE		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-CHU		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-CU		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-DA		dashed 263 px (main); restyle 173 px (main); dashed 157 px (detail)	2026-12-22
+RU-DON	RU-DON own-claimed (main); RU-DON own-claimed (detail)	dashed 147 px (main); restyle 76 px (main)	2026-12-22
+RU-HRS	RU-HRS own-claimed (main); RU-HRS own-claimed (detail)	dashed 147 px (main); restyle 76 px (main); restyle 121 px (detail)	2026-12-22
+RU-IN		dashed 263 px (main); restyle 173 px (main); dashed 80 px (detail)	2026-12-22
+RU-IRK		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-IVA		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-KAM		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-KB		dashed 263 px (main); restyle 173 px (main); dashed 160 px (detail)	2026-12-22
+RU-KC		dashed 263 px (main); restyle 173 px (main); dashed 90 px (detail)	2026-12-22
+RU-KDA		dashed 263 px (main); restyle 173 px (main); dashed 58 px (detail)	2026-12-22
+RU-KEM		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-KGD		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-KGN		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-KHA		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-KHM		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-KIR		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-KK		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-KL		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-KLU		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-KO		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-KOS		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-KR		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-KRS		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-KRY	RU-KRY own-held (main); RU-KRY own-held (detail)	dashed 147 px (main); restyle 76 px (main); restyle 108 px (detail)	2026-12-22
+RU-KYA		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-LEN		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-LIP		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-LUG	RU-LUG own-claimed (main); RU-LUG own-claimed (detail)	dashed 147 px (main); restyle 76 px (main)	2026-12-22
+RU-MAG		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-ME		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-MO		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-MOS		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-MOW		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-MUR		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-NEN		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-NGR		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-NIZ		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-NVS		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-OMS		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-ORE		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-ORL		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-PER		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-PNZ		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-PRI		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-PSK		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-ROS		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-RYA		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-SA		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-SAK		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-SAM		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-SAR		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-SE		dashed 263 px (main); restyle 173 px (main); dashed 199 px (detail)	2026-12-22
+RU-SMO		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-SPE		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-STA		dashed 263 px (main); restyle 173 px (main); dashed 114 px (detail)	2026-12-22
+RU-SVE		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-SVS	RU-SVS own-held (main); RU-SVS own-held (detail)	dashed 147 px (main); restyle 76 px (main)	2026-12-22
+RU-TA		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-TAM		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-TOM		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-TUL		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-TVE		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-TY		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-TYU		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-UD		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-ULY		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-VGG		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-VLA		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-VLG		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-VOR		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-YAN		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-YAR		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-YEV		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-ZAB		dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RU-ZAP	RU-ZAP own-claimed (main); RU-ZAP own-claimed (detail)	dashed 147 px (main); restyle 76 px (main); restyle 150 px (detail)	2026-12-22
+RUS	B89 held (main); K01 claimed (main); K02 claimed (main); K03 claimed (main); K04 claimed (main)	dashed 263 px (main); restyle 173 px (main)	2026-12-22
+RWA		dashed 107 px (main); restyle 98 px (main)	2026-12-22
+SA-01		dashed 22 px (main); restyle 41 px (main)	2026-12-22
+SA-02		dashed 22 px (main); restyle 41 px (main)	2026-12-22
+SA-03		dashed 22 px (main); restyle 41 px (main)	2026-12-22
+SA-04		dashed 22 px (main); restyle 41 px (main)	2026-12-22
+SA-05		dashed 22 px (main); restyle 41 px (main)	2026-12-22
+SA-06		dashed 22 px (main); restyle 41 px (main)	2026-12-22
+SA-07		dashed 22 px (main); restyle 41 px (main)	2026-12-22
+SA-08		dashed 22 px (main); restyle 41 px (main)	2026-12-22
+SA-09		dashed 22 px (main); restyle 41 px (main)	2026-12-22
+SA-10		dashed 22 px (main); restyle 41 px (main)	2026-12-22
+SA-11		dashed 22 px (main); restyle 41 px (main)	2026-12-22
+SA-12		dashed 22 px (main); restyle 41 px (main); restyle 26 px (detail)	2026-12-22
+SA-14		dashed 22 px (main); restyle 41 px (main)	2026-12-22
+SAU		dashed 21 px (main); restyle 89 px (main)	2026-12-22
+SC-01		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-02		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-03		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-04		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-05		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-06		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-07		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-08		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-09		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-10		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-11		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-12		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-13		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-14		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-15		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-16		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-17		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-18		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-19		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-20		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-21		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-22		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-23		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-24		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-25		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-26		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SC-27		dashed 35 px (main); restyle 55 px (main)	2026-12-22
+SD-DC		dashed 91 px (main); restyle 65 px (main)	2026-12-22
+SD-DE		dashed 91 px (main); restyle 65 px (main); solid 12 px (detail); dashed 156 px (detail); restyle 93 px (detail)	2026-12-22
+SD-DN		dashed 91 px (main); restyle 65 px (main)	2026-12-22
+SD-DS		dashed 91 px (main); restyle 65 px (main)	2026-12-22
+SD-DW		dashed 91 px (main); restyle 65 px (main)	2026-12-22
+SD-GD		dashed 91 px (main); restyle 65 px (main)	2026-12-22
+SD-GK	B13 neutral (main)	dashed 86 px (main); restyle 62 px (main)	2026-12-22
+SD-GZ		dashed 91 px (main); restyle 65 px (main)	2026-12-22
+SD-KA		dashed 91 px (main); restyle 65 px (main)	2026-12-22
+SD-KH		dashed 91 px (main); restyle 65 px (main)	2026-12-22
+SD-KN		dashed 91 px (main); restyle 65 px (main)	2026-12-22
+SD-KS		dashed 91 px (main); restyle 65 px (main)	2026-12-22
+SD-NB		dashed 91 px (main); restyle 65 px (main)	2026-12-22
+SD-NO		dashed 91 px (main); restyle 65 px (main)	2026-12-22
+SD-NR		dashed 91 px (main); restyle 65 px (main)	2026-12-22
+SD-NW		dashed 91 px (main); restyle 65 px (main)	2026-12-22
+SD-RS	B93 claimed (main)	dashed 86 px (main); restyle 62 px (main)	2026-12-22
+SD-SI		dashed 91 px (main); restyle 65 px (main)	2026-12-22
+SDN	B13 neutral (main); B93 claimed (main)	dashed 110 px (main); restyle 102 px (main)	2026-12-22
+SEN		restyle 245 px (main)	2026-12-22
+SLE		restyle 86 px (main)	2026-12-22
+SMR		dashed 41 px (main)	2026-12-22
+SO-AW	B30 claimed (main); B30 claimed (detail)	restyle 142 px (main)	2026-12-22
+SO-BK		restyle 142 px (main)	2026-12-22
+SO-BN		restyle 142 px (main)	2026-12-22
+SO-BR		restyle 142 px (main); restyle 224 px (detail)	2026-12-22
+SO-BY		restyle 142 px (main)	2026-12-22
+SO-GA		restyle 142 px (main)	2026-12-22
+SO-GE		restyle 142 px (main)	2026-12-22
+SO-HI		restyle 142 px (main)	2026-12-22
+SO-JD		restyle 142 px (main)	2026-12-22
+SO-JH		restyle 142 px (main)	2026-12-22
+SO-MU		restyle 142 px (main); restyle 40 px (detail)	2026-12-22
+SO-NU		restyle 142 px (main); restyle 221 px (detail)	2026-12-22
+SO-SA	B30 claimed (main); B30 claimed (detail)	restyle 142 px (main); restyle 269 px (detail)	2026-12-22
+SO-SD		restyle 142 px (main)	2026-12-22
+SO-SH		restyle 142 px (main)	2026-12-22
+SO-SO	B30 claimed (main); B30 claimed (detail)	restyle 142 px (main); restyle 269 px (detail)	2026-12-22
+SO-TO	B30 claimed (main); B30 claimed (detail)	restyle 142 px (main)	2026-12-22
+SO-WO	B30 claimed (main); B30 claimed (detail)	restyle 142 px (main)	2026-12-22
+SOL		dashed 46 px (main); restyle 217 px (main)	2026-12-22
+SOM	B30 claimed (main)	dashed 26 px (main); restyle 122 px (main)	2026-12-22
+SRB	B57 claimed (main); B57 claimed (detail)	dashed 39 px (main); restyle 94 px (main)	2026-12-22
+SS-BN		solid 11 px (main); dashed 201 px (main); restyle 185 px (main); dashed 161 px (detail); restyle 93 px (detail)	2026-12-22
+SS-BW		solid 11 px (main); dashed 201 px (main); restyle 185 px (main)	2026-12-22
+SS-EC		solid 11 px (main); dashed 201 px (main); restyle 185 px (main)	2026-12-22
+SS-EE		solid 11 px (main); dashed 201 px (main); restyle 185 px (main)	2026-12-22
+SS-EW		solid 11 px (main); dashed 201 px (main); restyle 185 px (main)	2026-12-22
+SS-GP		solid 11 px (main); dashed 201 px (main); restyle 185 px (main)	2026-12-22
+SS-JG		solid 11 px (main); dashed 201 px (main); restyle 185 px (main)	2026-12-22
+SS-LK		solid 11 px (main); dashed 201 px (main); restyle 185 px (main)	2026-12-22
+SS-NU		solid 11 px (main); dashed 201 px (main); restyle 185 px (main)	2026-12-22
+SS-RW		solid 11 px (main); dashed 201 px (main); restyle 185 px (main); solid 21 px (detail); dashed 144 px (detail); restyle 101 px (detail)	2026-12-22
+SS-UY		solid 11 px (main); dashed 201 px (main); restyle 185 px (main); solid 16 px (detail); dashed 200 px (detail); restyle 118 px (detail)	2026-12-22
+SS-WR		solid 11 px (main); dashed 201 px (main); restyle 185 px (main); solid 14 px (detail); dashed 79 px (detail); restyle 109 px (detail)	2026-12-22
+SSD	B13 neutral (main); B17 claimed (main)	dashed 119 px (main); restyle 109 px (main)	2026-12-22
+SUR	B14 claimed (main); B15 claimed (main); B14 claimed (detail); B15 claimed (detail)		2026-12-22
+SVK		dashed 92 px (main); restyle 60 px (main)	2026-12-22
+SVN		dashed 67 px (main); restyle 31 px (main)	2026-12-22
+SWE		dashed 20 px (main); restyle 25 px (main)	2026-12-22
+SY-DI		dashed 71 px (main); restyle 51 px (main)	2026-12-22
+SY-DR		dashed 71 px (main); restyle 51 px (main); dashed 164 px (detail); restyle 119 px (detail)	2026-12-22
+SY-DY		dashed 71 px (main); restyle 51 px (main)	2026-12-22
+SY-HA		dashed 71 px (main); restyle 51 px (main)	2026-12-22
+SY-HI		dashed 71 px (main); restyle 51 px (main)	2026-12-22
+SY-HL		dashed 71 px (main); restyle 51 px (main)	2026-12-22
+SY-HM		dashed 71 px (main); restyle 51 px (main)	2026-12-22
+SY-ID		dashed 71 px (main); restyle 51 px (main)	2026-12-22
+SY-LA		dashed 71 px (main); restyle 51 px (main)	2026-12-22
+SY-QU	B16 claimed (main); B49 claimed/paint (main); B16 claimed (detail); B49 claimed (detail)	dashed 70 px (main); restyle 51 px (main); dashed 213 px (detail); restyle 154 px (detail)	2026-12-22
+SY-RA		dashed 71 px (main); restyle 51 px (main)	2026-12-22
+SY-RD		dashed 71 px (main); restyle 51 px (main)	2026-12-22
+SY-SU		dashed 71 px (main); restyle 51 px (main)	2026-12-22
+SY-TA		dashed 71 px (main); restyle 51 px (main)	2026-12-22
+SYR	B16 claimed/paint (main); B49 claimed/paint (main)	dashed 163 px (main); restyle 119 px (main)	2026-12-22
+TCD		dashed 48 px (main); restyle 28 px (main)	2026-12-22
+TGO		dashed 76 px (main); restyle 119 px (main)	2026-12-22
+THA		solid 15 px (main); dashed 102 px (main); restyle 176 px (main)	2026-12-22
+TJ-DU		dashed 415 px (main); restyle 136 px (main)	2026-12-22
+TJ-GB		dashed 415 px (main); restyle 136 px (main)	2026-12-22
+TJ-KT		dashed 415 px (main); restyle 136 px (main)	2026-12-22
+TJ-RA		dashed 415 px (main); restyle 136 px (main)	2026-12-22
+TJ-SU		dashed 415 px (main); restyle 136 px (main)	2026-12-22
+TJK		dashed 739 px (main); restyle 557 px (main)	2026-12-22
+TKM		dashed 435 px (main); restyle 267 px (main)	2026-12-22
+TR-01		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-02		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-03		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-04		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-05		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-06		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-07		dashed 227 px (main); restyle 148 px (main); restyle 153 px (detail)	2026-12-22
+TR-08		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-09		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-10		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-11		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-12		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-13		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-14		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-15		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-16		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-17		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-18		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-19		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-20		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-21		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-22		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-23		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-24		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-25		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-26		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-27		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-28		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-29		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-30		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-31		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-32		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-33		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-34		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-35		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-36		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-37		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-38		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-39		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-40		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-41		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-42		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-43		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-44		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-45		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-46		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-47		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-48		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-49		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-50		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-51		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-52		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-53		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-54		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-55		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-56		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-57		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-58		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-59		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-60		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-61		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-62		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-63		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-64		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-65		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-66		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-67		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-68		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-69		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-70		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-71		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-72		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-73		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-74		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-75		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-76		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-77		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-78		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-79		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-80		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TR-81		dashed 227 px (main); restyle 148 px (main)	2026-12-22
+TUN		dashed 14 px (main)	2026-12-22
+TUR		dashed 210 px (main); restyle 198 px (main)	2026-12-22
+TZA		dashed 33 px (main); restyle 52 px (main)	2026-12-22
+UA-05		dashed 198 px (main); restyle 89 px (main); dashed 56 px (detail)	2026-12-22
+UA-07		dashed 198 px (main); restyle 89 px (main)	2026-12-22
+UA-09		dashed 198 px (main); restyle 89 px (main)	2026-12-22
+UA-12		dashed 198 px (main); restyle 89 px (main)	2026-12-22
+UA-14		dashed 198 px (main); restyle 89 px (main)	2026-12-22
+UA-18		dashed 198 px (main); restyle 89 px (main)	2026-12-22
+UA-21		dashed 198 px (main); restyle 89 px (main)	2026-12-22
+UA-23		dashed 198 px (main); restyle 89 px (main); restyle 150 px (detail)	2026-12-22
+UA-26		dashed 198 px (main); restyle 89 px (main)	2026-12-22
+UA-30		dashed 198 px (main); restyle 89 px (main)	2026-12-22
+UA-32		dashed 198 px (main); restyle 89 px (main)	2026-12-22
+UA-35		dashed 198 px (main); restyle 89 px (main); dashed 174 px (detail)	2026-12-22
+UA-40	B89 claimed (main); B89 claimed (detail)	dashed 195 px (main); restyle 83 px (main)	2026-12-22
+UA-43	B89 claimed (main); B89 claimed (detail)	dashed 195 px (main); restyle 83 px (main); restyle 108 px (detail)	2026-12-22
+UA-46		dashed 198 px (main); restyle 89 px (main)	2026-12-22
+UA-48		dashed 198 px (main); restyle 89 px (main); dashed 61 px (detail); restyle 31 px (detail)	2026-12-22
+UA-51		dashed 198 px (main); restyle 89 px (main)	2026-12-22
+UA-53		dashed 198 px (main); restyle 89 px (main)	2026-12-22
+UA-56		dashed 198 px (main); restyle 89 px (main)	2026-12-22
+UA-59		dashed 198 px (main); restyle 89 px (main)	2026-12-22
+UA-61		dashed 198 px (main); restyle 89 px (main)	2026-12-22
+UA-63		dashed 198 px (main); restyle 89 px (main)	2026-12-22
+UA-65		dashed 198 px (main); restyle 89 px (main); restyle 121 px (detail)	2026-12-22
+UA-68		dashed 198 px (main); restyle 89 px (main); dashed 21 px (detail)	2026-12-22
+UA-71		dashed 198 px (main); restyle 89 px (main); dashed 17 px (detail)	2026-12-22
+UA-74		dashed 198 px (main); restyle 89 px (main)	2026-12-22
+UA-77		dashed 198 px (main); restyle 89 px (main)	2026-12-22
+UG-C		dashed 111 px (main); restyle 176 px (main)	2026-12-22
+UG-E		dashed 111 px (main); restyle 176 px (main)	2026-12-22
+UG-N		dashed 111 px (main); restyle 176 px (main)	2026-12-22
+UG-W		dashed 111 px (main); restyle 176 px (main)	2026-12-22
+UGA		dashed 94 px (main); restyle 86 px (main)	2026-12-22
+UKR	B89 claimed (main)	dashed 209 px (main); restyle 53 px (main)	2026-12-22
+URY	B92 claimed/paint (main)		2026-12-22
+UY-AR	B85 claimed/paint (main)		2026-12-22
+UZ-AN		dashed 299 px (main); restyle 83 px (main)	2026-12-22
+UZ-BU		dashed 299 px (main); restyle 83 px (main)	2026-12-22
+UZ-FA		dashed 299 px (main); restyle 83 px (main)	2026-12-22
+UZ-JI		dashed 299 px (main); restyle 83 px (main)	2026-12-22
+UZ-NG		dashed 299 px (main); restyle 83 px (main)	2026-12-22
+UZ-NW		dashed 299 px (main); restyle 83 px (main)	2026-12-22
+UZ-QA		dashed 299 px (main); restyle 83 px (main)	2026-12-22
+UZ-QR		dashed 299 px (main); restyle 83 px (main)	2026-12-22
+UZ-SA		dashed 299 px (main); restyle 83 px (main)	2026-12-22
+UZ-SI		dashed 299 px (main); restyle 83 px (main)	2026-12-22
+UZ-SU		dashed 299 px (main); restyle 83 px (main)	2026-12-22
+UZ-TK		dashed 299 px (main); restyle 83 px (main)	2026-12-22
+UZ-TO		dashed 299 px (main); restyle 83 px (main)	2026-12-22
+UZ-XO		dashed 299 px (main); restyle 83 px (main)	2026-12-22
+UZB		dashed 767 px (main); restyle 578 px (main)	2026-12-22
+VAT		dashed 41 px (main)	2026-12-22
+VE-GE	VE-GE own-claimed (main)		2026-12-22
+VEN	B56 claimed (main)		2026-12-22
+VNM		dashed 102 px (main); restyle 159 px (main)	2026-12-22
+XAB		dashed 205 px (main); restyle 141 px (main); dashed 139 px (detail)	2026-12-22
+XAD		dashed 169 px (main); restyle 112 px (main); restyle 560 px (detail)	2026-12-22
+XSH	B19 claimed (main)	dashed 123 px (main); restyle 356 px (main)	2026-12-22
+XSO		dashed 164 px (main); restyle 119 px (main); dashed 742 px (detail)	2026-12-22
+XTR		dashed 104 px (main); restyle 73 px (main); dashed 327 px (detail)	2026-12-22
+YE-AB		restyle 68 px (main)	2026-12-22
+YE-AD		restyle 68 px (main)	2026-12-22
+YE-AM		restyle 68 px (main)	2026-12-22
+YE-BA		restyle 68 px (main)	2026-12-22
+YE-DA		restyle 68 px (main)	2026-12-22
+YE-DH		restyle 68 px (main)	2026-12-22
+YE-HD		restyle 68 px (main)	2026-12-22
+YE-HJ		restyle 68 px (main)	2026-12-22
+YE-HU		restyle 68 px (main)	2026-12-22
+YE-IB		restyle 68 px (main)	2026-12-22
+YE-JA		restyle 68 px (main)	2026-12-22
+YE-LA		restyle 68 px (main)	2026-12-22
+YE-MA		restyle 68 px (main)	2026-12-22
+YE-MR		restyle 68 px (main)	2026-12-22
+YE-MW		restyle 68 px (main)	2026-12-22
+YE-RA		restyle 68 px (main)	2026-12-22
+YE-SA		restyle 68 px (main)	2026-12-22
+YE-SD		restyle 68 px (main)	2026-12-22
+YE-SH		restyle 68 px (main)	2026-12-22
+YE-SN		restyle 68 px (main)	2026-12-22
+YE-SU		restyle 68 px (main)	2026-12-22
+YE-TA		restyle 68 px (main)	2026-12-22
+YEM		restyle 142 px (main)	2026-12-22
