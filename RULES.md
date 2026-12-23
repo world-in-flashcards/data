@@ -37,8 +37,9 @@ that one card is in that card's `#why`.
 17. [Defunct units](#defunct)
 18. [Continents and tags](#tags)
 19. [Sources and citing](#sources)
-20. [Index of rule names](#index-of-rule-names)
-21. [Index by date](#index-by-date)
+20. [The Currency notes](#currency-notes)
+21. [Index of rule names](#index-of-rule-names)
+22. [Index by date](#index-by-date)
 
 ---
 
@@ -2091,8 +2092,115 @@ Each ruled by Jens Nordmark (@nordmarj). Tags are derived from the code, never h
 
 ---
 
+<a id="currency-notes"></a>
+## 20. The Currency notes
+
+Ruled 2026-12-22 by Jens Nordmark (@nordmarj), when he had the Currency note type built on the design he worked out
+for it on 2026-12-21 and 22. The sections above are the Region note's rules. These are the Currency note's, for
+`currencies.tsv`, one row per currency. Where a rule here says nothing, a value is written and cited as a Region
+card's is.
+
+<a id="currency-identity"></a>
+### Which currencies, and their identity
+
+- **One note per currency that a card's `currency` cell names** ([`currency`](#currency)): 157 on 2026-12-22, the
+  two without an ISO code included. A currency is one note, however many places use it.
+- **The places are generated**: every card whose `currency` cell names the currency, subdivisions included, in
+  alphabetical order. They are never typed.
+- **A currency is an entity of its own**, keyed `C000001`... in `entities.tsv`, its GUID frozen when the key was
+  minted ([entity keys](#entity-keys)).
+  - A table that holds cards and currencies side by side writes a currency as `ISO4217:<code>`, since five
+    currency codes are also card codes: `MKD` is both the denar and North Macedonia.
+  - A currency without an ISO code is written by its key.
+
+<a id="currency-note-names"></a>
+### The names
+
+- **`currencyEng` is the currency's English Wikipedia article title**, as the `currency` cell writes it ([currency
+  names](#currency-name)).
+- **`currencyOri` is the full name, parallel to the English title** (`svensk krona`), in the languages of the
+  issuing card's `language` ([`language`](#language-field)).
+  - The bare unit word is written only where it is the one sourced form.
+  - A currency whose issuing card's language is English repeats the English name.
+- **A currency several countries share is written in the language of its issuing institution's seat or
+  statute**: French for the CFA and CFP francs, English for the Eastern Caribbean dollar.
+- **The euro's native name is `euro / ευρώ / евро`**, one form per alphabet, as Council Regulation (EC) No 974/98
+  gives it in English, Greek and Bulgarian.
+- **`currencyIPA` is the pronunciation of the unit word**, shown beside the full name, sourced as any IPA is
+  ([IPA](#ipa)).
+
+<a id="currency-note-values"></a>
+### Code, sign, issuer and dates
+
+- **`code` is ISO 4217 List One's code.** The numeric code and the minor units are generated from List One, never
+  typed. The build checks every code against List One.
+- <a id="unofficial-code"></a>**An established unofficial code counts where a source says it is used** (ruled
+  2026-12-22 by Jens Nordmark (@nordmarj)).
+  - `codeStatus` is then `unofficial`, and the card says so beside the code. The build checks that List One does
+    not list it.
+  - The Transnistrian ruble's `PRB` counts. The Somaliland shilling has no code (`-`): its article gives only
+    abbreviations.
+  - A local issue that the cards write under its parent currency takes no code of its own. Jersey's pound is
+    written under Pound sterling; its unofficial code goes in the parent's note.
+- **`symbol` is the first sign the currency's article lists**, the others in `#why`; where none is official, it is
+  the first abbreviation. The back shows the sign with the code, `$ (USD)`.
+- **`issuer` is the body the source names**; `-` only where a source says there is none. **`union` names the
+  currency union**, where there is one. Both are shown on the back, with no card of their own.
+- **`adopted` is the date the current code or denomination took effect**, not the name's first use.
+  - The currency's article wins over ISO 4217 List Three, which is cited beside it.
+  - Where the code changed but the money did not (the Albanian lek), the denomination's date stays, and the code
+    change goes in `#why`.
+- **`ended` stays empty while List One lists the code.** An end in practice goes in the note (the Salvadoran
+  colón).
+- **`note` is as brief as a Region card's note** ([the note ruling](#note-field)): one or two sentences, about 100
+  characters and never over 200, each fact cited in `#why`. It holds facts such as a withdrawn subunit, local issues
+  at par, or an unofficial code.
+
+<a id="currency-subunits"></a>
+### Subunits
+
+- **Three slots, `subunit1` to `subunit3`**, each with its fraction and sign.
+  - They hold every subunit the source lists as current, informal and accounting units included (the mill). A
+    withdrawn subunit is left out; it may go in the note.
+  - Slot 1 is the subunit at 1/100, or the official one; the others follow, largest first (dime before mill).
+  - `-` where no subunit is in use.
+- **The fraction is stored as its denominator** (`10`) and shown as `1/10`.
+- **A subunit's name is written in lower case, as English writes `cent`**, German nouns excepted (`Rappen`); the
+  source's form is kept in `#why`. Tunisia's 1/1000 is `millime`, the English article's main form.
+- **Each slot's native form, IPA and recording follow the rules for the currency's own**:
+  - A recording counts where it says the native form the card shows, in that language. An English `cent` plays
+    for the United States dollar's cent, not the euro's.
+  - A recording in another accent of the same language counts, unless the IPA shown is another line's: Spain's
+    `centésimo` is refused for Panama's and Uruguay's, whose IPA is Latin American.
+
+<a id="currency-note-cards"></a>
+### The cards
+
+- **code -> currency and currency -> code**, where the currency has a code, an unofficial one included.
+- **sign -> currency**, only where the sign is this currency's alone: `$` asks nothing.
+- **currency and fraction -> the subunit's name**, one card per filled slot ("1/10 of the United States dollar":
+  dime).
+- **the subunit's name -> currency**, only where the name is this currency's alone and
+  `currency_subunit_exclusions.tsv` does not list it. Its fraction card stays either way. The table lists two kinds
+  of name, each ruled by hand:
+  - a spelling of another currency's subunit (`jiao` and `chiao`, `öre` and `øre`);
+  - a word that also names another currency (`rial`, the Moroccan dirham's subunit, is Iran's currency).
+- **The back shows the places, the name origin and the recordings.** The name origin is the one the Region card
+  shows ([a currency's name origin](#currency-origin)).
+
+<a id="currency-deck"></a>
+### The deck
+
+- **In `World in Flashcards::Currencies`**, a subdeck of the world deck under its own pinned id. On AnkiWeb it is a
+  fourth part of its own, *World in Flashcards: Currencies*.
+- **The currencies most places use come first** (the euro, the United States dollar), then the rest.
+- **Tags**: each place's continent tag ([tags](#tags)), and the currency's kind:
+  `WiF::currency-type::national`, `union`, `unofficial-code` or `no-code`.
+
+---
+
 <a id="index-of-rule-names"></a>
-## 20. Index of rule names
+## 21. Index of rule names
 
 The names that cells use for a rule, and where the rule is.
 
@@ -2138,6 +2246,7 @@ The names that cells use for a rule, and where the rule is.
 | the crop ruling | [The crop rule](#crop-rule) |
 | the Crown Dependencies' English convention, the Guernsey pattern | [Rulings on languages by country](#country-language-rulings) |
 | the currency ruling | [`currency`](#currency) |
+| the Currency notes | [20. The Currency notes](#currency-notes) |
 | the dialect rule, the sole-dialect-form convention | [Sole dialect form](#sole-dialect-form) |
 | the dialect-line convention | [Sole dialect form](#sole-dialect-form) |
 | the dropped-seed rule | [A seed ruling dropped on evidence](#dropped-seed-rule) |
@@ -2251,7 +2360,7 @@ The names that cells use for a rule, and where the rule is.
 | the working-language ruling | [Working languages](#working-language-ruling) |
 
 <a id="index-by-date"></a>
-## 21. Index by date
+## 22. Index by date
 
 A cell may name a rule by its date alone ("the ruling of 2026-10-13"). Where one day holds several rulings, the
 field the cell is about tells you which one applies.
@@ -2320,3 +2429,4 @@ field the cell is about tells you which one applies.
 | 2026-12-19 | [licences](#licence-ruling): the provincial seals Cambodia sets by official order read as free; the Turkish governorships' logos redrawn where FOTW has no drawing of the logo in use |
 | 2026-12-19 | [the sea tint left off](#tint-background) where it would be a background colour |
 | 2026-12-19 | [recordings](#audio-rule): French titles joined whatever their case, one recording for a shared capital; [second level](#second-level): the type word in an Ivorian region's native name |
+| 2026-12-22 | [the Currency notes](#currency-notes): one note per currency, its names, code, sign, issuer and dates, three subunit slots, its cards and its deck; [an established unofficial code](#unofficial-code) counts (the Transnistrian ruble's PRB) |

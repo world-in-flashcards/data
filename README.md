@@ -20,13 +20,17 @@ edited by hand), **generated** (written by a generator tool from the project's o
 | file | kind | holds |
 |---|---|---|
 | `regions.tsv` (named `notes.tsv` until 2026-12-21) | decided | each card's hand-entered fields (English and native names, capital, IPA, captions, languages, status, category, codes, currency, calling code, domain, capital coordinates) and `#why`, the reason for each value |
-| `entities.tsv` | decided | the stable identity of every card: project key, code, the note GUID Anki uses, live or defunct |
+| `entities.tsv` | decided | the stable identity of every card and every currency: project key, code, the note GUID Anki uses, live or defunct |
 | `code_history.tsv` | decided | every card code ever changed: old and new code, date, reason, ruling, evidence |
 | `gadm_iso.tsv` | decided | which GADM unit each ISO-keyed card is drawn from, and the basis for the key (identifiers only) |
 | `defunct.tsv` | decided | units a boundary dataset still draws that no longer exist as drawn: their last values, successors and source; kept out of the deck |
 | `capital_points.tsv` | decided | each capital city's point, the source it was chosen from by rule R1, or the open question about it |
 | `audio.tsv`, `audio_eng.tsv` | decided | the one recording chosen for each half of a native or English place or capital name: the Commons file, its source, licence and author |
 | `currency_origin.tsv` | decided | what each currency is named after, one sentence per ISO 4217 code, from the currency's own English Wikipedia article |
+| `audio_currency.tsv` | decided | the one English recording chosen for each currency, played on the `place -> currency` card: the Commons file, its source, licence and author |
+| `currencies.tsv` | decided | the Currency notes, one row per currency a card's `currency` cell names, keyed on its project key: English and native names, IPA, sign, code, up to three subunits with their fractions, native forms and IPA, issuer, union, dates, a note, and `#why` (see RULES.md, [The Currency notes](RULES.md#currency-notes)) |
+| `currency_subunit_exclusions.tsv` | decided | the subunit names that ask for no currency: a spelling of another currency's subunit (`öre`, `øre`), or a word that also names another currency (`rial`) |
+| `audio_currency_subunit.tsv` | decided | the one recording chosen for each subunit's native name, `-` where none is usable: the Commons file and why it counts |
 | `types.tsv` | decided | what each unit type is called in English, and the qualifier a card adds when two answers collide |
 | `type_words.tsv` | decided | the same type words in the country's own language, in their inflected forms |
 | `m49.tsv` | reference | UN M49 as the UN Statistics Division publishes it: each country's region, for the continent tags |
