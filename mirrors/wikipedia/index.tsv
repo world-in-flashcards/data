@@ -7622,7 +7622,7 @@ SVN	SVN	Q215	sl	Slovenija	534	6795267	sl/534.json	native:Slovene=sl (row languag
 SWE	SWE	Q34	en	Sweden	5058739	1390668547	en/5058739.json	english	cited
 SWE	SWE	Q34	sv	Sverige	724175	59947194	sv/724175.json	native:Swedish=sv (row language)	cited
 SWZ	SWZ	Q1050	en	Eswatini	27451	1389667936	en/27451.json	english + native:English=en (row language)	cited
-SWZ	SWZ	Q1050	ss	Umbuso weSwatini	1962	43152	ss/1962.json	native:Swazi=ss (row language)	
+SWZ	SWZ	Q1050	ss	Umbuso weSwatini	1962	43152	ss/1962.json	native:Swazi=ss (row language)	cited
 SXM	SXM	Q26273	en	Sint Maarten	9529005	1390518950	en/9529005.json	english + native:English=en (row language)	cited
 SXM	SXM	Q26273	nl	Sint Maarten (land)	231240	72302306	nl/231240.json	native:Dutch=nl (row language)	
 SY-DR	SYR	Q1689560	ar	محافظة درعا	44834	78493411	ar/44834.json	native:Arabic=ar (row language)	cited
