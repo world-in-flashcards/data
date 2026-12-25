@@ -161,7 +161,8 @@ that one card is in that card's `#why`.
   `RU-HRS` and `VE-GE` name a claim on ground the register files under another country, and the code is the
   card's identity. Madagascar's 24
   regions, which no register codes, take `MG-<n>`, n the number of the region's OCHA COD-AB P-code, matched to
-  the drawn region by geometry (2026-09-16).
+  the drawn region by geometry (2026-09-16). China's prefecture-level units take `CN-` and the first four digits of
+  the national division code, `CN-4403` for Shenzhen (ruled 2026-12-23 by Jens Nordmark (@nordmarj)).
 - **A ruled code wins over the agreed key** (ruled 2026-09-30 and 2026-10-21 by Jens Nordmark (@nordmarj)).
   Bonaire, Saba and Sint Eustatius show `BQ-BO`, `BQ-SA` and `BQ-SE`; Svalbard shows `NO-21`. A unit whose
   ground a repair redrew keeps the register's code (`BS-SW`, `GN-K`, `GN-N`, `KW-KU`).
@@ -378,6 +379,7 @@ stripped (ruled 2026-11-29 by Jens Nordmark (@nordmarj)).
   | two units of one country | the type | `Minsk (city)` / `Minsk (region)` |
   | units in different countries | the country | `La Rioja (Spain)` |
   | both | both | `La Rioja (province, Argentina)` |
+  | two second-level units of one country and one type | the type and the first-level unit | `Suzhou (prefecture-level city, Jiangsu)` (ruled 2026-12-24 by Jens Nordmark (@nordmarj)) |
 
 - **A qualifier names the parent in full** (`La Rioja (Argentina)`), never by a code.
 - **A qualifier in a native field is localised.** It is the country card's own `placeOri`, in the row's
@@ -386,7 +388,9 @@ stripped (ruled 2026-11-29 by Jens Nordmark (@nordmarj)).
   qualifier.**
 - **A trailing qualifier such as `Georgia (country)` is part of the answer.**
 - What each type's qualifier says is set in `types.tsv`. Mexico City's qualifier is `district` (ruled
-  2026-09-20 by Jens Nordmark (@nordmarj)). A qualifier that vanishes leaves a card with no unique answer.
+  2026-09-20 by Jens Nordmark (@nordmarj)). A Chinese prefecture-level city keeps its whole type,
+  `Shijiazhuang (prefecture-level city)`, since `city` would not tell it from its seat (ruled 2026-12-23 by Jens
+  Nordmark (@nordmarj)). A qualifier that vanishes leaves a card with no unique answer.
 - <a id="abkhazia-ruling"></a>**The Abkhazia ruling** (2026-11-22, by Jens Nordmark (@nordmarj)). A de facto
   state's country card that shares its name with a card of the state claiming it takes a type qualifier, as
   `Georgia (country)` does: `self-declared state` has the qualifier `state` in `types.tsv`, so Abkhazia's card
@@ -684,7 +688,9 @@ Ruled 2026-09-15, with the later rulings marked.
 - <a id="village-name-rule"></a>**The village-name rule.** A unit named after a village takes that village
   (Anguilla's districts).
 - **A municipality administered directly by the state has itself as its capital** (Beijing, not Tongzhou). A
-  city-state's capital is itself.
+  city-state's capital is itself. So is a Chinese prefecture-level city's, never a district within it; an autonomous
+  prefecture, a prefecture or a league takes its seat, read from a source (ruled 2026-12-23 and 2026-12-24 by Jens
+  Nordmark (@nordmarj)).
 - **Western Sahara: Laayoune. The West Bank: Ramallah.**
 - <a id="no-seat-in-law"></a>**No seat in law, no capital** (ruled 2026-10-01 and 2026-10-13 by Jens Nordmark
   (@nordmarj); also called *the Iceland ruling*). Where no settlement holds a seat in law and the unit has no
@@ -767,6 +773,9 @@ Ruled 2026-10-19 by Jens Nordmark (@nordmarj). `capital_points.tsv` holds R1's c
   - a lone point lies more than 2 km outside its region;
   - every point names another place.
 - **A point outside its region that two sources agree on stands.**
+- **A Chinese prefecture-level city's point is the city's own place**, not its seat district's. Where two points of
+  the city disagree, the one in the seat of the city government stands (Nanping's in Yanping; ruled 2026-12-24 by
+  Jens Nordmark (@nordmarj)).
 - **Two cards with the same capital share one point where it lies inside both**: the one the order above puts
   first (ruled 2026-12-21 by Jens Nordmark (@nordmarj); Labasa on Macuata and the Northern Division).
 - **A question is answered by writing the `capitalCoord` cell.** A row whose `#why` names a person is never
@@ -976,6 +985,10 @@ native name, chosen in `audio.tsv`.
     joined to the halves written in those languages (ruled 2026-12-22 by Jens Nordmark (@nordmarj)). Lingua
     Libre's Afrikaans `welkom` and `springbok`, titled in lower case, were recorded as the words, not shown to name
     the towns: Welkom and Springbok take no recording (ruled the same day).
+  - For China's prefecture-level cards (ruled 2026-12-24 by Jens Nordmark (@nordmarj)), `市`, `自治州`, `地区` and
+    `盟` need not be spoken, and a city's capital plays the city's own recording. A file that names no language counts
+    only where its description says it is Mandarin and it is plainly the place (Guyuan, Luohe). Qingdao takes the native
+    speaker's recording over a non-native one. Gannan's capital `合作` refuses a recording of the word "cooperation".
 - **Refused**: a recording over 10 s, one with no MP3 transcode, and four recordings in the wrong language.
 - **Order of choice**:
   1. tied to the item before spelling-only;
@@ -1509,7 +1522,8 @@ non-commercially.**
 - **Country blocks** (each by Jens Nordmark (@nordmarj)). The tier is written per row; these set the pattern:
   - **China's 30 mainland province-level units: no flag and no emblem, tier B** (2026-10-03). They come under
     the national ban of 18 November 1997 on local flags and emblems. Hong Kong and Macao are exempt; Tibet is
-    included (2026-10-07).
+    included (2026-10-07). **Its 332 prefecture-level cards have none either** (2026-12-23): a
+    city's logo is its name in calligraphy, not an emblem.
   - **Slovenia's 12 statistical regions: none** (2026-10-01).
   - **The units new in 2024-2026 have none** (2026-10-21). Angola's four new provinces and Guinea's Siguiri and
     Beyla are tier B; Congo's three new departments are provisional.
@@ -1671,6 +1685,8 @@ a threshold worked out when the map is drawn.**
   - South Sudan (with Greater Pibor and Ruweng), Timor-Leste (with Atauro, the 14th municipality) and French
     Guiana's three arrondissements (with Saint-Georges, of 2022): from Overture, the one dataset that draws the
     current units (2026-10-03).
+  - China's 31 mainland province-level units: from Overture, so that the prefecture-level units fit them exactly
+    (2026-12-23).
   - Iraq's Halabja Governorate: the ground Law No. 7 of 2025 gives it, Overture's Halabja county with Bamo
     subdistrict and the Sirwan valley, one contiguous territory (ruled 2026-10-03 by Jens Nordmark
     (@nordmarj)).
@@ -1759,6 +1775,18 @@ a threshold worked out when the map is drawn.**
     (ruled 2026-12-18 by Jens Nordmark (@nordmarj)); where the office stands in a village beside a town, the card
     names it by the place the sources name it by, Lomanikoro for Rewa and Savusavu for Cakaudrove (ruled 2026-12-21
     by Jens Nordmark (@nordmarj)). Ba, Bua and Namosi have none until two sources agree.
+  - China's tier is its prefecture-level units: 292 prefecture-level cities, 30 autonomous prefectures, 7
+    prefectures and 3 leagues, drawn from Overture (ruled 2026-12-23 by Jens Nordmark (@nordmarj)). Sansha has no
+    card, its ground being the Paracel Islands, Spratly Islands and Scarborough Shoal cards; Hainan's note names it.
+    - The four municipalities hold no prefecture-level unit and are grey gaps with a heavy edge. Counties and cities
+      run directly by a province or by Xinjiang are grey gaps. Pingtan is part of Fuzhou and Xiong'an of Baoding.
+    - Ground is drawn in the unit that administers it: Jiagedaqi and Songling in Daxing'anling, an industrial park
+      near Golmud in Lhasa (ruled 2026-12-24 by Jens Nordmark (@nordmarj)). A strip of the Altun Shan that Gansu and
+      Qinghai both count is drawn in Jiuquan. The notes of Daxing'anling, Haixi and Jiuquan say so.
+    - The Chinese name carries its type word. The minority language is written before it only where a stored
+      source makes that language official there; the region's own law counts for all its units. In Xinjiang that
+      language is Uyghur, and a prefecture's own language goes to `otherLanguages`, which otherwise follows the
+      province's card. A seat whose name no source gives in the minority language is written in Chinese alone.
 - <a id="repairs"></a>**Repairs are keyed on the defect, never on a region.** Each is guarded by a point from an
   independent source, and stops applying once the dataset is fixed. Examples:
   - Malta's MT-61/MT-63 swapped in geoBoundaries.
@@ -1768,6 +1796,9 @@ a threshold worked out when the map is drawn.**
   - The Halaib Triangle given to Red Sea Governorate (2026-11-12).
   - Ground Overture's new release left in no region given back (2026-10-27).
   - Isla de Perejil, held by nobody, cut out of Ceuta (2026-11-12).
+  - Tanggula, Golmud's exclave, moved back from Nagqu to Haixi (2026-12-23).
+  - Thirteen Chinese units cut to their province's ground, since Overture draws harbour and estuary water into them
+    (2026-12-23).
 - <a id="repair-undoes-defect"></a>**A repair undoes only its defect** (2026-09-07): a truncated name is extended
   to its full form as the dataset spells it, a misspelt type word corrected and nothing else, a separator made
   the column's own. Where another authority spells the name differently, that is a naming decision for
@@ -1816,7 +1847,9 @@ a threshold worked out when the map is drawn.**
   (2026-10-22, 2026-10-27, 2026-11-12). Rows added by a person cite their own ruling.
 - **An added lake is drawn by the ordinary lake rule on every card whose canvas shows it.**
 - **An added lake replaces Natural Earth's copy of it** (ruled 2026-11-08 by Jens Nordmark (@nordmarj)). This
-  applies to a Natural Earth lake that lies at least 25% inside the added one.
+  applies to a Natural Earth lake that lies at least 25% inside the added one. Where the replaced lake lies in two
+  countries, each takes the part inside its own outline (Shuifeng Reservoir, between China and North Korea; ruled
+  2026-12-24 by Jens Nordmark (@nordmarj)).
 - **A border that crosses a lake is drawn like any other border** (2026-11-08).
 - **Overture's water replaces Natural Earth's lakes in the detail panel of the cards `panel_water.tsv` lists**
   (ruled 2026-09-26 by Jens Nordmark (@nordmarj)).
@@ -1948,7 +1981,9 @@ the cards that draw a dispute.
 - **A card claimed in its entirety by another state is never hatched on its own card.** Taiwan, Kosovo and the
   de facto states are examples; the claim goes in `note`. The claimants' cards still show it.
 - **A subdivision card is hatched only where it is itself the claimant's unit for the area** (Quneitra for the
-  Golan).
+  Golan). A Chinese prefecture-level unit is one only for ground Overture draws inside it: Demchok for Ngari, Bhutan's
+  northwest valleys for Shigatse and Shannan, the Chumbi salient for Shigatse (ruled 2026-12-24 by Jens Nordmark
+  (@nordmarj)). The claims it leaves out go in `note`: Arunachal Pradesh, Kinmen and Matsu (2026-12-23).
 - **A claimant's subdivision gets a card under the claimant**, its `note` explaining the status: Russia's six
   under GOST 7.67-2024's codes (`RU-KRY`, `RU-SVS`, `RU-DON`, `RU-LUG`, `RU-ZAP`, `RU-HRS`), Taiwan Province
   under ISO 3166-2's `CN-TW`, Guayana Esequiba under a minted `VE-GE` (ruled 2026-10-08 by Jens Nordmark
@@ -2430,3 +2465,5 @@ field the cell is about tells you which one applies.
 | 2026-12-19 | [the sea tint left off](#tint-background) where it would be a background colour |
 | 2026-12-19 | [recordings](#audio-rule): French titles joined whatever their case, one recording for a shared capital; [second level](#second-level): the type word in an Ivorian region's native name |
 | 2026-12-22 | [the Currency notes](#currency-notes): one note per currency, its names, code, sign, issuer and dates, three subunit slots, its cards and its deck; [an established unofficial code](#unofficial-code) counts (the Transnistrian ruble's PRB) |
+| 2026-12-23 | [second level](#second-level): China's prefecture-level units, their codes, outlines, languages, capitals and pictures; China's provinces drawn from Overture |
+| 2026-12-24 | [second level](#second-level): two second-level units of one name and type; the Chinese cities' capital points and recordings; the claims drawn on Tibet's prefecture-level cards; [a replaced lake in two countries](#lake-rule) |
