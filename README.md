@@ -67,7 +67,7 @@ edited by hand), **generated** (written by a generator tool from the project's o
 | `claimant_units.tsv` | decided | the subdivision cards a claimant state draws over ground another state's card holds, each with how its ground is drawn |
 | `reorganised_units.tsv` | decided | units a reorganisation created that no dataset draws yet, carved or cut from the units that do |
 | `held_ground.tsv` | decided | ground drawn as one card's though its dataset files it elsewhere or nowhere: disputed areas that are whole cards, exclaves, land a release dropped |
-| `geometry_repairs.tsv` | decided | defects in GADM, geoBoundaries and Natural Earth geometry and how each is mended - ground filed under the wrong unit, swapped rows, missing islands - each guarded by points from another source |
+| `geometry_repairs.tsv` | decided | defects in GADM, geoBoundaries, Overture and Natural Earth geometry and how each is mended - ground filed under the wrong unit, swapped rows, missing islands - each guarded by points from another source |
 | `text_repairs.tsv` | decided | defects in GADM's text - names cut at 32 characters, misspelt type words, native names joined without a separator - and which half of a two-script native name is kept |
 | `dataset_types.tsv` | decided | the category a dataset's type word, or a country's whole dataset, gives its units |
 | `source_terms.tsv` | reference | the source and licence each geoBoundaries country file states, and GADM's exception for Austria |
