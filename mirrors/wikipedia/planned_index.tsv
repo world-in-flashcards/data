@@ -1385,10 +1385,10 @@ Q546132	GRC	Q546132	en	Naxos (regional unit)	31090298	1375867362	en/31090298.jso
 Q55886952	SLE	Q55886952	en	Falaba District	57997417	1389359762	en/57997417.json	english + native:English=en (country row language)	
 Q578879	GRC	Q578879	el	Περιφερειακή Ενότητα Λάρισας	19674	11838372	el/19674.json	native:Greek=el (country row language)	
 Q578879	GRC	Q578879	en	Larissa (regional unit)	2305067	1375811114	en/2305067.json	english	
-Q59095	CHN	Q59095	en	Zhuhai	268031	1391164137	en/268031.json	english	
-Q59095	CHN	Q59095	zh	珠海市	13445	96076934	zh/13445.json	native:Mandarin Chinese=zh (parent row language)	
-Q59223	CHN	Q59223	en	Zhongshan	250145	1391164114	en/250145.json	english	
-Q59223	CHN	Q59223	zh	中山市	71687	96077100	zh/71687.json	native:Mandarin Chinese=zh (parent row language)	
+Q59095	CHN	Q59095	en	Zhuhai	268031	1391164137	en/268031.json	english	cited
+Q59095	CHN	Q59095	zh	珠海市	13445	96076934	zh/13445.json	native:Mandarin Chinese=zh (parent row language)	cited
+Q59223	CHN	Q59223	en	Zhongshan	250145	1391164114	en/250145.json	english	cited
+Q59223	CHN	Q59223	zh	中山市	71687	96077100	zh/71687.json	native:Mandarin Chinese=zh (parent row language)	cited
 Q596885	GBR	Q596885	cy	Blaenau Gwent	1460	14781728	cy/1460.json	native:Welsh=cy (parent row language)	
 Q596885	GBR	Q596885	en	Blaenau Gwent	351035	1383749156	en/351035.json	english + native:English=en (parent row language)	
 Q597538	SLE	Q597538	en	Moyamba District	2175874	1389355766	en/2175874.json	english + native:English=en (parent row language)	
@@ -1458,7 +1458,7 @@ Q845709	CIV	Q845709	en	Haut-Sassandra	2373221	1378975411	en/2373221.json	english
 Q845709	CIV	Q845709	fr	Haut-Sassandra	2496771	238919384	fr/2496771.json	native:French=fr (parent row language)	cited
 Q846056	CIV	Q846056	en	Worodougou	2373368	1379650139	en/2373368.json	english	cited
 Q846056	CIV	Q846056	fr	Worodougou	1348000	239661954	fr/1348000.json	native:French=fr (parent row language)	cited
-Q858250	CHN	Q858250	en	Golmud	2458642	1391899600	en/2458642.json	english	
+Q858250	CHN	Q858250	en	Golmud	2458642	1391899600	en/2458642.json	english	cited
 Q858250	CHN	Q858250	zh	格尔木市	118692	96050744	zh/118692.json	native:Mandarin Chinese=zh (parent row language)	
 Q887317	SLE	Q887317	en	Bo District	2175811	1389349463	en/2175811.json	english + native:English=en (parent row language)	
 Q891767	SLE	Q891767	en	Bombali District	2961771	1373622812	en/2961771.json	english + native:English=en (parent row language)	
@@ -1473,5 +1473,5 @@ Q942594	SEN	Q942594	fr	Département de Saraya	4095492	224184706	fr/4095492.json	
 Q957409	SEN	Q957409	en	Guédiawaye department	9703756	1382523789	en/9703756.json	english	
 Q957409	SEN	Q957409	fr	Guédiawaye (département)	1235070	226736306	fr/1235070.json	native:French=fr (parent row language)	
 Q9679	GBR	Q9679	en	Isle of Wight	15102	1388606048	en/15102.json	english + native:English=en (parent row language)	
-Q984788	CHN	Q984788	en	Haidong	5046987	1373583854	en/5046987.json	english	
-Q984788	CHN	Q984788	zh	海东市	36853	96078420	zh/36853.json	native:Mandarin Chinese=zh (parent row language)	
+Q984788	CHN	Q984788	en	Haidong	5046987	1373583854	en/5046987.json	english	cited
+Q984788	CHN	Q984788	zh	海东市	36853	96078420	zh/36853.json	native:Mandarin Chinese=zh (parent row language)	cited

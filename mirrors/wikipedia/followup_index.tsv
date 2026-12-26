@@ -1064,8 +1064,8 @@ CN-1402	capital	en	Pingcheng District	24749199	1377373855	en/24749199.json	sitel
 CN-1402	capital	zh	平城区	250948	95386107	zh/250948.json	sitelink of Q1070000: capital (P36) of Q72877	stored	
 CN-2102	capital	en	Xigang, Dalian	20919069	1375493002	en/20919069.json	sitelink of Q1331619: capital (P36) of Q74881	stored	
 CN-2102	capital	zh	西岗区	120824	91916318	zh/120824.json	sitelink of Q1331619: capital (P36) of Q74881	stored	
-CN-2224	capital	en	Yanji	1327117	1391163986	en/1327117.json	sitelink of Q713362: capital (P36) of Q714984	stored	
-CN-2224	capital	zh	延吉市	114046	95628048	zh/114046.json	sitelink of Q713362: capital (P36) of Q714984	stored	
+CN-2224	capital	en	Yanji	1327117	1391163986	en/1327117.json	sitelink of Q713362: capital (P36) of Q714984	stored	cited
+CN-2224	capital	zh	延吉市	114046	95628048	zh/114046.json	sitelink of Q713362: capital (P36) of Q714984	stored	cited
 CN-2301	capital	en	Songbei, Harbin	23759730	1378467436	en/23759730.json	sitelink of Q527463: capital (P36) of Q42956	stored	
 CN-2301	capital	zh	松北区	188162	96007751	zh/188162.json	sitelink of Q527463: capital (P36) of Q42956	stored	
 CN-2302	capital	en	Jianhua District	23760940	1374446730	en/23760940.json	sitelink of Q1332842: capital (P36) of Q205922	stored	
@@ -1100,28 +1100,28 @@ CN-4602	capital	en	Jiyang, Sanya	42332721	1376261392	en/42332721.json	sitelink o
 CN-4602	capital	zh	吉阳区	3955878	95570441	zh/3955878.json	sitelink of Q16259367: capital (P36) of Q319804	stored	
 CN-5101	capital	en	Wuhou, Chengdu	14989686	1392280283	en/14989686.json	sitelink of Q1356056: capital (P36) of Q30002	stored	
 CN-5101	capital	zh	武侯区	102764	96155968	zh/102764.json	sitelink of Q1356056: capital (P36) of Q30002	stored	
-CN-5132	capital	en	Barkam	17518717	1388660029	en/17518717.json	sitelink of Q808243: capital (P36) of Q1012450	stored	
+CN-5132	capital	en	Barkam	17518717	1388660029	en/17518717.json	sitelink of Q808243: capital (P36) of Q1012450	stored	cited
 CN-5132	capital	zh	马尔康市	33460	93656161	zh/33460.json	sitelink of Q808243: capital (P36) of Q1012450	stored	
-CN-5133	capital	en	Kangding	7297674	1372927497	en/7297674.json	sitelink of Q1013814: capital (P36) of Q128104	stored	
+CN-5133	capital	en	Kangding	7297674	1372927497	en/7297674.json	sitelink of Q1013814: capital (P36) of Q128104	stored	cited
 CN-5133	capital	zh	康定市	199058	95659161	zh/199058.json	sitelink of Q1013814: capital (P36) of Q128104	stored	
-CN-5134	capital	en	Xichang	1452540	1391164416	en/1452540.json	sitelink of Q224603: capital (P36) of Q666884	stored	
+CN-5134	capital	en	Xichang	1452540	1391164416	en/1452540.json	sitelink of Q224603: capital (P36) of Q666884	stored	cited
 CN-5134	capital	zh	西昌市	103544	93133041	zh/103544.json	sitelink of Q224603: capital (P36) of Q666884	stored	
-CN-5325	capital	en	Mengzi City	3604223	1373580117	en/3604223.json	sitelink of Q1201056: capital (P36) of Q999102	stored	
+CN-5325	capital	en	Mengzi City	3604223	1373580117	en/3604223.json	sitelink of Q1201056: capital (P36) of Q999102	stored	cited
 CN-5325	capital	zh	蒙自市	303105	94641548	zh/303105.json	sitelink of Q1201056: capital (P36) of Q999102	stored	
-CN-6326	capital	en	Maqên County	23979052	1378546427	en/23979052.json	sitelink of Q1026109: capital (P36) of Q115594	stored	
+CN-6326	capital	en	Maqên County	23979052	1378546427	en/23979052.json	sitelink of Q1026109: capital (P36) of Q115594	stored	cited
 CN-6326	capital	zh	玛沁县	349553	91955928	zh/349553.json	sitelink of Q1026109: capital (P36) of Q115594	stored	
-CN-6523	capital	en	Changji	2041448	1391164486	en/2041448.json	sitelink of Q994523: capital (P36) of Q989898	stored	
-CN-6523	capital	ug	سانجى شەھىرى	5408	175989	ug/5408.json	sitelink of Q994523: capital (P36) of Q989898	stored	
+CN-6523	capital	en	Changji	2041448	1391164486	en/2041448.json	sitelink of Q994523: capital (P36) of Q989898	stored	cited
+CN-6523	capital	ug	سانجى شەھىرى	5408	175989	ug/5408.json	sitelink of Q994523: capital (P36) of Q989898	stored	cited
 CN-6523	capital	zh	昌吉市	149800	95838812	zh/149800.json	sitelink of Q994523: capital (P36) of Q989898	stored	
-CN-6528	capital	en	Korla	1400631	1391164507	en/1400631.json	sitelink of Q837425: capital (P36) of Q812564	stored	
-CN-6528	capital	ug	كورلا شەھىرى	5388	175998	ug/5388.json	sitelink of Q837425: capital (P36) of Q812564	stored	
+CN-6528	capital	en	Korla	1400631	1391164507	en/1400631.json	sitelink of Q837425: capital (P36) of Q812564	stored	cited
+CN-6528	capital	ug	كورلا شەھىرى	5388	175998	ug/5388.json	sitelink of Q837425: capital (P36) of Q812564	stored	cited
 CN-6528	capital	zh	库尔勒市	149792	95410710	zh/149792.json	sitelink of Q837425: capital (P36) of Q812564	stored	
-CN-6530	capital	en	Artush	2989837	1374752300	en/2989837.json	sitelink of Q668353: capital (P36) of Q861035	stored	
-CN-6530	capital	ug	ئاتۇش شەھىرى	5368	176002	ug/5368.json	sitelink of Q668353: capital (P36) of Q861035	stored	
+CN-6530	capital	en	Artush	2989837	1374752300	en/2989837.json	sitelink of Q668353: capital (P36) of Q861035	stored	cited
+CN-6530	capital	ug	ئاتۇش شەھىرى	5368	176002	ug/5368.json	sitelink of Q668353: capital (P36) of Q861035	stored	cited
 CN-6530	capital	zh	阿图什市	52244	94910343	zh/52244.json	sitelink of Q668353: capital (P36) of Q861035	stored	
-CN-6540	capital	en	Yining	1085587	1391164548	en/1085587.json	sitelink of Q866021: capital (P36) of Q848127	stored	
-CN-6540	capital	ug	غۇلجا شەھىرى	5435	175972	ug/5435.json	sitelink of Q866021: capital (P36) of Q848127	stored	
-CN-6540	capital	zh	伊宁市	34326	96085403	zh/34326.json	sitelink of Q866021: capital (P36) of Q848127	stored	
+CN-6540	capital	en	Yining	1085587	1391164548	en/1085587.json	sitelink of Q866021: capital (P36) of Q848127	stored	cited
+CN-6540	capital	ug	غۇلجا شەھىرى	5435	175972	ug/5435.json	sitelink of Q866021: capital (P36) of Q848127	stored	cited
+CN-6540	capital	zh	伊宁市	34326	96085403	zh/34326.json	sitelink of Q866021: capital (P36) of Q848127	stored	cited
 CN-AH	capital	en	Hefei	144777	1383979986	en/144777.json	sitelink of Q185684: capital (P36) of Q40956	stored	cited
 CN-AH	capital	zh	合肥市	657	96009669	zh/657.json	sitelink of Q185684: capital (P36) of Q40956	stored	cited
 CN-BJ	capital	en	Tongzhou, Beijing	2256533	1390477719	en/2256533.json	sitelink of Q393836: capital (P36) of Q956	stored	
@@ -1178,7 +1178,7 @@ CN-SX	capital	zh	太原市	13063	95394689	zh/13063.json	sitelink of Q72778: capi
 CN-TJ	capital	en	Hexi, Tianjin	23749672	1376102962	en/23749672.json	sitelink of Q708102: capital (P36) of Q11736	stored	
 CN-TJ	capital	zh	河西区	131257	95570555	zh/131257.json	sitelink of Q708102: capital (P36) of Q11736	stored	
 CN-XJ	capital	en	Ürümqi	199155	1389546979	en/199155.json	sitelink of Q16959: capital (P36) of Q34800	stored	cited
-CN-XJ	capital	ug	ئۈرۈمچى شەھىرى	6511	174468	ug/6511.json	sitelink of Q16959: capital (P36) of Q34800	stored	
+CN-XJ	capital	ug	ئۈرۈمچى شەھىرى	6511	174468	ug/6511.json	sitelink of Q16959: capital (P36) of Q34800	stored	cited
 CN-XJ	capital	zh	乌鲁木齐市	3510	96028014	zh/3510.json	sitelink of Q16959: capital (P36) of Q34800	stored	cited
 CN-XZ	capital	bo	ལྷ་ས་གྲོང་ཁྱེར།	2227	158652	bo/2227.json	sitelink of Q5869: capital (P36) of Q17269	stored	cited
 CN-XZ	capital	en	Lhasa (prefecture-level city)	45533592	1390396932	en/45533592.json	sitelink of Q5869: capital (P36) of Q17269	stored	cited
