@@ -30,6 +30,7 @@ edited by hand), **generated** (written by a generator tool from the project's o
 | `audio_currency.tsv` | decided | the one English recording chosen for each currency, played on the `place -> currency` card: the Commons file, its source, licence and author |
 | `currencies.tsv` | decided | the Currency notes, one row per currency a card's `currency` cell names, keyed on its project key: English and native names, IPA, sign, code, up to three subunits with their fractions, native forms and IPA, issuer, union, dates, a note, and `#why` (see RULES.md, [The Currency notes](RULES.md#currency-notes)) |
 | `currency_subunit_exclusions.tsv` | decided | the subunit names that ask for no currency: a spelling of another currency's subunit (`öre`, `øre`), or a word that also names another currency (`rial`) |
+| `currency_sign_exclusions.tsv` | decided | the signs that ask for no currency because another currency's article lists the same sign beside its own (the Thai baht's `฿`, also the Panamanian balboa's) |
 | `audio_currency_subunit.tsv` | decided | the one recording chosen for each subunit's native name, `-` where none is usable: the Commons file and why it counts |
 | `types.tsv` | decided | what each unit type is called in English, and the qualifier a card adds when two answers collide |
 | `type_words.tsv` | decided | the same type words in the country's own language, in their inflected forms |

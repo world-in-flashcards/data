@@ -440,6 +440,8 @@ BA-SRP	capital	bs	Banja Luka	1590	3946411	bs/1590.json	sitelink of Q131127: capi
 BA-SRP	capital	en	Banja Luka	385109	1389792892	en/385109.json	sitelink of Q131127: capital (P36) of Q11196	stored	cited
 BA-SRP	capital	sr	Бања Лука	916133	31938900	sr/916133.json	sitelink of Q131127: capital (P36) of Q11196	stored	
 BA-SRP BIH	capital	sr	Сарајево	8520	31963605	sr/8520.json	sitelink of Q11194: capital (P36) of Q11196 | sitelink of Q11194: capital (P36) of Q225	stored	
+BD-05	capital	bn	বাগেরহাট সদর উপজেলা	3597	8853486	bn/3597.json	sitelink of Q2605671: capital (P36) of Q2344861	reused	
+BD-05	capital	en	Bagerhat Sadar Upazila	9511036	1377927266	en/9511036.json	sitelink of Q2605671: capital (P36) of Q2344861	reused	cited
 BD-A	capital	bn	বরিশাল	8840	9204877	bn/8840.json	sitelink of Q747840: capital (P36) of Q459723	stored	cited
 BD-A	capital	en	Barisal	2645683	1381895540	en/2645683.json	sitelink of Q747840: capital (P36) of Q459723	stored	cited
 BD-B	capital	bn	চট্টগ্রাম	1100	9319205	bn/1100.json	sitelink of Q376749: capital (P36) of Q158087	stored	cited
@@ -576,6 +578,8 @@ BH-13 BHR	capital	en	Manama	20481	1388669914	en/20481.json	sitelink of Q3882: ca
 BH-15	capital	ar	المحرق (مدينة)	11293	77721966	ar/11293.json	sitelink of Q270500: capital (P36) of Q375630	stored	cited
 BH-15	capital	en	Muharraq	1293335	1386890046	en/1293335.json	sitelink of Q270500: capital (P36) of Q375630	stored	cited
 BHS	capital	en	Nassau, Bahamas	21871	1388670052	en/21871.json	sitelink of Q2467: capital (P36) of Q778	stored	cited
+BI-BU	capital	en	Cankuzo	2480710	1386703546	en/2480710.json	sitelink of Q2669640: capital (P36) of Q131844468	stored	
+BI-BU	capital	fr	Cankuzo	7377521	228530025	fr/7377521.json	sitelink of Q2669640: capital (P36) of Q131844468	stored	
 BJ-AK	capital	en	Natitingou	1427732	1377784522	en/1427732.json	sitelink of Q994125: capital (P36) of Q29154	stored	cited
 BJ-AK	capital	fr	Natitingou	808106	240446363	fr/808106.json	sitelink of Q994125: capital (P36) of Q29154	stored	
 BJ-AL	capital	en	Kandi, Benin	30863562	1376274826	en/30863562.json	sitelink of Q845666: capital (P36) of Q29165	stored	cited
@@ -683,6 +687,7 @@ BR-RN	capital	pt	Natal (Rio Grande do Norte)	10379	73608277	pt/10379.json	siteli
 BR-RO	capital	en	Porto Velho	352796	1379728556	en/352796.json	sitelink of Q172512: capital (P36) of Q43235	stored	cited
 BR-RO	capital	pt	Porto Velho	26711	73441167	pt/26711.json	sitelink of Q172512: capital (P36) of Q43235	stored	cited
 BR-RR	capital	en	Boa Vista, Roraima	693784	1388189712	en/693784.json	sitelink of Q181056: capital (P36) of Q42508	stored	cited
+BR-RR	capital	pt	Boa Vista	13072	73769910	pt/13072.json	sitelink of Q181056: capital (P36) of Q42508	stored	cited
 BR-RR	capital	pt	Boa Vista (Roraima)	13072	73561259	pt/13072.json	sitelink of Q181056: capital (P36) of Q42508	stored	cited
 BR-RS	capital	en	Porto Alegre	172237	1389305743	en/172237.json	sitelink of Q40269: capital (P36) of Q40030	stored	cited
 BR-RS	capital	pt	Porto Alegre	7197	73398227	pt/7197.json	sitelink of Q40269: capital (P36) of Q40030	stored	cited
@@ -989,6 +994,10 @@ CI-LG	capital	en	Dabou	4593654	1377162024	en/4593654.json	sitelink of Q1588249: 
 CI-LG	capital	fr	Dabou	58102	241975822	fr/58102.json	sitelink of Q1588249: capital (P36) of Q20980365	stored	cited
 CI-MG	capital	en	Man, Ivory Coast	371479	1378774591	en/371479.json	sitelink of Q1191011: capital (P36) of Q20980366	stored	cited
 CI-MG	capital	fr	Man (Côte d'Ivoire)	316197	242151882	fr/316197.json	sitelink of Q1191011: capital (P36) of Q20980366	stored	cited
+CI-R07	capital	en	Mankono Department	9735577	1376407379	en/9735577.json	sitelink of Q3286018: capital (P36) of Q22080753	reused	
+CI-R07	capital	fr	Mankono (département)	15575689	232182274	fr/15575689.json	sitelink of Q3286018: capital (P36) of Q22080753	reused	
+CI-R27	capital	en	Dimbokro Department	28345239	1375778529	en/28345239.json	sitelink of Q5277184: capital (P36) of Q22080918	reused	
+CI-R27	capital	fr	Département de Dimbokro	15575758	233241674	fr/15575758.json	sitelink of Q5277184: capital (P36) of Q22080918	reused	
 CI-SM	capital	en	Daloa	2156488	1377969533	en/2156488.json	sitelink of Q860304: capital (P36) of Q20365127	stored	cited
 CI-SM	capital	fr	Daloa	595815	242034872	fr/595815.json	sitelink of Q860304: capital (P36) of Q20365127	stored	cited
 CI-SV	capital	en	Korhogo	875120	1379292409	en/875120.json	sitelink of Q985627: capital (P36) of Q21002161	stored	cited
@@ -1047,6 +1056,72 @@ CM-SU	capital	en	Ebolowa	2173505	1375809561	en/2173505.json	sitelink of Q910616:
 CM-SU	capital	fr	Ebolowa	436027	235173639	fr/436027.json	sitelink of Q910616: capital (P36) of Q857122	stored	cited
 CM-SW	capital	en	Buea	1734373	1373547882	en/1734373.json	sitelink of Q312209: capital (P36) of Q607499	stored	cited
 CM-SW	capital	fr	Buéa	161339	241596038	fr/161339.json	sitelink of Q312209: capital (P36) of Q607499	stored	
+CN-1301	capital	en	Chang'an, Shijiazhuang	15855862	1375467526	en/15855862.json	sitelink of Q1061855: capital (P36) of Q58401	stored	
+CN-1301	capital	zh	长安区 (石家庄市)	112339	96132368	zh/112339.json	sitelink of Q1061855: capital (P36) of Q58401	stored	
+CN-1305	capital	en	Xiangdu, Xingtai	24690682	1377187501	en/24690682.json	sitelink of Q1196447: capital (P36) of Q58576	stored	
+CN-1305	capital	zh	襄都区	242052	91289764	zh/242052.json	sitelink of Q1196447: capital (P36) of Q58576	stored	
+CN-1402	capital	en	Pingcheng District	24749199	1377373855	en/24749199.json	sitelink of Q1070000: capital (P36) of Q72877	stored	
+CN-1402	capital	zh	平城区	250948	95386107	zh/250948.json	sitelink of Q1070000: capital (P36) of Q72877	stored	
+CN-2102	capital	en	Xigang, Dalian	20919069	1375493002	en/20919069.json	sitelink of Q1331619: capital (P36) of Q74881	stored	
+CN-2102	capital	zh	西岗区	120824	91916318	zh/120824.json	sitelink of Q1331619: capital (P36) of Q74881	stored	
+CN-2224	capital	en	Yanji	1327117	1391163986	en/1327117.json	sitelink of Q713362: capital (P36) of Q714984	stored	
+CN-2224	capital	zh	延吉市	114046	95628048	zh/114046.json	sitelink of Q713362: capital (P36) of Q714984	stored	
+CN-2301	capital	en	Songbei, Harbin	23759730	1378467436	en/23759730.json	sitelink of Q527463: capital (P36) of Q42956	stored	
+CN-2301	capital	zh	松北区	188162	96007751	zh/188162.json	sitelink of Q527463: capital (P36) of Q42956	stored	
+CN-2302	capital	en	Jianhua District	23760940	1374446730	en/23760940.json	sitelink of Q1332842: capital (P36) of Q205922	stored	
+CN-2302	capital	zh	建华区	194599	80393332	zh/194599.json	sitelink of Q1332842: capital (P36) of Q205922	stored	
+CN-3201	capital	en	Xuanwu, Nanjing	24704860	1387992735	en/24704860.json	sitelink of Q589343: capital (P36) of Q16666	stored	
+CN-3201	capital	zh	玄武区	231869	95570538	zh/231869.json	sitelink of Q589343: capital (P36) of Q16666	stored	
+CN-3301	capital	en	Shangcheng, Hangzhou	17554810	1392959293	en/17554810.json	sitelink of Q1361610: capital (P36) of Q4970	stored	
+CN-3301	capital	zh	上城区	183376	95570423	zh/183376.json	sitelink of Q1361610: capital (P36) of Q4970	stored	
+CN-3309	capital	en	Dinghai, Zhoushan	412216	1392099858	en/412216.json	sitelink of Q1226419: capital (P36) of Q58324	stored	
+CN-3309	capital	zh	定海区	56440	96138618	zh/56440.json	sitelink of Q1226419: capital (P36) of Q58324	stored	
+CN-3402	capital	en	Jiujiang, Wuhu	23981136	1376261296	en/23981136.json	sitelink of Q1197872: capital (P36) of Q359990	stored	
+CN-3402	capital	zh	鸠江区	96307	85597682	zh/96307.json	sitelink of Q1197872: capital (P36) of Q359990	stored	
+CN-3501	capital	en	Gulou, Fuzhou	23981294	1375960547	en/23981294.json	sitelink of Q1337432: capital (P36) of Q68481	stored	
+CN-3501	capital	zh	鼓楼区 (福州市)	98508	95570497	zh/98508.json	sitelink of Q1337432: capital (P36) of Q68481	stored	
+CN-3708	capital	en	Rencheng, Jining	24083322	1374798200	en/24083322.json	sitelink of Q1198271: capital (P36) of Q372791	stored	
+CN-3708	capital	zh	任城区	228331	94328203	zh/228331.json	sitelink of Q1198271: capital (P36) of Q372791	stored	
+CN-3713	capital	en	Lanshan, Linyi	24819023	1376597675	en/24819023.json	sitelink of Q1198223: capital (P36) of Q373346	stored	
+CN-3713	capital	zh	兰山区	151548	94102812	zh/151548.json	sitelink of Q1198223: capital (P36) of Q373346	stored	
+CN-4301	capital	en	Yuelu, Changsha	606171	1378478777	en/606171.json	sitelink of Q182511: capital (P36) of Q174091	stored	
+CN-4301	capital	zh	岳麓区	149514	95570604	zh/149514.json	sitelink of Q182511: capital (P36) of Q174091	stored	
+CN-4401	capital	en	Yuexiu, Guangzhou	15306535	1392521930	en/15306535.json	sitelink of Q1022928: capital (P36) of Q16572	stored	
+CN-4401	capital	zh	越秀区	104439	95570629	zh/104439.json	sitelink of Q1022928: capital (P36) of Q16572	stored	
+CN-4403	capital	en	Futian, Shenzhen	5104711	1389563338	en/5104711.json	sitelink of Q572153: capital (P36) of Q15174	stored	
+CN-4403	capital	zh	福田区	144651	95216531	zh/144651.json	sitelink of Q572153: capital (P36) of Q15174	stored	
+CN-4409	capital	en	Maonan, Maoming	24605433	1376408515	en/24605433.json	sitelink of Q378776: capital (P36) of Q38927	stored	
+CN-4409	capital	zh	茂南区	205479	95443262	zh/205479.json	sitelink of Q378776: capital (P36) of Q38927	stored	
+CN-4503	capital	en	Lingui District	5815890	1376610122	en/5815890.json	sitelink of Q1342223: capital (P36) of Q189633	stored	
+CN-4503	capital	zh	临桂区	136355	95570469	zh/136355.json	sitelink of Q1342223: capital (P36) of Q189633	stored	
+CN-4601	capital	en	Xiuying, Haikou	19740837	1378285724	en/19740837.json	sitelink of Q1339902: capital (P36) of Q189823	stored	
+CN-4601	capital	zh	秀英区	236790	95570526	zh/236790.json	sitelink of Q1339902: capital (P36) of Q189823	stored	
+CN-4602	capital	en	Jiyang, Sanya	42332721	1376261392	en/42332721.json	sitelink of Q16259367: capital (P36) of Q319804	stored	
+CN-4602	capital	zh	吉阳区	3955878	95570441	zh/3955878.json	sitelink of Q16259367: capital (P36) of Q319804	stored	
+CN-5101	capital	en	Wuhou, Chengdu	14989686	1392280283	en/14989686.json	sitelink of Q1356056: capital (P36) of Q30002	stored	
+CN-5101	capital	zh	武侯区	102764	96155968	zh/102764.json	sitelink of Q1356056: capital (P36) of Q30002	stored	
+CN-5132	capital	en	Barkam	17518717	1388660029	en/17518717.json	sitelink of Q808243: capital (P36) of Q1012450	stored	
+CN-5132	capital	zh	马尔康市	33460	93656161	zh/33460.json	sitelink of Q808243: capital (P36) of Q1012450	stored	
+CN-5133	capital	en	Kangding	7297674	1372927497	en/7297674.json	sitelink of Q1013814: capital (P36) of Q128104	stored	
+CN-5133	capital	zh	康定市	199058	95659161	zh/199058.json	sitelink of Q1013814: capital (P36) of Q128104	stored	
+CN-5134	capital	en	Xichang	1452540	1391164416	en/1452540.json	sitelink of Q224603: capital (P36) of Q666884	stored	
+CN-5134	capital	zh	西昌市	103544	93133041	zh/103544.json	sitelink of Q224603: capital (P36) of Q666884	stored	
+CN-5325	capital	en	Mengzi City	3604223	1373580117	en/3604223.json	sitelink of Q1201056: capital (P36) of Q999102	stored	
+CN-5325	capital	zh	蒙自市	303105	94641548	zh/303105.json	sitelink of Q1201056: capital (P36) of Q999102	stored	
+CN-6326	capital	en	Maqên County	23979052	1378546427	en/23979052.json	sitelink of Q1026109: capital (P36) of Q115594	stored	
+CN-6326	capital	zh	玛沁县	349553	91955928	zh/349553.json	sitelink of Q1026109: capital (P36) of Q115594	stored	
+CN-6523	capital	en	Changji	2041448	1391164486	en/2041448.json	sitelink of Q994523: capital (P36) of Q989898	stored	
+CN-6523	capital	ug	سانجى شەھىرى	5408	175989	ug/5408.json	sitelink of Q994523: capital (P36) of Q989898	stored	
+CN-6523	capital	zh	昌吉市	149800	95838812	zh/149800.json	sitelink of Q994523: capital (P36) of Q989898	stored	
+CN-6528	capital	en	Korla	1400631	1391164507	en/1400631.json	sitelink of Q837425: capital (P36) of Q812564	stored	
+CN-6528	capital	ug	كورلا شەھىرى	5388	175998	ug/5388.json	sitelink of Q837425: capital (P36) of Q812564	stored	
+CN-6528	capital	zh	库尔勒市	149792	95410710	zh/149792.json	sitelink of Q837425: capital (P36) of Q812564	stored	
+CN-6530	capital	en	Artush	2989837	1374752300	en/2989837.json	sitelink of Q668353: capital (P36) of Q861035	stored	
+CN-6530	capital	ug	ئاتۇش شەھىرى	5368	176002	ug/5368.json	sitelink of Q668353: capital (P36) of Q861035	stored	
+CN-6530	capital	zh	阿图什市	52244	94910343	zh/52244.json	sitelink of Q668353: capital (P36) of Q861035	stored	
+CN-6540	capital	en	Yining	1085587	1391164548	en/1085587.json	sitelink of Q866021: capital (P36) of Q848127	stored	
+CN-6540	capital	ug	غۇلجا شەھىرى	5435	175972	ug/5435.json	sitelink of Q866021: capital (P36) of Q848127	stored	
+CN-6540	capital	zh	伊宁市	34326	96085403	zh/34326.json	sitelink of Q866021: capital (P36) of Q848127	stored	
 CN-AH	capital	en	Hefei	144777	1383979986	en/144777.json	sitelink of Q185684: capital (P36) of Q40956	stored	cited
 CN-AH	capital	zh	合肥市	657	96009669	zh/657.json	sitelink of Q185684: capital (P36) of Q40956	stored	cited
 CN-BJ	capital	en	Tongzhou, Beijing	2256533	1390477719	en/2256533.json	sitelink of Q393836: capital (P36) of Q956	stored	
@@ -1877,6 +1952,10 @@ FI-18 FIN	capital	sv	Helsingfors	824	59941603	sv/824.json	sitelink of Q1757: cap
 FI-19	capital	en	Turku	48672	1390263773	en/48672.json	sitelink of Q38511: capital (P36) of Q5712	stored	cited
 FI-19	capital	fi	Turku	1240	24413500	fi/1240.json	sitelink of Q38511: capital (P36) of Q5712	stored	
 FI-19	capital	sv	Åbo	5745	59868032	sv/5745.json	sitelink of Q38511: capital (P36) of Q5712	stored	
+FJ-01	capital	fj	Ba	6492	36594	fj/6492.json	sitelink of Q26713: capital (P36) of Q797434	reused	
+FJ-01 FJ-04	capital	en	Ba (town)	2507738	1388268904	en/2507738.json	sitelink of Q26713: capital (P36) of Q797434 | sitelink of Q26713: capital (P36) of Q1196481	reused	
+FJ-01 FJ-04	capital	hi	बा (नगर)	789228	4776675	hi/789228.json	sitelink of Q26713: capital (P36) of Q797434 | sitelink of Q26713: capital (P36) of Q1196481	reused	
+FJ-11	capital	en	Vaileka	3322985	1377971828	en/3322985.json	sitelink of Q2705079: capital (P36) of Q1208350	reused	
 FJ-C FJI	capital	en	Suva	42904	1380653319	en/42904.json	sitelink of Q38807: capital (P36) of Q1053789 | sitelink of Q38807: capital (P36) of Q712	stored	cited
 FJ-C FJI	capital	hi	सुवा	102486	5597001	hi/102486.json	sitelink of Q38807: capital (P36) of Q1053789 | sitelink of Q38807: capital (P36) of Q712	stored	
 FJ-E	capital	en	Levuka	2024680	1387682748	en/2024680.json	sitelink of Q26692: capital (P36) of Q182169	stored	cited
@@ -3525,6 +3604,12 @@ MA-11	capital	ar	العيون (مدينة)	866526	78178182	ar/866526.json	siteli
 MA-11	capital	en	Laayoune	402075	1389573946	en/402075.json	sitelink of Q47837: capital (P36) of Q19951088	stored	cited
 MA-12	capital	ar	الداخلة (مدينة)	51486	77091647	ar/51486.json	sitelink of Q345204: capital (P36) of Q21235104	stored	cited
 MA-12	capital	en	Dakhla, Western Sahara	402082	1389321126	en/402082.json	sitelink of Q345204: capital (P36) of Q21235104	stored	cited
+MA-JDI	capital	ar	الجديدة (المغرب)	51043	78585660	ar/51043.json	sitelink of Q219583: capital (P36) of Q599606	reused	cited
+MA-JDI	capital	ar	دكالة	476942	78692551	ar/476942.json	sitelink of Q4115905: capital (P36) of Q599606	stored	
+MA-JDI	capital	en	Doukkala	20711189	1392793859	en/20711189.json	sitelink of Q4115905: capital (P36) of Q599606	stored	
+MA-JDI	capital	en	El Jadida	857988	1392709259	en/857988.json	sitelink of Q219583: capital (P36) of Q599606	stored	cited
+MA-TET	capital	ar	تطوان	51606	78680751	ar/51606.json	sitelink of Q185157: capital (P36) of Q1257443	stored	cited
+MA-TET	capital	en	Tetouan	359385	1393099756	en/359385.json	sitelink of Q185157: capital (P36) of Q1257443	stored	cited
 MAF	capital	en	Marigot, Saint Martin	9043149	1390134884	en/9043149.json	sitelink of Q200605: capital (P36) of Q126125	stored	cited
 MAF	capital	fr	Marigot (Saint-Martin)	1342080	242120456	fr/1342080.json	sitelink of Q200605: capital (P36) of Q126125	stored	cited
 MD-AN	capital	en	Anenii Noi	2785622	1378461291	en/2785622.json	sitelink of Q529282: capital (P36) of Q769224	stored	cited
@@ -3562,6 +3647,7 @@ MD-FL	capital	ro	Florești	40445	18068567	ro/40445.json	sitelink of Q2072887: ca
 MD-GA	capital	en	Comrat	581337	1384344071	en/581337.json	sitelink of Q241122: capital (P36) of Q164819	stored	cited
 MD-GA	capital	ro	Comrat	8772	18106999	ro/8772.json	sitelink of Q241122: capital (P36) of Q164819	stored	
 MD-GL	capital	en	Glodeni	1678160	1378791495	en/1678160.json	sitelink of Q2292609: capital (P36) of Q860716	stored	cited
+MD-GL	capital	ro	Glodeni	119949	18266882	ro/119949.json	sitelink of Q2292609: capital (P36) of Q860716	stored	cited
 MD-GL	capital	ro	Glodeni, Moldova	119949	18237648	ro/119949.json	sitelink of Q2292609: capital (P36) of Q860716	stored	cited
 MD-HI	capital	en	Hîncești	2744056	1374436052	en/2744056.json	sitelink of Q1141853: capital (P36) of Q878297	stored	cited
 MD-HI	capital	ro	Hîncești	9783	18062750	ro/9783.json	sitelink of Q1141853: capital (P36) of Q878297	stored	cited
@@ -4602,6 +4688,12 @@ PH-40	capital	en	Calamba, Laguna	459931	1390751205	en/459931.json	sitelink of Q7
 PH-40	capital	tl	Calamba, Laguna	19886	2240558	tl/19886.json	sitelink of Q75978: capital (P36) of Q13650	stored	
 PH-41	capital	en	Calapan	2171944	1388002156	en/2171944.json	sitelink of Q107624: capital (P36) of Q13658	stored	cited
 PH-41	capital	tl	Calapan	22734	1921962	tl/22734.json	sitelink of Q107624: capital (P36) of Q13658	stored	cited
+PH-CAV	capital	en	Imus	1402759	1392750597	en/1402759.json	sitelink of Q63145: capital (P36) of Q13785	stored	
+PH-CAV	capital	en	Trece Martires	2103616	1385636386	en/2103616.json	sitelink of Q63160: capital (P36) of Q13785	reused	cited
+PH-CAV	capital	tl	Imus	19406	2182489	tl/19406.json	sitelink of Q63145: capital (P36) of Q13785	reused	
+PH-CAV	capital	tl	Trece Martires	19150	2150040	tl/19150.json	sitelink of Q63160: capital (P36) of Q13785	reused	cited
+PH-MGN	capital	en	Datu Odin Sinsuat	2117633	1390558255	en/2117633.json	sitelink of Q212432: capital (P36) of Q114019739	reused	
+PH-MGN	capital	tl	Datu Odin Sinsuat	49152	2199377	tl/49152.json	sitelink of Q212432: capital (P36) of Q114019739	reused	
 PK-BA	capital	en	Quetta	93764	1388468616	en/93764.json	sitelink of Q185458: capital (P36) of Q163239	stored	cited
 PK-BA	capital	ur	کوئٹہ	10472	9383832	ur/10472.json	sitelink of Q185458: capital (P36) of Q163239	stored	cited
 PK-GB	capital	en	Gilgit	539185	1382002849	en/539185.json	sitelink of Q609024: capital (P36) of Q200697	stored	cited
@@ -6179,8 +6271,9 @@ UZ-NW	capital	uz	Navoiy (shahar)	2099	6357278	uz/2099.json	sitelink of Q763015: 
 UZ-QA	capital	en	Qarshi	45314	1389763464	en/45314.json	sitelink of Q644008: capital (P36) of Q487577	stored	cited
 UZ-QA	capital	uz	Qarshi	3837	6390150	uz/3837.json	sitelink of Q644008: capital (P36) of Q487577	stored	cited
 UZ-QR	capital	en	Nukus	2162052	1390722720	en/2162052.json	sitelink of Q489898: capital (P36) of Q484245	stored	cited
-UZ-QR	capital	kaa	Nókis	286	653005	kaa/286.json	sitelink of Q489898: capital (P36) of Q484245	stored	
-UZ-QR	capital	uz	Nukus	20983	6357947	uz/20983.json	sitelink of Q489898: capital (P36) of Q484245	stored	cited
+UZ-QR	capital	en	Nukus city	2162052	1393262745	en/2162052.json	sitelink of Q489898: capital (P36) of Q484245	stored	cited
+UZ-QR	capital	kaa	Nókis	286	823558	kaa/286.json	sitelink of Q489898: capital (P36) of Q484245	stored	
+UZ-QR	capital	uz	Nukus	20983	6412366	uz/20983.json	sitelink of Q489898: capital (P36) of Q484245	stored	cited
 UZ-SA	capital	en	Samarkand	51491	1390128221	en/51491.json	sitelink of Q5753: capital (P36) of Q487532	stored	cited
 UZ-SA	capital	uz	Samarqand	1516	6361945	uz/1516.json	sitelink of Q5753: capital (P36) of Q487532	stored	
 UZ-SI	capital	en	Guliston	9521168	1373007518	en/9521168.json	sitelink of Q609649: capital (P36) of Q487547	stored	cited
@@ -6381,7 +6474,7 @@ YE-SU	capital	ar	حديبو	1482076	78083568	ar/1482076.json	sitelink of Q101591
 YE-SU	capital	en	Hadibu	3967456	1377370170	en/3967456.json	sitelink of Q1015916: capital (P36) of Q15728745	stored	cited
 YE-TA	capital	ar	تعز	221338	78505230	ar/221338.json	sitelink of Q466216: capital (P36) of Q388330	stored	
 YE-TA	capital	en	Taiz	545270	1387962703	en/545270.json	sitelink of Q466216: capital (P36) of Q388330	stored	
-ZA-BUF ZA-DC12	capital	af	Oos-Londen	240	3401077	af/240.json	sitelink of Q209537: capital (P36) of Q1002006 | sitelink of Q209537: capital (P36) of Q455705	stored	
+ZA-BUF ZA-DC12	capital	af	Oos-Londen	240	3401077	af/240.json	sitelink of Q209537: capital (P36) of Q1002006 | sitelink of Q209537: capital (P36) of Q455705	stored	cited
 ZA-BUF ZA-DC12	capital	en	East London, South Africa	313635	1391170317	en/313635.json	sitelink of Q209537: capital (P36) of Q1002006 | sitelink of Q209537: capital (P36) of Q455705	stored	cited
 ZA-CPT ZA-WC	capital	af	Kaapstad	167	3392910	af/167.json	sitelink of Q5465: capital (P36) of Q1185115 | sitelink of Q5465: capital (P36) of Q127167	stored	cited
 ZA-CPT ZA-WC ZAF	capital	en	Cape Town	6653	1392794963	en/6653.json	sitelink of Q5465: capital (P36) of Q1185115 | sitelink of Q5465: capital (P36) of Q127167 | sitelink of Q5465: capital (P36) of Q258	stored	cited
@@ -6414,9 +6507,9 @@ ZA-DC21	capital	zu	IPort Shepstone	11416	58110	zu/11416.json	sitelink of Q121395
 ZA-DC22 ZA-KZN	capital	af	Pietermaritzburg	258	3285455	af/258.json	sitelink of Q185591: capital (P36) of Q311803 | sitelink of Q185591: capital (P36) of Q81725	stored	cited
 ZA-DC22 ZA-KZN	capital	en	Pietermaritzburg	364786	1389276527	en/364786.json	sitelink of Q185591: capital (P36) of Q311803 | sitelink of Q185591: capital (P36) of Q81725	stored	cited
 ZA-DC22 ZA-KZN	capital	zu	UMgundundlovu (idolobha)	4081	119704	zu/4081.json	sitelink of Q185591: capital (P36) of Q311803 | sitelink of Q185591: capital (P36) of Q81725	stored	
-ZA-DC23	capital	af	Ladysmith	17574	3287831	af/17574.json	sitelink of Q874262: capital (P36) of Q1324549	stored	
+ZA-DC23	capital	af	Ladysmith	17574	3287831	af/17574.json	sitelink of Q874262: capital (P36) of Q1324549	stored	cited
 ZA-DC23	capital	en	Ladysmith, KwaZulu-Natal	537153	1392222841	en/537153.json	sitelink of Q874262: capital (P36) of Q1324549	stored	cited
-ZA-DC23	capital	zu	ILadysmith	11461	116675	zu/11461.json	sitelink of Q874262: capital (P36) of Q1324549	stored	
+ZA-DC23	capital	zu	ILadysmith	11461	116675	zu/11461.json	sitelink of Q874262: capital (P36) of Q1324549	stored	cited
 ZA-DC24	capital	af	Dundee	55282	3402520	af/55282.json	sitelink of Q1265538: capital (P36) of Q2226837	stored	cited
 ZA-DC24	capital	en	Dundee, KwaZulu-Natal	849517	1375803953	en/849517.json	sitelink of Q1265538: capital (P36) of Q2226837	stored	cited
 ZA-DC24	capital	zu	IDundee	11450	66543	zu/11450.json	sitelink of Q1265538: capital (P36) of Q2226837	stored	cited
@@ -6440,7 +6533,7 @@ ZA-DC32 ZA-MP	capital	en	Mbombela	509924	1381988623	en/509924.json	sitelink of Q
 ZA-DC32 ZA-MP	capital	ss	Mbombela	4019	42209	ss/4019.json	sitelink of Q170313: capital (P36) of Q1244497 | sitelink of Q170313: capital (P36) of Q132410	stored	cited
 ZA-DC33	capital	en	Giyani	2458573	1389650164	en/2458573.json	sitelink of Q1528852: capital (P36) of Q611074	stored	cited
 ZA-DC33	capital	nso	Giyani	2350	45605	nso/2350.json	sitelink of Q1528852: capital (P36) of Q611074	stored	cited
-ZA-DC33	capital	ve	Giyani	2116	19488	ve/2116.json	sitelink of Q1528852: capital (P36) of Q611074	stored	
+ZA-DC33	capital	ve	Giyani	2116	19488	ve/2116.json	sitelink of Q1528852: capital (P36) of Q611074	stored	cited
 ZA-DC34	capital	en	Thohoyandou	1529696	1376964326	en/1529696.json	sitelink of Q1025654: capital (P36) of Q2305610	stored	cited
 ZA-DC34	capital	nso	Thohoyandou	5112	48020	nso/5112.json	sitelink of Q1025654: capital (P36) of Q2305610	stored	cited
 ZA-DC34	capital	ve	Thohoyanḓou	1897	22517	ve/1897.json	sitelink of Q1025654: capital (P36) of Q2305610	stored	
@@ -6449,7 +6542,7 @@ ZA-DC35 ZA-LP	capital	nso	Polokwane	2289	55619	nso/2289.json	sitelink of Q131662
 ZA-DC35 ZA-LP	capital	ve	Polokwane (Pietersburg)	1902	16803	ve/1902.json	sitelink of Q131662: capital (P36) of Q692290 | sitelink of Q131662: capital (P36) of Q134907	stored	
 ZA-DC36	capital	en	Modimolle	951582	1392123256	en/951582.json	sitelink of Q1111613: capital (P36) of Q2096830	stored	cited
 ZA-DC36	capital	nso	Modimolle	2348	46880	nso/2348.json	sitelink of Q1111613: capital (P36) of Q2096830	stored	cited
-ZA-DC36	capital	ve	Modimolle (Nylstroom)	2460	16669	ve/2460.json	sitelink of Q1111613: capital (P36) of Q2096830	stored	
+ZA-DC36	capital	ve	Modimolle (Nylstroom)	2460	16669	ve/2460.json	sitelink of Q1111613: capital (P36) of Q2096830	stored	cited
 ZA-DC37	capital	en	Rustenburg	1518440	1391283638	en/1518440.json	sitelink of Q182049: capital (P36) of Q891165	stored	cited
 ZA-DC37	capital	tn	Rustenburg	4534	37853	tn/4534.json	sitelink of Q182049: capital (P36) of Q891165	stored	
 ZA-DC38 ZA-NW	capital	en	Mafikeng	44514	1392129872	en/44514.json	sitelink of Q211055: capital (P36) of Q1984191 | sitelink of Q211055: capital (P36) of Q165956	stored	cited
@@ -6464,13 +6557,13 @@ ZA-DC42	capital	st	Vereeniging	9368	31639	st/9368.json	sitelink of Q503056: capi
 ZA-DC43	capital	af	Ixopo	27249	2571673	af/27249.json	sitelink of Q827279: capital (P36) of Q549746	stored	cited
 ZA-DC43	capital	en	Ixopo	1407204	1376242873	en/1407204.json	sitelink of Q827279: capital (P36) of Q549746	stored	cited
 ZA-DC43	capital	zu	Ixopo	11397	58092	zu/11397.json	sitelink of Q827279: capital (P36) of Q549746	stored	cited
-ZA-DC44	capital	af	Mount Ayliff	53558	3402419	af/53558.json	sitelink of Q3642301: capital (P36) of Q1664120	stored	
+ZA-DC44	capital	af	Mount Ayliff	53558	3402419	af/53558.json	sitelink of Q3642301: capital (P36) of Q1664120	stored	cited
 ZA-DC44	capital	en	Mount Ayliff	31637194	1378778232	en/31637194.json	sitelink of Q3642301: capital (P36) of Q1664120	stored	cited
 ZA-DC45	capital	af	Kuruman	34262	3401794	af/34262.json	sitelink of Q1025965: capital (P36) of Q384731	stored	cited
 ZA-DC45	capital	en	Kuruman	1036933	1389918388	en/1036933.json	sitelink of Q1025965: capital (P36) of Q384731	stored	cited
 ZA-DC47	capital	en	Groblersdal	1481006	1375955997	en/1481006.json	sitelink of Q2082031: capital (P36) of Q1544445	stored	cited
 ZA-DC47	capital	nso	Groblersdal	2349	45657	nso/2349.json	sitelink of Q2082031: capital (P36) of Q1544445	stored	cited
-ZA-DC47	capital	ve	Groblersdal	4301	17783	ve/4301.json	sitelink of Q2082031: capital (P36) of Q1544445	stored	
+ZA-DC47	capital	ve	Groblersdal	4301	17783	ve/4301.json	sitelink of Q2082031: capital (P36) of Q1544445	stored	cited
 ZA-DC48	capital	en	Randfontein	1414254	1381542095	en/1414254.json	sitelink of Q744437: capital (P36) of Q1789890	stored	cited
 ZA-DC5	capital	af	Beaufort-Wes	6817	3401131	af/6817.json	sitelink of Q813395: capital (P36) of Q1053888	stored	cited
 ZA-DC5	capital	en	Beaufort West	4820901	1375846249	en/4820901.json	sitelink of Q813395: capital (P36) of Q1053888	stored	cited
@@ -6494,9 +6587,9 @@ ZA-FS ZA-MAN	capital	af	Bloemfontein	32	3362139	af/32.json	sitelink of Q37701: c
 ZA-FS ZA-MAN ZAF	capital	en	Bloemfontein	44552	1387965056	en/44552.json	sitelink of Q37701: capital (P36) of Q160284 | sitelink of Q37701: capital (P36) of Q1159185 | sitelink of Q37701: capital (P36) of Q258	stored	cited
 ZA-GP	capital	zu	IGoli (idolobha)	1590	131953	zu/1590.json	sitelink of Q34647: capital (P36) of Q133083	stored	cited
 ZA-GP ZA-JHB	capital	en	Johannesburg	58893	1392498104	en/58893.json	sitelink of Q34647: capital (P36) of Q133083 | sitelink of Q34647: capital (P36) of Q2346838	stored	cited
-ZA-MP	capital	nr	Mbombela	950	5938	nr/950.json	sitelink of Q170313: capital (P36) of Q132410	stored	
+ZA-MP	capital	nr	Mbombela	950	5938	nr/950.json	sitelink of Q170313: capital (P36) of Q132410	stored	cited
 ZA-NC	capital	tn	Kimberley	4524	38351	tn/4524.json	sitelink of Q125905: capital (P36) of Q132418	reused	cited
-ZA-NW	capital	st	Mahikeng	4401	36925	st/4401.json	sitelink of Q211055: capital (P36) of Q165956	stored	
+ZA-NW	capital	st	Mahikeng	4401	36925	st/4401.json	sitelink of Q211055: capital (P36) of Q165956	stored	cited
 ZA-TSH ZAF	capital	en	Pretoria	25002	1392067686	en/25002.json	sitelink of Q3926: capital (P36) of Q1094207 | sitelink of Q3926: capital (P36) of Q258	stored	cited
 ZAF	capital	xh	E-Pitoli	4113	39839	xh/4113.json	sitelink of Q3926: capital (P36) of Q258	stored	
 ZAF	capital	xh	EBloemfontein	4131	33695	xh/4131.json	sitelink of Q37701: capital (P36) of Q258	stored	
@@ -6967,6 +7060,7 @@ HTI	coat-of-arms	fr	Armoiries d'Haïti	2693327	223075474	fr/2693327.json	sitelin
 HTI	coat-of-arms	ht	Amwari Ayiti	96566	874798	ht/96566.json	sitelink of Q207701: coat of arms (P237) of Q790	stored	
 HU-BU	coat-of-arms	en	Coat of arms of Budapest	32027331	1352516363	en/32027331.json	sitelink of Q678275: coat of arms (P237) of Q1781	stored	
 HU-BU	coat-of-arms	hu	Budapest címere	307838	29433408	hu/307838.json	sitelink of Q678275: coat of arms (P237) of Q1781	stored	
+HU-VA	coat-of-arms	hu	Vas megye címere	14632	29547814	hu/14632.json	sitelink of Q125559436: coat of arms (P237) of Q187677	reused	cited
 HUN	coat-of-arms	en	Coat of arms of Hungary	1375846	1385842805	en/1375846.json	sitelink of Q181137: coat of arms (P237) of Q28	stored	
 HUN	coat-of-arms	hu	Magyarország címere	20488	29497142	hu/20488.json	sitelink of Q181137: coat of arms (P237) of Q28	stored	
 ID-AC	coat-of-arms	en	Coat of arms of Aceh	80169568	1369562741	en/80169568.json	sitelink of Q10858654: coat of arms (P237) of Q1823	stored	
@@ -7060,6 +7154,7 @@ KOS	coat-of-arms	sr	Амблем Републике Косово	751170	30365346
 KWT	coat-of-arms	ar	شعار الكويت	89735	75619635	ar/89735.json	sitelink of Q242927: coat of arms (P237) of Q817	stored	
 KWT	coat-of-arms	en	Emblem of Kuwait	6297899	1361202271	en/6297899.json	sitelink of Q242927: coat of arms (P237) of Q817	stored	
 KZ-75	coat-of-arms	ru	Герб Алма-Аты	7398350	146724234	ru/7398350.json	sitelink of Q55657494: coat of arms (P237) of Q35493	stored	
+KZ-79	coat-of-arms	kk	Шымкент елтаңбасы	792799	3714796	kk/792799.json	sitelink of Q96094767: coat of arms (P237) of Q485496	stored	
 KZ-79	coat-of-arms	ru	Герб Шымкента	8322976	156503983	ru/8322976.json	sitelink of Q96094767: coat of arms (P237) of Q485496	stored	
 LAO	coat-of-arms	en	Emblem of Laos	5008300	1380718936	en/5008300.json	sitelink of Q201112: coat of arms (P237) of Q819	stored	
 LAO	coat-of-arms	lo	ເຄື່ອງໝາຍຊາດລາວ	1804	129180	lo/1804.json	sitelink of Q201112: coat of arms (P237) of Q819	stored	
@@ -7115,7 +7210,7 @@ ME-20	coat-of-arms	sq	Stema e Komunës së Ulqinit	149804	3112826	sq/149804.json
 MEX	coat-of-arms	en	Coat of arms of Mexico	18952218	1390750852	en/18952218.json	sitelink of Q170867: coat of arms (P237) of Q96	stored	
 MEX	coat-of-arms	es	Escudo de México	16524	176650538	es/16524.json	sitelink of Q170867: coat of arms (P237) of Q96	stored	
 MHL	coat-of-arms	en	Seal of the Marshall Islands	5019481	1344896470	en/5019481.json	sitelink of Q459364: coat of arms (P237) of Q709	stored	
-MKD	coat-of-arms	en	National emblem of North Macedonia	27476765	1353979858	en/27476765.json	sitelink of Q201178: coat of arms (P237) of Q221	stored	
+MKD	coat-of-arms	en	National emblem of North Macedonia	27476765	1353979858	en/27476765.json	sitelink of Q201178: coat of arms (P237) of Q221	stored	cited
 MKD	coat-of-arms	mk	Грб на Македонија	6984	5583536	mk/6984.json	sitelink of Q201178: coat of arms (P237) of Q221	stored	
 MKD	coat-of-arms	sq	Stema e Maqedonisë së Veriut	83204	2779725	sq/83204.json	sitelink of Q201178: coat of arms (P237) of Q221	stored	
 MLI	coat-of-arms	en	Emblem of Mali	6521745	1364463769	en/6521745.json	sitelink of Q207288: coat of arms (P237) of Q912	stored	cited
@@ -7315,7 +7410,7 @@ RU-KO	coat-of-arms	kv	Коми Республикаса канпас	1392	108739
 RU-KO	coat-of-arms	ru	Герб Республики Коми	776609	154387888	ru/776609.json	sitelink of Q2477971: coat of arms (P237) of Q2073	stored	
 RU-KOS	coat-of-arms	ru	Герб Костромской области	797943	146249574	ru/797943.json	sitelink of Q1985469: coat of arms (P237) of Q2596	stored	
 RU-KR	coat-of-arms	en	Coat of arms of the Republic of Karelia	2056125	1386944338	en/2056125.json	sitelink of Q1193590: coat of arms (P237) of Q1914	stored	
-RU-KR	coat-of-arms	ru	Герб Карелии	280011	153777663	ru/280011.json	sitelink of Q1193590: coat of arms (P237) of Q1914	stored	
+RU-KR	coat-of-arms	ru	Герб Карелии	280011	153777663	ru/280011.json	sitelink of Q1193590: coat of arms (P237) of Q1914	stored	cited
 RU-KRS	coat-of-arms	ru	Герб Курской области	790870	150702369	ru/790870.json	sitelink of Q4136502: coat of arms (P237) of Q3178	stored	
 RU-KYA	coat-of-arms	ru	Герб Красноярского края	779217	156497186	ru/779217.json	sitelink of Q2636321: coat of arms (P237) of Q6563	stored	
 RU-LEN	coat-of-arms	ru	Герб Ленинградской области	798876	156497540	ru/798876.json	sitelink of Q80890: coat of arms (P237) of Q2191	stored	
@@ -7459,7 +7554,7 @@ TJK	coat-of-arms	tg	Нишони Тоҷикистон	15583	1393474	tg/15583.jso
 TKL	coat-of-arms	en	Badge of Tokelau	11923450	1383453501	en/11923450.json	sitelink of Q536644: coat of arms (P237) of Q36823	stored	
 TKM	coat-of-arms	en	Emblem of Turkmenistan	3314736	1339015811	en/3314736.json	sitelink of Q201128: coat of arms (P237) of Q874	stored	
 TKM	coat-of-arms	tk	Türkmenistanyň gerbi	2856	260416	tk/2856.json	sitelink of Q201128: coat of arms (P237) of Q874	stored	
-TLS	coat-of-arms	en	National emblem of Timor-Leste	4327995	1386581642	en/4327995.json	sitelink of Q242944: coat of arms (P237) of Q574	stored	
+TLS	coat-of-arms	en	National emblem of Timor-Leste	4327995	1386581642	en/4327995.json	sitelink of Q242944: coat of arms (P237) of Q574	stored	cited
 TLS	coat-of-arms	pt	Brasão de armas de Timor-Leste	1084328	73546423	pt/1084328.json	sitelink of Q242944: coat of arms (P237) of Q574	stored	
 TLS	coat-of-arms	tet	Brazaun Timór Lorosa'e nian	4748	68586	tet/4748.json	sitelink of Q242944: coat of arms (P237) of Q574	stored	
 TON	coat-of-arms	en	Coat of arms of Tonga	3377895	1384154773	en/3377895.json	sitelink of Q380354: coat of arms (P237) of Q678	stored	
@@ -7706,6 +7801,7 @@ BOL	flag	es	Bandera de Bolivia	16352	176456954	es/16352.json	sitelink of Q134874
 BQ-BO	flag	en	Flag of Bonaire	2869951	1388879607	en/2869951.json	sitelink of Q834419: flag (P163) of Q25396	stored	
 BQ-BO	flag	nl	Vlag van Bonaire	327908	70712495	nl/327908.json	sitelink of Q834419: flag (P163) of Q25396	stored	
 BQ-BO	flag	pap	Bandera di Boneiru	12935	164262	pap/12935.json	sitelink of Q834419: flag (P163) of Q25396	stored	
+BQ-SA	flag	en	Flag of Saba	13777351	1391975345	en/13777351.json	sitelink of Q429900: flag (P163) of Q25528	stored	
 BQ-SA	flag	en	Flag of Saba (island)	13777351	1388983417	en/13777351.json	sitelink of Q429900: flag (P163) of Q25528	stored	
 BQ-SA	flag	nl	Vlag van Saba	327850	69161678	nl/327850.json	sitelink of Q429900: flag (P163) of Q25528	stored	
 BR-AC	flag	en	Flag of Acre	51773643	1386711872	en/51773643.json	sitelink of Q2976242: flag (P163) of Q40780	stored	
@@ -7835,7 +7931,7 @@ CL-LI	flag	es	Bandera de la región del Libertador General Bernardo O'Higgins	44
 CL-LL	flag	en	Flag of Los Lagos	64259163	1386712558	en/64259163.json	sitelink of Q5718881: flag (P163) of Q2178	stored	
 CL-LL	flag	es	Bandera de la región de Los Lagos	4124566	173703105	es/4124566.json	sitelink of Q5718881: flag (P163) of Q2178	stored	
 CL-LR	flag	en	Flag of Los Ríos Region	32395468	1386711172	en/32395468.json	sitelink of Q5456770: flag (P163) of Q2177	stored	
-CL-LR	flag	es	Bandera de la región de Los Ríos	3070123	171610966	es/3070123.json	sitelink of Q5456770: flag (P163) of Q2177	stored	
+CL-LR	flag	es	Bandera de la región de Los Ríos	3070123	171610966	es/3070123.json	sitelink of Q5456770: flag (P163) of Q2177	stored	cited
 CL-MA	flag	en	Flag of Magallanes	32140923	1386711125	en/32140923.json	sitelink of Q2836731: flag (P163) of Q2189	stored	
 CL-MA	flag	es	Bandera de la región de Magallanes y de la Antártica Chilena	493020	175536832	es/493020.json	sitelink of Q2836731: flag (P163) of Q2189	stored	
 CL-ML	flag	es	Bandera de la región del Maule	470267	168743078	es/470267.json	sitelink of Q1956475: flag (P163) of Q2166	stored	
@@ -7857,6 +7953,8 @@ CO-BOY	flag	en	Flag of Boyacá Department	11155954	1386710032	en/11155954.json	s
 CO-BOY	flag	es	Bandera de Boyacá	2607058	171279419	es/2607058.json	sitelink of Q2397374: flag (P163) of Q121233	stored	
 CO-CAL	flag	es	Bandera de Caldas	3583372	135423066	es/3583372.json	sitelink of Q14515853: flag (P163) of Q230607	stored	
 CO-CAQ	flag	es	Bandera del Caquetá	3584513	157629062	es/3584513.json	sitelink of Q1979373: flag (P163) of Q13985	stored	
+CO-CAS	flag	en	Flag of Casanare Department	549658	1375330679	en/549658.json	sitelink of Q926224: flag (P163) of Q13984	reused	cited
+CO-CAS	flag	es	Bandera de Casanare	2607066	174819223	es/2607066.json	sitelink of Q926224: flag (P163) of Q13984	reused	
 CO-CAU	flag	es	Bandera del Cauca	4440035	157595416	es/4440035.json	sitelink of Q2878689: flag (P163) of Q230602	stored	
 CO-CES	flag	en	Flag of Cesar Department	549665	1375463770	en/549665.json	sitelink of Q5091434: flag (P163) of Q234916	reused	cited
 CO-CES	flag	es	Bandera de Cesar	2607071	151578098	es/2607071.json	sitelink of Q5091434: flag (P163) of Q234916	stored	
@@ -8377,6 +8475,7 @@ MUS	flag	fr	Drapeau de Maurice	90746	240357179	fr/90746.json	sitelink of Q173548
 MWI	flag	en	Flag of Malawi	459198	1386708477	en/459198.json	sitelink of Q103001: flag (P163) of Q1020	stored	
 MX-BCS	flag	en	Flag of Baja California Sur	68470430	1386712752	en/68470430.json	sitelink of Q2337143: flag (P163) of Q46508	stored	
 MX-BCS	flag	es	Bandera de Baja California Sur	9427542	164301675	es/9427542.json	sitelink of Q2337143: flag (P163) of Q46508	stored	
+MX-CHP	flag	en	Flag of Chiapas	29232560	1382746934	en/29232560.json	sitelink of Q1930680: flag (P163) of Q60123	reused	
 MX-COL	flag	en	Flag of Colima	29232560	1382746934	en/29232560.json	sitelink of Q2043388: flag (P163) of Q61309	stored	
 MX-DUR	flag	en	Flag of Durango	50663352	1386711820	en/50663352.json	sitelink of Q2327457: flag (P163) of Q79918	stored	
 MX-DUR	flag	es	Bandera de Durango	9938347	171846136	es/9938347.json	sitelink of Q2327457: flag (P163) of Q79918	stored	
@@ -8481,6 +8580,7 @@ PG-NSB	flag	en	Flag of Bougainville	3452047	1389265803	en/3452047.json	sitelink 
 PG-WPD SB-WE	flag	en	Flag of Western Province	30483095	1386711045	en/30483095.json	sitelink of Q25551422: flag (P163) of Q849790 | sitelink of Q25551422: flag (P163) of Q150325	stored	
 PH-14	flag	en	Flag of Bangsamoro	61594727	1386712354	en/61594727.json	sitelink of Q74484535: flag (P163) of Q806550	stored	
 PH-14	flag	tl	Watawat ng Bangsamoro	312458	2095311	tl/312458.json	sitelink of Q74484535: flag (P163) of Q806550	stored	
+PH-CAG	flag	en	Flag of Cagayan	271064	1393001852	en/271064.json	sitelink of Q20716375: flag (P163) of Q13759	stored	cited
 PHL	flag	en	Flag of the Philippines	246996	1390219085	en/246996.json	sitelink of Q134627: flag (P163) of Q928	stored	
 PHL	flag	tl	Watawat ng Pilipinas	1797	2219665	tl/1797.json	sitelink of Q134627: flag (P163) of Q928	stored	
 PK-BA	flag	en	Flag of Balochistan, Pakistan	69146368	1386712775	en/69146368.json	sitelink of Q2381173: flag (P163) of Q163239	stored	
@@ -8733,7 +8833,8 @@ SM-07 SMR	flag	en	Flag of San Marino	97597	1386707617	en/97597.json	sitelink of 
 SM-07 SMR	flag	it	Bandiera di San Marino	14919	153034247	it/14919.json	sitelink of Q168925: flag (P163) of Q1848 | sitelink of Q168925: flag (P163) of Q238	stored	
 SOL	flag	en	Flag of Somaliland	2155439	1389047574	en/2155439.json	sitelink of Q201987: flag (P163) of Q34754	stored	
 SOL	flag	so	Calanka Somaliland	6709	313365	so/6709.json	sitelink of Q201987: flag (P163) of Q34754	stored	
-SOM	flag	en	Flag of Somalia	510039	1386708911	en/510039.json	sitelink of Q159538: flag (P163) of Q1045	stored	
+SOM	flag	en	Flag of Somalia	510039	1392922207	en/510039.json	sitelink of Q159538: flag (P163) of Q1045	stored	
+SOM	flag	so	Calanka Soomaaliya	3156	315377	so/3156.json	sitelink of Q159538: flag (P163) of Q1045	stored	
 SOM	flag	so	Calanka ciraad	3156	296745	so/3156.json	sitelink of Q159538: flag (P163) of Q1045	stored	
 SPM	flag	en	Flag of Saint Pierre and Miquelon	4134237	1390558587	en/4134237.json	sitelink of Q234956: flag (P163) of Q34617	stored	
 SPM	flag	fr	Drapeau de Saint-Pierre-et-Miquelon	2954409	237850201	fr/2954409.json	sitelink of Q234956: flag (P163) of Q34617	stored	
@@ -8864,11 +8965,11 @@ US-HI	flag	en	Flag of Hawaii	179223	1386707741	en/179223.json	sitelink of Q21972
 US-HI	flag	haw	Ka Hae Hawaiʻi	7144	80580	haw/7144.json	sitelink of Q219726: flag (P163) of Q782	stored	
 US-IA	flag	en	Flag of Iowa	495892	1386708782	en/495892.json	sitelink of Q492541: flag (P163) of Q1546	stored	
 US-ID	flag	en	Flag of Idaho	2458841	1386709374	en/2458841.json	sitelink of Q736760: flag (P163) of Q1221	stored	
-US-IL	flag	en	Flag of Illinois	2458498	1386709372	en/2458498.json	sitelink of Q752837: flag (P163) of Q1204	stored	
+US-IL	flag	en	Flag of Illinois	2458498	1386709372	en/2458498.json	sitelink of Q752837: flag (P163) of Q1204	stored	cited
 US-IN	flag	en	Flag of Indiana	495891	1389838428	en/495891.json	sitelink of Q673117: flag (P163) of Q1415	stored	
 US-KS	flag	en	Flag of Kansas	316351	1386707959	en/316351.json	sitelink of Q284396: flag (P163) of Q1558	stored	
 US-KY	flag	en	Flag of Kentucky	495901	1386708788	en/495901.json	sitelink of Q590821: flag (P163) of Q1603	stored	
-US-LA	flag	en	Flag of Louisiana	495954	1389180091	en/495954.json	sitelink of Q19374: flag (P163) of Q1588	stored	
+US-LA	flag	en	Flag of Louisiana	495954	1389180091	en/495954.json	sitelink of Q19374: flag (P163) of Q1588	stored	cited
 US-MA	flag	en	Flag of Massachusetts	495981	1389110445	en/495981.json	sitelink of Q221881: flag (P163) of Q771	stored	
 US-MD	flag	en	Flag of Maryland	495965	1389435105	en/495965.json	sitelink of Q752569: flag (P163) of Q1391	stored	
 US-ME	flag	en	Flag of Maine	495962	1389562798	en/495962.json	sitelink of Q499127: flag (P163) of Q724	stored	
@@ -9253,7 +9354,7 @@ MD-FA	flag-or-arms-page	en	Coat of arms of Moldova	2201118	1353110729	en/2201118
 MDG	flag-or-arms-page	en	Seal of Madagascar	7562531	1386975918	en/7562531.json	linked from en:Madagascar; redirects to `Emblem of Madagascar`	reused	
 MDV	flag-or-arms-page	en	Emblem of Maldives	2391924	1386945025	en/2391924.json	linked from en:Maldives; redirects to `Emblem of the Maldives`	reused	
 MDV	flag-or-arms-page	en	Emblem of the Maldives	2391924	1386945025	en/2391924.json	linked from en:Maldives	reused	
-MKD	flag-or-arms-page	en	Coat of arms of North Macedonia	27476765	1353979858	en/27476765.json	linked from en:North Macedonia; redirects to `National emblem of North Macedonia`	reused	
+MKD	flag-or-arms-page	en	Coat of arms of North Macedonia	27476765	1353979858	en/27476765.json	linked from en:North Macedonia; redirects to `National emblem of North Macedonia`	reused	cited
 MKD	flag-or-arms-page	en	Flag of North Macedonia	335608	1386707978	en/335608.json	linked from en:North Macedonia	reused	
 MLT	flag-or-arms-page	en	Flag of Malta	226475	1388406401	en/226475.json	linked from en:Malta	reused	cited
 MLT MT-32	flag-or-arms-page	en	Coat of arms of Malta	1674273	1358696359	en/1674273.json	linked from en:Malta | linked from en:Mosta	reused	
@@ -9266,7 +9367,7 @@ MWI	flag-or-arms-page	en	Flag of Malawi	459198	1386708477	en/459198.json	linked 
 MX-JAL	flag-or-arms-page	en	Coat of arms of Jalisco	77598208	1359408685	en/77598208.json	linked from en:Jalisco	stored	
 MX-JAL	flag-or-arms-page	en	Flag of Jalisco	19077516	1386710492	en/19077516.json	linked from en:Jalisco	reused	
 MX-PUE	flag-or-arms-page	en	Flag of Mexico	18955303	1390579656	en/18955303.json	linked from en:Puebla	reused	
-MY-05	flag-or-arms-page	en	Flag and coat of arms of Negeri Sembilan	18825768	1389015523	en/18825768.json	linked from en:Negeri Sembilan	stored	
+MY-05	flag-or-arms-page	en	Flag and coat of arms of Negeri Sembilan	18825768	1389015523	en/18825768.json	linked from en:Negeri Sembilan	stored	cited
 MY-07	flag-or-arms-page	en	Flag of Penang	21655569	1386710661	en/21655569.json	linked from en:Penang	reused	
 MY-12	flag-or-arms-page	en	Coat of arms of Sabah	21656425	1355260563	en/21656425.json	linked from en:Sabah	stored	
 MY-14	flag-or-arms-page	en	Flag of Kuala Lumpur	4795989	1386709642	en/4795989.json	linked from en:Kuala Lumpur; redirects to `Flag and coat of arms of Kuala Lumpur`	reused	
@@ -9316,7 +9417,7 @@ SWE	flag-or-arms-page	en	Flag flying days in Sweden	181081	1384162281	en/181081.
 SYR	flag-or-arms-page	en	Flag of Syria	459326	1389486058	en/459326.json	linked from en:Syria	reused	cited
 TH-11 TH-12 TH-13 TH-17 TH-18 TH-19 TH-20 TH-22 TH-25 TH-26 TH-27 TH-32 TH-33 TH-35 TH-38 TH-39 TH-40 TH-41 TH-42 TH-43 (+38 more)	flag-or-arms-page	en	Seals of the provinces of Thailand	29025753	1381437533	en/29025753.json	linked from en:Samut Prakan province | linked from en:Nonthaburi province | linked from en:Pathum Thani province | linked from en:Sing Buri province | linked from en:Chai Nat province | (+53 more)	stored	
 TH-34	flag-or-arms-page	en	Seals of provinces of Thailand	29025753	1381437533	en/29025753.json	linked from en:Ubon Ratchathani province; redirects to `Seals of the provinces of Thailand`	stored	
-TLS	flag-or-arms-page	en	National emblem of Timor-Leste	4327995	1386581642	en/4327995.json	linked from en:Timor-Leste	reused	
+TLS	flag-or-arms-page	en	National emblem of Timor-Leste	4327995	1386581642	en/4327995.json	linked from en:Timor-Leste	reused	cited
 UA-30	flag-or-arms-page	en	Coat of arms of Kyiv	2032560	1347550443	en/2032560.json	linked from en:Kyiv	reused	
 URY	flag-or-arms-page	en	Flag of Uruguay	459356	1388830406	en/459356.json	linked from en:Uruguay	reused	
 US-AK	flag-or-arms-page	en	Flag of Alaska	88936	1390452433	en/88936.json	linked from en:Alaska	reused	
@@ -9792,6 +9893,8 @@ BTN	pronunciation-help	en	Help:IPA/Dzongkha	62523553	1331463557	en/62523553.json
 BTN IN-SK NP-P4 NP-P5 NPL	pronunciation-help	en	Help:IPA/Nepali	61212188	1340215718	en/61212188.json	{{IPA|ne}} in en:Bhutan | {{IPA|ne}} in en:Sikkim | {{IPA|ne}} in en:Gandaki Province | {{ipa|ne}} in en:Lumbini province | {{IPA|ne}} in en:Nepal	stored	
 CA-NU	pronunciation-help	en	Help:IPA/Inuktitut	37015717	1382947882	en/37015717.json	{{IPA|iu}} in en:Nunavut	stored	
 CH-GR CH-TI CHE	pronunciation-help	en	Help:IPA/Romansh	45595514	1305310046	en/45595514.json	{{IPA|rm}} in en:Grisons | {{IPA|rm}} in en:Ticino | {{IPA|rm}} in en:Switzerland	stored	
+CN-6501 CN-6542	pronunciation-help	en	Help:IPA/Uyghur	62524012	1352965616	en/62524012.json	{{IPA|ug}} in en:Ürümqi | {{IPA|ug}} in en:Tacheng Prefecture	stored	
+CN-6542 KAB KAZ KZ-10 KZ-19 KZ-33 KZ-43 KZ-61 KZ-71 KZ-75 KZ-79 MN-071	pronunciation-help	en	Help:IPA/Kazakh	37670904	1384469404	en/37670904.json	{{IPA|kk}} in en:Tacheng Prefecture | {{IPA|kk}} in en:Baikonur Cosmodrome | {{IPA|kk}} in en:Kazakhstan | {{IPA|kk}} in en:Abai Region | {{IPA|kk}} in en:Almaty Region | (+7 more)	stored	
 CN-NM MN-037 MN-039 MN-043 MN-046 MN-047 MN-053 MN-057 MN-061 MN-064 MN-065 MN-069 MN-071 MN-1 MNG	pronunciation-help	en	Help:IPA/Mongolian	48914372	1353826786	en/48914372.json	{{IPA|mn}} in en:Inner Mongolia | {{IPA|mn}} in en:Darkhan-Uul Province | {{IPA|mn}} in en:Khentii Province | {{IPA|mn}} in en:Khovd Province | {{IPA|mn}} in en:Uvs Province | (+10 more)	stored	
 CN-XZ	pronunciation-help	en	Help:IPA/Tibetan	29586492	1357506279	en/29586492.json	{{IPA|bo}} in en:Tibet Autonomous Region	stored	
 CY-01 CY-02 CY-03 CY-04 CY-05 CY-06 CYP GR-A GR-B GR-C GR-D GR-E GR-F GR-G GR-H GR-I GR-J GR-K GR-L GRC (+2 more)	pronunciation-help	en	Help:IPA/Greek	26479590	1373072501	en/26479590.json	{{IPA|el}} in en:Nicosia District | {{IPA|el}} in en:Limassol District | {{IPA|el}} in en:Larnaca District | {{IPA|el}} in en:Famagusta District | {{IPA|el}} in en:Paphos District | (+17 more)	stored	
@@ -9831,7 +9934,6 @@ ISR	pronunciation-help	en	Help:IPA/Hebrew	14510567	1380801251	en/14510567.json	{
 IT-62 VAT	pronunciation-help	en	Help:IPA/Latin	26519275	1385934515	en/26519275.json	{{IPA|la}} in en:Lazio | {{IPA|la}} in en:Vatican City	stored	
 IT-88	pronunciation-help	en	Help:IPA/Sardinian	53548254	1295392701	en/53548254.json	{{IPA|sc}} in en:Sardinia	stored	
 JP-01 JP-02 JP-03 JP-04 JP-05 JP-06 JP-07 JP-08 JP-09 JP-10 JP-11 JP-12 JP-13 JP-14 JP-15 JP-16 JP-17 JP-18 JP-19 JP-20 (+28 more)	pronunciation-help	en	Help:IPA/Japanese	21727430	1388942619	en/21727430.json	{{IPA|ja}} in en:Hokkaido | {{IPA|ja}} in en:Aomori Prefecture | {{ipa|ja}} in en:Iwate Prefecture | {{IPA|ja}} in en:Miyagi Prefecture | {{IPA|ja}} in en:Akita Prefecture | (+43 more)	stored	
-KAB KAZ KZ-10 KZ-19 KZ-33 KZ-43 KZ-61 KZ-71 KZ-75 KZ-79 MN-071	pronunciation-help	en	Help:IPA/Kazakh	37670904	1384469404	en/37670904.json	{{IPA|kk}} in en:Baikonur Cosmodrome | {{IPA|kk}} in en:Kazakhstan | {{IPA|kk}} in en:Abai Region | {{IPA|kk}} in en:Almaty Region | {{IPA|kk}} in en:Jetisu Region | (+6 more)	stored	
 KG-B KG-GB KG-J KG-O KG-Y KGZ KZ-79	pronunciation-help	en	Help:IPA/Kyrgyz	62155227	1361489589	en/62155227.json	{{IPA|ky}} in en:Batken Region | {{IPA|ky}} in en:Bishkek | {{IPA|ky}} in en:Jalal-Abad Region | {{IPA|ky}} in en:Osh Region | {{IPA|ky}} in en:Issyk-Kul Region | (+2 more)	stored	
 KG-O KZ-79 UZ-AN UZ-BU UZ-FA UZ-JI UZ-NW UZ-QA UZ-SA UZ-SU UZ-TK UZB	pronunciation-help	en	Help:IPA/Uzbek	57128163	1387548881	en/57128163.json	{{IPA|uz}} in en:Osh Region | {{IPA|uz}} in en:Shymkent | {{IPA|uz}} in en:Andijan Region | {{IPA|uz}} in en:Bukhara Region | {{IPA|uz}} in en:Fergana Region | (+7 more)	stored	
 KH-1 KH-10 KH-11 KH-12 KH-13 KH-14 KH-15 KH-16 KH-17 KH-18 KH-19 KH-2 KH-20 KH-21 KH-22 KH-23 KH-24 KH-25 KH-3 KH-4 (+8 more)	pronunciation-help	en	Help:IPA/Khmer	28355946	1389499458	en/28355946.json	{{IPA|km}} in en:Banteay Meanchey province | {{IPA|km}} in en:Kratié province | {{IPA|km}} in en:Mondulkiri province | {{IPA|km}} in en:Phnom Penh | {{IPA|km}} in en:Preah Vihear province | (+23 more)	stored	
@@ -9941,8 +10043,9 @@ BFA	subdivision-list	en	Provinces of Burkina Faso	673434	1354951800	en/673434.js
 BFA	subdivision-list	en	Regions of Burkina Faso	2900754	1378359525	en/2900754.json	sitelink of Q867094: Q867094, the P31 type of BFA's regions, names Q965 (P17/P1001) | linked from en:Burkina Faso	stored	cited
 BFA	subdivision-list	fr	Provinces du Burkina Faso	116795	241877024	fr/116795.json	sitelink of Q852151: Q852151, the P31 type of BFA's regions, names Q965 (P17/P1001)	stored	
 BFA	subdivision-list	fr	Régions du Burkina Faso	588562	240578846	fr/588562.json	sitelink of Q867094: Q867094, the P31 type of BFA's regions, names Q965 (P17/P1001)	stored	
-BGD	subdivision-list	bn	বাংলাদেশের বিভাগসমূহ	249148	9233288	bn/249148.json	sitelink of Q878040: Q878040, the P31 type of BGD's regions, names Q902 (P17/P1001)	stored	
-BGD	subdivision-list	en	Districts of Bangladesh	37210460	1379013001	en/37210460.json	linked from en:Bangladesh	stored	
+BGD	subdivision-list	bn	বাংলাদেশের জেলা	1502	9313153	bn/1502.json	sitelink of Q152732: Q152732, the P31 type of BGD's regions, names Q902 (P17/P1001)	stored	
+BGD	subdivision-list	bn	বাংলাদেশের বিভাগসমূহ	249148	9335841	bn/249148.json	sitelink of Q878040: Q878040, the P31 type of BGD's regions, names Q902 (P17/P1001)	stored	
+BGD	subdivision-list	en	Districts of Bangladesh	37210460	1391113352	en/37210460.json	sitelink of Q152732: Q152732, the P31 type of BGD's regions, names Q902 (P17/P1001) | linked from en:Bangladesh	stored	
 BGD	subdivision-list	en	Divisions of Bangladesh	226729	1390479840	en/226729.json	sitelink of Q878040: Q878040, the P31 type of BGD's regions, names Q902 (P17/P1001) | linked from en:Bangladesh	stored	cited
 BGR	subdivision-list	bg	Области в България	63698	13010598	bg/63698.json	sitelink of Q209824: Q209824, the P31 type of BGR's regions, names Q219 (P17/P1001)	stored	cited
 BGR	subdivision-list	en	Municipalities of Bulgaria	10774388	1369401365	en/10774388.json	linked from en:Bulgaria	stored	
@@ -9951,12 +10054,14 @@ BHR	subdivision-list	ar	محافظات البحرين	38332	76358823	ar/38332.js
 BHR	subdivision-list	en	Governorates of Bahrain	21404754	1360755924	en/21404754.json	sitelink of Q867606: Q867606, the P31 type of BHR's regions, names Q398 (P17/P1001)	stored	
 BHS	subdivision-list	en	Districts of the Bahamas	673438	1371168363	en/673438.json	sitelink of Q1230132: Q1230132, the P31 type of BHS's regions, names Q778 (P17/P1001)	stored	cited
 BIH	subdivision-list	bs	Administrativna podjela Bosne i Hercegovine	54863	3914363	bs/54863.json	sitelink of Q843752: Q843752, the P31 type of BIH's regions, names Q225 (P17/P1001)	stored	
-BIH	subdivision-list	en	Cantons of the Federation of Bosnia and Herzegovina	844086	1380715214	en/844086.json	linked from en:Bosnia and Herzegovina	stored	cited
+BIH	subdivision-list	bs	Kantoni Federacije Bosne i Hercegovine	912	3846465	bs/912.json	sitelink of Q18279: Q18279, the P31 type of BIH's regions, names Q225 (P17/P1001)	stored	
+BIH	subdivision-list	en	Cantons of the Federation of Bosnia and Herzegovina	844086	1380715214	en/844086.json	sitelink of Q18279: Q18279, the P31 type of BIH's regions, names Q225 (P17/P1001) | linked from en:Bosnia and Herzegovina	stored	cited
 BIH	subdivision-list	en	Municipalities of Bosnia and Herzegovina	4140776	1343600734	en/4140776.json	linked from en:Bosnia and Herzegovina; redirects to `Municipalities in Bosnia and Herzegovina`	stored	
-BIH	subdivision-list	en	Political divisions of Bosnia and Herzegovina	3463	1389405219	en/3463.json	sitelink of Q843752: Q843752, the P31 type of BIH's regions, names Q225 (P17/P1001)	stored	cited
+BIH	subdivision-list	en	Political divisions of Bosnia and Herzegovina	494022	1387578345	en/494022.json	sitelink of Q843752: Q843752, the P31 type of BIH's regions, names Q225 (P17/P1001)	reused	
 BIH	subdivision-list	en	Political entities of Bosnia and Herzegovina	494022	1387578345	en/494022.json	sitelink of Q140937749: Q140937749, the P31 type of BIH's regions, names Q225 (P17/P1001)	stored	
 BIH	subdivision-list	sr	Административна подјела Босне и Херцеговине	546727	31710495	sr/546727.json	sitelink of Q843752: Q843752, the P31 type of BIH's regions, names Q225 (P17/P1001)	stored	
 BIH	subdivision-list	sr	Ентитет (Босна и Херцеговина)	546727	31710495	sr/546727.json	sitelink of Q140937749: Q140937749, the P31 type of BIH's regions, names Q225 (P17/P1001)	stored	
+BIH	subdivision-list	sr	Кантони Федерације Босне и Херцеговине	117449	31351796	sr/117449.json	sitelink of Q18279: Q18279, the P31 type of BIH's regions, names Q225 (P17/P1001)	stored	
 BLR	subdivision-list	be	Адміністрацыйны падзел Беларусі	131659	5223894	be/131659.json	sitelink of Q14921981: Q14921981, the P31 type of BLR's regions, names Q184 (P17/P1001)	stored	
 BLR	subdivision-list	be	Вобласці Беларусі	131659	5223894	be/131659.json	sitelink of Q209325: Q209325, the P31 type of BLR's regions, names Q184 (P17/P1001)	stored	
 BLR	subdivision-list	en	Administrative divisions of Belarus	494836	1385480140	en/494836.json	sitelink of Q14921981: Q14921981, the P31 type of BLR's regions, names Q184 (P17/P1001)	stored	cited
@@ -9999,16 +10104,34 @@ CHL	subdivision-list	en	Provinces of Chile	1605094	1390644545	en/1605094.json	li
 CHL	subdivision-list	en	Regions of Chile	299550	1390644344	en/299550.json	sitelink of Q590080: Q590080, the P31 type of CHL's regions, names Q298 (P17/P1001) | linked from en:Chile	stored	cited
 CHL	subdivision-list	es	Anexo:Regiones de Chile por IDH	6037728	174253484	es/6037728.json	sitelink of Q7884272: list item Q7884272, a list of Q590080 (P360); the list names no country	stored	
 CHL	subdivision-list	es	Regiones de Chile	598308	176248638	es/598308.json	sitelink of Q590080: Q590080, the P31 type of CHL's regions, names Q298 (P17/P1001)	stored	
+CHN	subdivision-list	en	Autonomous prefecture	6519161	1370830794	en/6519161.json	sitelink of Q788104: Q788104, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
 CHN	subdivision-list	en	Autonomous regions of China	976805	1377975434	en/976805.json	sitelink of Q57362: Q57362, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
-CHN	subdivision-list	en	Direct-administered municipality	30957775	1389923861	en/30957775.json	sitelink of Q1208802: Q1208802, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	cited
+CHN	subdivision-list	en	Direct-administered municipality	30957775	1392669521	en/30957775.json	sitelink of Q1208802: Q1208802, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	cited
 CHN	subdivision-list	en	History of the administrative divisions of China	41413395	1390010233	en/41413395.json	sitelink of Q14222684: list item Q14222684, a list of Q1615742 (P360); the list names no country	stored	
+CHN	subdivision-list	en	League (China)	851235	1368549216	en/851235.json	sitelink of Q288653: Q288653, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
 CHN	subdivision-list	en	National Economic and Technological Development Zones	20685632	1385806556	en/20685632.json	sitelink of Q1073535: Q1073535, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
+CHN	subdivision-list	en	National central city	28254650	1379149127	en/28254650.json	sitelink of Q1066538: Q1066538, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
+CHN	subdivision-list	en	Prefecture (China)	414275	1390384400	en/414275.json	sitelink of Q1045608: Q1045608, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
+CHN	subdivision-list	en	Prefecture-level city	368703	1386071913	en/368703.json	sitelink of Q748149: Q748149, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
 CHN	subdivision-list	en	Provinces of China	254234	1389247838	en/254234.json	sitelink of Q1615742: Q1615742, the P31 type of CHN's regions, names Q148 (P17/P1001) | linked from en:China	stored	
+CHN	subdivision-list	en	Sub-provincial autonomous prefecture	368753	1383618573	en/368753.json	sitelink of Q4056396: Q4056396, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
+CHN	subdivision-list	en	Sub-provincial division	368753	1383618573	en/368753.json	sitelink of Q250811: Q250811, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
+CHN	subdivision-list	zh	不设区的市 (地级市)	1041585	96121745	zh/1041585.json	sitelink of Q9383952: Q9383952, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
+CHN	subdivision-list	zh	中华人民共和国地级市列表	5228098	94958995	zh/5228098.json	sitelink of Q22773753: list item Q22773753, a list of Q748149 (P360); the list names no country	stored	
 CHN	subdivision-list	zh	中国行政区划	470	96022286	zh/470.json	sitelink of Q14222684: list item Q14222684, a list of Q1615742 (P360); the list names no country	stored	
+CHN	subdivision-list	zh	副省级市	7276	95271563	zh/7276.json	sitelink of Q250811: Q250811, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
+CHN	subdivision-list	zh	副省级自治州	500953	94200796	zh/500953.json	sitelink of Q4056396: Q4056396, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
+CHN	subdivision-list	zh	国家中心城市	1228102	93994198	zh/1228102.json	sitelink of Q1066538: Q1066538, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
 CHN	subdivision-list	zh	国家级经济技术开发区	220429	94626133	zh/220429.json	sitelink of Q1073535: Q1073535, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
+CHN	subdivision-list	zh	地区 (行政区划)	184168	93879835	zh/184168.json	sitelink of Q1045608: Q1045608, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
+CHN	subdivision-list	zh	地级市	13530	95109006	zh/13530.json	sitelink of Q748149: Q748149, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
+CHN	subdivision-list	zh	盟 (行政區劃)	26012	90915619	zh/26012.json	sitelink of Q288653: Q288653, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
 CHN	subdivision-list	zh	直辖市 (中华人民共和国)	5954038	93598963	zh/5954038.json	sitelink of Q1208802: Q1208802, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
 CHN	subdivision-list	zh	省 (中華人民共和國)	107594	92672734	zh/107594.json	sitelink of Q1615742: Q1615742, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
 CHN	subdivision-list	zh	自治区 (中华人民共和国)	214595	94962856	zh/214595.json	sitelink of Q57362: Q57362, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
+CHN	subdivision-list	zh	自治州	13533	92287080	zh/13533.json	sitelink of Q788104: Q788104, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
+CHN	subdivision-list	zh	计划单列市	20448	92155199	zh/20448.json	sitelink of Q12102963: Q12102963, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
+CHN	subdivision-list	zh	较大的市	97609	92410547	zh/97609.json	sitelink of Q8501237: Q8501237, the P31 type of CHN's regions, names Q148 (P17/P1001)	stored	
 CIV	subdivision-list	en	Communes of Ivory Coast	21723090	1190641125	en/21723090.json	sitelink of Q2679157: Q2679157, the P31 type of CIV's regions, names Q1008 (P17/P1001) | linked from en:Ivory Coast	stored	
 CIV	subdivision-list	en	Departments of Ivory Coast	673520	1336176023	en/673520.json	linked from en:Ivory Coast	stored	
 CIV	subdivision-list	en	Districts of Ivory Coast	47063538	1361100966	en/47063538.json	sitelink of Q20717263: Q20717263, the P31 type of CIV's regions, names Q1008 (P17/P1001) | linked from en:Ivory Coast	stored	
@@ -10349,16 +10472,25 @@ ISL	subdivision-list	en	Municipalities of Iceland	493233	1372121758	en/493233.js
 ISL	subdivision-list	en	Regions of Iceland	2252745	1363009392	en/2252745.json	linked from en:Iceland	stored	cited
 ISR	subdivision-list	en	Districts of Israel	1763304	1389424786	en/1763304.json	sitelink of Q193560: Q193560, the P31 type of ISR's regions, names Q801 (P17/P1001) | linked from en:Israel	stored	cited
 ISR	subdivision-list	he	מחוזות ישראל	84246	44119828	he/84246.json	sitelink of Q193560: Q193560, the P31 type of ISR's regions, names Q801 (P17/P1001)	stored	
+ITA	subdivision-list	en	Administrative divisions of Italy	221250	1380609944	en/221250.json	sitelink of Q2824645: Q2824645, the P31 type of ITA's regions, names Q38 (P17/P1001)	reused	
 ITA	subdivision-list	en	List of Italian regions by highest point	48892614	1311700563	en/48892614.json	sitelink of Q3833940: list item Q3833940, a list of Q16110 (P360)	stored	
-ITA	subdivision-list	en	List of historic states of Italy	754102	1386484934	en/754102.json	linked from en:Italy; redirects to `List of historical states of Italy`	stored	
-ITA	subdivision-list	en	List of historical states of Italy	754102	1386484934	en/754102.json	linked from en:Italy	stored	
-ITA	subdivision-list	en	Provinces of Italy	316057	1373155163	en/316057.json	linked from en:Italy	stored	cited
+ITA	subdivision-list	en	List of historic states of Italy	754102	1392774647	en/754102.json	linked from en:Italy; redirects to `List of historical states of Italy`	stored	
+ITA	subdivision-list	en	List of historical states of Italy	754102	1392774647	en/754102.json	linked from en:Italy	stored	
+ITA	subdivision-list	en	Metropolitan cities of Italy	31859998	1392237873	en/31859998.json	sitelink of Q15110: Q15110, the P31 type of ITA's regions, names Q38 (P17/P1001)	stored	cited
+ITA	subdivision-list	en	Provinces of Italy	316057	1373155163	en/316057.json	sitelink of Q15089: Q15089, the P31 type of ITA's regions, names Q38 (P17/P1001) | linked from en:Italy	stored	cited
 ITA	subdivision-list	en	Regions of Italy	221250	1380609944	en/221250.json	sitelink of Q16110: Q16110, the P31 type of ITA's regions, names Q38 (P17/P1001)	stored	
 ITA	subdivision-list	it	Area vasta	627343	149146609	it/627343.json	sitelink of Q3622070: Q3622070, the P31 type of ITA's regions, names Q38 (P17/P1001)	stored	
+ITA	subdivision-list	it	Città metropolitane d'Italia	6251944	151128488	it/6251944.json	sitelink of Q15110: Q15110, the P31 type of ITA's regions, names Q38 (P17/P1001)	stored	
+ITA	subdivision-list	it	Ente di decentramento regionale	8721880	144758538	it/8721880.json	sitelink of Q101065901: Q101065901, the P31 type of ITA's regions, names Q38 (P17/P1001)	stored	
+ITA	subdivision-list	it	Libero consorzio comunale	5296924	152982626	it/5296924.json	sitelink of Q21190155: Q21190155, the P31 type of ITA's regions, names Q38 (P17/P1001)	stored	
+ITA	subdivision-list	it	Province d'Italia	6250968	153576452	it/6250968.json	sitelink of Q12244504: list item Q12244504, a list of Q15089 (P360); the list names no country	stored	
+ITA	subdivision-list	it	Province d'Italia soppresse	728679	153755346	it/728679.json	sitelink of Q3924474: Q3924474, the P31 type of ITA's regions, names Q38 (P17/P1001)	stored	
+ITA	subdivision-list	it	Provincia (Italia)	166813	153895370	it/166813.json	sitelink of Q15089: Q15089, the P31 type of ITA's regions, names Q38 (P17/P1001)	stored	
 ITA	subdivision-list	it	Punti più elevati delle regioni italiane	1762497	153254696	it/1762497.json	sitelink of Q3833940: list item Q3833940, a list of Q16110 (P360)	stored	
 ITA	subdivision-list	it	Regione (Italia)	431354	153760229	it/431354.json	sitelink of Q16110: Q16110, the P31 type of ITA's regions, names Q38 (P17/P1001)	stored	
-ITA	subdivision-list	it	Regione a statuto speciale	3657	153690682	it/3657.json	sitelink of Q1710033: Q1710033, the P31 type of ITA's regions, names Q38 (P17/P1001)	stored	
-ITA	subdivision-list	it	Regioni d'Italia	5480953	153740599	it/5480953.json	sitelink of Q21235336: list item Q21235336, a list of Q16110 (P360)	stored	
+ITA	subdivision-list	it	Regione a statuto speciale	3657	153848222	it/3657.json	sitelink of Q1710033: Q1710033, the P31 type of ITA's regions, names Q38 (P17/P1001)	stored	
+ITA	subdivision-list	it	Regioni d'Italia	5480953	153921576	it/5480953.json	sitelink of Q21235336: list item Q21235336, a list of Q16110 (P360)	stored	
+ITA	subdivision-list	it	Suddivisioni dell'Italia	869981	148250968	it/869981.json	sitelink of Q2824645: Q2824645, the P31 type of ITA's regions, names Q38 (P17/P1001)	stored	
 JAM	subdivision-list	en	Counties of Jamaica	666342	1387345635	en/666342.json	linked from en:Jamaica; redirects to `Parishes of Jamaica`	stored	cited
 JAM	subdivision-list	en	Parishes of Jamaica	666342	1387345635	en/666342.json	sitelink of Q936955: Q936955, the P31 type of JAM's regions, names Q766 (P17/P1001) | linked from en:Jamaica	stored	cited
 JEY	subdivision-list	en	Parishes of Jersey	2384131	1369360946	en/2384131.json	sitelink of Q2140214: Q2140214, the P31 type of JEY's regions, names Q785 (P17/P1001) | linked from en:Jersey	stored	cited
@@ -10440,7 +10572,9 @@ LVA	subdivision-list	lv	Novads	38306	4114125	lv/38306.json	sitelink of Q3345345:
 LVA	subdivision-list	lv	Valstspilsēta	490410	4453904	lv/490410.json	sitelink of Q109329953: Q109329953, the P31 type of LVA's regions, names Q211 (P17/P1001)	stored	
 MAC	subdivision-list	en	Parishes of Macau	1336573	1390317911	en/1336573.json	linked from en:Macau; redirects to `Municipalities and parishes of Macau`	stored	
 MAR	subdivision-list	ar	قائمة جهات المغرب	48133	77433074	ar/48133.json	sitelink of Q845643: Q845643, the P31 type of MAR's regions, names Q1028 (P17/P1001)	stored	
-MAR	subdivision-list	en	List of municipalities, communes, and arrondissements of Morocco	35587152	1388750382	en/35587152.json	linked from en:Morocco	stored	
+MAR	subdivision-list	ar	ولايات المغرب	306077	76926380	ar/306077.json	sitelink of Q6360877: list item Q6360877, a list of Q15623950 (P360) | sitelink of Q6360877: list item Q6360877, a list of Q15629582 (P360)	stored	
+MAR	subdivision-list	en	List of municipalities, communes, and arrondissements of Morocco	35587152	1392055908	en/35587152.json	linked from en:Morocco	stored	
+MAR	subdivision-list	en	Prefectures and provinces of Morocco	7773517	1392003949	en/7773517.json	sitelink of Q6360877: list item Q6360877, a list of Q15623950 (P360) | sitelink of Q6360877: list item Q6360877, a list of Q15629582 (P360)	stored	cited
 MAR	subdivision-list	en	Regions of Morocco	5029939	1389073164	en/5029939.json	sitelink of Q845643: Q845643, the P31 type of MAR's regions, names Q1028 (P17/P1001) | linked from en:Morocco	stored	cited
 MDA	subdivision-list	en	Administrative divisions of Moldova	689865	1389946064	en/689865.json	linked from en:Moldova	stored	cited
 MDA	subdivision-list	ro	Municipiile Republicii Moldova	847006	16657635	ro/847006.json	sitelink of Q1963041: Q1963041, the P31 type of MDA's regions, names Q217 (P17/P1001)	stored	
@@ -10527,12 +10661,15 @@ PER	subdivision-list	en	Regions of Peru	9547211	1384408359	en/9547211.json	sitel
 PER	subdivision-list	es	Anexo:Provincias del Perú	183123	175182243	es/183123.json	sitelink of Q28808563: list item Q28808563, a list of Q509686 (P360); the list names no country	stored	
 PER	subdivision-list	es	Departamentos del Perú	2618827	175693883	es/2618827.json	sitelink of Q861184: Q861184, the P31 type of PER's regions, names Q419 (P17/P1001)	stored	
 PER	subdivision-list	es	Provincias del Perú	471244	175363276	es/471244.json	sitelink of Q509686: Q509686, the P31 type of PER's regions, names Q419 (P17/P1001)	stored	
-PHL	subdivision-list	en	List of Philippine provinces and regions by Human Development Index	26102924	1389760753	en/26102924.json	sitelink of Q6594071: list item Q6594071, a list of Q24698 (P360); the list names no country	stored	
-PHL	subdivision-list	en	List of Philippine provinces and regions by highest point	70259096	1272884499	en/70259096.json	sitelink of Q111949737: list item Q111949737, a list of Q24698 (P360); the list names no country	stored	
+PHL	subdivision-list	en	List of Philippine provinces and regions by Human Development Index	26102924	1389760753	en/26102924.json	sitelink of Q6594071: list item Q6594071, a list of Q24698 (P360); the list names no country | sitelink of Q6594071: list item Q6594071, a list of Q24746 (P360); the list names no country	stored	
+PHL	subdivision-list	en	List of Philippine provinces and regions by highest point	70259096	1272884499	en/70259096.json	sitelink of Q111949737: list item Q111949737, a list of Q24698 (P360); the list names no country | sitelink of Q111949737: list item Q111949737, a list of Q24746 (P360); the list names no country	stored	
+PHL	subdivision-list	en	List of presidents of the Philippines by province	7821268	1334450767	en/7821268.json	sitelink of Q17071268: list item Q17071268, a list of Q24746 (P360); the list names no country	reused	
+PHL	subdivision-list	en	List of province nicknames in the Philippines	67252658	1254451556	en/67252658.json	sitelink of Q106493015: list item Q106493015, a list of Q24746 (P360)	reused	
 PHL	subdivision-list	en	Municipalities of the Philippines	248694	1383806303	en/248694.json	linked from en:Philippines	stored	
-PHL	subdivision-list	en	Provinces of the Philippines	165100	1388390199	en/165100.json	linked from en:Philippines	stored	cited
+PHL	subdivision-list	en	Provinces of the Philippines	165100	1391581788	en/165100.json	sitelink of Q24746: Q24746, the P31 type of PHL's regions, names Q928 (P17/P1001) | linked from en:Philippines	stored	cited
 PHL	subdivision-list	en	Regions of the Philippines	216786	1389773853	en/216786.json	sitelink of Q24698: Q24698, the P31 type of PHL's regions, names Q928 (P17/P1001) | linked from en:Philippines	stored	cited
-PHL	subdivision-list	tl	Mga rehiyon ng Pilipinas	3147	2242463	tl/3147.json	sitelink of Q24698: Q24698, the P31 type of PHL's regions, names Q928 (P17/P1001)	stored	
+PHL	subdivision-list	tl	Mga lalawigan ng Pilipinas	1219	2157987	tl/1219.json	sitelink of Q24746: Q24746, the P31 type of PHL's regions, names Q928 (P17/P1001)	stored	
+PHL	subdivision-list	tl	Mga rehiyon ng Pilipinas	3147	2245962	tl/3147.json	sitelink of Q24698: Q24698, the P31 type of PHL's regions, names Q928 (P17/P1001)	stored	
 PLW	subdivision-list	en	States of Palau	689463	1329613435	en/689463.json	sitelink of Q1044181: Q1044181, the P31 type of PLW's regions, names Q695 (P17/P1001)	stored	cited
 PNG	subdivision-list	en	Administrative divisions of Papua New Guinea	12338938	1328138379	en/12338938.json	sitelink of Q3098609: Q3098609, the P31 type of PNG's regions, names Q691 (P17/P1001)	stored	
 PNG	subdivision-list	en	Districts of Papua New Guinea	11998142	1290459922	en/11998142.json	linked from en:Papua New Guinea	stored	
@@ -10772,23 +10909,28 @@ VIR	subdivision-list	en	List of United States Virgin Islands Senators	1563495	12
 VIR	subdivision-list	en	List of governors of the United States Virgin Islands	252759	1389366297	en/252759.json	linked from en:United States Virgin Islands	stored	
 VIR	subdivision-list	en	List of minor islands of the United States Virgin Islands	2162927	1378477059	en/2162927.json	linked from en:United States Virgin Islands	stored	
 VIR	subdivision-list	en	List of people from the United States Virgin Islands	5844214	1385956298	en/5844214.json	linked from en:United States Virgin Islands	stored	
-VNM	subdivision-list	en	List of cities in Vietnam	379347	1390432836	en/379347.json	sitelink of Q1381899: Q1381899, the P31 type of VNM's regions, names Q881 (P17/P1001)	stored	cited
-VNM	subdivision-list	en	Municipalities of Vietnam	379347	1390432836	en/379347.json	linked from en:Vietnam; redirects to `List of cities in Vietnam`	stored	cited
-VNM	subdivision-list	en	Provinces of Vietnam	407616	1390546620	en/407616.json	sitelink of Q2824648: Q2824648, the P31 type of VNM's regions, names Q881 (P17/P1001) | linked from en:Vietnam; redirects to `Cities and provinces of Vietnam`	stored	
-VNM	subdivision-list	en	Regions of Vietnam	14228103	1388387012	en/14228103.json	linked from en:Vietnam; redirects to `List of regions of Vietnam`	stored	
+VNM	subdivision-list	en	First-level subdivisions of Vietnam	407616	1392191757	en/407616.json	sitelink of Q109429530: Q109429530, the P31 type of VNM's regions, names Q881 (P17/P1001)	stored	
+VNM	subdivision-list	en	List of cities in Vietnam	379347	1392192258	en/379347.json	sitelink of Q1381899: Q1381899, the P31 type of VNM's regions, names Q881 (P17/P1001)	stored	cited
+VNM	subdivision-list	en	Municipalities of Vietnam	379347	1392192258	en/379347.json	linked from en:Vietnam; redirects to `List of cities in Vietnam`	stored	cited
+VNM	subdivision-list	en	Provinces of Vietnam	407616	1392191757	en/407616.json	sitelink of Q2824648: Q2824648, the P31 type of VNM's regions, names Q881 (P17/P1001) | linked from en:Vietnam; redirects to `First-level subdivisions of Vietnam`	stored	
+VNM	subdivision-list	en	Regions of Vietnam	14228103	1392622487	en/14228103.json	linked from en:Vietnam; redirects to `List of regions of Vietnam`	stored	
 VNM	subdivision-list	vi	Thành phố (Việt Nam)	83560	75704825	vi/83560.json	sitelink of Q514331: list item Q514331, a list of Q1381899 (P360)	stored	
-VNM	subdivision-list	vi	Thành phố trực thuộc trung ương (Việt Nam)	49882	75862115	vi/49882.json	sitelink of Q1381899: Q1381899, the P31 type of VNM's regions, names Q881 (P17/P1001)	stored	
+VNM	subdivision-list	vi	Thành phố trực thuộc trung ương (Việt Nam)	49882	75908999	vi/49882.json	sitelink of Q1381899: Q1381899, the P31 type of VNM's regions, names Q881 (P17/P1001)	stored	
 VNM	subdivision-list	vi	Tỉnh (Việt Nam)	3350346	75723068	vi/3350346.json	sitelink of Q2824648: Q2824648, the P31 type of VNM's regions, names Q881 (P17/P1001)	stored	
+VNM	subdivision-list	vi	Đơn vị hành chính cấp tỉnh (Việt Nam)	4047	75732571	vi/4047.json	sitelink of Q109429530: Q109429530, the P31 type of VNM's regions, names Q881 (P17/P1001)	stored	
 VUT	subdivision-list	bi	List blong provens blong Vanuatu	2647	41676	bi/2647.json	sitelink of Q847299: Q847299, the P31 type of VUT's regions, names Q686 (P17/P1001)	stored	
 VUT	subdivision-list	en	Provinces of Vanuatu	606333	1299867350	en/606333.json	sitelink of Q847299: Q847299, the P31 type of VUT's regions, names Q686 (P17/P1001)	stored	
 WSM	subdivision-list	en	Districts of Samoa	3622167	1335844325	en/3622167.json	sitelink of Q1070167: Q1070167, the P31 type of WSM's regions, names Q683 (P17/P1001) | linked from en:Samoa	stored	cited
 YEM	subdivision-list	ar	محافظات اليمن	446102	74209550	ar/446102.json	sitelink of Q331130: Q331130, the P31 type of YEM's regions, names Q805 (P17/P1001)	stored	
 YEM	subdivision-list	en	Districts of Yemen	14274114	1298561532	en/14274114.json	linked from en:Yemen; redirects to `List of districts of Yemen`	stored	
 YEM	subdivision-list	en	Governorates of Yemen	690277	1379837294	en/690277.json	sitelink of Q331130: Q331130, the P31 type of YEM's regions, names Q805 (P17/P1001) | linked from en:Yemen	stored	cited
+ZAF	subdivision-list	en	District municipality (South Africa)	4762560	1319834803	en/4762560.json	sitelink of Q1589568: Q1589568, the P31 type of ZAF's regions, names Q258 (P17/P1001)	reused	cited
 ZAF	subdivision-list	en	Districts of South Africa	4762560	1319834803	en/4762560.json	linked from en:South Africa	stored	cited
+ZAF	subdivision-list	en	Metropolitan municipality (South Africa)	3723971	1367212848	en/3723971.json	sitelink of Q1530824: Q1530824, the P31 type of ZAF's regions, names Q258 (P17/P1001)	stored	
 ZAF	subdivision-list	en	Provinces of South Africa	53215	1365166680	en/53215.json	sitelink of Q191093: Q191093, the P31 type of ZAF's regions, names Q258 (P17/P1001) | linked from en:South Africa	stored	cited
 ZAF	subdivision-list	xh	Uluhlu lweendawo eMzantsi Afrika	1061	25444	xh/1061.json	sitelink of Q191093: Q191093, the P31 type of ZAF's regions, names Q258 (P17/P1001)	stored	
 ZAF	subdivision-list	zu	Izifundazwe zaseNingizimu Afrika	1865	132787	zu/1865.json	sitelink of Q191093: Q191093, the P31 type of ZAF's regions, names Q258 (P17/P1001)	stored	
+ZAF	subdivision-list	zu	Umasipalakazi (iNingizimu Afrika)	34400	124790	zu/34400.json	sitelink of Q1530824: Q1530824, the P31 type of ZAF's regions, names Q258 (P17/P1001)	stored	
 ZMB	subdivision-list	en	List of Zambian provinces by Human Development Index	59329288	1322046644	en/59329288.json	sitelink of Q59583327: list item Q59583327, a list of Q15313730 (P360)	stored	
 ZMB	subdivision-list	en	Provinces of Zambia	666268	1352041990	en/666268.json	sitelink of Q15313730: Q15313730, the P31 type of ZMB's regions, names Q953 (P17/P1001)	stored	cited
 ZWE	subdivision-list	en	Administrative divisions of Zimbabwe	25544302	1383558167	en/25544302.json	linked from en:Zimbabwe; redirects to `Subdivisions of Zimbabwe`	stored	

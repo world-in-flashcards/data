@@ -494,7 +494,7 @@ UA-65	reader	en	Henichesk	5516211	1376085670	en/5516211.json	subject codes, seat
 VEN GUY	reader	en	Tumeremo	59833681	1377130574	en/59833681.json	subject codes, seats in law and working seats, names	stored		cited
 VEN GUY	reader	en	Ankoko Island	4322752	1360726272	en/4322752.json	subject codes, seats in law and working seats, names	stored		
 CHN TWN	reader	zh	省级行政区	221628	94839034	zh/221628.json	subject codes, seats in law and working seats, names	stored	中华人民共和国省级行政区	
-UA-40 RUS	reader	ru	Герб Севастополя	1331590	152995530	ru/1331590.json	which flag and arms the claimant unit uses now	stored		
+UA-40 RUS	reader	ru	Герб Севастополя	1331590	152995530	ru/1331590.json	which flag and arms the claimant unit uses now	stored		cited
 UA-40 RUS	reader	ru	Флаг Севастополя	2117395	151703047	ru/2117395.json	which flag and arms the claimant unit uses now	stored		
 UA-14 RUS	reader	ru	Герб Донецкой Народной Республики	5187540	146590634	ru/5187540.json	which flag and arms the claimant unit uses now	stored		cited
 UA-14 RUS	reader	ru	Флаг Донецкой Народной Республики	5027749	154865075	ru/5027749.json	which flag and arms the claimant unit uses now	stored		cited
@@ -656,7 +656,7 @@ XNI	reader	en	Null Island	40678171	1383317012	en/40678171.json	Null Island easte
 	reader	en	Austral Islands	1377568	1371591262	en/1377568.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		
 	reader	en	Autonomous city	2064777	1320502072	en/2064777.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		
 	reader	en	Ballasalla	2340159	1373325737	en/2340159.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		cited
-	reader	en	Ballaugh	3960666	1350599881	en/3960666.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		
+	reader	en	Ballaugh	3960666	1350599881	en/3960666.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		cited
 	reader	en	Bambous	8951031	1378927981	en/8951031.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		
 	reader	en	Barrios of Puerto Rico	33926923	1379040039	en/33926923.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored	Barrio-pueblo	
 	reader	en	Bender	443329	1319860850	en/443329.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		
@@ -678,7 +678,7 @@ XNI	reader	en	Null Island	40678171	1383317012	en/40678171.json	Null Island easte
 	reader	en	Janabiyah	36832544	1379128922	en/36832544.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		cited
 	reader	en	Kirk Michael	3509426	1371972764	en/3509426.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		
 	reader	en	Laxey	398637	1379573102	en/398637.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		cited
-	reader	en	Marquesas Islands	149585	1381056383	en/149585.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		
+	reader	en	Marquesas Islands	149585	1381056383	en/149585.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		cited
 	reader	en	Mongami	57876058	1330945412	en/57876058.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		
 	reader	en	Morphou	127969	1380727686	en/127969.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		cited
 	reader	en	Muhafazah	1573571	1302828913	en/1573571.json	a page a #why cell links bare; stored 2026-11-22 so its source link names a revision	stored		
@@ -3832,7 +3832,7 @@ ISO4217:NZD	reader	en	Cook Islands dollar	3490434	1392762917	en/3490434.json	a l
 	reader	enwiktionary	仙	10602	96031999	enwiktionary/10602@96031999.json	cited in the tables	stored		cited
 	reader	enwiktionary	分	11562	96316070	enwiktionary/11562@96316070.json	cited in the tables	stored		cited
 	reader	enwiktionary	ອັດ	1178558	95630228	enwiktionary/1178558@95630228.json	cited in the tables	stored		cited
-	reader	enwiktionary	مليم	13574170	95644135	enwiktionary/13574170@95644135.json	cited in the tables	stored		cited
+	reader	enwiktionary	مليم	13574170	95644135	enwiktionary/13574170@95644135.json	cited in the tables	stored		
 	reader	enwiktionary	լումա	1412850	92402922	enwiktionary/1412850@92402922.json	cited in the tables	stored		cited
 	reader	enwiktionary	chon	1492297	95715391	enwiktionary/1492297@95715391.json	cited in the tables	stored		cited
 	reader	enwiktionary	თეთრი	1563800	87845964	enwiktionary/1563800@87845964.json	cited in the tables	stored		cited
@@ -3846,7 +3846,7 @@ ISO4217:NZD	reader	en	Cook Islands dollar	3490434	1392762917	en/3490434.json	a l
 	reader	enwiktionary	santim	268119	92087382	enwiktionary/268119@92087382.json	cited in the tables	stored		cited
 	reader	enwiktionary	角	26826	96217238	enwiktionary/26826@96217238.json	cited in the tables	stored		cited
 	reader	enwiktionary	pesewa	271218	87920013	enwiktionary/271218@87920013.json	cited in the tables	stored		cited
-	reader	enwiktionary	eyrir	290175	96128013	enwiktionary/290175@96128013.json	cited in the tables	stored		cited
+	reader	enwiktionary	eyrir	290175	96128013	enwiktionary/290175@96128013.json	cited in the tables	stored		
 	reader	enwiktionary	цент	2949416	96501747	enwiktionary/2949416@96501747.json	cited in the tables	stored		cited
 	reader	enwiktionary	baisa	296253	90962551	enwiktionary/296253@90962551.json	cited in the tables	stored		cited
 	reader	enwiktionary	iraimbilanja	3316389	87856282	enwiktionary/3316389@87856282.json	cited in the tables	stored		cited
@@ -3870,7 +3870,7 @@ ISO4217:NZD	reader	en	Cook Islands dollar	3490434	1392762917	en/3490434.json	a l
 	reader	enwiktionary	копейка	66738	96477538	enwiktionary/66738@96477538.json	cited in the tables	stored		cited
 	reader	enwiktionary	thebe	681257	91707798	enwiktionary/681257@91707798.json	cited in the tables	stored		cited
 	reader	enwiktionary	pya	681268	93558821	enwiktionary/681268@93558821.json	cited in the tables	stored		cited
-	reader	enwiktionary	paisa	681270	96081057	enwiktionary/681270@96081057.json	cited in the tables	stored		cited
+	reader	enwiktionary	paisa	681270	96081057	enwiktionary/681270@96081057.json	cited in the tables	stored		
 	reader	enwiktionary	grosz	681279	95538690	enwiktionary/681279@95538690.json	cited in the tables	stored		cited
 	reader	enwiktionary	qindarkë	681285	84865227	enwiktionary/681285@84865227.json	cited in the tables	stored		cited
 	reader	enwiktionary	qəpik	7678156	93612911	enwiktionary/7678156@93612911.json	cited in the tables	stored		cited
@@ -3879,3 +3879,1351 @@ ISO4217:NZD	reader	en	Cook Islands dollar	3490434	1392762917	en/3490434.json	a l
 	reader	enwiktionary	هللة	8299936	96440392	enwiktionary/8299936@96440392.json	cited in the tables	stored		cited
 	reader	enwiktionary	тыйын	8915631	87924046	enwiktionary/8915631@87924046.json	cited in the tables	stored		cited
 	reader	enwiktionary	øre	93384	93605944	enwiktionary/93384@93605944.json	cited in the tables	stored		cited
+Q97	reader	en	Atlantic Ocean	698	1391477089	en/698.json	the water's own article, read for the physical features table	stored		
+Q1239	reader	en	Indian Ocean	14580	1392529414	en/14580.json	the water's own article, read for the physical features table	stored		
+Q165100	reader	en	Mozambique Channel	20356	1392068534	en/20356.json	the water's own article, read for the physical features table	stored		
+Q98	reader	en	Pacific Ocean	23070	1392429048	en/23070.json	the water's own article, read for the physical features table	stored		
+Q36124	reader	en	Strait of Gibraltar	28181	1383392881	en/28181.json	the water's own article, read for the physical features table	stored		
+Q171846	reader	en	Bass Strait	65928	1388024204	en/65928.json	the water's own article, read for the physical features table	stored		
+Q181857	reader	en	Bay of Fundy	66769	1391415276	en/66769.json	the water's own article, read for the physical features table	stored		
+Q33254	reader	en	Tasman Sea	66979	1366773763	en/66979.json	the water's own article, read for the physical features table	stored		
+Q132811	reader	en	Gulf of California	145078	1391415818	en/145078.json	the water's own article, read for the physical features table	stored		
+Q35827	reader	en	Río de la Plata	193526	1392383005	en/193526.json	the water's own article, read for the physical features table	stored		
+Q186733	reader	en	Great Australian Bight	241323	1366016405	en/241323.json	the water's own article, read for the physical features table	stored		
+Q82931	reader	en	Coral Sea	309666	1392633257	en/309666.json	the water's own article, read for the physical features table	stored		
+Q49364	reader	en	Java Sea	467143	1387899691	en/467143.json	the water's own article, read for the physical features table	stored		
+Q131418	reader	en	Timor Sea	623077	1387958091	en/623077.json	the water's own article, read for the physical features table	stored		
+Q193465	reader	en	Savu Sea	666384	1387433965	en/666384.json	the water's own article, read for the physical features table	stored		
+Q171510	reader	en	Banda Sea	802202	1388314073	en/802202.json	the water's own article, read for the physical features table	stored		
+Q199436	reader	en	Bismarck Sea	911812	1388420532	en/911812.json	the water's own article, read for the physical features table	stored		
+Q128880	reader	en	Arafura Sea	1824158	1365860937	en/1824158.json	the water's own article, read for the physical features table	stored		
+Q199479	reader	en	Solomon Sea	2230766	1366769391	en/2230766.json	the water's own article, read for the physical features table	stored		
+Q150370	reader	en	Flores Sea	2545561	1365993606	en/2545561.json	the water's own article, read for the physical features table	stored		
+Q210855	reader	en	Seram Sea	3859509	1384813756	en/3859509.json	the water's own article, read for the physical features table	stored		
+Q277014	reader	en	Bali Sea	12677709	1387845008	en/12677709.json	the water's own article, read for the physical features table	stored		
+Q788	reader	en	Arctic Ocean	18951556	1387042655	en/18951556.json	the water's own article, read for the physical features table	stored		
+Q7354	reader	en	Southern Ocean	20611428	1393257888	en/20611428.json	the water's own article, read for the physical features table	stored		
+Q641148	reader	en	Gulf of Boni	24367294	1366018380	en/24367294.json	the water's own article, read for the physical features table	stored		
+Q34575	reader	en	Aegean Sea	842	1391502274	en/842.json	the water's own article, read for the physical features table	stored		
+Q1247	reader	en	Caribbean Sea	7822	1392445255	en/7822.json	the water's own article, read for the physical features table	stored		
+Q79948	reader	en	Gulf of Oman	12896	1388719026	en/12896.json	the water's own article, read for the physical features table	stored		
+Q34675	reader	en	Persian Gulf	24761	1390426223	en/24761.json	the water's own article, read for the physical features table	stored		
+Q23406	reader	en	Red Sea	26191	1391718777	en/26191.json	the water's own article, read for the physical features table	stored		
+Q35367	reader	en	Sea of Marmara	28863	1392273689	en/28863.json	the water's own article, read for the physical features table	stored		
+Q38882	reader	en	Tyrrhenian Sea	31549	1390252630	en/31549.json	the water's own article, read for the physical features table	stored		
+Q37495	reader	en	Ionian Sea	44736	1384663978	en/44736.json	the water's own article, read for the physical features table	stored		
+Q44725	reader	en	Bering Sea	58055	1390641521	en/58055.json	the water's own article, read for the physical features table	stored		
+Q207702	reader	en	Hudson Strait	58645	1374736347	en/58645.json	the water's own article, read for the physical features table	stored		
+Q41837	reader	en	Gulf of Aden	58716	1390088324	en/58716.json	the water's own article, read for the physical features table	stored		
+Q168277	reader	en	Gulf of Suez	267002	1381732565	en/267002.json	the water's own article, read for the physical features table	stored		
+Q81611	reader	en	Gulf of Aqaba	276806	1382446332	en/276806.json	the water's own article, read for the physical features table	stored		
+Q188203	reader	en	Bristol Channel	313697	1392291609	en/313697.json	the water's own article, read for the physical features table	stored		
+Q131274	reader	en	Beaufort Sea	492071	1390219434	en/492071.json	the water's own article, read for the physical features table	stored		
+Q37040	reader	en	Baffin Bay	510352	1371362930	en/510352.json	the water's own article, read for the physical features table	stored		
+Q189262	reader	en	Davis Strait	610358	1392841753	en/610358.json	the water's own article, read for the physical features table	stored		
+Q184189	reader	en	Labrador Sea	610367	1388503248	en/610367.json	the water's own article, read for the physical features table	stored		
+Q159252	reader	en	Chukchi Sea	625435	1390411543	en/625435.json	the water's own article, read for the physical features table	stored		
+Q180531	reader	en	Gulf of Alaska	802251	1390415986	en/802251.json	the water's own article, read for the physical features table	stored		
+Q199408	reader	en	Alboran Sea	1548691	1383390633	en/1548691.json	the water's own article, read for the physical features table	stored		
+Q243125	reader	en	Lincoln Sea	2320489	1366288425	en/2320489.json	the water's own article, read for the physical features table	stored		
+Q41735	reader	en	Irish Sea	23248420	1381881255	en/23248420.json	the water's own article, read for the physical features table	stored		
+Q13924	reader	en	Adriatic Sea	23275478	1392285542	en/23275478.json	the water's own article, read for the physical features table	stored		
+Q5762423	reader	en	Inner Seas off the West Coast of Scotland	25490254	1081595490	en/25490254.json	the water's own article, read for the physical features table	stored		
+Q58705	reader	en	Arabian Sea	2747	1390639854	en/2747.json	the water's own article, read for the physical features table	stored		
+Q545	reader	en	Baltic Sea	3335	1390592353	en/3335.json	the water's own article, read for the physical features table	stored		
+Q14686	reader	en	Gulf of Finland	12098	1391687442	en/12098.json	the water's own article, read for the physical features table	stored		
+Q38684	reader	en	Bay of Bengal	47892	1387846019	en/47892.json	the water's own article, read for the physical features table	stored		
+Q37960	reader	en	Yellow Sea	50820	1390432645	en/50820.json	the water's own article, read for the physical features table	stored		
+Q48359	reader	en	Strait of Malacca	59570	1387692086	en/59570.json	the water's own article, read for the physical features table	stored		
+Q169523	reader	en	Gulf of St. Lawrence	70583	1388285591	en/70583.json	the water's own article, read for the physical features table	stored		
+Q37660	reader	en	South China Sea	74209	1389437666	en/74209.json	the water's own article, read for the physical features table	stored		
+Q44133	reader	en	White Sea	81564	1391596666	en/81564.json	the water's own article, read for the physical features table	stored		
+Q45341	reader	en	East China Sea	181381	1392984785	en/181381.json	the water's own article, read for the physical features table	stored		
+Q122574	reader	en	Gulf of Bothnia	187810	1381924115	en/187810.json	the water's own article, read for the physical features table	stored		
+Q131217	reader	en	Gulf of Thailand	198107	1389578473	en/198107.json	the water's own article, read for the physical features table	stored		
+Q159183	reader	en	Philippine Sea	246324	1391220912	en/246324.json	the water's own article, read for the physical features table	stored		
+Q160194	reader	en	Sulu Sea	253897	1380379456	en/253897.json	the water's own article, read for the physical features table	stored		
+Q231312	reader	en	Seto Inland Sea	335761	1384416569	en/335761.json	the water's own article, read for the physical features table	stored		
+Q19270	reader	en	Celebes Sea	471403	1390641847	en/471403.json	the water's own article, read for the physical features table	stored		
+Q194477	reader	en	Makassar Strait	553895	1367291756	en/553895.json	the water's own article, read for the physical features table	stored		
+Q174731	reader	en	Gulf of Riga	621581	1381005729	en/621581.json	the water's own article, read for the physical features table	stored		
+Q163434	reader	en	East Siberian Sea	625357	1390644198	en/625357.json	the water's own article, read for the physical features table	stored		
+Q212083	reader	en	Halmahera Sea	1442606	1366022452	en/1442606.json	the water's own article, read for the physical features table	stored		
+Q205655	reader	en	Singapore Strait	1610199	1389369878	en/1610199.json	the water's own article, read for the physical features table	stored		
+Q185291	reader	en	Molucca Sea	2545731	1375333322	en/2545731.json	the water's own article, read for the physical features table	stored		
+Q1507546	reader	en	Gulf of Tomini	2569228	1377697747	en/2569228.json	the water's own article, read for the physical features table	stored		
+Q12630	reader	en	Gulf of Mexico	21076367	1391277871	en/21076367.json	the water's own article, read for the physical features table	stored		
+Q5138334	reader	en	Coastal Waters of Southeast Alaska and British Columbia	25625465	1370145776	en/25625465.json	the water's own article, read for the physical features table	stored		
+Q166	reader	en	Black Sea	3386	1392946356	en/3386.json	the water's own article, read for the physical features table	stored		
+Q34640	reader	en	English Channel	9230	1392700761	en/9230.json	the water's own article, read for the physical features table	stored		
+Q131716	reader	en	Kattegat	16712	1380574079	en/16712.json	the water's own article, read for the physical features table	stored		
+Q33629	reader	en	Kara Sea	16898	1392356819	en/16898.json	the water's own article, read for the physical features table	stored		
+Q4918	reader	en	Mediterranean Sea	19006	1392745978	en/19006.json	the water's own article, read for the physical features table	stored		
+Q1693	reader	en	North Sea	21179	1392634372	en/21179.json	the water's own article, read for the physical features table	stored		
+Q81136	reader	en	Northwest Passage	21215	1390424621	en/21215.json	the water's own article, read for the physical features table	stored		
+Q47545	reader	en	Norwegian Sea	21281	1386812767	en/21281.json	the water's own article, read for the physical features table	stored		
+Q41430	reader	en	Gulf of Guinea	42548	1390645170	en/42548.json	the water's own article, read for the physical features table	stored		
+Q45823	reader	en	Barents Sea	44060	1390377397	en/44060.json	the water's own article, read for the physical features table	stored		
+Q41573	reader	en	Bay of Biscay	49609	1385747540	en/49609.json	the water's own article, read for the physical features table	stored		
+Q47632	reader	en	Andaman Sea	50808	1391297676	en/50808.json	the water's own article, read for the physical features table	stored		
+Q41602	reader	en	Sea of Okhotsk	57927	1388239304	en/57927.json	the water's own article, read for the physical features table	stored		
+Q3040	reader	en	Hudson Bay	58635	1392736788	en/58635.json	the water's own article, read for the physical features table	stored		
+Q27092	reader	en	Sea of Japan	59122	1393101891	en/59122.json	the water's own article, read for the physical features table	stored		
+Q35000	reader	en	Sea of Azov	78019	1392946350	en/78019.json	the water's own article, read for the physical features table	stored		
+Q1695	reader	en	Skagerrak	191727	1380776535	en/191727.json	the water's own article, read for the physical features table	stored		
+Q173343	reader	en	Weddell Sea	242660	1373098102	en/242660.json	the water's own article, read for the physical features table	stored		
+Q7988	reader	en	Laptev Sea	439183	1390651156	en/439183.json	the water's own article, read for the physical features table	stored		
+Q81499	reader	en	Celtic Sea	623479	1389732581	en/623479.json	the water's own article, read for the physical features table	stored		
+Q42820	reader	en	Ligurian Sea	1226281	1392963171	en/1226281.json	the water's own article, read for the physical features table	stored		
+Q132868	reader	en	Greenland Sea	1691995	1389248444	en/1691995.json	the water's own article, read for the physical features table	stored		
+Q544914	reader	en	Laccadive Sea	1949409	1392633974	en/1949409.json	the water's own article, read for the physical features table	stored		
+Q200712	reader	en	Balearic Sea	2545654	1365870666	en/2545654.json	the water's own article, read for the physical features table	stored		
+Q5484	reader	en	Caspian Sea	19653787	1392561830	en/19653787.json	the water's own article, read for the physical features table	stored		
+Q223810	reader	en	James Bay	58642	1392576292	en/58642.json	the water's own article, read for the physical features table	stored		
+Q216868	reader	en	Chesapeake Bay	59473	1391437917	en/59473.json	the water's own article, read for the physical features table	stored		
+Q127031	reader	en	Taiwan Strait	91052	1392551246	en/91052.json	the water's own article, read for the physical features table	stored		
+Q908741	reader	en	Luzon Strait	177221	1388300558	en/177221.json	the water's own article, read for the physical features table	stored		
+Q212428	reader	en	Gulf of Tonkin	229373	1381164241	en/229373.json	the water's own article, read for the physical features table	stored		
+Q143650	reader	en	Drake Passage	330453	1386060890	en/330453.json	the water's own article, read for the physical features table	stored		
+Q1129590	reader	en	Cook Inlet	413559	1391201089	en/413559.json	the water's own article, read for the physical features table	stored		
+Q232912	reader	en	Straits of Florida	461620	1380273682	en/461620.json	the water's own article, read for the physical features table	stored		
+Q72154	reader	en	Amundsen Sea	546592	1390831858	en/546592.json	the water's own article, read for the physical features table	stored		
+Q180844	reader	en	Gulf of Carpentaria	608685	1385993867	en/608685.json	the water's own article, read for the physical features table	stored		
+Q795608	reader	en	Gulf of Honduras	658055	1376697421	en/658055.json	the water's own article, read for the physical features table	stored		
+Q876470	reader	en	Gulf of Maine	714653	1372884670	en/714653.json	the water's own article, read for the physical features table	stored		
+Q61304	reader	en	Bay of Campeche	912692	1379197851	en/912692.json	the water's own article, read for the physical features table	stored		
+Q917872	reader	en	Bristol Bay	988623	1389180690	en/988623.json	the water's own article, read for the physical features table	stored		
+Q210118	reader	en	Gulf of Lion	1026832	1369380184	en/1026832.json	the water's own article, read for the physical features table	stored		
+Q622811	reader	en	Gulf of Mannar	1057612	1388006509	en/1057612.json	the water's own article, read for the physical features table	stored		
+Q844917	reader	en	Gulf of Kutch	1059019	1381880475	en/1059019.json	the water's own article, read for the physical features table	stored		
+Q204703	reader	en	Scotia Sea	1453459	1389707666	en/1453459.json	the water's own article, read for the physical features table	stored		
+Q183455	reader	en	Bellingshausen Sea	1922975	1376039898	en/1922975.json	the water's own article, read for the physical features table	stored		
+Q645012	reader	en	Gulf of Panama	2457530	1370080434	en/2457530.json	the water's own article, read for the physical features table	stored		
+Q639399	reader	en	Shelikhov Gulf	8312042	1366627775	en/8312042.json	the water's own article, read for the physical features table	stored		
+Q1536292	reader	en	San Jorge Gulf	13510872	1366623468	en/13510872.json	the water's own article, read for the physical features table	stored		
+Q2336534	reader	en	Melville Bay	17664851	1366460830	en/17664851.json	the water's own article, read for the physical features table	stored		
+Q181969	reader	en	Bohai Sea	22297726	1391159874	en/22297726.json	the water's own article, read for the physical features table	stored		
+Q140290	reader	en	Bay of Plenty	24102338	1387631524	en/24102338.json	the water's own article, read for the physical features table	stored		
+Q1004067	reader	en	Frobisher Bay	113264	1375331329	en/113264.json	the water's own article, read for the physical features table	stored		
+Q217487	reader	en	Shark Bay	421247	1383418229	en/421247.json	the water's own article, read for the physical features table	stored		
+Q193260	reader	en	Yucatán Channel	586567	1370117378	en/586567.json	the water's own article, read for the physical features table	stored		
+Q1974744	reader	en	Amundsen Gulf	910530	1350338139	en/910530.json	the water's own article, read for the physical features table	stored		
+Q1231779	reader	en	Dixon Entrance	923965	1390643839	en/923965.json	the water's own article, read for the physical features table	stored		
+Q1056751	reader	en	McMurdo Sound	1121600	1386476039	en/1121600.json	the water's own article, read for the physical features table	stored		
+Q281638	reader	en	Getz Ice Shelf	1436484	1372425981	en/1436484.json	the water's own article, read for the physical features table	stored	Wrigley Gulf	
+Q1165951	reader	en	Ungava Bay	1725858	1387495611	en/1725858.json	the water's own article, read for the physical features table	stored		
+Q1135336	reader	en	M'Clure Strait	2066948	1302679580	en/2066948.json	the water's own article, read for the physical features table	stored		
+Q1135227	reader	en	Disko Bay	2356794	1365987925	en/2356794.json	the water's own article, read for the physical features table	stored		
+Q898839	reader	en	Bransfield Strait	2809983	1365910528	en/2809983.json	the water's own article, read for the physical features table	stored		
+Q281737	reader	en	Sulzberger Bay	2818940	1373487762	en/2818940.json	the water's own article, read for the physical features table	stored		
+Q323760	reader	en	Gulf of Gabès	3047972	1385904382	en/3047972.json	the water's own article, read for the physical features table	stored		
+Q938327	reader	en	Cumberland Sound	3136415	1365920221	en/3136415.json	the water's own article, read for the physical features table	stored		
+Q5605258	reader	en	Viscount Melville Sound	3153199	1366779823	en/3153199.json	the water's own article, read for the physical features table	stored		
+Q1753121	reader	en	Vestfjorden	3904198	1366779459	en/3904198.json	the water's own article, read for the physical features table	stored		
+Q2328243	reader	en	Gulf of Corcovado	6921657	1268048642	en/6921657.json	the water's own article, read for the physical features table	stored		
+Q727885	reader	en	Vilkitsky Strait	7352701	1366779656	en/7352701.json	the water's own article, read for the physical features table	stored		
+Q2097444	reader	en	Storfjorden (Svalbard)	15875133	1291862122	en/15875133.json	the water's own article, read for the physical features table	stored		
+Q4275770	reader	en	Mackenzie Bay, Canada	20666818	1366458214	en/20666818.json	the water's own article, read for the physical features table	stored		
+Q281730	reader	en	Stange Sound	29621672	1376613178	en/29621672.json	the water's own article, read for the physical features table	stored	Ronne Entrance	
+Q654010	reader	en	Gulf of Khambhāt	30872788	1376450147	en/30872788.json	the water's own article, read for the physical features table	stored		
+Q1141758	reader	en	Uda Bay	34990264	1366777764	en/34990264.json	the water's own article, read for the physical features table	stored		
+Q1459954	reader	en	San Matías Gulf	35286414	1268048024	en/35286414.json	the water's own article, read for the physical features table	stored		
+Q1036267	reader	en	Uchiura Bay	65795280	1366777757	en/65795280.json	the water's own article, read for the physical features table	stored		
+Q208054	reader	en	La Pérouse Strait	58096	1391627567	en/58096.json	the water's own article, read for the physical features table	stored		
+Q179188	reader	en	Torres Strait	317505	1389481086	en/317505.json	the water's own article, read for the physical features table	stored		
+Q187274	reader	en	Gulf of Sidra	349145	1366780553	en/349145.json	the water's own article, read for the physical features table	stored		
+Q47530	reader	en	Bight of Benin	596197	1382962371	en/596197.json	the water's own article, read for the physical features table	stored		
+Q999031	reader	en	Bight of Biafra	596201	1371295446	en/596201.json	the water's own article, read for the physical features table	stored		
+Q1254743	reader	en	Gulf of Papua	929431	1271152892	en/929431.json	the water's own article, read for the physical features table	stored		
+Q943234	reader	en	Kotzebue Sound	969757	1334833246	en/969757.json	the water's own article, read for the physical features table	stored		
+Q1973692	reader	en	Norton Sound	985798	1384361020	en/985798.json	the water's own article, read for the physical features table	stored		
+Q281808	reader	en	Vincennes Bay	1137253	1241332850	en/1137253.json	the water's own article, read for the physical features table	stored		
+Q193149	reader	en	Sea of Crete	1404590	1351506043	en/1404590.json	the water's own article, read for the physical features table	stored		
+Q509321	reader	en	Davis Sea	1473378	1321242196	en/1473378.json	the water's own article, read for the physical features table	stored		
+Q141727	reader	en	Marguerite Bay	1650244	1366459421	en/1650244.json	the water's own article, read for the physical features table	stored		
+Q845217	reader	en	Foxe Basin	1950381	1337382711	en/1950381.json	the water's own article, read for the physical features table	stored		
+Q1138929	reader	en	Gulf of Guayaquil	2003358	1335302457	en/2003358.json	the water's own article, read for the physical features table	stored		
+Q156116	reader	en	Prydz Bay	2786084	1362423816	en/2786084.json	the water's own article, read for the physical features table	stored		
+Q7230362	reader	en	Porpoise Bay, Antarctica	2788278	1362799267	en/2788278.json	the water's own article, read for the physical features table	stored		
+Q1510928	reader	en	Kane Basin	2794977	1392710871	en/2794977.json	the water's own article, read for the physical features table	stored		
+Q919520	reader	en	Gulf of Boothia	3154499	1366018384	en/3154499.json	the water's own article, read for the physical features table	stored		
+Q1503116	reader	en	Geographe Bay	4000592	1328371471	en/4000592.json	the water's own article, read for the physical features table	stored		
+Q2272405	reader	en	Gulf of Tehuantepec	6399890	1253331026	en/6399890.json	the water's own article, read for the physical features table	stored		
+Q1536356	reader	en	Gulf of Penas	7765141	1287923235	en/7765141.json	the water's own article, read for the physical features table	stored		
+Q2363133	reader	en	Yana Bay	18540916	1385203788	en/18540916.json	the water's own article, read for the physical features table	stored		
+Q2996832	reader	en	Olenyok Gulf	18839113	1345888707	en/18839113.json	the water's own article, read for the physical features table	stored		
+Q52060	reader	en	East Korea Bay	21437112	1255998360	en/21437112.json	the water's own article, read for the physical features table	stored		
+Q49172041	reader	en	Gulf of Masirah	75736345	1256281551	en/75736345.json	the water's own article, read for the physical features table	stored		
+Q35958	reader	en	Bosporus	3705	1392667860	en/3705.json	the water's own article, read for the physical features table	stored		
+Q1062	reader	en	Lake Ontario	17947	1390220929	en/17947.json	the water's own article, read for the physical features table	stored		
+Q1066	reader	en	Lake Superior	17951	1390611751	en/17951.json	the water's own article, read for the physical features table	stored		
+Q164466	reader	en	Ross Sea	161695	1392802420	en/161695.json	the water's own article, read for the physical features table	stored		
+Q52052	reader	en	Korea Strait	314856	1371956661	en/314856.json	the water's own article, read for the physical features table	stored		
+Q1052532	reader	en	Cedar Lake (Manitoba)	449937	1365915466	en/449937.json	the water's own article, read for the physical features table	stored		
+Q169274	reader	en	Sargasso Sea	578585	1392991181	en/578585.json	the water's own article, read for the physical features table	stored		
+Q1047206	reader	en	Lake Kariba	632358	1375435195	en/632358.json	the water's own article, read for the physical features table	stored		
+Q1323629	reader	en	Gulf St Vincent	1251836	1392977572	en/1251836.json	the water's own article, read for the physical features table	stored		
+Q1134899	reader	en	Maputo Bay	1392449	1385899673	en/1392449.json	the water's own article, read for the physical features table	stored		
+Q426453	reader	en	Scoresby Sound	1583284	1390660124	en/1583284.json	the water's own article, read for the physical features table	stored		
+Q1033302	reader	en	Caniapiscau Reservoir	1723127	1377306387	en/1723127.json	the water's own article, read for the physical features table	stored		
+Q1074063	reader	en	Lake Mackay	2405350	1366230451	en/2405350.json	the water's own article, read for the physical features table	stored		
+Q225004	reader	en	Boknafjord	2420330	1365909699	en/2420330.json	the water's own article, read for the physical features table	stored		
+Q156123	reader	en	Lützow-Holm Bay	2801358	1382169793	en/2801358.json	the water's own article, read for the physical features table	stored		
+Q700024	reader	en	Hangzhou Bay	3248880	1385921583	en/3248880.json	the water's own article, read for the physical features table	stored		
+Q138708	reader	en	Gulf of Martaban	4197524	1391423975	en/4197524.json	the water's own article, read for the physical features table	stored		
+Q1132211	reader	en	Nettilling Lake	4489402	1376655934	en/4489402.json	the water's own article, read for the physical features table	stored		
+Q1706655	reader	en	Joseph Bonaparte Gulf	6399664	1366034413	en/6399664.json	the water's own article, read for the physical features table	stored		
+Q2391874	reader	en	Karaginsky Gulf	8311976	1352037173	en/8311976.json	the water's own article, read for the physical features table	stored		
+Q715484	reader	en	Sakhalin Gulf	8337882	1345883466	en/8337882.json	the water's own article, read for the physical features table	stored		
+Q1125601	reader	en	Khyargas Nuur	23479465	1366037679	en/23479465.json	the water's own article, read for the physical features table	stored		
+Q1089891	reader	en	Churchill Lake	23548664	1393143438	en/23548664.json	the water's own article, read for the physical features table	stored		
+Q2656096	reader	en	St Helena Bay	28205143	1376918303	en/28205143.json	the water's own article, read for the physical features table	stored		
+Q10315670	reader	en	Itaipu Lake	45579680	1366033070	en/45579680.json	the water's own article, read for the physical features table	stored		
+Q116685	reader	en	Lake Tana	17928	1372975578	en/17928.json	the water's own article, read for the physical features table	stored		
+Q1169	reader	en	Lake Michigan	17948	1391087139	en/17948.json	the water's own article, read for the physical features table	stored		
+Q126307	reader	en	Lake Van	46772	1380993106	en/46772.json	the water's own article, read for the physical features table	stored		
+Q1383	reader	en	Lake Huron	51056	1393102589	en/51056.json	the water's own article, read for the physical features table	stored		
+Q125309	reader	en	Lake Chad	59314	1391415210	en/59314.json	the water's own article, read for the physical features table	stored		
+Q140712	reader	en	Taihu	301621	1385478938	en/301621.json	the water's own article, read for the physical features table	stored		
+Q125888	reader	en	Lake Albert (Africa)	341943	1391204391	en/341943.json	the water's own article, read for the physical features table	stored		
+Q124978	reader	en	Lake Kyoga	385163	1366228477	en/385163.json	the water's own article, read for the physical features table	stored		
+Q134485	reader	en	Lake Balkhash	498554	1384371640	en/498554.json	the water's own article, read for the physical features table	stored		
+Q125912	reader	en	Lake Kivu	511846	1391436126	en/511846.json	the water's own article, read for the physical features table	stored		
+Q125211	reader	en	Lake Edward	511863	1391204517	en/511863.json	the water's own article, read for the physical features table	stored		
+Q122184	reader	en	Lake Nipigon	1392198	1381628353	en/1392198.json	the water's own article, read for the physical features table	stored		
+Q1134446	reader	en	Reindeer Lake	1577472	1375040026	en/1577472.json	the water's own article, read for the physical features table	stored		
+Q1143935	reader	en	Lake Rukwa	1704237	1366268873	en/1704237.json	the water's own article, read for the physical features table	stored		
+Q1391737	reader	en	Baker Lake (Nunavut)	1828299	1372169365	en/1828299.json	the water's own article, read for the physical features table	stored		
+Q1291135	reader	en	Lake Eyasi	2481698	1366209456	en/2481698.json	the water's own article, read for the physical features table	stored		
+Q1431500	reader	en	Kremenchuk Reservoir	4946265	1366067888	en/4946265.json	the water's own article, read for the physical features table	stored		
+Q1458051	reader	en	Lake Mistassini	5837089	1366232561	en/5837089.json	the water's own article, read for the physical features table	stored		
+Q1315765	reader	en	Lake Vygozero	6068257	1366282712	en/6068257.json	the water's own article, read for the physical features table	stored		
+Q1320568	reader	en	Red Lake (Minnesota)	7357265	1383950748	en/7357265.json	the water's own article, read for the physical features table	stored		
+Q1262967	reader	en	Dubawnt Lake	8949700	1365989194	en/8949700.json	the water's own article, read for the physical features table	stored		
+Q1431535	reader	en	Saratov Reservoir	10797019	1367351013	en/10797019.json	the water's own article, read for the physical features table	stored		
+Q1404973	reader	en	Siling Lake	13245812	1391427583	en/13245812.json	the water's own article, read for the physical features table	stored		
+Q1323267	reader	en	Khar-Us Lake	18210715	1391428671	en/18210715.json	the water's own article, read for the physical features table	stored		
+Q1457581	reader	en	Três Marias Dam	29222959	1362102030	en/29222959.json	the water's own article, read for the physical features table	stored		
+Q15288	reader	en	Lake Ladoga	18189	1385781574	en/18189.json	the water's own article, read for the physical features table	stored		
+Q173862	reader	en	Lake Nicaragua	18653	1387535160	en/18653.json	the water's own article, read for the physical features table	stored		
+Q173596	reader	en	Vänern	32415	1393264586	en/32415.json	the water's own article, read for the physical features table	stored		
+Q166162	reader	en	Lake Onega	374540	1371138533	en/374540.json	the water's own article, read for the physical features table	stored		
+Q1638191	reader	en	Kumpupintil Lake	576615	1366336633	en/576615.json	the water's own article, read for the physical features table	stored		
+Q1640519	reader	en	Lake Tharthar	810198	1383629994	en/810198.json	the water's own article, read for the physical features table	stored		
+Q163855	reader	en	Lake Torrens	994437	1366281410	en/994437.json	the water's own article, read for the physical features table	stored		
+Q1465138	reader	en	Lake Barlee	1650314	1366332956	en/1650314.json	the water's own article, read for the physical features table	stored		
+Q1534419	reader	en	Lake Claire (Alberta)	1888729	1373045179	en/1888729.json	the water's own article, read for the physical features table	stored		
+Q1520895	reader	en	Lake Chany	2521537	1391422203	en/2521537.json	the water's own article, read for the physical features table	stored		
+Q1542594	reader	en	Novosibirsk Reservoir	3707598	1364652433	en/3707598.json	the water's own article, read for the physical features table	stored		
+Q1539726	reader	en	Smallwood Reservoir	4646195	1387825989	en/4646195.json	the water's own article, read for the physical features table	stored		
+Q1540436	reader	en	Kakhovka Reservoir	5201552	1381683133	en/5201552.json	the water's own article, read for the physical features table	stored		
+Q1458409	reader	en	Lake Pyaozero	6068987	1366267480	en/6068987.json	the water's own article, read for the physical features table	stored		
+Q1533897	reader	en	Gods Lake	6698768	1380256207	en/6698768.json	the water's own article, read for the physical features table	stored		
+Q1699973	reader	en	Clearwater Lakes	6779215	1388737857	en/6779215.json	the water's own article, read for the physical features table	stored		
+Q1496993	reader	en	Lake Bienville	7140146	1373466260	en/7140146.json	the water's own article, read for the physical features table	stored		
+Q1640500	reader	en	Wollaston Lake	7485017	1392554613	en/7485017.json	the water's own article, read for the physical features table	stored		
+Q1540136	reader	en	Gouin Reservoir	9003988	1366015510	en/9003988.json	the water's own article, read for the physical features table	stored		
+Q1514307	reader	en	Nueltin Lake	14876935	1366593871	en/14876935.json	the water's own article, read for the physical features table	stored		
+Q1494524	reader	en	Garry Lake	16208634	1391012082	en/16208634.json	the water's own article, read for the physical features table	stored		
+Q1500709	reader	en	Volgograd Reservoir	20509316	1366779960	en/20509316.json	the water's own article, read for the physical features table	stored		
+Q1516443	reader	en	Lac La Martre	21409528	1366069562	en/21409528.json	the water's own article, read for the physical features table	stored		
+Q1546823	reader	en	Napaktulik Lake	30695459	1366464114	en/30695459.json	the water's own article, read for the physical features table	stored		
+Q1606564	reader	en	Wholdaia Lake	30709096	1372281583	en/30709096.json	the water's own article, read for the physical features table	stored		
+Q183360	reader	en	Lake Toba	18318	1391427350	en/18318.json	the water's own article, read for the physical features table	stored		
+Q184492	reader	en	Mälaren	19066	1366463629	en/19066.json	the water's own article, read for the physical features table	stored		
+Q178741	reader	en	Great Salt Lake	52259	1391054897	en/52259.json	the water's own article, read for the physical features table	stored		
+Q192770	reader	en	Saimaa	268037	1383245724	en/268037.json	the water's own article, read for the physical features table	stored		
+Q199938	reader	en	Tonle Sap	287928	1392660966	en/287928.json	the water's own article, read for the physical features table	stored		
+Q182796	reader	en	Lake Nasser	336981	1389472682	en/336981.json	the water's own article, read for the physical features table	stored		
+Q1801077	reader	en	Lake Sakakawea	355876	1374108266	en/355876.json	the water's own article, read for the physical features table	stored		
+Q19253	reader	en	Lake Peipus	383793	1377409757	en/383793.json	the water's own article, read for the physical features table	stored		
+Q202905	reader	en	Lake Okeechobee	458462	1383498151	en/458462.json	the water's own article, read for the physical features table	stored		
+Q182719	reader	en	Lake Turkana	498321	1388522450	en/498321.json	the water's own article, read for the physical features table	stored		
+Q201294	reader	en	Qinghai Lake	527729	1391210049	en/527729.json	the water's own article, read for the physical features table	stored		
+Q181932	reader	en	Lake Sevan	792215	1391418593	en/792215.json	the water's own article, read for the physical features table	stored		
+Q199551	reader	en	Lake Urmia	980807	1391418994	en/980807.json	the water's own article, read for the physical features table	stored		
+Q201679	reader	en	Lake Volta	1477772	1383411930	en/1477772.json	the water's own article, read for the physical features table	stored		
+Q192215	reader	en	Lake Khövsgöl	1573608	1392258311	en/1573608.json	the water's own article, read for the physical features table	stored		
+Q1757739	reader	en	Lake Argyle	1618173	1391696098	en/1618173.json	the water's own article, read for the physical features table	stored		
+Q201843	reader	en	Lake Khanka	1809956	1391421044	en/1809956.json	the water's own article, read for the physical features table	stored		
+Q202019	reader	en	Rainy Lake	2394152	1371391667	en/2394152.json	the water's own article, read for the physical features table	stored		
+Q2007652	reader	en	Lake Milh	2604754	1366232404	en/2604754.json	the water's own article, read for the physical features table	stored		
+Q2005708	reader	en	O'Higgins/San Martín Lake	4744503	1392377872	en/4744503.json	the water's own article, read for the physical features table	stored		
+Q179505	reader	en	Island Lake (Manitoba)	6515614	1366032007	en/6515614.json	the water's own article, read for the physical features table	stored		
+Q1888261	reader	en	Yathkyed Lake	15302690	1392339430	en/15302690.json	the water's own article, read for the physical features table	stored		
+Q188195	reader	en	Vättern	23431379	1380360014	en/23431379.json	the water's own article, read for the physical features table	stored		
+Q1888211	reader	en	Southern Indian Lake	38150485	1393180369	en/38150485.json	the water's own article, read for the physical features table	stored		
+Q1786720	reader	en	Krasnoyarsk Reservoir	42438740	1374976375	en/42438740.json	the water's own article, read for the physical features table	stored		
+Q179970	reader	en	Kati Thanda–Lake Eyre	18374	1390158200	en/18374.json	the water's own article, read for the physical features table	stored		
+Q216621	reader	en	Lake Zaysan	62601	1380994246	en/62601.json	the water's own article, read for the physical features table	stored		
+Q272463	reader	en	Lake Athabasca	406227	1384010326	en/406227.json	the water's own article, read for the physical features table	stored		
+Q304933	reader	en	Lake Abaya	511889	1366075530	en/511889.json	the water's own article, read for the physical features table	stored		
+Q207690	reader	en	Poyang Lake	539954	1392269333	en/539954.json	the water's own article, read for the physical features table	stored		
+Q203137	reader	en	Lake Inari	599318	1380301340	en/599318.json	the water's own article, read for the physical features table	stored		
+Q272380	reader	en	Lake Managua	628014	1366230842	en/628014.json	the water's own article, read for the physical features table	stored		
+Q213769	reader	en	Päijänne	1007725	1380062566	en/1007725.json	the water's own article, read for the physical features table	stored		
+Q318350	reader	en	Lake Chapala	1522817	1391420377	en/1522817.json	the water's own article, read for the physical features table	stored		
+Q211823	reader	en	Lake Tuz	1905943	1390683166	en/1905943.json	the water's own article, read for the physical features table	stored		
+Q310547	reader	en	Lake Alakol	2009577	1372160408	en/2009577.json	the water's own article, read for the physical features table	stored		
+Q203536	reader	en	Tsimlyansk Reservoir	2535940	1387817254	en/2535940.json	the water's own article, read for the physical features table	stored		
+Q257416	reader	en	Sarygamysh Lake	2604933	1366624089	en/2604933.json	the water's own article, read for the physical features table	stored		
+Q782399	reader	en	Mar Chiquita Lake	2632423	1391422352	en/2632423.json	the water's own article, read for the physical features table	stored		
+Q3214793	reader	en	Lake Carnegie (Western Australia)	3204852	1366204563	en/3204852.json	the water's own article, read for the physical features table	stored		
+Q1154914	reader	en	Hongze Lake	3236751	1389332225	en/3236751.json	the water's own article, read for the physical features table	stored		
+Q267679	reader	en	Lake Kossou	3956094	1379218388	en/3956094.json	the water's own article, read for the physical features table	stored		
+Q280771	reader	en	Aydar Lake	4610265	1391424246	en/4610265.json	the water's own article, read for the physical features table	stored		
+Q240398	reader	en	Lake Kovdozero	6071456	1390204170	en/6071456.json	the water's own article, read for the physical features table	stored		
+Q319492	reader	en	Aberdeen Lake (Nunavut)	7000669	1372165706	en/7000669.json	the water's own article, read for the physical features table	stored		
+Q1337872	reader	en	Robert-Bourassa Reservoir	8971558	1366621313	en/8971558.json	the water's own article, read for the physical features table	stored		
+Q276776	reader	en	South Aral Sea	17950446	1380837049	en/17950446.json	the water's own article, read for the physical features table	stored		
+Q250257	reader	en	Lac la Ronge	23548655	1386487779	en/23548655.json	the water's own article, read for the physical features table	stored		
+Q233071	reader	en	Lake Khantayskoye	43816342	1366227553	en/43816342.json	the water's own article, read for the physical features table	stored		
+Q21890550	reader	en	Lake Everard	79744573	1391809256	en/79744573.json	the water's own article, read for the physical features table	stored		
+Q5492	reader	en	Lake Erie	17946	1390419375	en/17946.json	the water's own article, read for the physical features table	stored		
+Q321534	reader	en	Lake Abitibi	18534	1384354892	en/18534.json	the water's own article, read for the physical features table	stored		
+Q4121	reader	en	IJsselmeer	50995	1388851876	en/50995.json	the water's own article, read for the physical features table	stored		
+Q5513	reader	en	Lake Baikal	56865	1390521561	en/56865.json	the water's own article, read for the physical features table	stored		
+Q5532	reader	en	Lake Malawi	61943	1391415249	en/61943.json	the water's own article, read for the physical features table	stored		
+Q5505	reader	en	Lake Victoria	72979	1388291689	en/72979.json	the water's own article, read for the physical features table	stored		
+Q35342	reader	en	Lake Titicaca	159765	1392206439	en/159765.json	the water's own article, read for the physical features table	stored		
+Q3272	reader	en	Lake Winnipeg	168998	1387438061	en/168998.json	the water's own article, read for the physical features table	stored		
+Q5511	reader	en	Lake Tanganyika	169713	1391416037	en/169713.json	the water's own article, read for the physical features table	stored		
+Q42191	reader	en	Issyk-Kul	231745	1391416413	en/231745.json	the water's own article, read for the physical features table	stored		
+Q504433	reader	en	Lake Mweru	261359	1391204653	en/261359.json	the water's own article, read for the physical features table	stored		
+Q5539	reader	en	Great Slave Lake	448592	1392008281	en/448592.json	the water's own article, read for the physical features table	stored		
+Q375029	reader	en	Rybinsk Reservoir	459724	1378627042	en/459724.json	the water's own article, read for the physical features table	stored		
+Q5525	reader	en	Great Bear Lake	496599	1387822046	en/496599.json	the water's own article, read for the physical features table	stored		
+Q545559	reader	en	Pyhäjärvi (Tampere region)	510214	1366613098	en/510214.json	the water's own article, read for the physical features table	stored		
+Q464945	reader	en	Lake Poopó	832823	1391418659	en/832823.json	the water's own article, read for the physical features table	stored		
+Q4492006	reader	en	Fort Peck Lake	1477666	1367729325	en/1477666.json	the water's own article, read for the physical features table	stored		
+Q474408	reader	en	Lake Oahe	1481741	1367750988	en/1481741.json	the water's own article, read for the physical features table	stored		
+Q3358037	reader	en	North Aral Sea	2452438	1391422104	en/2452438.json	the water's own article, read for the physical features table	stored		
+Q537374	reader	en	Hulun Lake	3236887	1391422997	en/3236887.json	the water's own article, read for the physical features table	stored		
+Q3234165	reader	en	Sobradinho Reservoir	3542445	1366630150	en/3542445.json	the water's own article, read for the physical features table	stored		
+Q503842	reader	en	General Carrera Lake	4709193	1368781240	en/4709193.json	the water's own article, read for the physical features table	stored		
+Q452088	reader	en	Amadjuak Lake	14450367	1365859958	en/14450367.json	the water's own article, read for the physical features table	stored		
+Q3215567	reader	en	Tucuruí Dam	15085653	1370154330	en/15085653.json	the water's own article, read for the physical features table	stored	Lago Tucuruí	
+Q3276492	reader	en	Rincón del Bonete Reservoir	32063039	1367565375	en/32063039.json	the water's own article, read for the physical features table	stored		
+Q68467	reader	en	Lake Champlain	18201	1390419348	en/18201.json	the water's own article, read for the physical features table	stored		
+Q645901	reader	en	Lake Manitoba	169002	1391107513	en/169002.json	the water's own article, read for the physical features table	stored		
+Q736707	reader	en	Lake St. Clair	484931	1390887234	en/484931.json	the water's own article, read for the physical features table	stored		
+Q683100	reader	en	Lake Mai-Ndombe	511839	1391204571	en/511839.json	the water's own article, read for the physical features table	stored		
+Q673169	reader	en	Lake Bangweulu	511842	1391417667	en/511842.json	the water's own article, read for the physical features table	stored		
+Q756106	reader	en	Manicouagan Reservoir	526523	1381984767	en/526523.json	the water's own article, read for the physical features table	stored		
+Q755015	reader	en	Cahora Bassa	632354	1390235446	en/632354.json	the water's own article, read for the physical features table	stored		
+Q719538	reader	en	Kasba Lake	1326279	1366036262	en/1326279.json	the water's own article, read for the physical features table	stored		
+Q584201	reader	en	Lake Amadeus	1486119	1381619385	en/1486119.json	the water's own article, read for the physical features table	stored		
+Q580019	reader	en	Oulujärvi	1686008	1380345243	en/1686008.json	the water's own article, read for the physical features table	stored		
+Q845868	reader	en	Lake Taymyr	2005347	1366280821	en/2005347.json	the water's own article, read for the physical features table	stored		
+Q81150	reader	en	Uvs Lake	2150449	1391421660	en/2150449.json	the water's own article, read for the physical features table	stored		
+Q770141	reader	en	Kainji Lake	2373308	1375411515	en/2373308.json	the water's own article, read for the physical features table	stored		
+Q651294	reader	en	Namtso	2522157	1384431548	en/2522157.json	the water's own article, read for the physical features table	stored		
+Q626907	reader	en	Lake Frome	3154679	1366211923	en/3154679.json	the water's own article, read for the physical features table	stored		
+Q611206	reader	en	Bosten Lake	3236775	1385245342	en/3236775.json	the water's own article, read for the physical features table	stored		
+Q753898	reader	en	Lake Argentino	3474102	1384901561	en/3474102.json	the water's own article, read for the physical features table	stored		
+Q745937	reader	en	Kuybyshev Reservoir	3617114	1377466747	en/3617114.json	the water's own article, read for the physical features table	stored		
+Q6475174	reader	en	Lake Carey	3872597	1366336260	en/3872597.json	the water's own article, read for the physical features table	stored		
+Q709323	reader	en	Lake Topozero	6068719	1366281390	en/6068719.json	the water's own article, read for the physical features table	stored		
+Q631189	reader	en	Kama Reservoir	18938490	1366035371	en/18938490.json	the water's own article, read for the physical features table	stored		
+Q779468	reader	en	Votkinsk Reservoir	18938614	1366780017	en/18938614.json	the water's own article, read for the physical features table	stored		
+Q571123	reader	en	Cheboksary Reservoir	28841621	1365916163	en/28841621.json	the water's own article, read for the physical features table	stored		
+Q793085	reader	en	Aylmer Lake	30676569	1372167983	en/30676569.json	the water's own article, read for the physical features table	stored		
+Q5830486	reader	en	Guri Reservoir	46300789	1373760689	en/46300789.json	the water's own article, read for the physical features table	stored		
+Q979922	reader	en	Lac Saint-Jean	189560	1372202418	en/189560.json	the water's own article, read for the physical features table	stored		
+Q934638	reader	en	Lake Winnipegosis	201170	1380644912	en/201170.json	the water's own article, read for the physical features table	stored		
+Q845876	reader	en	Lake of the Woods	238703	1392260921	en/238703.json	the water's own article, read for the physical features table	stored		
+Q1339454	reader	en	La Grande-3 generating station	515597	1368380127	en/515597.json	the water's own article, read for the physical features table	stored		
+Q956201	reader	en	Lesser Slave Lake	939500	1386817509	en/939500.json	the water's own article, read for the physical features table	stored		
+Q965436	reader	en	Iliamna Lake	1042588	1372730883	en/1042588.json	the water's own article, read for the physical features table	stored		
+Q967775	reader	en	Williston Lake	2160356	1378336692	en/2160356.json	the water's own article, read for the physical features table	stored		
+Q15241273	reader	en	Laguna Madre (Mexico)	2269199	1391421839	en/2269199.json	the water's own article, read for the physical features table	stored		
+Q845891	reader	en	Pielinen	2279200	1366608765	en/2279200.json	the water's own article, read for the physical features table	stored		
+Q918713	reader	en	Viedma Lake	2535469	1383958686	en/2535469.json	the water's own article, read for the physical features table	stored		
+Q965973	reader	en	Lake Gairdner	3186683	1366825583	en/3186683.json	the water's own article, read for the physical features table	stored		
+Q899803	reader	en	Bratsk Reservoir	3617797	1365910565	en/3617797.json	the water's own article, read for the physical features table	stored		
+Q1130771	reader	en	Syvash	4586962	1391424236	en/4586962.json	the water's own article, read for the physical features table	stored		
+Q931708	reader	en	Lake Tengiz	4770075	1391424356	en/4770075.json	the water's own article, read for the physical features table	stored		
+Q926100	reader	en	Brokopondo Reservoir	5479849	1365912555	en/5479849.json	the water's own article, read for the physical features table	stored		
+Q958928	reader	en	Lac Seul	5650514	1391193193	en/5650514.json	the water's own article, read for the physical features table	stored		
+Q953140	reader	en	Lake Beloye (Vologda Oblast)	6108215	1366161137	en/6108215.json	the water's own article, read for the physical features table	stored		
+Q952975	reader	en	Gorky Reservoir	8334283	1368923981	en/8334283.json	the water's own article, read for the physical features table	stored		
+Q876280	reader	en	Lagoon Mirim	9044071	1366074608	en/9044071.json	the water's own article, read for the physical features table	stored		
+Q917094	reader	en	Contwoyto Lake	9096674	1365918435	en/9096674.json	the water's own article, read for the physical features table	stored		
+Q945023	reader	en	Cree Lake	23548650	1375847591	en/23548650.json	the water's own article, read for the physical features table	stored		
+Q2719580	reader	en	Ust-Ilimsk Hydroelectric Power Station	28733185	1368851519	en/28733185.json	the water's own article, read for the physical features table	stored		
+Q1713762	reader	en	Engineer Souza Dias Dam	28876148	1371550348	en/28876148.json	the water's own article, read for the physical features table	stored		
+Q730412	reader	en	Zeya Dam	30363947	1372643069	en/30363947.json	the water's own article, read for the physical features table	stored		
+Q4111427	reader	en	Vilyuy Dam	38330826	1362102731	en/38330826.json	the water's own article, read for the physical features table	stored		
+Q1475039	reader	en	Furnas Dam	3776402	1362046454	en/3776402.json	the water's own article, read for the physical features table	stored		
+Q1784942	reader	en	Eng Sérgio Motta Dam	28807128	1362067265	en/28807128.json	the water's own article, read for the physical features table	stored		
+Q2378013	reader	en	São Simão Dam	28877156	1362101112	en/28877156.json	the water's own article, read for the physical features table	stored		
+Q3435263	reader	en	Capivara Dam	39761054	1362064514	en/39761054.json	the water's own article, read for the physical features table	stored		
+Q2575947	reader	en	Blanca Bay	65384616	1365909167	en/65384616.json	the water's own article, read for the physical features table	stored		
+DK-82	reader	en	Aarhus	1038	1381824629	en/1038.json	the city Aarhus: its names and pronunciation, for the City note	stored		
+DE-NW	reader	en	Cologne	6187	1391906238	en/6187.json	the city Cologne: its names and pronunciation, for the City note	stored		
+US-IL	reader	en	Chicago	6886	1392824531	en/6886.json	the city Chicago: its names and pronunciation, for the City note	stored		
+US-MI	reader	en	Detroit	8687	1393240318	en/8687.json	the city Detroit: its names and pronunciation, for the City note	stored		
+US-TX	reader	en	Houston	13774	1390647940	en/13774.json	the city Houston: its names and pronunciation, for the City note	stored		
+GB-ENG	reader	en	Liverpool	18081	1393154568	en/18081.json	the city Liverpool: its names and pronunciation, for the City note	stored		
+US-CA	reader	en	Los Angeles	18110	1393173467	en/18110.json	the city Los Angeles: its names and pronunciation, for the City note	stored		
+GB-ENG	reader	en	Manchester	20206	1390120710	en/20206.json	the city Manchester: its names and pronunciation, for the City note	stored		
+SVN.8_1	reader	en	Maribor	20670	1393000656	en/20670.json	the city Maribor: its names and pronunciation, for the City note	stored		
+DK-83	reader	en	Odense	22512	1386616306	en/22512.json	the city Odense: its names and pronunciation, for the City note	stored		
+US-OR	reader	en	Portland, Oregon	23503	1392811202	en/23503.json	the city Portland: its names and pronunciation, for the City note	stored		
+NL-ZH	reader	en	Rotterdam	26049	1392620375	en/26049.json	the city Rotterdam: its names and pronunciation, for the City note	stored		
+US-CA	reader	en	San Diego	28504	1393276436	en/28504.json	the city San Diego: its names and pronunciation, for the City note	stored		
+CA-BC	reader	en	Vancouver	32706	1393015968	en/32706.json	the city Vancouver: its names and pronunciation, for the City note	stored		
+NA-ER	reader	en	Walvis Bay	42895	1392443096	en/42895.json	the city Walvis Bay: its names and pronunciation, for the City note	stored		
+US-NV	reader	en	Las Vegas	47737	1393055464	en/47737.json	the city Las Vegas: its names and pronunciation, for the City note	stored		
+US-CA	reader	en	San Francisco	49728	1393234180	en/49728.json	the city San Francisco: its names and pronunciation, for the City note	stored		
+US-PA	reader	en	Philadelphia	50585	1392656956	en/50585.json	the city Philadelphia: its names and pronunciation, for the City note	stored		
+US-TX	reader	en	Dallas	53838	1392848476	en/53838.json	the city Dallas: its names and pronunciation, for the City note	stored		
+US-FL	reader	en	Miami	53846	1393222517	en/53846.json	the city Miami: its names and pronunciation, for the City note	stored		
+US-TX	reader	en	San Antonio	53848	1390427544	en/53848.json	the city San Antonio: its names and pronunciation, for the City note	stored		
+IN-KL	reader	en	Kozhikode	56145	1391132083	en/56145.json	the city Kozhikode: its names and pronunciation, for the City note	stored		
+IN-KL	reader	en	Kochi	56274	1392493517	en/56274.json	the city Kochi: its names and pronunciation, for the City note	stored		
+BR-SP	reader	en	Campinas	63514	1390084769	en/63514.json	the city Campinas: its names and pronunciation, for the City note	stored		
+IN-KA	reader	en	Mysore	70023	1393091252	en/70023.json	the city Mysore: its names and pronunciation, for the City note	stored		
+NG-LA	reader	en	Lagos	85232	1393278284	en/85232.json	the city Lagos: its names and pronunciation, for the City note	stored		
+MX-CHH	reader	en	Ciudad Juárez	92691	1388589816	en/92691.json	the city Ciudad Juárez: its names and pronunciation, for the City note	stored		
+US-FL	reader	en	Orlando, Florida	100582	1386952896	en/100582.json	the city Orlando: its names and pronunciation, for the City note	stored		
+MX-BCN	reader	en	Tijuana	101739	1389468931	en/101739.json	the city Tijuana: its names and pronunciation, for the City note	stored		
+EG-GH	reader	en	El Mahalla El Kubra	102448	1375851204	en/102448.json	the city El-Mahalla El-Kubra: its names and pronunciation, for the City note	stored		
+US-AZ	reader	en	Mesa, Arizona	106653	1392723342	en/106653.json	the city Mesa: its names and pronunciation, for the City note	stored		
+IN-MH	reader	en	Pune	164634	1392938307	en/164634.json	the city Pune: its names and pronunciation, for the City note	stored		
+DE-NW	reader	en	Essen	173973	1391906384	en/173973.json	the city Essen: its names and pronunciation, for the City note	stored		
+IN-KL	reader	en	Thrissur	179902	1391792556	en/179902.json	the city Thrissur: its names and pronunciation, for the City note	stored		
+IN-MP	reader	en	Gwalior	184666	1388456684	en/184666.json	the city Gwalior: its names and pronunciation, for the City note	stored		
+IN-TN	reader	en	Madurai	186095	1393086728	en/186095.json	the city Madurai: its names and pronunciation, for the City note	stored		
+IN-TN	reader	en	Coimbatore	186096	1393085765	en/186096.json	the city Coimbatore: its names and pronunciation, for the City note	stored		
+IN-TN	reader	en	Tiruchirappalli	186160	1391023245	en/186160.json	the city Tiruchirappalli: its names and pronunciation, for the City note	stored		
+MX-COA	reader	en	Torreón	195856	1380725786	en/195856.json	the city Torreón: its names and pronunciation, for the City note	stored		
+IN-GJ	reader	en	Ahmedabad	206337	1390185828	en/206337.json	the city Ahmedabad: its names and pronunciation, for the City note	stored		
+AE-AZ	reader	en	Al Ain	212131	1385632858	en/212131.json	the city Al Ain: its names and pronunciation, for the City note	stored		
+MX-GUA	reader	en	León, Guanajuato	217151	1388364780	en/217151.json	the city León: its names and pronunciation, for the City note	stored		
+IN-GJ	reader	en	Surat	226715	1393041460	en/226715.json	the city Surat: its names and pronunciation, for the City note	stored		
+BR-RJ	reader	en	Niterói	229565	1392833635	en/229565.json	the city Niterói: its names and pronunciation, for the City note	stored		
+IN-AP	reader	en	Visakhapatnam	238760	1392988109	en/238760.json	the city Visakhapatnam: its names and pronunciation, for the City note	stored		
+IN-TN	reader	en	Salem, Tamil Nadu	238919	1389085860	en/238919.json	the city Salem: its names and pronunciation, for the City note	stored		
+BR-SP	reader	en	Santos, São Paulo	250376	1390541680	en/250376.json	the city Santos: its names and pronunciation, for the City note	stored		
+SA-02	reader	en	Jeddah	277718	1392815430	en/277718.json	the city Jeddah: its names and pronunciation, for the City note	stored		
+PK-SD	reader	en	Hyderabad, Pakistan	288090	1384352473	en/288090.json	the city Hyderabad: its names and pronunciation, for the City note	stored		
+IN-JH	reader	en	Jamshedpur	315809	1389505143	en/315809.json	the city Jamshedpur: its names and pronunciation, for the City note	stored		
+IN-UP	reader	en	Agra	356275	1393109902	en/356275.json	the city Agra: its names and pronunciation, for the City note	stored		
+IN-UP	reader	en	Kanpur	363531	1391669131	en/363531.json	the city Kanpur: its names and pronunciation, for the City note	stored		
+IN-MP	reader	en	Indore	365670	1391670152	en/365670.json	the city Indore: its names and pronunciation, for the City note	stored		
+PK-PB	reader	en	Gujranwala	398890	1392386890	en/398890.json	the city Gujranwala: its names and pronunciation, for the City note	stored		
+PK-PB	reader	en	Sialkot	401000	1386074609	en/401000.json	the city Sialkot: its names and pronunciation, for the City note	stored		
+PK-PB	reader	en	Faisalabad	401880	1392566566	en/401880.json	the city Faisalabad: its names and pronunciation, for the City note	stored		
+IN-UP	reader	en	Meerut	413695	1386948347	en/413695.json	the city Meerut: its names and pronunciation, for the City note	stored		
+PK-PB	reader	en	Multan	433843	1393005829	en/433843.json	the city Multan: its names and pronunciation, for the City note	stored		
+IN-PB	reader	en	Amritsar	447472	1393241713	en/447472.json	the city Amritsar: its names and pronunciation, for the City note	stored		
+IN-PB	reader	en	Ludhiana	460486	1393081845	en/460486.json	the city Ludhiana: its names and pronunciation, for the City note	stored		
+IN-PB	reader	en	Jalandhar	461249	1389776084	en/461249.json	the city Jalandhar: its names and pronunciation, for the City note	stored		
+IN-UP	reader	en	Aligarh	461294	1388682869	en/461294.json	the city Aligarh: its names and pronunciation, for the City note	stored		
+IN-MP	reader	en	Jabalpur	473219	1393146708	en/473219.json	the city Jabalpur: its names and pronunciation, for the City note	stored		
+ID-JT	reader	en	Surakarta	494518	1384740816	en/494518.json	the city Surakarta: its names and pronunciation, for the City note	stored		
+MW-MZ	reader	en	Mzuzu	511252	1378587547	en/511252.json	the city Mzuzu: its names and pronunciation, for the City note	stored		
+IN-GJ	reader	en	Vadodara	515128	1393081685	en/515128.json	the city Vadodara: its names and pronunciation, for the City note	stored		
+IN-MH	reader	en	Solapur	546020	1388471749	en/546020.json	the city Solapur: its names and pronunciation, for the City note	stored		
+IN-MH	reader	en	Aurangabad	546024	1393083985	en/546024.json	the city Aurangabad: its names and pronunciation, for the City note	stored		
+NG-DE	reader	en	Warri	564774	1391275051	en/564774.json	the city Warri: its names and pronunciation, for the City note	stored		
+IN-MH	reader	en	Kalyan	573291	1384239451	en/573291.json	the city Kalyan-Dombivli: its names and pronunciation, for the City note	stored		
+AR-S	reader	en	Rosario	592784	1392952459	en/592784.json	the city Rosario: its names and pronunciation, for the City note	stored		
+NG-AN	reader	en	Onitsha	614105	1392877243	en/614105.json	the city Onitsha: its names and pronunciation, for the City note	stored		
+IE-D	reader	en	Blanchardstown	623820	1391877261	en/623820.json	the city Blanchardstown: its names and pronunciation, for the City note	stored		
+US-NY	reader	en	New York City	645042	1393257179	en/645042.json	the city New York City: its names and pronunciation, for the City note	stored		
+ID-KR	reader	en	Batam	716783	1379635846	en/716783.json	the city Batam: its names and pronunciation, for the City note	stored		
+IN-MH	reader	en	Nashik	746126	1391923054	en/746126.json	the city Nashik: its names and pronunciation, for the City note	stored		
+IN-AP	reader	en	Vijayawada	750441	1390200595	en/750441.json	the city Vijayawada: its names and pronunciation, for the City note	stored		
+IN-AS	reader	en	Guwahati	839289	1393089453	en/839289.json	the city Guwahati: its names and pronunciation, for the City note	stored		
+PH-03	reader	en	Angeles City	842728	1392481408	en/842728.json	the city Angeles City: its names and pronunciation, for the City note	stored		
+IN-GJ	reader	en	Rajkot	846591	1393083039	en/846591.json	the city Rajkot: its names and pronunciation, for the City note	stored		
+IN-KL	reader	en	Kollam	849263	1391244831	en/849263.json	the city Kollam: its names and pronunciation, for the City note	stored		
+ID-JB	reader	en	Cirebon	862690	1385995434	en/862690.json	the city Cirebon: its names and pronunciation, for the City note	stored		
+IN-WB	reader	en	Asansol	893023	1390050981	en/893023.json	the city Asansol: its names and pronunciation, for the City note	stored		
+SGP.3_1	reader	en	Woodlands, Singapore	951710	1392905201	en/951710.json	the city Woodlands: its names and pronunciation, for the City note	stored		
+IN-JH	reader	en	Dhanbad	973241	1382608641	en/973241.json	the city Dhanbad: its names and pronunciation, for the City note	stored		
+IN-RJ	reader	en	Jodhpur	983053	1393086241	en/983053.json	the city Jodhpur: its names and pronunciation, for the City note	stored		
+PT-15	reader	en	Almada	997238	1386835063	en/997238.json	the city Almada: its names and pronunciation, for the City note	stored		
+IN-UP	reader	en	Bareilly	1001821	1393138392	en/1001821.json	the city Bareilly: its names and pronunciation, for the City note	stored		
+IN-MH	reader	en	Virar	1047046	1385782658	en/1047046.json	the city Vasai-Virar: its names and pronunciation, for the City note	stored		
+NG-AB	reader	en	Aba, Nigeria	1142711	1382518684	en/1142711.json	the city Aba: its names and pronunciation, for the City note	stored		
+IN-UP	reader	en	Gorakhpur	1151734	1392996050	en/1151734.json	the city Gorakhpur: its names and pronunciation, for the City note	stored		
+IN-BR	reader	en	Begusarai	1191563	1378739435	en/1191563.json	the city Begusarai: its names and pronunciation, for the City note	stored		
+IN-RJ	reader	en	Kota, Rajasthan	1324777	1392617275	en/1324777.json	the city Kota: its names and pronunciation, for the City note	stored		
+ID-JB	reader	en	Garut Regency	1339351	1375889991	en/1339351.json	the city Garut: its names and pronunciation, for the City note	stored		
+ID-JI	reader	en	Malang	1355385	1390894415	en/1355385.json	the city Malang: its names and pronunciation, for the City note	stored		
+ZM-08	reader	en	Kitwe	1417544	1390250228	en/1417544.json	the city Kitwe: its names and pronunciation, for the City note	stored		
+IN-WB	reader	en	Tamluk	1563652	1391028880	en/1563652.json	the city Tamluk: its names and pronunciation, for the City note	stored		
+SN-DB	reader	en	Touba	1606375	1377952979	en/1606375.json	the city Touba: its names and pronunciation, for the City note	stored		
+IN-UP	reader	en	Saharanpur	1620032	1391822716	en/1620032.json	the city Saharanpur: its names and pronunciation, for the City note	stored		
+GM-W	reader	en	Serekunda	1622922	1388546247	en/1622922.json	the city Serekunda: its names and pronunciation, for the City note	stored		
+IN-BR	reader	en	Muzaffarpur	1702709	1380375055	en/1702709.json	the city Muzaffarpur: its names and pronunciation, for the City note	stored		
+CN-JS	reader	en	Zhangjiagang	1731167	1393246973	en/1731167.json	the city Shazhou: its names and pronunciation, for the City note	stored		
+PK-PB	reader	en	Sargodha	1738747	1392386899	en/1738747.json	the city Sargodha: its names and pronunciation, for the City note	stored		
+GA-2	reader	en	Moanda, Gabon	1795800	1385898854	en/1795800.json	the city Moanda: its names and pronunciation, for the City note	stored		
+XTR	reader	en	Rîbnița	1801516	1376612113	en/1801516.json	the city Rîbnița: its names and pronunciation, for the City note	stored		
+PK-KP	reader	en	Mardan	1844876	1385702245	en/1844876.json	the city Mardan: its names and pronunciation, for the City note	stored		
+RW-03	reader	en	Ruhengeri	1863625	1377043336	en/1863625.json	the city Ruhengeri: its names and pronunciation, for the City note	stored		
+RW-04	reader	en	Gisenyi	1863662	1374417384	en/1863662.json	the city Gisenyi: its names and pronunciation, for the City note	stored		
+CN-SD	reader	en	Tengzhou	1895318	1377607709	en/1895318.json	the city Tengzhou: its names and pronunciation, for the City note	stored		
+CD-NK	reader	en	Beni, Democratic Republic of the Congo	1905521	1391657654	en/1905521.json	the city Beni: its names and pronunciation, for the City note	stored		
+IN-UP	reader	en	Moradabad	1938631	1390261459	en/1938631.json	the city Moradabad: its names and pronunciation, for the City note	stored		
+OM-MA	reader	en	Seeb	2000971	1392357557	en/2000971.json	the city Seeb: its names and pronunciation, for the City note	stored		
+SN-TH	reader	en	M'Bour	2156585	1378750657	en/2156585.json	the city M'Bour: its names and pronunciation, for the City note	stored		
+ID-JB	reader	en	Tasikmalaya	2343478	1378284020	en/2343478.json	the city Tasikmalaya: its names and pronunciation, for the City note	stored		
+ID-JT	reader	en	Tegal	2360692	1378463408	en/2360692.json	the city Tegal: its names and pronunciation, for the City note	stored		
+UG-E	reader	en	Mbale	2407258	1379876545	en/2407258.json	the city Mbale: its names and pronunciation, for the City note	stored		
+NG-KO	reader	en	Okene	2471089	1385362298	en/2471089.json	the city Okene: its names and pronunciation, for the City note	stored		
+ID-JT	reader	en	Pekalongan	2547863	1380047522	en/2547863.json	the city Pekalongan: its names and pronunciation, for the City note	stored		
+IN-KL	reader	en	Ponnani	3087764	1392363535	en/3087764.json	the city Ponnani: its names and pronunciation, for the City note	stored		
+ZA-GP	reader	en	Soshanguve	3133506	1392110607	en/3133506.json	the city Soshanguve: its names and pronunciation, for the City note	stored		
+BT-12	reader	en	Phuntsholing	3355336	1387604959	en/3355336.json	the city Phuntsholing: its names and pronunciation, for the City note	stored		
+IN-UP	reader	en	Gyanpur	3376059	1375962683	en/3376059.json	the city Gyanpur: its names and pronunciation, for the City note	stored		
+IN-WB	reader	en	Berhampore	3454487	1390382307	en/3454487.json	the city Berhampore: its names and pronunciation, for the City note	stored		
+ID-JT	reader	en	Purwokerto	3829729	1378151650	en/3829729.json	the city Purwokerto: its names and pronunciation, for the City note	stored		
+JM-14	reader	en	Portmore, Saint Catherine	3897396	1379204678	en/3897396.json	the city Portmore: its names and pronunciation, for the City note	stored		
+CN-TJ	reader	en	Tanggu, Tianjin	3930879	1392440299	en/3930879.json	the city Binhai: its names and pronunciation, for the City note	stored		
+TR-06	reader	en	Sincan, Ankara	4116466	1376863957	en/4116466.json	the city Sincan: its names and pronunciation, for the City note	stored		
+UY-CA	reader	en	Las Piedras, Uruguay	4254705	1369581443	en/4254705.json	the city Las Piedras: its names and pronunciation, for the City note	stored		
+CN-ZJ	reader	en	Cixi, Zhejiang	4780298	1392499450	en/4780298.json	the city Cixi: its names and pronunciation, for the City note	stored		
+REU.4_1	reader	en	Le Tampon	5361421	1387765292	en/5361421.json	the city Le Tampon: its names and pronunciation, for the City note	stored		
+REU.2_1	reader	en	Le Port, Réunion	5366813	1387764921	en/5366813.json	the city Le Port: its names and pronunciation, for the City note	stored		
+IN-WB	reader	en	Dhuliyan	5726082	1384840195	en/5726082.json	the city Dhulian: its names and pronunciation, for the City note	stored		
+BD-C	reader	en	Savar	5746680	1392715498	en/5746680.json	the city Savar Upazila: its names and pronunciation, for the City note	stored		
+IN-TN	reader	en	Colachel	5797925	1387139949	en/5797925.json	the city Colachel: its names and pronunciation, for the City note	stored		
+IN-BR	reader	en	Maharajganj, Siwan	5800207	1390100392	en/5800207.json	the city Maharajganj: its names and pronunciation, for the City note	stored		
+IN-BR	reader	en	Marhaura	5801530	1374538260	en/5801530.json	the city Marhaura: its names and pronunciation, for the City note	stored		
+IN-BR	reader	en	Rosera	5808044	1385432404	en/5808044.json	the city Rosera: its names and pronunciation, for the City note	stored		
+US-MN	reader	en	Minneapolis	6097240	1392798197	en/6097240.json	the city Minneapolis: its names and pronunciation, for the City note	stored		
+ID-JB	reader	en	Garut	6302841	1389380606	en/6302841.json	the city Garut: its names and pronunciation, for the City note	stored		
+CN-ZJ	reader	en	Yueqing	6667805	1391464964	en/6667805.json	the city Yueqing: its names and pronunciation, for the City note	stored		
+CN-HA	reader	en	Dengzhou	6749383	1375773564	en/6749383.json	the city Dengzhou: its names and pronunciation, for the City note	stored		
+JP-40	reader	en	Kitakyushu	6793300	1385050873	en/6793300.json	the city Kitakyushu: its names and pronunciation, for the City note	stored		
+CA-QC	reader	en	Montreal	7954681	1392281607	en/7954681.json	the city Montreal: its names and pronunciation, for the City note	stored		
+GB-ENG	reader	en	Leeds	8262427	1390972333	en/8262427.json	the city Leeds: its names and pronunciation, for the City note	stored		
+TG-C	reader	en	Blitta	8591221	1378173743	en/8591221.json	the city Blitta Prefecture: its names and pronunciation, for the City note	stored		
+ZW-ME	reader	en	Ruwa	8642450	1384138043	en/8642450.json	the city Ruwa: its names and pronunciation, for the City note	stored		
+BD-C	reader	en	Savar Upazila	9495766	1392238012	en/9495766.json	the city Savar Upazila: its names and pronunciation, for the City note	stored		
+IN-UP	reader	en	Prayagraj	10234471	1393084517	en/10234471.json	the city Allahabad: its names and pronunciation, for the City note	stored		
+KH-22	reader	en	Anlong Veng District	11204676	1393070093	en/11204676.json	the city Anlong Veng District: its names and pronunciation, for the City note	stored		
+US-WA	reader	en	Seattle	11388236	1392567568	en/11388236.json	the city Seattle: its names and pronunciation, for the City note	stored		
+SS-EE	reader	en	Nimule	13706667	1384638164	en/13706667.json	the city Nimule: its names and pronunciation, for the City note	stored		
+GB-ENG	reader	en	Birmingham	13882056	1391146531	en/13882056.json	the city Birmingham: its names and pronunciation, for the City note	stored		
+CA-AB	reader	en	Calgary	15895358	1391981191	en/15895358.json	the city Calgary: its names and pronunciation, for the City note	stored		
+PA-10	reader	en	Arraiján	16079218	1374751629	en/16079218.json	the city Arraiján: its names and pronunciation, for the City note	stored		
+TJ-SU	reader	en	Guliston, Sughd	16769061	1375960470	en/16769061.json	the city Qayraqqum: its names and pronunciation, for the City note	stored		
+SS-EE	reader	en	Kapoeta	21090185	1384637138	en/21090185.json	the city Kapoeta: its names and pronunciation, for the City note	stored		
+IN-BR	reader	en	Mehsi, Bihar	22162687	1384061178	en/22162687.json	the city Mehsi: its names and pronunciation, for the City note	stored		
+IR-07	reader	en	Sarvestan	24114863	1382789642	en/24114863.json	the city Sarvestan: its names and pronunciation, for the City note	stored		
+IN-CG	reader	en	Bhilai	26995709	1392960837	en/26995709.json	the city Bhilai: its names and pronunciation, for the City note	stored		
+US-MD	reader	en	Baltimore	26997138	1391725274	en/26997138.json	the city Baltimore: its names and pronunciation, for the City note	stored		
+IN-UP	reader	en	Varanasi	37613554	1392493385	en/37613554.json	the city Varanasi: its names and pronunciation, for the City note	stored		
+IN-TN	reader	en	Tiruppur	50508357	1391107224	en/50508357.json	the city Tiruppur: its names and pronunciation, for the City note	stored		
+BN-BM	reader	en	Lambak Kanan	55182365	1376596288	en/55182365.json	the city Lambak Kanan: its names and pronunciation, for the City note	stored		
+CR-P	reader	en	Barranca District	59922117	1380641729	en/59922117.json	the city Barranca: its names and pronunciation, for the City note	stored		
+SA-02	reader	ar	جدة	6915	78721163	ar/6915.json	the city Jeddah in Arabic: its native name, for the City note	stored		
+EG-GH	reader	ar	المحلة الكبرى	28846	78686902	ar/28846.json	the city El-Mahalla El-Kubra in Arabic: its native name, for the City note	stored		
+AE-AZ	reader	ar	العين (أبوظبي)	32826	76932335	ar/32826.json	the city Al Ain in Arabic: its native name, for the City note	stored		
+OM-MA	reader	ar	ولاية السيب	1536056	77009771	ar/1536056.json	the city Seeb in Arabic: its native name, for the City note	stored		
+SD-DN	reader	ar	كبكابية	1986757	78691344	ar/1986757.json	the city Kebkabiya in Arabic: its native name, for the City note	stored		
+IN-AS	reader	as	গুৱাহাটী	33510	638508	as/33510.json	the city Guwahati in Assamese: its native name, for the City note	stored		
+IN-WB	reader	bn	আসানসোল	19142	9080529	bn/19142.json	the city Asansol in Bengali: its native name, for the City note	stored		
+IN-WB	reader	bn	বহরমপুর	19149	9238687	bn/19149.json	the city Berhampore in Bengali: its native name, for the City note	stored		
+IN-WB	reader	bn	ধুলিয়ান	26275	9093517	bn/26275.json	the city Dhulian in Bengali: its native name, for the City note	stored		
+IN-WB	reader	bn	তমলুক	28696	9055696	bn/28696.json	the city Tamluk in Bengali: its native name, for the City note	stored		
+BD-C	reader	bn	সাভার	786652	9240447	bn/786652.json	the city Savar Upazila in Bengali: its native name, for the City note	stored		
+DK-83	reader	da	Odense	141	12407462	da/141.json	the city Odense in Danish: its native name, for the City note	stored		
+DK-82	reader	da	Aarhus	363	12439020	da/363.json	the city Aarhus in Danish: its native name, for the City note	stored		
+DE-NW	reader	de	Köln	2648	273246305	de/2648.json	the city Cologne in German: its native name, for the City note	stored		
+DE-NW	reader	de	Essen	5270723	272819637	de/5270723.json	the city Essen in German: its native name, for the City note	stored		
+BT-12	reader	dz	ཕུན་ཚོགས་གླིང་	2104	36989	dz/2104.json	the city Phuntsholing in Dzongkha: its native name, for the City note	stored		
+MX-CHH	reader	es	Ciudad Juárez	31079	176748732	es/31079.json	the city Ciudad Juárez in Spanish: its native name, for the City note	stored		
+AR-S	reader	es	Rosario (Argentina)	44478	176520041	es/44478.json	the city Rosario in Spanish: its native name, for the City note	stored		
+MX-GUA	reader	es	León de Los Aldama	66887	176330775	es/66887.json	the city León in Spanish: its native name, for the City note	stored		
+MX-BCN	reader	es	Tijuana	85113	176587520	es/85113.json	the city Tijuana in Spanish: its native name, for the City note	stored		
+UY-CA	reader	es	Las Piedras (Uruguay)	310956	175248292	es/310956.json	the city Las Piedras in Spanish: its native name, for the City note	stored		
+PA-10	reader	es	Arraiján (corregimiento)	5695581	162974275	es/5695581.json	the city Arraiján in Spanish: its native name, for the City note	stored		
+MX-COA	reader	es	Torreón (Coahuila)	5785574	176354088	es/5785574.json	the city Torreón in Spanish: its native name, for the City note	stored		
+CR-P	reader	es	Barranca de Puntarenas	9592668	171396464	es/9592668.json	the city Barranca in Spanish: its native name, for the City note	stored		
+IR-07	reader	fa	سروستان	91550	45363932	fa/91550.json	the city Sarvestan in Persian: its native name, for the City note	stored		
+CA-QC	reader	fr	Montréal	5525	242221571	fr/5525.json	the city Montreal in French: its native name, for the City note	stored		
+REU.2_1	reader	fr	Le Port (La Réunion)	51258	242441700	fr/51258.json	the city Le Port in French: its native name, for the City note	stored		
+REU.4_1	reader	fr	Le Tampon	54689	240932625	fr/54689.json	the city Le Tampon in French: its native name, for the City note	stored		
+SN-DB	reader	fr	Touba (Sénégal)	216287	242141868	fr/216287.json	the city Touba in French: its native name, for the City note	stored		
+CD-NK	reader	fr	Beni (ville)	269976	240204186	fr/269976.json	the city Beni in French: its native name, for the City note	stored		
+RW-04	reader	fr	Gisenyi	339438	229598268	fr/339438.json	the city Gisenyi in French: its native name, for the City note	stored		
+RW-03	reader	fr	Ruhengeri	339465	241152189	fr/339465.json	the city Ruhengeri in French: its native name, for the City note	stored		
+TG-C	reader	fr	Blitta	752163	241604065	fr/752163.json	the city Blitta Prefecture in French: its native name, for the City note	stored		
+SN-TH	reader	fr	Mbour	1330370	241839001	fr/1330370.json	the city M'Bour in French: its native name, for the City note	stored		
+GA-2	reader	fr	Moanda (Gabon)	1373824	242004579	fr/1373824.json	the city Moanda in French: its native name, for the City note	stored		
+IE-D	reader	ga	Baile Bhlainséir	10570	1317608	ga/10570.json	the city Blanchardstown in Irish: its native name, for the City note	stored		
+IN-GJ	reader	gu	અમદાવાદ	763	909114	gu/763.json	the city Ahmedabad in Gujarati: its native name, for the City note	stored		
+IN-GJ	reader	gu	વડોદરા	1135	894831	gu/1135.json	the city Vadodara in Gujarati: its native name, for the City note	stored		
+IN-GJ	reader	gu	સુરત	1244	894272	gu/1244.json	the city Surat in Gujarati: its native name, for the City note	stored		
+IN-GJ	reader	gu	રાજકોટ	3020	882544	gu/3020.json	the city Rajkot in Gujarati: its native name, for the City note	stored		
+IN-UP	reader	hi	प्रयागराज	842	6661869	hi/842.json	the city Allahabad in Hindi: its native name, for the City note	stored		
+IN-UP	reader	hi	आगरा	843	6661874	hi/843.json	the city Agra in Hindi: its native name, for the City note	stored		
+IN-JH	reader	hi	जमशेदपुर	1636	6518538	hi/1636.json	the city Jamshedpur in Hindi: its native name, for the City note	stored		
+IN-JH	reader	hi	धनबाद	1641	6283725	hi/1641.json	the city Dhanbad in Hindi: its native name, for the City note	stored		
+IN-BR	reader	hi	मुज़फ्फरपुर	1737	6635988	hi/1737.json	the city Muzaffarpur in Hindi: its native name, for the City note	stored		
+IN-UP	reader	hi	बरेली	1776	6455949	hi/1776.json	the city Bareilly in Hindi: its native name, for the City note	stored		
+IN-UP	reader	hi	गोरखपुर	2334	6663198	hi/2334.json	the city Gorakhpur in Hindi: its native name, for the City note	stored		
+IN-UP	reader	hi	मुरादाबाद	2336	6466359	hi/2336.json	the city Moradabad in Hindi: its native name, for the City note	stored		
+IN-UP	reader	hi	मेरठ	2337	6644411	hi/2337.json	the city Meerut in Hindi: its native name, for the City note	stored		
+IN-MP	reader	hi	जबलपुर	2437	6660693	hi/2437.json	the city Jabalpur in Hindi: its native name, for the City note	stored		
+IN-BR	reader	hi	बेगूसराय	2529	6509821	hi/2529.json	the city Begusarai in Hindi: its native name, for the City note	stored		
+IN-MP	reader	hi	इन्दौर	2538	6638658	hi/2538.json	the city Indore in Hindi: its native name, for the City note	stored		
+IN-MP	reader	hi	ग्वालियर	2564	6617186	hi/2564.json	the city Gwalior in Hindi: its native name, for the City note	stored		
+IN-UP	reader	hi	कानपुर	4880	6661861	hi/4880.json	the city Kanpur in Hindi: its native name, for the City note	stored		
+IN-UP	reader	hi	सहारनपुर	6558	6460612	hi/6558.json	the city Saharanpur in Hindi: its native name, for the City note	stored		
+IN-RJ	reader	hi	कोटा	7913	6582323	hi/7913.json	the city Kota in Hindi: its native name, for the City note	stored		
+IN-CG	reader	hi	भिलाई	19249	6597560	hi/19249.json	the city Bhilai in Hindi: its native name, for the City note	stored		
+IN-RJ	reader	hi	जोधपुर	32740	6609865	hi/32740.json	the city Jodhpur in Hindi: its native name, for the City note	stored		
+IN-BR	reader	hi	महाराजगंज, बिहार	34431	6148900	hi/34431.json	the city Maharajganj in Hindi: its native name, for the City note	stored		
+IN-UP	reader	hi	अलीगढ़	64783	6626532	hi/64783.json	the city Aligarh in Hindi: its native name, for the City note	stored		
+IN-UP	reader	hi	वाराणसी	190212	6549343	hi/190212.json	the city Varanasi in Hindi: its native name, for the City note	stored		
+IN-BR	reader	hi	मढ़ौरा	901808	5822117	hi/901808.json	the city Marhaura in Hindi: its native name, for the City note	stored		
+IN-BR	reader	hi	रोसरा	1043820	6498881	hi/1043820.json	the city Rosera in Hindi: its native name, for the City note	stored		
+IN-UP	reader	hi	ज्ञानपुर, भदोही ज़िला	1046422	5423392	hi/1046422.json	the city Gyanpur in Hindi: its native name, for the City note	stored		
+IN-BR	reader	hi	मेहसी	1148833	6649891	hi/1148833.json	the city Mehsi in Hindi: its native name, for the City note	stored		
+ID-JB	reader	id	Kota Cirebon	4061	30007285	id/4061.json	the city Cirebon in Indonesian: its native name, for the City note	stored		
+ID-JB	reader	id	Kabupaten Garut	4063	30342044	id/4063.json	the city Garut in Indonesian: its native name, for the City note	stored		
+ID-JT	reader	id	Kota Pekalongan	4095	30263438	id/4095.json	the city Pekalongan in Indonesian: its native name, for the City note	stored		
+ID-JT	reader	id	Kota Tegal	4106	30232635	id/4106.json	the city Tegal in Indonesian: its native name, for the City note	stored		
+ID-KR	reader	id	Kota Batam	11403	30358483	id/11403.json	the city Batam in Indonesian: its native name, for the City note	stored		
+ID-JI	reader	id	Kota Malang	13991	30149491	id/13991.json	the city Malang in Indonesian: its native name, for the City note	stored		
+ID-JT	reader	id	Purwokerto (kota)	16759	30061095	id/16759.json	the city Purwokerto in Indonesian: its native name, for the City note	stored		
+ID-JB	reader	id	Kota Tasikmalaya	20952	29845725	id/20952.json	the city Tasikmalaya in Indonesian: its native name, for the City note	stored		
+ID-JT	reader	id	Kota Surakarta	527673	30305520	id/527673.json	the city Surakarta in Indonesian: its native name, for the City note	stored		
+JP-40	reader	ja	北九州市	2032970	112226145	ja/2032970.json	the city Kitakyushu in Japanese: its native name, for the City note	stored		
+KH-22	reader	km	ស្រុកអន្លង់វែង	3067	285763	km/3067.json	the city Anlong Veng District in Khmer: its native name, for the City note	stored		
+IN-KA	reader	kn	ಮೈಸೂರು	890	1445295	kn/890.json	the city Mysore in Kannada: its native name, for the City note	stored		
+IN-KL	reader	ml	തൃശ്ശൂർ	1060	4707693	ml/1060.json	the city Thrissur in Malayalam: its native name, for the City note	stored		
+IN-KL	reader	ml	കോഴിക്കോട്	1416	4707882	ml/1416.json	the city Kozhikode in Malayalam: its native name, for the City note	stored		
+IN-KL	reader	ml	കൊച്ചി	2758	4688172	ml/2758.json	the city Kochi in Malayalam: its native name, for the City note	stored		
+IN-KL	reader	ml	കൊല്ലം	3497	4712439	ml/3497.json	the city Kollam in Malayalam: its native name, for the City note	stored		
+IN-KL	reader	ml	പൊന്നാനി	8782	4715628	ml/8782.json	the city Ponnani in Malayalam: its native name, for the City note	stored		
+IN-MH	reader	mr	सोलापूर	1884	2738684	mr/1884.json	the city Solapur in Marathi: its native name, for the City note	stored		
+IN-MH	reader	mr	पुणे	3820	2748177	mr/3820.json	the city Pune in Marathi: its native name, for the City note	stored		
+IN-MH	reader	mr	नाशिक	9486	2752791	mr/9486.json	the city Nashik in Marathi: its native name, for the City note	stored		
+IN-MH	reader	mr	कल्याण (शहर)	14791	2734500	mr/14791.json	the city Kalyan-Dombivli in Marathi: its native name, for the City note	stored		
+IN-MH	reader	mr	विरार	23281	2695570	mr/23281.json	the city Vasai-Virar in Marathi: its native name, for the City note	stored		
+IN-MH	reader	mr	छत्रपती संभाजीनगर	326210	2737555	mr/326210.json	the city Aurangabad in Marathi: its native name, for the City note	stored		
+SGP.3_1	reader	ms	Woodlands	221896	7021542	ms/221896.json	the city Woodlands in Malay: its native name, for the City note	stored		
+BN-BM	reader	ms	Perumahan Negara Lambak Kanan	936182	6891943	ms/936182.json	the city Lambak Kanan in Malay: its native name, for the City note	stored		
+NL-ZH	reader	nl	Rotterdam	1689238	72250621	nl/1689238.json	the city Rotterdam in Dutch: its native name, for the City note	stored		
+IN-PB	reader	pa	ਅੰਮ੍ਰਿਤਸਰ	1568	851459	pa/1568.json	the city Amritsar in Punjabi: its native name, for the City note	stored		
+IN-PB	reader	pa	ਲੁਧਿਆਣਾ	2341	843105	pa/2341.json	the city Ludhiana in Punjabi: its native name, for the City note	stored		
+IN-PB	reader	pa	ਜਲੰਧਰ	2343	829432	pa/2343.json	the city Jalandhar in Punjabi: its native name, for the City note	stored		
+PT-15	reader	pt	Almada	5551	73463251	pt/5551.json	the city Almada in Portuguese: its native name, for the City note	stored		
+BR-RJ	reader	pt	Niterói	6638	73398164	pt/6638.json	the city Niterói in Portuguese: its native name, for the City note	stored		
+BR-SP	reader	pt	Santos	7266	73789329	pt/7266.json	the city Santos in Portuguese: its native name, for the City note	stored		
+BR-SP	reader	pt	Campinas	29868	73776614	pt/29868.json	the city Campinas in Portuguese: its native name, for the City note	stored		
+XTR	reader	ru	Рыбница	72571	156233725	ru/72571.json	the city Rîbnița in Russian: its native name, for the City note	stored		
+TJ-SU	reader	ru	Гулистон	2098153	151621051	ru/2098153.json	the city Qayraqqum in Russian: its native name, for the City note	stored		
+RW-04	reader	rw	Umujyi wa Rubavu	3996	105315	rw/3996.json	the city Gisenyi in Kinyarwanda: its native name, for the City note	stored		
+PK-SD	reader	sd	حيدرآباد، سنڌ	2210	439509	sd/2210.json	the city Hyderabad in Sindhi: its native name, for the City note	stored		
+SVN.8_1	reader	sl	Maribor	97767	6811192	sl/97767.json	the city Maribor in Slovene: its native name, for the City note	stored		
+UG-E	reader	sw	Mbale, Uganda	10040	1208916	sw/10040.json	the city Mbale in Swahili: its native name, for the City note	stored		
+IN-TN	reader	ta	மதுரை	1990	4698002	ta/1990.json	the city Madurai in Tamil: its native name, for the City note	stored		
+IN-TN	reader	ta	திருச்சிராப்பள்ளி	2425	4651776	ta/2425.json	the city Tiruchirappalli in Tamil: its native name, for the City note	stored		
+IN-TN	reader	ta	கோயம்புத்தூர்	4469	4767735	ta/4469.json	the city Coimbatore in Tamil: its native name, for the City note	stored		
+IN-TN	reader	ta	திருப்பூர்	6636	4721917	ta/6636.json	the city Tiruppur in Tamil: its native name, for the City note	stored		
+IN-TN	reader	ta	குளச்சல்	21212	3855249	ta/21212.json	the city Colachel in Tamil: its native name, for the City note	stored		
+IN-TN	reader	ta	சேலம்	21409	4749214	ta/21409.json	the city Salem in Tamil: its native name, for the City note	stored		
+IN-AP	reader	te	విజయవాడ	1257	5042137	te/1257.json	the city Vijayawada in Telugu: its native name, for the City note	stored		
+IN-AP	reader	te	విశాఖపట్నం	1359	5035650	te/1359.json	the city Visakhapatnam in Telugu: its native name, for the City note	stored		
+TJ-SU	reader	tg	Қайроққум	2382	1483558	tg/2382.json	the city Qayraqqum in Tajik: its native name, for the City note	stored		
+PH-03	reader	tl	Angeles	20267	2196923	tl/20267.json	the city Angeles City in Filipino: its native name, for the City note	stored		
+TR-06	reader	tr	Sincan	47528	38765514	tr/47528.json	the city Sincan in Turkish: its native name, for the City note	stored		
+PK-PB	reader	ur	گوجرانوالہ	2502	9379403	ur/2502.json	the city Gujranwala in Urdu: its native name, for the City note	stored		
+IN-UP	reader	ur	علی گڑھ	4678	4988447	ur/4678.json	the city Aligarh in Urdu: its native name, for the City note	stored		
+PK-SD	reader	ur	حیدرآباد، پاکستان	5175	12479290	ur/5175.json	the city Hyderabad in Urdu: its native name, for the City note	stored	حیدرآباد، سندھ	
+IN-UP	reader	ur	آگرہ	5195	9385638	ur/5195.json	the city Agra in Urdu: its native name, for the City note	stored		
+IN-UP	reader	ur	وارانسی	6979	12396305	ur/6979.json	the city Varanasi in Urdu: its native name, for the City note	stored		
+PK-PB	reader	ur	فیصل آباد	8063	12470109	ur/8063.json	the city Faisalabad in Urdu: its native name, for the City note	stored		
+PK-PB	reader	ur	سیالکوٹ	10483	11039647	ur/10483.json	the city Sialkot in Urdu: its native name, for the City note	stored		
+PK-PB	reader	ur	سرگودھا	10486	12395621	ur/10486.json	the city Sargodha in Urdu: its native name, for the City note	stored		
+PK-PB	reader	ur	ملتان	10503	12062383	ur/10503.json	the city Multan in Urdu: its native name, for the City note	stored		
+IN-UP	reader	ur	الٰہ آباد	11280	9387033	ur/11280.json	the city Allahabad in Urdu: its native name, for the City note	stored		
+IN-AP	reader	ur	وجئے واڑہ	59406	12047669	ur/59406.json	the city Vijayawada in Urdu: its native name, for the City note	stored		
+IN-AP	reader	ur	وشاکھاپٹنم	59407	12114788	ur/59407.json	the city Visakhapatnam in Urdu: its native name, for the City note	stored		
+IN-UP	reader	ur	سہارنپور	68884	12190788	ur/68884.json	the city Saharanpur in Urdu: its native name, for the City note	stored		
+IN-UP	reader	ur	کان پور	75399	12200500	ur/75399.json	the city Kanpur in Urdu: its native name, for the City note	stored		
+IN-UP	reader	ur	میرٹھ	91204	6653963	ur/91204.json	the city Meerut in Urdu: its native name, for the City note	stored		
+PK-KP	reader	ur	مردان	103804	12085441	ur/103804.json	the city Mardan in Urdu: its native name, for the City note	stored		
+IN-UP	reader	ur	بریلی	123662	6825510	ur/123662.json	the city Bareilly in Urdu: its native name, for the City note	stored		
+IN-UP	reader	ur	گورکھپور	137534	7592173	ur/137534.json	the city Gorakhpur in Urdu: its native name, for the City note	stored		
+IN-UP	reader	ur	مراد آباد	151915	9260010	ur/151915.json	the city Moradabad in Urdu: its native name, for the City note	stored		
+IN-UP	reader	ur	گیانپور	151999	7579683	ur/151999.json	the city Gyanpur in Urdu: its native name, for the City note	stored		
+IN-BR	reader	ur	بیگوسرائے	320530	7593135	ur/320530.json	the city Begusarai in Urdu: its native name, for the City note	stored		
+IN-BR	reader	ur	مڑھورا	324695	9155639	ur/324695.json	the city Marhaura in Urdu: its native name, for the City note	stored		
+IN-BR	reader	ur	مہاراج گنج، سیوان	324739	9769077	ur/324739.json	the city Maharajganj in Urdu: its native name, for the City note	stored		
+IN-BR	reader	ur	مظفر پور	324758	8216377	ur/324758.json	the city Muzaffarpur in Urdu: its native name, for the City note	stored		
+NG-LA	reader	yo	Èkó	10585	609304	yo/10585.json	the city Lagos in Yoruba: its native name, for the City note	stored		
+CN-SD	reader	zh	滕州市	19242	94588966	zh/19242.json	the city Tengzhou in Mandarin Chinese: its native name, for the City note	stored		
+CN-TJ	reader	zh	塘沽区	44567	95367080	zh/44567.json	the city Binhai in Mandarin Chinese: its native name, for the City note	stored		
+CN-ZJ	reader	zh	慈溪市	87489	95688297	zh/87489.json	the city Cixi in Mandarin Chinese: its native name, for the City note	stored		
+CN-ZJ	reader	zh	乐清市	90272	95919052	zh/90272.json	the city Yueqing in Mandarin Chinese: its native name, for the City note	stored		
+CN-HA	reader	zh	邓州市	139206	95161515	zh/139206.json	the city Dengzhou in Mandarin Chinese: its native name, for the City note	stored		
+CN-JS	reader	zh	张家港市	148201	88848800	zh/148201.json	the city Shazhou in Mandarin Chinese: its native name, for the City note	stored		
+SGP.3_1	reader	zh	兀兰	1193101	94717440	zh/1193101.json	the city Woodlands in Mandarin Chinese: its native name, for the City note	stored		
+ZA-GP	reader	zu	Soshanguve	4077	43156	zu/4077.json	the city Soshanguve in Zulu: its native name, for the City note	stored		
+IN-MH	reader	en	Kalyan-Dombivli	1341094	1393083325	en/1341094.json	the city Kalyan-Dombivli: its names and pronunciation, for the City note	stored		
+CN-TJ	reader	en	Binhai, Tianjin	8679023	1391162363	en/8679023.json	the city Binhai: its names and pronunciation, for the City note	stored		
+IN-MH	reader	en	Vasai-Virar	20399704	1391030631	en/20399704.json	the city Vasai-Virar: its names and pronunciation, for the City note	stored		
+NP-P2	reader	en	Pokhariya, Nepal	20644198	1377382908	en/20644198.json	the city Pokhariya: its article, found by its position, for the City note	stored		
+NG-IM	reader	en	Aboh Mbaise	24840349	1392869919	en/24840349.json	the city Aboh: its article, found by its position, for the City note	stored		
+IN-MH	reader	mr	कल्याण-डोंबिवली	73416	2480825	mr/73416.json	the city Kalyan-Dombivli in Marathi: its native name, for the City note	stored		
+IN-MH	reader	mr	वसई-विरार	73417	2480826	mr/73417.json	the city Vasai-Virar in Marathi: its native name, for the City note	stored		
+CN-TJ	reader	zh	滨海新区	611758	95653243	zh/611758.json	the city Binhai in Mandarin Chinese: its native name, for the City note	stored		
+ZA-DC10	reader	en	Sarah Baartman	317575	1392732995	en/317575.json	a pronunciation of the name	stored		cited
+ZA-DC28	reader	en	Cetshwayo	510520	1389998650	en/510520.json	a pronunciation of the name	stored		cited
+ZA-DC7	reader	en	Pixley ka Isaka Seme	2027250	1384292287	en/2027250.json	a pronunciation of the name	stored		cited
+CZ-64	reader	cs	Symboly Jihomoravského kraje	419208	26446260	cs/419208.json	named by its address in regions.tsv	stored		
+CZ-41	reader	cs	Symboly Karlovarského kraje	887913	26122497	cs/887913.json	named by its address in regions.tsv	stored		
+CZ-63	reader	cs	Symboly Kraje Vysočina	480054	23690445	cs/480054.json	named by its address in regions.tsv	stored		cited
+CZ-51	reader	cs	Symboly Libereckého kraje	737756	25301283	cs/737756.json	named by its address in regions.tsv	stored		
+CZ-80	reader	cs	Symboly Moravskoslezského kraje	825273	24125200	cs/825273.json	named by its address in regions.tsv	stored		
+CZ-71	reader	cs	Symboly Olomouckého kraje	926185	26402255	cs/926185.json	named by its address in regions.tsv	stored		cited
+CZ-53	reader	cs	Symboly Pardubického kraje	419209	23695736	cs/419209.json	named by its address in regions.tsv	stored		
+CZ-32	reader	cs	Symboly Plzeňského kraje	421891	24467404	cs/421891.json	named by its address in regions.tsv	stored		
+CZ-72	reader	cs	Symboly Zlínského kraje	581455	26312626	cs/581455.json	named by its address in regions.tsv	stored		
+CZ-20	reader	cs	Symboly krajů České republiky	419214	26168079	cs/419214.json	named by its address in regions.tsv	stored		
+CZ-42	reader	cs	Symboly Ústeckého kraje	1480640	25197321	cs/1480640.json	named by its address in regions.tsv	stored		
+TL-BA	reader	de	Baucau (Gemeinde)	716911	273201221	de/716911.json	named by its address in regions.tsv	stored		
+TL-OE TL-BA TL-ER	reader	de	Flagge Osttimors	683505	273296710	de/683505.json	named by its address in regions.tsv	stored		
+LI-03 LI-09	reader	de	Flaggen und Wappen in Liechtenstein	2274086	267635560	de/2274086.json	named by its address in regions.tsv	stored		
+DE-RP	reader	de	Landesflagge Rheinland-Pfalz	2011758	264429590		redirects to Landesflagge von Rheinland-Pfalz; named by its address in regions.tsv	stored		
+DE-HH	reader	de	Landeswappen Hamburg	3006165	268982111		redirects to Landeswappen Hamburgs; named by its address in regions.tsv	stored		
+DE-HE	reader	de	Landeswappen Hessen	3006115	272751216		redirects to Landeswappen Hessens; named by its address in regions.tsv	stored		
+DE-RP	reader	de	Landeswappen Rheinland-Pfalz	2011250	265518458		redirects to Landeswappen von Rheinland-Pfalz; named by its address in regions.tsv	stored		
+DE-NI	reader	de	Sachsenross	590625	271938448	de/590625.json	named by its address in regions.tsv	stored		
+DE-HB	reader	de	Wappen Bremens	900527	270391378		redirects to Bremer Wappen; named by its address in regions.tsv	stored		
+AT-2	reader	de	Kärntner Wappen	528223	270893385	de/528223.json	named by its address in regions.tsv	stored	Wappen Kärntens	
+DE-SN	reader	de	Wappen Sachsens	2867876	266623644		redirects to Landeswappen Sachsens; named by its address in regions.tsv	stored		
+DE-TH	reader	de	Wappen Thüringens	1982631	271631689		redirects to Thüringer Landeswappen; named by its address in regions.tsv	stored		
+DE-SL	reader	de	Wappen des Saarlandes	2913263	271667293		redirects to Landeswappen des Saarlandes; named by its address in regions.tsv	stored		
+IN-PY	reader	en	Aayi Mandapam	44263842	1375812046	en/44263842.json	named by its address in regions.tsv	stored		
+MV-01	reader	en	Addu City	898257	1389503795	en/898257.json	named by its address in regions.tsv	stored		
+IMN.1_2	reader	en	Andreas, Isle of Man	13807442	1390640547	en/13807442.json	named by its address in regions.tsv	stored		
+PY-9	reader	en	Battle of Paraguarí	27005706	1372621560	en/27005706.json	named by its address in regions.tsv	stored		
+IMN.5_2	reader	en	Bride (village)	84422274	1379185669	en/84422274.json	named by its address in regions.tsv	stored	Bride, Isle of Man	
+GGY.13_1	reader	en	Chief Pleas	83117503	1388778013	en/83117503.json	named by its address in regions.tsv	stored		
+GE-AJ	reader	en	Coat of arms of Adjara	11878272	1367985577	en/11878272.json	named by its address in regions.tsv	stored		
+KZ-75	reader	en	Coat of arms of Almaty	69283537	1337257289	en/69283537.json	named by its address in regions.tsv	stored		cited
+SH-AC	reader	en	Coat of arms of Ascension Island	8008385	1342450840	en/8008385.json	named by its address in regions.tsv	stored		
+KZ-71	reader	en	Coat of arms of Astana	45164367	1374108051	en/45164367.json	named by its address in regions.tsv	stored		
+MX-BCN	reader	en	Coat of arms of Baja California	46582726	1382043247	en/46582726.json	named by its address in regions.tsv	stored		
+CU-09	reader	en	Coat of arms of Camagüey Province	71987478	1368460502	en/71987478.json	named by its address in regions.tsv	stored		cited
+CPV	reader	en	Coat of arms of Cape Verde	448739	1291493663		redirects to National emblem of Cape Verde; named by its address in regions.tsv	stored		
+MD-CM	reader	en	Coat of arms of Cimișlia	64884235	1260875437	en/64884235.json	named by its address in regions.tsv	stored		
+MX-COA	reader	en	Coat of arms of Coahuila	78071197	1386941886	en/78071197.json	named by its address in regions.tsv	stored		
+MY-01	reader	en	Flag and coat of arms of Johor	18755675	1386710460	en/18755675.json	named by its address in regions.tsv	stored	Coat of arms of Johor	
+MY-03	reader	en	Flag and coat of arms of Kelantan	18773742	1386710468	en/18773742.json	named by its address in regions.tsv	stored	Coat of arms of Kelantan	
+MK-206	reader	en	Coat of arms of Kočani Municipality	29275540	1172652998	en/29275540.json	named by its address in regions.tsv	stored		
+MY-14	reader	en	Coat of arms of Kuala Lumpur	4795989	1386709642		redirects to Flag and coat of arms of Kuala Lumpur; named by its address in regions.tsv	stored		
+MK-703	reader	en	Coat of arms of Kumanovo	53010492	1153185368	en/53010492.json	named by its address in regions.tsv	stored		
+PE-LMA	reader	en	Coat of arms of Lima	55738608	1296237227	en/55738608.json	named by its address in regions.tsv	stored		
+MY-04	reader	en	Coat of arms of Malacca	8173094	1373047364	en/8173094.json	named by its address in regions.tsv	stored		
+US-MI	reader	en	Seal of Michigan	1214326	1383571003	en/1214326.json	named by its address in regions.tsv	stored	Coat of arms of Michigan	
+US-MS	reader	en	Coat of arms of Mississippi	32531324	1337629775	en/32531324.json	named by its address in regions.tsv	stored		
+MY-05	reader	en	Coat of arms of Negeri Sembilan	18825768	1389015523		redirects to Flag and coat of arms of Negeri Sembilan; named by its address in regions.tsv	stored		
+NFK	reader	en	Coat of arms of Norfolk Island	7127790	1363370551	en/7127790.json	named by its address in regions.tsv	stored		
+MX-OAX	reader	en	Coat of arms of Oaxaca	78150787	1384787554	en/78150787.json	named by its address in regions.tsv	stored		
+PSE	reader	en	Coat of arms of Palestine	5858612	1339471310	en/5858612.json	named by its address in regions.tsv	stored		
+MY-07	reader	en	Coat of arms of Penang	18361220	1378448504	en/18361220.json	named by its address in regions.tsv	stored		
+US-PA	reader	en	Coat of arms of Pennsylvania	32523521	1337628968	en/32523521.json	named by its address in regions.tsv	stored		
+MY-08	reader	en	Coat of arms of Perak	8396322	1386709883		redirects to Flag and coat of arms of Perak; named by its address in regions.tsv	stored		
+MY-09	reader	en	Coat of arms of Perlis	2072187	1390288703		redirects to Flag of Perlis; named by its address in regions.tsv	stored		
+ME-16	reader	en	Coat of arms of Podgorica	5106234	1346420228	en/5106234.json	named by its address in regions.tsv	stored		
+MX-PUE	reader	en	Coat of arms of Puebla	78087216	1359656140	en/78087216.json	named by its address in regions.tsv	stored		
+SHN SH-HL	reader	en	Coat of arms of Saint Helena	3969036	1321830524	en/3969036.json	named by its address in regions.tsv	stored		
+SPM	reader	en	Coat of arms of Saint Pierre and Miquelon	11924214	1351477612	en/11924214.json	named by its address in regions.tsv	stored		
+WSM	reader	en	Coat of arms of Samoa	11202329	1366572259		redirects to Public Seal of Samoa; named by its address in regions.tsv	stored		
+MY-10	reader	en	Flag and coat of arms of Selangor	21246297	1386710635	en/21246297.json	named by its address in regions.tsv	stored	Coat of arms of Selangor	
+GL-SM	reader	en	Coat of arms of Sermersooq	49643945	1327771936	en/49643945.json	named by its address in regions.tsv	stored		
+UA-40	reader	en	Coat of arms of Sevastopol	61512949	1375479901	en/61512949.json	named by its address in regions.tsv	stored		
+MX-SIN	reader	en	Coat of arms of Sinaloa	78156198	1282156262	en/78156198.json	named by its address in regions.tsv	stored		
+BG-22	reader	en	Coat of arms of Sofia	4636083	1359721106	en/4636083.json	named by its address in regions.tsv	stored		
+MX-SON	reader	en	Coat of arms of Sonora	46582630	1361373802	en/46582630.json	named by its address in regions.tsv	stored		
+AU-SA	reader	en	Coat of arms of South Australia	830004	1392495797	en/830004.json	named by its address in regions.tsv	stored		
+SGS	reader	en	Coat of arms of South Georgia and the South Sandwich Islands	3913280	1354426563	en/3913280.json	named by its address in regions.tsv	stored		
+EE-37	reader	en	Coat of arms of Tallinn	12424345	1360361097	en/12424345.json	named by its address in regions.tsv	stored		
+AU-TAS	reader	en	Coat of arms of Tasmania	226317	1392495719	en/226317.json	named by its address in regions.tsv	stored		
+US-TX	reader	en	Coat of arms of Texas	39930097	1359083657	en/39930097.json	named by its address in regions.tsv	stored		
+TLS	reader	en	Coat of arms of Timor-Leste	4327995	1386581642		redirects to National emblem of Timor-Leste; named by its address in regions.tsv	stored		
+TGO	reader	en	Coat of arms of Togo	5018826	1388910241		redirects to Emblem of Togo; named by its address in regions.tsv	stored		
+SH-TA	reader	en	Coat of arms of Tristan da Cunha	3911229	1321830539	en/3911229.json	named by its address in regions.tsv	stored		
+US-WI	reader	en	Seal of Wisconsin	1835760	1345973349	en/1835760.json	named by its address in regions.tsv	stored	Coat of arms of Wisconsin	
+AU-ACT	reader	en	Coat of arms of Canberra	226319	1373048454	en/226319.json	named by its address in regions.tsv	stored	Coat of arms of the Australian Capital Territory	
+PT-20	reader	en	Coat of arms of the Azores	11894378	1392818346	en/11894378.json	named by its address in regions.tsv	stored		
+XQB	reader	en	Coat of arms of the British Antarctic Territory	3910799	1321830463	en/3910799.json	named by its address in regions.tsv	stored		
+MAF	reader	en	Coat of arms of the Collectivity of Saint Martin	11924065	1364321264		redirects to Emblem of the Collectivity of Saint Martin; named by its address in regions.tsv	stored		
+COK	reader	en	Coat of arms of the Cook Islands	480485	1374797254	en/480485.json	named by its address in regions.tsv	stored		
+COD	reader	en	Coat of arms of the Democratic Republic of the Congo	476147	1388910133		redirects to Emblem of the Democratic Republic of the Congo; named by its address in regions.tsv	stored		
+AU-NT	reader	en	Coat of arms of the Northern Territory	226318	1363370675	en/226318.json	named by its address in regions.tsv	stored		
+PCN	reader	en	Coat of arms of the Pitcairn Islands	459297	1390081927		redirects to Flag and coat of arms of the Pitcairn Islands; named by its address in regions.tsv	stored		
+PL-18	reader	en	Coat of arms of the Subcarpathian Voivodeship	69148731	1369841999		redirects to Coat of arms of Podkarpackie Voivodeship; named by its address in regions.tsv	stored		
+PL-26	reader	en	Coat of arms of the Świętokrzyskie Voivodeship	72387269	1337635058		redirects to Coat of arms of Świętokrzyskie Voivodeship; named by its address in regions.tsv	stored		
+IQ-BB	reader	en	Code of Hammurabi	7604	1388315694	en/7604.json	named by its address in regions.tsv	stored		
+FSM	reader	en	Constitution of the Federated States of Micronesia	28409675	1367666876	en/28409675.json	named by its address in regions.tsv	stored		
+EG-MNF	reader	en	Denshawai incident	11934315	1383410135	en/11934315.json	named by its address in regions.tsv	stored		
+AIA.15_1 AIA.16_1 AIA.17_1 AIA.18_1	reader	en	Dog Island, Anguilla	29241097	1363955048	en/29241097.json	named by its address in regions.tsv	stored		
+MDA.15_1	reader	en	Dubăsari	1748977	1384170909	en/1748977.json	named by its address in regions.tsv	stored		
+IN-AP	reader	en	Emblem of Andhra Pradesh	42955574	1387999002	en/42955574.json	named by its address in regions.tsv	stored		cited
+AZE	reader	en	Emblem of Azerbaijan	457051	1357152455		redirects to National emblem of Azerbaijan; named by its address in regions.tsv	stored		
+BHR	reader	en	Emblem of Bahrain	457061	1373418383		redirects to Coat of arms of Bahrain; named by its address in regions.tsv	stored		
+PH-14	reader	en	Emblem of Bangsamoro	61635083	1388138579	en/61635083.json	named by its address in regions.tsv	stored		
+IN-BR	reader	en	Emblem of Bihar	20451451	1393127245	en/20451451.json	named by its address in regions.tsv	stored		
+PG-NSB	reader	en	Emblem of Bougainville	59892477	1305306852	en/59892477.json	named by its address in regions.tsv	stored		
+IN-CG	reader	en	Emblem of Chhattisgarh	63346579	1337629997	en/63346579.json	named by its address in regions.tsv	stored		
+IN-GA	reader	en	Emblem of Goa	28850040	1353338342	en/28850040.json	named by its address in regions.tsv	stored		
+HKG	reader	en	Emblem of Hong Kong	1774953	1349241080	en/1774953.json	named by its address in regions.tsv	stored		
+IN-JK IN-LA	reader	en	Emblem of Jammu and Kashmir	61453859	1375842573	en/61453859.json	named by its address in regions.tsv	stored		
+IN-JH	reader	en	Emblem of Jharkhand	63399452	1387999009	en/63399452.json	named by its address in regions.tsv	stored		
+IN-KA	reader	en	Emblem of Karnataka	23351882	1393042110	en/23351882.json	named by its address in regions.tsv	stored		
+IN-KL	reader	en	Emblem of Kerala	23351598	1391487584	en/23351598.json	named by its address in regions.tsv	stored		
+IN-MH	reader	en	Emblem of Maharashtra	62088477	1375985118	en/62088477.json	named by its address in regions.tsv	stored		cited
+IN-ML	reader	en	Emblem of Meghalaya	63504905	1393128228	en/63504905.json	named by its address in regions.tsv	stored		
+IN-NL	reader	en	Emblem of Nagaland	58753855	1387999020	en/58753855.json	named by its address in regions.tsv	stored		
+NCL	reader	en	Emblem of New Caledonia	11200918	1286067283	en/11200918.json	named by its address in regions.tsv	stored		
+MKD	reader	en	Emblem of North Macedonia	27476765	1353979858		redirects to National emblem of North Macedonia; named by its address in regions.tsv	stored		
+IN-OD	reader	en	Emblem of Odisha	62042039	1388163514	en/62042039.json	named by its address in regions.tsv	stored		
+OMN	reader	en	Emblem of Oman	444602	1387288957		redirects to National emblem of Oman; named by its address in regions.tsv	stored		
+IN-PB	reader	en	Emblem of Punjab, India	63326385	1389708922	en/63326385.json	named by its address in regions.tsv	stored		
+IN-SK	reader	en	Emblem of Sikkim	24326618	1388921824	en/24326618.json	named by its address in regions.tsv	stored		
+SOL	reader	en	Emblem of Somaliland	6219389	1379227402		redirects to National emblem of Somaliland; named by its address in regions.tsv	stored		
+IN-TR	reader	en	Emblem of Tripura	63504898	1349479971	en/63504898.json	named by its address in regions.tsv	stored		
+TUR	reader	en	Emblem of Turkey	2660841	1380997832		redirects to Emblems of Turkey; named by its address in regions.tsv	stored		
+IN-UP	reader	en	Emblem of Uttar Pradesh	58758527	1392705655	en/58758527.json	named by its address in regions.tsv	stored		
+IN-UK	reader	en	Emblem of Uttarakhand	49491393	1375694586	en/49491393.json	named by its address in regions.tsv	stored		
+IN-WB	reader	en	Emblem of West Bengal	58764233	1392671819	en/58764233.json	named by its address in regions.tsv	stored		
+ES-CT	reader	en	Emblem of the Government of Catalonia	28372210	1313227819	en/28372210.json	named by its address in regions.tsv	stored		cited
+NO-11	reader	en	Erling Skjalgsson	2642988	1393033972	en/2642988.json	named by its address in regions.tsv	stored		
+FRO.1_1	reader	en	Eysturoy	1730131	1378096226	en/1730131.json	named by its address in regions.tsv	stored		
+CU-07	reader	en	File:Coat of arms of Sancti Spiritus Province.svg	81326420	1359358829	en/81326420.json	named by its address in regions.tsv	stored		
+VN-33	reader	en	File:Dak Lak provincial seal 2026.png	83767977	1392282342	en/83767977.json	named by its address in regions.tsv	stored		
+NP-P5	reader	en	File:Emblem of Lumbini Pradesh.png	65630842	1251626444	en/65630842.json	named by its address in regions.tsv	stored		
+NP-P4	reader	en	File:Logo of Gandaki Pradesh.png	58636933	1132761866	en/58636933.json	named by its address in regions.tsv	stored		
+NZ-MBH	reader	en	File:Marlborough District Council CoA.png	78931095	1272319082	en/78931095.json	named by its address in regions.tsv	stored		
+MM-07	reader	en	File:New Seal of AYA Government 2022.png	71557594	1106899796	en/71557594.json	named by its address in regions.tsv	stored		
+NP-P2	reader	en	File:Province No 2 emblem.png	58676631	1392187058	en/58676631.json	named by its address in regions.tsv	stored		
+FR-HDF	reader	en	Flag and coat of arms of Picardy	38514230	1386711408	en/38514230.json	named by its address in regions.tsv	stored		
+SH-AC	reader	en	Flag of Ascension Island	8007951	1386709860	en/8007951.json	named by its address in regions.tsv	stored		
+VE-A	reader	en	Flag of Caracas	48904828	1390349073		redirects to List of flags of Venezuela; named by its address in regions.tsv	stored		
+DNK	reader	en	Flag of Denmark	8752	1386707439		redirects to Dannebrog; named by its address in regions.tsv	stored		
+MY-01	reader	en	Flag of Johor	18755675	1386710460		redirects to Flag and coat of arms of Johor; named by its address in regions.tsv	stored		
+MY-02	reader	en	Flag and coat of arms of Kedah	7901151	1386709858	en/7901151.json	named by its address in regions.tsv	stored	Flag of Kedah	
+MY-03	reader	en	Flag of Kelantan	18773742	1386710468		redirects to Flag and coat of arms of Kelantan; named by its address in regions.tsv	stored		
+MDV	reader	en	Flag of Maldives	459200	1386708479		redirects to Flag of the Maldives; named by its address in regions.tsv	stored		
+MY-05	reader	en	Flag of Negeri Sembilan	18825768	1389015523		redirects to Flag and coat of arms of Negeri Sembilan; named by its address in regions.tsv	stored		
+PW-222	reader	en	Flag of Ngardmau	68251361	1323678123		redirects to Flags of the states of Palau; named by its address in regions.tsv	stored		
+MY-06	reader	en	Flag and coat of arms of Pahang	19385414	1386710506	en/19385414.json	named by its address in regions.tsv	stored	Flag of Pahang	
+ME-16	reader	en	Flag of Podgorica	5106288	1194776021	en/5106288.json	named by its address in regions.tsv	stored		
+MY-10	reader	en	Flag of Selangor	21246297	1386710635		redirects to Flag and coat of arms of Selangor; named by its address in regions.tsv	stored		
+XSO	reader	en	Flag of South Ossetia	70708951	1389853242		redirects to Flag of North Ossetia; named by its address in regions.tsv	stored		
+MD-TA	reader	en	Flag of Taraclia District	83349864	1386713879	en/83349864.json	named by its address in regions.tsv	stored		
+PL-30	reader	en	Flag of the Greater Poland Voivodeship	71371535	1386712970		redirects to Flag of Greater Poland Voivodeship; named by its address in regions.tsv	stored		
+PL-12	reader	en	Flag of the Lesser Poland Voivodeship	62720392	1386712391		redirects to Flag of Lesser Poland Voivodeship; named by its address in regions.tsv	stored		
+PL-08	reader	en	Flag of the Lubusz Voivodeship	70490976	1386712869		redirects to Flag of Lubusz Voivodeship; named by its address in regions.tsv	stored		
+PL-14	reader	en	Flag of the Masovian Voivodeship	70433042	1386712849		redirects to Flag of Masovian Voivodeship; named by its address in regions.tsv	stored		
+PL-16	reader	en	Flag of the Opole Voivodeship	70505313	1386712879		redirects to Flag of Opole Voivodeship; named by its address in regions.tsv	stored		
+XSH	reader	en	Flag of the Sahrawi Arab Democratic Republic	3742384	1378084753		redirects to Flag of Western Sahara; named by its address in regions.tsv	stored		
+PL-10	reader	en	Flag of the Łódź Voivodeship	70503813	1386712877		redirects to Flag of Łódź Voivodeship; named by its address in regions.tsv	stored		
+PL-26	reader	en	Flag of the Świętokrzyskie Voivodeship	71387005	1386712981		redirects to Flag of Świętokrzyskie Voivodeship; named by its address in regions.tsv	stored		
+KE-10 KE-11 KE-12 KE-14 KE-15 KE-16 KE-17 KE-19 KE-01 KE-20 KE-21 KE-22 KE-23 KE-25 KE-26 KE-27 KE-28 KE-29 KE-02 KE-31 KE-34 KE-36 KE-37 KE-39 KE-40 KE-42 KE-43 KE-44 KE-45 KE-46 KE-04 KE-05 KE-06 KE-07 KE-08 KE-09	reader	en	Flags of counties of Kenya	44761672	1378503318	en/44761672.json	named by its address in regions.tsv	stored		cited
+EG-ASN	reader	en	Flags of regions of Egypt	57474046	1392840543	en/57474046.json	named by its address in regions.tsv	stored		
+ET-AF ET-AM ET-BE ET-GA	reader	en	Flags of the regions of Ethiopia	12495521	1380852135		redirects to Flags and emblems of the regions of Ethiopia; named by its address in regions.tsv	stored		
+GE-AB	reader	en	Freedom Square (Sukhumi)	55479103	1391603257	en/55479103.json	named by its address in regions.tsv	stored		
+NG-KT	reader	en	Gobarau Minaret	19423113	1366941953	en/19423113.json	named by its address in regions.tsv	stored		
+IQ-NI	reader	en	Great Mosque of al-Nuri, Mosul	32230992	1382046626	en/32230992.json	named by its address in regions.tsv	stored	Great Mosque of al-Nuri (Mosul)	
+US-CA	reader	en	Seal of California	458026	1390892222	en/458026.json	named by its address in regions.tsv	stored	Great Seal of California	
+US-MD	reader	en	Great Seal of Maryland	1712441	1383853054		redirects to Seal of Maryland; named by its address in regions.tsv	stored		
+CR-H	reader	en	Heredia, Costa Rica	11434725	1386315042		redirects to Heredia (district); named by its address in regions.tsv	stored		
+BO-L	reader	en	History of La Paz	29133035	1314326204	en/29133035.json	named by its address in regions.tsv	stored		
+VN-25	reader	en	Hiền Lương Bridge	15978715	1362110946	en/15978715.json	named by its address in regions.tsv	stored		
+AFG AIA ALA AND ASM ATF ATG AUT AZE BEL BES BGR BLM BOL BRB CYP DEU DMA ECU ESP EST FIN FJI FRA FSM GHA GLP GRC GRD GTM GUF GUM HND HRV HTI IOT IRL ISL ISR ITA JPN KGZ KHM KNA LCA LKA LTU LUX LVA MAF MCO MHL MLT MNE MNP MOZ MRT MSR MTQ MWI MYT NGA NLD PAN PER PLW PRI PRT REU SLV SMR SPM SVK SVN SYC TCA TJK TKM TLS TON UKR UMI USA UZB VAT VCT VGB VIR VNM WSM	reader	en	ISO 4217	15403	1387105564	en/15403.json	named by its address in regions.tsv	stored		
+JPN	reader	en	Imperial Seal of Japan	723369	1382379530		redirects to Imperial crest of Japan; named by its address in regions.tsv	stored		
+IN-MN	reader	en	Kanglā shā	71901160	1391811860	en/71901160.json	named by its address in regions.tsv	stored		
+TH-93	reader	en	Khao Ok Thalu	29024962	1369307080	en/29024962.json	named by its address in regions.tsv	stored		
+MLT	reader	en	Knights Hospitaller	8055956	1392688106	en/8055956.json	named by its address in regions.tsv	stored		
+MK-505	reader	en	Kruševo Republic	1041707	1386831535	en/1041707.json	named by its address in regions.tsv	stored		
+ALB	reader	en	List of Albanian flags	69486970	1389462133	en/69486970.json	named by its address in regions.tsv	stored		
+BGD	reader	en	List of Bangladeshi flags	41543133	1392822920	en/41543133.json	named by its address in regions.tsv	stored		
+BGR	reader	en	List of Bulgarian flags	60434618	1361150588	en/60434618.json	named by its address in regions.tsv	stored		
+LR-MY LR-MO LR-NI LR-SI LR-BG LR-CM LR-GB LR-GG LR-LO	reader	en	List of Liberian flags	253761	1386707864		redirects to Flag of Liberia; named by its address in regions.tsv	stored		
+NZL	reader	en	List of New Zealand flags	2531016	1387687250	en/2531016.json	named by its address in regions.tsv	stored		
+TR-64	reader	en	Karun Treasure	1967412	1392580809	en/1967412.json	named by its address in regions.tsv	stored	Lydian Hoard	
+MT-03 MT-29 MT-43 MT-45 MT-55 MT-60 MT-64 MT-66	reader	en	Maltese heraldry	21655323	1391223821	en/21655323.json	named by its address in regions.tsv	stored		
+MM-11	reader	en	Manaw (festival)	62404822	1294463317	en/62404822.json	named by its address in regions.tsv	stored	Manaw Festival	
+MNE	reader	en	Montenegrin Navy	24873721	1392373512	en/24873721.json	named by its address in regions.tsv	stored		
+IND	reader	en	Indian Naval Ensign	46911674	1386711716	en/46911674.json	named by its address in regions.tsv	stored	Naval Ensign of India	
+EG-MN	reader	en	Nefertiti Bust	243495	1389919363	en/243495.json	named by its address in regions.tsv	stored		
+	reader	en	New Moscow	9017836	1311857568	en/9017836.json	named by its address in geometry_repairs.tsv	stored		
+WF-AL	reader	en	Ono, Wallis and Futuna	32039496	1377916402	en/32039496.json	named by its address in regions.tsv	stored		
+AG-11 AG-04 AG-06	reader	en	Parishes of Antigua and Barbuda	412371	1374745499		redirects to Parishes and dependencies of Antigua and Barbuda; named by its address in regions.tsv	stored		
+MSR.1_1 MSR.2_1 MSR.3_1	reader	en	Parishes of Montserrat	19281	1390637962		redirects to Montserrat; named by its address in regions.tsv	stored		
+TH-94	reader	en	Phaya Tani	2862120	1382064374	en/2862120.json	named by its address in regions.tsv	stored		
+ESP	reader	en	Plus ultra	517479	1386798768	en/517479.json	named by its address in regions.tsv	stored		
+NCL.3_1	reader	en	Province Sud	4267110	1321026750		redirects to South Province, New Caledonia; named by its address in regions.tsv	stored		
+SA-05	reader	en	Regions of Saudi Arabia	468738	1383158255		redirects to Provinces of Saudi Arabia; named by its address in regions.tsv	stored		
+KHM	reader	en	Royal arms of Cambodia	448653	1381073260		redirects to Coat of arms of Cambodia; named by its address in regions.tsv	stored		
+GB-ENG GB-SCT GBR	reader	en	Royal coat of arms of the United Kingdom	220541	1382822863		redirects to Coat of arms of the United Kingdom; named by its address in regions.tsv	stored		
+JEY.2_1	reader	en	Saint Aubin, Jersey	2241760	1387352748	en/2241760.json	named by its address in regions.tsv	stored		
+SH-AC SH-HL SH-TA	reader	en	St Helena, Ascension and Tristan da Cunha Constitution Order 2009	58869458	1369618096	en/58869458.json	named by its address in regions.tsv	stored	Saint Helena, Ascension and Tristan da Cunha Constitution	
+AD-02	reader	en	Sant Joan de Caselles	33953957	1324696866	en/33953957.json	named by its address in regions.tsv	stored		
+MT-63	reader	en	Santa Maria delle Grazie Tower	13605139	1383955298	en/13605139.json	named by its address in regions.tsv	stored		
+TT-TOB	reader	en	Scarborough, Tobago	862264	1376841271		redirects to Scarborough, Trinidad and Tobago; named by its address in regions.tsv	stored		
+US-AL	reader	en	Seal of Alabama	2446582	1352526426	en/2446582.json	named by its address in regions.tsv	stored		
+US-AK	reader	en	Seal of Alaska	2458553	1345973403	en/2458553.json	named by its address in regions.tsv	stored		
+US-CO	reader	en	Seal of Colorado	1192661	1345973581	en/1192661.json	named by its address in regions.tsv	stored		
+US-FL	reader	en	Seal of Florida	2175555	1386675911	en/2175555.json	named by its address in regions.tsv	stored		
+GUM	reader	en	Seal of Guam	976403	1391216342	en/976403.json	named by its address in regions.tsv	stored		
+US-IL	reader	en	Seal of Illinois	2458498	1386709372		redirects to Flag of Illinois; named by its address in regions.tsv	stored		
+US-KY	reader	en	Seal of Kentucky	2458328	1353373505	en/2458328.json	named by its address in regions.tsv	stored		
+US-LA	reader	en	Seal of Louisiana	1979603	1363345669	en/1979603.json	named by its address in regions.tsv	stored		
+US-MS	reader	en	Seal of Mississippi	2458991	1337629771	en/2458991.json	named by its address in regions.tsv	stored		cited
+US-MT	reader	en	Seal of Montana	2459108	1344798478	en/2459108.json	named by its address in regions.tsv	stored		
+US-NV	reader	en	Seal of Nevada	2459515	1353716596	en/2459515.json	named by its address in regions.tsv	stored		
+US-NH	reader	en	Seal of New Hampshire	1390627	1386709185		redirects to Flag of New Hampshire; named by its address in regions.tsv	stored		
+US-NM	reader	en	Seal of New Mexico	1975854	1337628906	en/1975854.json	named by its address in regions.tsv	stored		
+US-ND	reader	en	Seal of North Dakota	1028089	1349260171	en/1028089.json	named by its address in regions.tsv	stored		
+US-OH	reader	en	Seal of Ohio	2459581	1372797860	en/2459581.json	named by its address in regions.tsv	stored		
+US-OK	reader	en	Seal of Oklahoma	1759770	1321411825	en/1759770.json	named by its address in regions.tsv	stored		cited
+US-PA	reader	en	Seal of Pennsylvania	32523521	1337628968		redirects to Coat of arms of Pennsylvania; named by its address in regions.tsv	stored		
+KH-12	reader	en	Seal of Phnom Penh	32102694	1305084562	en/32102694.json	named by its address in regions.tsv	stored		
+US-SC	reader	en	Seal of South Carolina	2459782	1333559319	en/2459782.json	named by its address in regions.tsv	stored		
+US-SD	reader	en	Seal of South Dakota	2598224	1388546238	en/2598224.json	named by its address in regions.tsv	stored		
+GE-TB	reader	en	Seal of Tbilisi	12294568	1190180724	en/12294568.json	named by its address in regions.tsv	stored		
+US-TN	reader	en	Seal of Tennessee	2165697	1362234270	en/2165697.json	named by its address in regions.tsv	stored		
+US-TX	reader	en	Seal of Texas	2128760	1345501302	en/2128760.json	named by its address in regions.tsv	stored		
+US-UT	reader	en	Seal of Utah	1261350	1381805764	en/1261350.json	named by its address in regions.tsv	stored		
+US-VT	reader	en	Seal of Vermont	1292021	1359082541	en/1292021.json	named by its address in regions.tsv	stored		
+US-VA	reader	en	Seal of Virginia	1203783	1389779532		redirects to Flag of Virginia; named by its address in regions.tsv	stored		
+US-WV	reader	en	Seal of West Virginia	2460018	1339174533	en/2460018.json	named by its address in regions.tsv	stored		
+MNP	reader	en	Seal of the Northern Mariana Islands	11202213	1387574837	en/11202213.json	named by its address in regions.tsv	stored		
+VIR	reader	en	Seal of the United States Virgin Islands	11924277	1389682955	en/11924277.json	named by its address in regions.tsv	stored		
+MM-16	reader	en	Shrivatsa	1756026	1345784730	en/1756026.json	named by its address in regions.tsv	stored		
+ZAF	reader	en	South African Naval Ensign	71567215	1386749753	en/71567215.json	named by its address in regions.tsv	stored		
+FRO.4_1	reader	en	Streymoy	1729771	1378471709	en/1729771.json	named by its address in regions.tsv	stored		
+FRO.5_1	reader	en	Suðuroy	1193616	1389941732	en/1193616.json	named by its address in regions.tsv	stored		
+JP-13	reader	en	Symbols of Tokyo	19523964	1388409009	en/19523964.json	named by its address in regions.tsv	stored		
+MM-16 MM-11	reader	en	Talk:List of Burmese flags	30162518	1335175551	en/30162518.json	named by its address in regions.tsv	stored		
+KH-25	reader	en	Tbong Khmum province	41600601	1387867043		redirects to Tboung Khmum province; named by its address in regions.tsv	stored		
+MKD.10_1 MK-604 MK-602	reader	en	Template:Macedonian Municipalities with an Albanian majority	27048025	1220815126	en/27048025.json	named by its address in regions.tsv	stored	Template:Municipalities with an Albanian majority	
+	reader	en	Tucker's Town, Bermuda	3231633	1377955480	en/3231633.json	named by its address in geometry_repairs.tsv	stored	Tucker's Town	
+IT-32	reader	en	Tyrolean Eagle	60928421	1197814960		redirects to Coat of arms of Tyrol; named by its address in regions.tsv	stored		
+LR-BM LR-GP LR-GB	reader	en	User:Vanilla Wizard/Liberian county flags	58963483	934128105	en/58963483.json	named by its address in regions.tsv	stored		
+EG-LX	reader	en	Valley of the Kings	3036884	1391555136	en/3036884.json	named by its address in regions.tsv	stored		
+VEN	reader	en	Venezuelan sovereign bolívar	383936	1390529857		redirects to Venezuelan bolívar; named by its address in regions.tsv	stored		
+FRO.6_1	reader	en	Vágar	1730115	1378262384	en/1730115.json	named by its address in regions.tsv	stored		
+IT-65	reader	en	Warrior of Capestrano	43696693	1389684086	en/43696693.json	named by its address in regions.tsv	stored		cited
+ZWE	reader	en	Zimbabwe Bird	1379973	1376991024	en/1379973.json	named by its address in regions.tsv	stored		
+CO-CAQ	reader	es	Bandera de Caquetá	3584513	157629062		redirects to Bandera del Caquetá; named by its address in regions.tsv	stored		
+CO-CAS	reader	es	Bandera de Casanare	2607066	174819223	es/2607066.json	named by its address in regions.tsv	stored		
+CO-GUA	reader	es	Bandera de Guainía	5545873	175112160		redirects to Bandera del Guainía; named by its address in regions.tsv	stored		
+NI-MN	reader	es	Bandera de Managua	11226369	171532293	es/11226369.json	named by its address in regions.tsv	stored		
+MX-YUC	reader	es	Bandera de Yucatán	3558344	175606408		redirects to Bandera del Estado de Yucatán; named by its address in regions.tsv	stored		
+CL-LR	reader	es	Bandera de la Región de Los Ríos	3070123	171610966		redirects to Bandera de la región de Los Ríos; named by its address in regions.tsv	stored		
+AR-E	reader	es	Bandera de la provincia de Entre Ríos	1218928	174193695		redirects to Bandera de Entre Ríos; named by its address in regions.tsv	stored		
+CO-HUI	reader	es	Bandera del Huila	5545971	157766123	es/5545971.json	named by its address in regions.tsv	stored		
+CO-MAG	reader	es	Bandera del Magdalena	5545982	174930023	es/5545982.json	named by its address in regions.tsv	stored		
+VE-X	reader	es	Bandera del estado La Guaira	497878	170578164	es/497878.json	named by its address in regions.tsv	stored		
+EC-B	reader	es	Batalla de Camino Real	4252559	168082349	es/4252559.json	named by its address in regions.tsv	stored		
+CR-C	reader	es	Cantón de Cartago	99275	174975495	es/99275.json	named by its address in regions.tsv	stored		
+MX-AGU	reader	es	Escudo de Aguascalientes	492298	166550145	es/492298.json	named by its address in regions.tsv	stored		cited
+CO-ARA	reader	es	Escudo de Arauca	3579373	175116447	es/3579373.json	named by its address in regions.tsv	stored		
+MX-BCN	reader	es	Escudo de Baja California	379193	173232533	es/379193.json	named by its address in regions.tsv	stored		
+MX-BCS	reader	es	Escudo de Baja California Sur	1021833	160053852	es/1021833.json	named by its address in regions.tsv	stored		
+CO-CAL	reader	es	Escudo de Caldas	3583394	175116559	es/3583394.json	named by its address in regions.tsv	stored		
+MX-CAM	reader	es	Escudo de Campeche	382630	176339129	es/382630.json	named by its address in regions.tsv	stored		
+CO-CAQ	reader	es	Escudo del Caquetá	3584535	175116634	es/3584535.json	named by its address in regions.tsv	stored	Escudo de Caquetá	
+VE-A	reader	es	Escudo de Caracas	3262743	176654815	es/3262743.json	named by its address in regions.tsv	stored		
+CO-CAS	reader	es	Escudo de Casanare	2607202	175116669	es/2607202.json	named by its address in regions.tsv	stored		
+MX-CHP	reader	es	Escudo de Chiapas	787847	174393382	es/787847.json	named by its address in regions.tsv	stored		
+MX-CHH	reader	es	Escudo de Chihuahua	256111	166936698	es/256111.json	named by its address in regions.tsv	stored		
+MX-COA	reader	es	Escudo de Coahuila	1021855	168098998	es/1021855.json	named by its address in regions.tsv	stored		
+MX-COL	reader	es	Escudo de Colima	870123	175578181	es/870123.json	named by its address in regions.tsv	stored		
+CO-CUN	reader	es	Escudo de Cundinamarca	1842563	176625459	es/1842563.json	named by its address in regions.tsv	stored		
+CO-COR	reader	es	Escudo de Córdoba (Colombia)	5254325	167349087	es/5254325.json	named by its address in regions.tsv	stored		
+MX-DUR	reader	es	Escudo de Durango	425928	161210262	es/425928.json	named by its address in regions.tsv	stored		
+CO-GUA	reader	es	Escudo del Guainía	4439695	176305812	es/4439695.json	named by its address in regions.tsv	stored	Escudo de Guainía	
+MX-GUA	reader	es	Escudo de Guanajuato	1027681	176202867	es/1027681.json	named by its address in regions.tsv	stored		
+MX-GRO	reader	es	Escudo de Guerrero	905778	157709547	es/905778.json	named by its address in regions.tsv	stored		
+MX-HID	reader	es	Escudo de Hidalgo	354544	176202911	es/354544.json	named by its address in regions.tsv	stored		
+MX-JAL	reader	es	Escudo de Jalisco	1027701	163510419	es/1027701.json	named by its address in regions.tsv	stored		
+CO-LAG	reader	es	Escudo de La Guajira	2595517	175117325	es/2595517.json	named by its address in regions.tsv	stored		
+PE-LMA	reader	es	Escudo de armas de Lima	148844	176203842	es/148844.json	named by its address in regions.tsv	stored	Escudo de Lima	
+NI-MN	reader	es	Escudo de Managua	11226376	171597221	es/11226376.json	named by its address in regions.tsv	stored		
+MX-MIC	reader	es	Escudo de Michoacán	670521	168760281	es/670521.json	named by its address in regions.tsv	stored		
+MX-MOR	reader	es	Escudo de Morelos	90959	168640765	es/90959.json	named by its address in regions.tsv	stored		cited
+CO-NAR	reader	es	Escudo de Nariño	4162084	175117404	es/4162084.json	named by its address in regions.tsv	stored		
+MX-NAY	reader	es	Escudo de Nayarit	806469	170701517	es/806469.json	named by its address in regions.tsv	stored		
+CO-NSA	reader	es	Escudo de Norte de Santander	2607159	175117892	es/2607159.json	named by its address in regions.tsv	stored		
+MX-NLE	reader	es	Escudo de Nuevo León	320073	170496355	es/320073.json	named by its address in regions.tsv	stored		
+MX-OAX	reader	es	Escudo de Oaxaca	1021687	174933257	es/1021687.json	named by its address in regions.tsv	stored		
+MX-PUE	reader	es	Escudo de Puebla	299085	175002872	es/299085.json	named by its address in regions.tsv	stored		
+CO-RIS	reader	es	Escudo de Risaralda	2607169	175117983	es/2607169.json	named by its address in regions.tsv	stored		
+CO-SAP	reader	es	Escudo de San Andrés, Providencia y Santa Catalina	4136989	175905511	es/4136989.json	named by its address in regions.tsv	stored	Escudo de San Andrés y Providencia	
+MX-SLP	reader	es	Escudo de San Luis Potosí	313456	175232481	es/313456.json	named by its address in regions.tsv	stored		
+SV-SS	reader	es	Escudo de San Salvador	1576841	175320745	es/1576841.json	named by its address in regions.tsv	stored		
+SV-SA	reader	es	Escudo de Santa Ana (El Salvador)	952872	176555825	es/952872.json	named by its address in regions.tsv	stored		
+CO-SAN	reader	es	Escudo de Santander (Colombia)	4479940	175118016	es/4479940.json	named by its address in regions.tsv	stored		
+MX-SIN	reader	es	Escudo de Sinaloa	411643	170260923	es/411643.json	named by its address in regions.tsv	stored		
+MX-SON	reader	es	Escudo de Sonora	2862453	166312913	es/2862453.json	named by its address in regions.tsv	stored		
+CO-SUC	reader	es	Escudo de Sucre (Colombia)	3680102	175118048	es/3680102.json	named by its address in regions.tsv	stored		
+MX-TAB	reader	es	Escudo de Tabasco	259772	176532304	es/259772.json	named by its address in regions.tsv	stored		
+MX-VER	reader	es	Escudo de Veracruz	6118698	166582003	es/6118698.json	named by its address in regions.tsv	stored		
+MX-ZAC	reader	es	Escudo de Zacatecas	273881	171777710	es/273881.json	named by its address in regions.tsv	stored		
+SV-PA	reader	es	Escudo de Zacatecoluca	9884618	176555225	es/9884618.json	named by its address in regions.tsv	stored		
+PE-ARE	reader	es	Escudo de armas de Arequipa	335965	157247169	es/335965.json	named by its address in regions.tsv	stored		
+VE-L	reader	es	Escudo de armas del estado Mérida	664614	137818315		redirects to Escudo de armas del estado Mérida (Venezuela); named by its address in regions.tsv	stored		
+VE-U	reader	es	Escudo de armas del estado Yaracuy	1688437	171423743	es/1688437.json	named by its address in regions.tsv	stored		
+VE-V	reader	es	Escudo de armas del estado Zulia	229165	167399746	es/229165.json	named by its address in regions.tsv	stored		
+CL-LR	reader	es	Escudo de la región de Los Ríos	3116137	171028680	es/3116137.json	named by its address in regions.tsv	stored	Escudo de la Región de Los Ríos	
+CL-MA	reader	es	Escudo de la región de Magallanes y de la Antártica Chilena	554224	163277786	es/554224.json	named by its address in regions.tsv	stored	Escudo de la Región de Magallanes y de la Antártica Chilena	
+CL-NB	reader	es	Escudo de la región de Ñuble	8653735	170334554	es/8653735.json	named by its address in regions.tsv	stored	Escudo de la Región de Ñuble	
+CL-BI	reader	es	Escudo de la región del Biobío	4738634	155257349	es/4738634.json	named by its address in regions.tsv	stored	Escudo de la Región del Biobío	cited
+AR-F	reader	es	Escudo de la provincia de La Rioja (Argentina)	1217243	172835041	es/1217243.json	named by its address in regions.tsv	stored		
+AR-R	reader	es	Escudo de la provincia del Río Negro	2441879	176204054	es/2441879.json	named by its address in regions.tsv	stored	Escudo de la provincia de Río Negro	
+AR-D	reader	es	Escudo de la provincia de San Luis	2442639	168135114	es/2442639.json	named by its address in regions.tsv	stored		
+AR-G	reader	es	Escudo de la provincia de Santiago del Estero	2443450	174033259	es/2443450.json	named by its address in regions.tsv	stored		cited
+AR-U	reader	es	Escudo de la provincia del Chubut	601375	176204038	es/601375.json	named by its address in regions.tsv	stored		
+PE-CAL	reader	es	Escudo del Callao	2422284	160924088	es/2422284.json	named by its address in regions.tsv	stored		
+CO-CAU	reader	es	Escudo del Cauca	6189867	175116706	es/6189867.json	named by its address in regions.tsv	stored		
+CO-CHO	reader	es	Escudo del Chocó	2934711	175116793	es/2934711.json	named by its address in regions.tsv	stored		
+MX-MEX	reader	es	Escudo del Estado de México	735865	176221732	es/735865.json	named by its address in regions.tsv	stored		
+CO-GUV	reader	es	Escudo del Guaviare	3680178	175116887	es/3680178.json	named by its address in regions.tsv	stored		
+CO-HUI	reader	es	Escudo del Huila	3684715	175117313	es/3684715.json	named by its address in regions.tsv	stored		
+CO-MAG	reader	es	Escudo del Magdalena	2607146	176651495	es/2607146.json	named by its address in regions.tsv	stored		
+CO-MET	reader	es	Escudo del Meta	1332774	176711571	es/1332774.json	named by its address in regions.tsv	stored		
+CO-PUT	reader	es	Escudo del Putumayo	3111683	175117951	es/3111683.json	named by its address in regions.tsv	stored		
+CO-QUI	reader	es	Escudo del Quindío	2607119	175117974	es/2607119.json	named by its address in regions.tsv	stored		
+CO-VAU	reader	es	Escudo del Vaupés	3676875	175118154	es/3676875.json	named by its address in regions.tsv	stored		
+CO-VID	reader	es	Escudo del Vichada	3676723	175118408	es/3676723.json	named by its address in regions.tsv	stored		
+VE-J	reader	es	Escudo del estado Guárico	479722	157491508	es/479722.json	named by its address in regions.tsv	stored		
+BO-P	reader	es	Guerra entre vicuñas y vascongados	7370260	165925189	es/7370260.json	named by its address in regions.tsv	stored		
+NI-MN	reader	es	Managua	10108	175679789	es/10108.json	named by its address in regions.tsv	stored		
+CU-11	reader	es	Símbolos de la provincia de Holguín	11470399	174745380	es/11470399.json	named by its address in regions.tsv	stored		
+HN-CL	reader	es	Trujillo (Honduras)	71665	176016370		redirects to Trujillo (Colón); named by its address in regions.tsv	stored		
+EE-39	reader	et	Hiiumaa vapp	53839	6420592	et/53839.json	named by its address in regions.tsv	stored		
+EE-45	reader	et	Ida-Virumaa vapp	53841	6420593	et/53841.json	named by its address in regions.tsv	stored		
+EE-50	reader	et	Jõgevamaa vapp	53843	6916726	et/53843.json	named by its address in regions.tsv	stored		
+EE-60	reader	et	Lääne-Virumaa vapp	53885	6685706	et/53885.json	named by its address in regions.tsv	stored		cited
+EE-56	reader	et	Läänemaa vapp	45631	6420597	et/45631.json	named by its address in regions.tsv	stored		
+EE-64	reader	et	Põlvamaa vapp	53887	7066547	et/53887.json	named by its address in regions.tsv	stored		
+EE-37	reader	et	Tallinna vapp	54336	7123681	et/54336.json	named by its address in regions.tsv	stored	Tallinna väike vapp	
+EE-87	reader	et	Võrumaa vapp	45626	7275014	et/45626.json	named by its address in regions.tsv	stored		
+FR-NAQ FR-OCC FR-PDL FR-PAC FR-ARA FR-BFC FR-BRE FR-20R FR-HDF	reader	fr	Armorial des régions de France	431856	242680544	fr/431856.json	named by its address in regions.tsv	stored		
+IMN.10_2	reader	gv	Jorby	12660	396078		redirects to Skylley Yurby; named by its address in regions.tsv	stored		
+HR-18	reader	hr	Grb Istre	247925	7111219	hr/247925.json	named by its address in regions.tsv	stored	Grb Istarske županije	
+HR-02	reader	hr	Grb Krapinsko-zagorske županije	247920	7489004	hr/247920.json	named by its address in regions.tsv	stored		
+HU-BA	reader	hu	Baranya vármegye	12755	29493099		redirects to Baranya megye; named by its address in regions.tsv	stored		
+HU-BZ	reader	hu	Borsod-Abaúj-Zemplén vármegye	8940	29528263		redirects to Borsod-Abaúj-Zemplén megye; named by its address in regions.tsv	stored		
+HU-BK	reader	hu	Bács-Kiskun vármegye	12750	29513522		redirects to Bács-Kiskun megye; named by its address in regions.tsv	stored		
+HU-BE	reader	hu	Békés vármegye	12815	29573211		redirects to Békés megye; named by its address in regions.tsv	stored		
+HU-CS	reader	hu	Csongrád-Csanád vármegye	12973	29513516		redirects to Csongrád-Csanád megye; named by its address in regions.tsv	stored		
+HU-GS	reader	hu	Győr-Moson-Sopron vármegye	12985	29466863		redirects to Győr-Moson-Sopron megye; named by its address in regions.tsv	stored		
+HU-HB	reader	hu	Hajdú-Bihar vármegye	11521	29468150		redirects to Hajdú-Bihar megye; named by its address in regions.tsv	stored		
+HU-HE	reader	hu	Heves vármegye	7993	29446777		redirects to Heves megye; named by its address in regions.tsv	stored		
+HU-JN	reader	hu	Jász-Nagykun-Szolnok vármegye	13582	29515709		redirects to Jász-Nagykun-Szolnok megye; named by its address in regions.tsv	stored		
+HU-KE	reader	hu	Komárom-Esztergom vármegye	14490	29565596		redirects to Komárom-Esztergom megye; named by its address in regions.tsv	stored		
+HU-NO	reader	hu	Nógrád vármegye	14491	29513519		redirects to Nógrád megye; named by its address in regions.tsv	stored		
+HU-PE	reader	hu	Pest vármegye	14508	29512944		redirects to Pest megye; named by its address in regions.tsv	stored		
+HU-SO	reader	hu	Somogy vármegye	3410	29526654		redirects to Somogy megye; named by its address in regions.tsv	stored		
+HU-SZ	reader	hu	Szabolcs-Szatmár-Bereg vármegye	14592	29437508		redirects to Szabolcs-Szatmár-Bereg megye; named by its address in regions.tsv	stored		
+HU-TO	reader	hu	Tolna vármegye	14614	29504139		redirects to Tolna megye; named by its address in regions.tsv	stored		
+HU-VA	reader	hu	Vas vármegye	14632	29547814		redirects to Vas megye; named by its address in regions.tsv	stored		
+HU-VE	reader	hu	Veszprém vármegye	9010	29551671		redirects to Veszprém megye; named by its address in regions.tsv	stored		
+HU-ZA	reader	hu	Zala vármegye	449	29493105		redirects to Zala megye; named by its address in regions.tsv	stored		
+ID-BA	reader	id	Bendera Bali	4519935	29523169	id/4519935.json	named by its address in regions.tsv	stored		
+ID-JK	reader	id	Lambang Jakarta	158674	27955578		redirects to Lambang Daerah Khusus Ibukota Jakarta; named by its address in regions.tsv	stored		
+ID-KU	reader	id	Lambang Kalimantan Utara	1728332	23027910	id/1728332.json	named by its address in regions.tsv	stored		
+ID-PD	reader	id	Lambang Papua Barat Daya	3890914	28480205	id/3890914.json	named by its address in regions.tsv	stored		
+ID-PE	reader	id	Lambang Papua Pegunungan	3924153	25337561	id/3924153.json	named by its address in regions.tsv	stored		
+ID-PS	reader	id	Lambang Papua Selatan	3893268	27628200	id/3893268.json	named by its address in regions.tsv	stored		
+ID-PT	reader	id	Lambang Papua Tengah	3883455	23668388	id/3883455.json	named by its address in regions.tsv	stored		
+ID-SS	reader	id	Lambang Sumatera Selatan	257563	29906015		redirects to Lambang Sumatra Selatan; named by its address in regions.tsv	stored		
+IT-21	reader	it	Simboli del Piemonte	734259	152385594	it/734259.json	named by its address in regions.tsv	stored	Bandiera del Piemonte	
+IT-62	reader	it	Stemma del Lazio	8356988	139065872	it/8356988.json	named by its address in regions.tsv	stored		
+IT-67	reader	it	Stemma del Molise	6030548	152349232	it/6030548.json	named by its address in regions.tsv	stored		
+IT-65	reader	it	Stemma dell'Abruzzo	5144014	148736878	it/5144014.json	named by its address in regions.tsv	stored		cited
+IT-77	reader	it	Simboli della Basilicata	2916092	153877820	it/2916092.json	named by its address in regions.tsv	stored	Stemma della Basilicata	
+IT-78	reader	it	Simboli della Calabria	732795	152385593	it/732795.json	named by its address in regions.tsv	stored	Stemma della Calabria	
+IT-72	reader	it	Simboli della Campania	6715957	152385603	it/6715957.json	named by its address in regions.tsv	stored	Stemma della Campania	
+IT-57	reader	it	Stemma delle Marche	2811997	152253631		redirects to Bandiera delle Marche; named by its address in regions.tsv	stored		
+JP-38	reader	ja	愛媛県章	1759402	103665073	ja/1759402.json	named by its address in regions.tsv	stored		
+LT-KU	reader	lt	Kauno apskrities herbas	198611	7748934	lt/198611.json	named by its address in regions.tsv	stored		
+LT-KL	reader	lt	Klaipėdos apskrities herbas	198618	7748956	lt/198618.json	named by its address in regions.tsv	stored		
+LT-MR	reader	lt	Marijampolės apskrities herbas	198639	7749346	lt/198639.json	named by its address in regions.tsv	stored		
+LT-TA	reader	lt	Tauragės apskrities herbas	208214	7749310	lt/208214.json	named by its address in regions.tsv	stored		
+LT-TE	reader	lt	Telšių apskrities herbas	208437	7749191	lt/208437.json	named by its address in regions.tsv	stored		
+LT-UT	reader	lt	Utenos apskrities herbas	200459	7748995	lt/200459.json	named by its address in regions.tsv	stored		
+LT-SA	reader	lt	Šiaulių apskrities herbas	98365	7748999	lt/98365.json	named by its address in regions.tsv	stored		
+LT-TE	reader	lt	Žemaitijos herbas	183030	7706672	lt/183030.json	named by its address in regions.tsv	stored		
+LV-002	reader	lv	Aizkraukles novada ģerbonis	552053	3927821	lv/552053.json	named by its address in regions.tsv	stored		
+LV-007	reader	lv	Alūksnes novada ģerbonis	535074	4400398	lv/535074.json	named by its address in regions.tsv	stored		
+LV-015	reader	lv	Balvu novada ģerbonis	567509	4033787	lv/567509.json	named by its address in regions.tsv	stored		
+LV-016	reader	lv	Bauskas novada ģerbonis	552118	4107482	lv/552118.json	named by its address in regions.tsv	stored		
+LV-022	reader	lv	Cēsu novada ģerbonis	552256	3929206	lv/552256.json	named by its address in regions.tsv	stored		
+LV-DGV	reader	lv	Daugavpils ģerbonis	98035	3958233	lv/98035.json	named by its address in regions.tsv	stored		
+LV-026	reader	lv	Dobeles novada ģerbonis	567511	4049494	lv/567511.json	named by its address in regions.tsv	stored		
+LV-033	reader	lv	Gulbenes novada ģerbonis	567545	4468972	lv/567545.json	named by its address in regions.tsv	stored		
+LV-041	reader	lv	Jelgavas novada ģerbonis	567552	4329483	lv/567552.json	named by its address in regions.tsv	stored		
+LV-JEL	reader	lv	Jelgavas ģerbonis	263121	4153280	lv/263121.json	named by its address in regions.tsv	stored		
+LV-042	reader	lv	Jēkabpils novada ģerbonis	552483	3931039	lv/552483.json	named by its address in regions.tsv	stored		
+LV-JUR	reader	lv	Jūrmalas ģerbonis	263166	4075770	lv/263166.json	named by its address in regions.tsv	stored		
+LV-047	reader	lv	Krāslavas novada ģerbonis	218009	4226422	lv/218009.json	named by its address in regions.tsv	stored		
+LV-050	reader	lv	Kuldīgas novada ģerbonis	567612	4408147	lv/567612.json	named by its address in regions.tsv	stored		
+LV-LPX	reader	lv	Liepājas ģerbonis	182709	3018925	lv/182709.json	named by its address in regions.tsv	stored		
+LV-058	reader	lv	Ludzas novada ģerbonis	567793	4057035	lv/567793.json	named by its address in regions.tsv	stored		
+LV-056	reader	lv	Līvānu novada ģerbonis	567792	4039608	lv/567792.json	named by its address in regions.tsv	stored		
+LV-059	reader	lv	Madonas novada ģerbonis	567855	4324730	lv/567855.json	named by its address in regions.tsv	stored		
+LV-062	reader	lv	Mārupes novada ģerbonis	127898	3888035	lv/127898.json	named by its address in regions.tsv	stored		
+LV-067	reader	lv	Ogres novada ģerbonis	546532	3888038	lv/546532.json	named by its address in regions.tsv	stored		
+LV-068	reader	lv	Olaines novada ģerbonis	567865	4048266	lv/567865.json	named by its address in regions.tsv	stored		
+LV-073	reader	lv	Preiļu novada ģerbonis	567876	4035830	lv/567876.json	named by its address in regions.tsv	stored		
+LV-080	reader	lv	Ropažu novada ģerbonis	567877	4035839	lv/567877.json	named by its address in regions.tsv	stored		
+LV-REZ	reader	lv	Rēzeknes ģerbonis	93757	4227385	lv/93757.json	named by its address in regions.tsv	stored		
+LV-087	reader	lv	Salaspils novada ģerbonis	567938	4056304	lv/567938.json	named by its address in regions.tsv	stored		cited
+LV-101	reader	lv	Valkas novada ģerbonis	567976	4036475	lv/567976.json	named by its address in regions.tsv	stored		
+LV-VEN	reader	lv	Ventspils ģerbonis	357158	3897938	lv/357158.json	named by its address in regions.tsv	stored		
+LV-011	reader	lv	Ādažu novada ģerbonis	552051	4416282	lv/552051.json	named by its address in regions.tsv	stored		
+LV-052	reader	lv	Ķekavas novada ģerbonis	567615	4478016	lv/567615.json	named by its address in regions.tsv	stored		
+BE-VBR	reader	nl	Wapen van Vlaams-Brabant	5944825	71722845	nl/5944825.json	named by its address in regions.tsv	stored		
+NO-50	reader	no	Fylkesvåpen i Norge	880209	25814199	no/880209.json	named by its address in regions.tsv	stored		
+NO-18	reader	no	Nordlandsbåt	29109	25900005	no/29109.json	named by its address in regions.tsv	stored		
+PL-04	reader	pl	Herb Kujaw	5457206	77926797	pl/5457206.json	named by its address in regions.tsv	stored		
+PT-20	reader	pt	Brasão de armas dos Açores	71797	70517230	pt/71797.json	named by its address in regions.tsv	stored		
+CV-MA	reader	pt	Mar largo	593452	61918502	pt/593452.json	named by its address in regions.tsv	stored		
+RU-AST	reader	ru	Герб Астрахани	6633861	156620200	ru/6633861.json	named by its address in regions.tsv	stored		
+MDA.4_1	reader	ru	Герб Бендер	7447914	142952510	ru/7447914.json	named by its address in regions.tsv	stored		
+KG-GB	reader	ru	Герб Бишкека	6027456	155819361	ru/6027456.json	named by its address in regions.tsv	stored		
+BY-BR	reader	ru	Герб Брестской области	911900	156104132	ru/911900.json	named by its address in regions.tsv	stored		
+RU-VLA	reader	ru	Герб Владимира	4533035	156493299	ru/4533035.json	named by its address in regions.tsv	stored		cited
+RU-VLG	reader	ru	Герб Вологды	248210	156821013	ru/248210.json	named by its address in regions.tsv	stored		
+RU-VOR	reader	ru	Герб Воронежа	1582706	156493409	ru/1582706.json	named by its address in regions.tsv	stored		
+BY-HO	reader	ru	Герб Гомельской области	911868	154920222	ru/911868.json	named by its address in regions.tsv	stored		
+TJ-DU	reader	ru	Герб Душанбе	6028744	156646564	ru/6028744.json	named by its address in regions.tsv	stored		
+RU-ZAP	reader	ru	Герб Запорожья	3118780	156821370	ru/3118780.json	named by its address in regions.tsv	stored		
+UZ-QR	reader	ru	Герб Каракалпакстана	7653163	156842373	ru/7653163.json	named by its address in regions.tsv	stored		
+RU-KOS	reader	ru	Герб Костромы	2934548	156825943	ru/2934548.json	named by its address in regions.tsv	stored		cited
+RU-KGN	reader	ru	Герб Кургана	4314243	152044302	ru/4314243.json	named by its address in regions.tsv	stored		
+RU-KRS	reader	ru	Герб Курска	1936167	156497262	ru/1936167.json	named by its address in regions.tsv	stored		
+RU-KR	reader	ru	Герб Республики Карелия	280011	153777663		redirects to Герб Карелии; named by its address in regions.tsv	stored		
+RU-KRY	reader	ru	Герб Республики Крым	281677	155449255		redirects to Герб Крыма; named by its address in regions.tsv	stored		
+RU-TVE	reader	ru	Герб Твери	3568019	156821036	ru/3568019.json	named by its address in regions.tsv	stored		
+RU-TOM	reader	ru	Герб Томска	244986	156503457	ru/244986.json	named by its address in regions.tsv	stored		
+RU-TY	reader	ru	Герб Тувинской Народной Республики	2095807	148759430	ru/2095807.json	named by its address in regions.tsv	stored		
+RU-UD	reader	ru	Герб Удмуртии	777384	154439531		redirects to Герб Удмуртской Республики; named by its address in regions.tsv	stored		
+RU-ULY	reader	ru	Герб Ульяновска	748005	156825952	ru/748005.json	named by its address in regions.tsv	stored		
+RU-CE	reader	ru	Герб Чеченской Республики	102265	156503829		redirects to Герб Чечни; named by its address in regions.tsv	stored		
+RU-CU	reader	ru	Герб Чувашии	35960	156503853		redirects to Герб Чувашской Республики; named by its address in regions.tsv	stored		
+RU-YAR	reader	ru	Герб и флаг Ярославля	803002	156790953	ru/803002.json	named by its address in regions.tsv	stored	Герб Ярославля	cited
+UZ-QR	reader	ru	Флаг Каракалпакстана	5229385	156842393	ru/5229385.json	named by its address in regions.tsv	stored		
+RU-KR	reader	ru	Флаг Республики Карелия	280018	153373244		redirects to Флаг Карелии; named by its address in regions.tsv	stored		
+RU-KRY	reader	ru	Флаг Республики Крым	281682	155910039		redirects to Флаг Крыма; named by its address in regions.tsv	stored		
+RU-CE	reader	ru	Флаг Чеченской Республики	102262	155235249		redirects to Флаг Чечни; named by its address in regions.tsv	stored		
+SK-KI	reader	sk	Košický samosprávny kraj	38385	8453906	sk/38385.json	named by its address in regions.tsv	stored		
+SE-W	reader	sv	Landskapsvapen	8616	58508134	sv/8616.json	named by its address in regions.tsv	stored		
+SE-M	reader	sv	Skånes landskapsvapen	71797	57014090	sv/71797.json	named by its address in regions.tsv	stored	Skåne läns vapen	
+SE-C	reader	sv	Upplands landskapsvapen	71800	55193494	sv/71800.json	named by its address in regions.tsv	stored		
+TH-50 TH-57 TH-86 TH-46 TH-62 TH-71 TH-40 TH-81 TH-52 TH-37 TH-51 TH-42 TH-16 TH-58 TH-44 TH-49 TH-26 TH-73 TH-48 TH-30 TH-60 TH-80 TH-55 TH-96 TH-39 TH-43 TH-13 TH-94 TH-82 TH-93 TH-56 TH-67 TH-76 TH-65 TH-14 TH-54 TH-83 TH-25 TH-38 TH-77 TH-85 TH-70 TH-45 TH-27 TH-47 TH-74 TH-75 TH-19 TH-91 TH-33 TH-90 TH-72 TH-84 TH-32 TH-63 TH-24 TH-34 TH-41 TH-61 TH-53 TH-95 TH-35 TH-18 TH-36	reader	th	ตราประจำจังหวัดของไทย	78399	13353862	th/78399.json	named by its address in regions.tsv	stored		cited
+TH-50 TH-57 TH-86 TH-46 TH-62 TH-71 TH-40 TH-81 TH-52 TH-37 TH-51 TH-42 TH-58 TH-44 TH-49 TH-73 TH-48 TH-60 TH-80 TH-55 TH-96 TH-39 TH-43 TH-94 TH-82 TH-93 TH-56 TH-67 TH-66 TH-65 TH-54 TH-83 TH-38 TH-77 TH-85 TH-70 TH-45 TH-47 TH-74 TH-91 TH-90 TH-64 TH-84 TH-63 TH-92 TH-41 TH-61 TH-53 TH-95 TH-35 TH-36	reader	th	รายการธงประจำจังหวัดของไทย	1084472	13493226	th/1084472.json	named by its address in regions.tsv	stored	รายชื่อธงประจำจังหวัดของไทย	cited
+UA-40	reader	uk	Герб Севастополя	408499	49023701	uk/408499.json	named by its address in regions.tsv	stored		
+TW-CYI TW-CYQ TW-HSQ TW-HSZ TW-HUA TW-ILA TW-KEE TW-KHH TW-KIN TW-NAN TW-NWT TW-PEN TW-PIF TW-TAO TW-TNN TW-TPE TW-TTT TW-TXG TW-YUN	reader	zh	中華民國中央及地方政府徽章列表	1838478	95490635	zh/1838478.json	named by its address in regions.tsv	stored		cited
+TW-HSQ TW-HSZ TW-ILA TW-KEE TW-KHH TW-KIN TW-PEN TW-TAO TW-TNN TW-TTT TW-TXG	reader	zh	臺灣旗幟列表	911483	95188143	zh/911483.json	named by its address in regions.tsv	stored		
+LY-WS	reader	ar	شعبية وادي الشاطئ	36878	76150867		redirects to وادي الشاطئ; cited by its address in question	stored		
+GR-F	reader	el	Αρχείο:ΠΕΡΙΦΕΡΕΙΑ-ΙΟΝΙΩΝ-ΝΗΣΩΝ.png	309336	11338757	el/309336.json	cited by its address in why	stored		
+IMN.2_2	reader	en	Arbory	4356369	1384796991	en/4356369.json	cited by its address in question	stored		
+SC-07	reader	en	Baie Sainte Anne	3794557	1374970489		redirects to Baie Saint Anne; cited by its address in question	stored		
+CYM.1_1	reader	en	Bodden Town (district)	35718520	1349204921	en/35718520.json	cited by its address in cite	stored		
+MM-12	reader	en	File:Emblem of Kayah State.png	63657292	1392290407	en/63657292.json	cited by its address in source	stored		
+KH-6	reader	en	File:Kampong Thom seal.png	61534095	1392287381	en/61534095.json	cited by its address in source	stored		
+VN-71	reader	en	File:Logo tỉnh Điện Biên.svg	75141301	1202568270	en/75141301.json	cited by its address in source	stored		
+PH-DVO	reader	en	File:Ph seal Davao Occidental.svg	51955497	1186590619	en/51955497.json	cited by its address in source	stored		
+PH-DAV	reader	en	File:Ph seal Davao del Norte.png	45338167	1318124486	en/45338167.json	cited by its address in source	stored		
+PH-MAD	reader	en	File:Ph seal Marinduque.png	43009372	905129845	en/43009372.json	cited by its address in source	stored		
+PH-AGN	reader	en	File:Ph seal agusan del norte.png	4321752	1183592053	en/4321752.json	cited by its address in source	stored		
+PH-AUR	reader	en	File:Ph seal aurora.png	1411279	1183592123	en/1411279.json	cited by its address in source	stored		
+PH-CAS	reader	en	File:Ph seal camarines sur.png	255893	1183592173	en/255893.json	cited by its address in source	stored		
+PH-NCO	reader	en	File:Ph seal cotabato.png	1410691	1183592147	en/1410691.json	cited by its address in source	stored		
+PH-DAS	reader	en	File:Ph seal davao del sur.png	1413557	1183592111	en/1413557.json	cited by its address in source	stored		
+PH-DIN	reader	en	File:Ph seal dinagat islands.png	42225651	599999778	en/42225651.json	cited by its address in source	stored		
+KH-15	reader	en	File:Pursat.png	64344668	1183732149	en/64344668.json	cited by its address in source	stored		
+KH-21	reader	en	File:Seal of Takeo.png	66820886	1392283966	en/66820886.json	cited by its address in source	stored		
+KH-19	reader	en	File:Stung Treng seal.png	61534090	1392284711	en/61534090.json	cited by its address in source	stored		
+KH-20	reader	en	File:Svay Rieng.png	64352892	1392285384	en/64352892.json	cited by its address in source	stored		
+PS-DEB PS-GZA PS-JEM PS-JEN PS-JRH PS-KYS PS-NBS PS-NGZ PS-QQA PS-RBH PS-RFH PS-TBS	reader	en	Governorates of Palestine	5811262	1370769764	en/5811262.json	cited by its address in source	stored		
+GRL	reader	en	Kommune Kujalleq	21054691	1374456418		redirects to Kujalleq; cited by its address in #note	stored		
+ASM.4_1	reader	en	Leone, American Samoa	11238049	1393029605	en/11238049.json	cited by its address in question	stored		
+NP-P5	reader	en	Lumbini Province	49886036	1389724266		redirects to Lumbini province; cited by its address in question	stored		
+SGP.1_1 SGP.2_1 SGP.3_1 SGP.4_1 SGP.5_1	reader	en	National symbols of Singapore	20986973	1389342561	en/20986973.json	cited by its address in source	stored		
+MNP.1_1	reader	en	Northern Islands Municipality	6036736	1378391151		redirects to Northern Islands Municipality, Northern Mariana Islands; cited by its address in question	stored		
+ET-OR	reader	en	Oromia Region	503738	1385903755		redirects to Oromia; cited by its address in question	stored		
+FIN	reader	en	Provinces of Finland	198175	1347446890	en/198175.json	cited by its address in #note	stored		
+MNP.2_1	reader	en	Songsong, Rota	6757109	1377505685	en/6757109.json	cited by its address in question	stored		
+BS-AK	reader	en	Spring Point, Bahamas	69728573	1379134130	en/69728573.json	cited by its address in question	stored		
+PYF.5_1	reader	en	Tuamotu-Gambier	2659741	1274282692		redirects to Îles Tuamotu-Gambier; cited by its address in question	stored		
+IT-AP	reader	it	File:Provincia di Ascoli Piceno-Gonfalone.png	3380637	124315788	it/3380637.json	cited by its address in source	stored		
+IT-BG	reader	it	File:Provincia di Bergamo-Bandiera.png	7317505	122173158	it/7317505.json	cited by its address in source	stored		
+IT-PV	reader	it	File:Provincia di Pavia-Gonfalone.png	3735366	122172842	it/3735366.json	cited by its address in source	stored		
+IT-TE	reader	it	File:Provincia di Teramo-Gonfalone.png	3233060	122172752	it/3233060.json	cited by its address in source	stored		
+IT-VI	reader	it	File:Provincia di Vicenza-Gonfalone.png	3833021	122172967	it/3833021.json	cited by its address in source	stored		
+MM-05	reader	my	ဖိုင်:Seal of TNI Region Government.png	104423	450107	my/104423.json	cited by its address in source	stored		
+Q79883	reader	en	Strait of Hormuz	29005	1392903583	en/29005.json	the water's own article, read for the physical features table	stored		
+Q1331750	reader	en	Lake Pontchartrain	192309	1393153913	en/192309.json	the water's own article, read for the physical features table	stored		
+Q182137	reader	en	Lake Maracaibo	265839	1382932276	en/265839.json	the water's own article, read for the physical features table	stored		
+Q216083	reader	en	Dongting Lake	323520	1391416843	en/323520.json	the water's own article, read for the physical features table	stored		
+Q651162	reader	en	Lake Mweru Wantipa	517441	1366233888	en/517441.json	the water's own article, read for the physical features table	stored		
+	reader	en	Yacyretá Dam	1368154	1373188959	en/1368154.json	the water's own article, read for the physical features table	stored		
+Q239379	reader	en	Garabogazköl	2146535	1366012575	en/2146535.json	the water's own article, read for the physical features table	stored		
+Q661235	reader	en	Lagoa dos Patos	2393332	1379883073	en/2393332.json	the water's own article, read for the physical features table	stored		
+Q1578612	reader	en	Ulungur Lake	3236871	1366777983	en/3236871.json	the water's own article, read for the physical features table	stored		
+Q813587	reader	en	Becharof Lake	3359040	1367659863	en/3359040.json	the water's own article, read for the physical features table	stored		
+Q2179016	reader	en	Laforge-1 generating station	4671590	1362050992	en/4671590.json	the water's own article, read for the physical features table	stored		
+Q7797505	reader	en	Three Gorges Reservoir Region	10848912	1378814565	en/10848912.json	the water's own article, read for the physical features table	stored		
+Q22031161	reader	en	Balbina Dam	12313178	1366971263	en/12313178.json	the water's own article, read for the physical features table	stored		
+Q1425346	reader	en	Nizhnekamsk Reservoir	18711982	1366593217	en/18711982.json	the water's own article, read for the physical features table	stored		
+Q4089907	reader	en	Boguchany Dam	24053183	1362063613	en/24053183.json	the water's own article, read for the physical features table	stored		
+Q5596	reader	en	Curonian Lagoon	26500317	1365920252	en/26500317.json	the water's own article, read for the physical features table	stored		
+Q1112158	reader	en	Kapchagay Reservoir	27303775	1366035825	en/27303775.json	the water's own article, read for the physical features table	stored		
+Q1508636	reader	en	Laguna Madre (United States)	27602084	1390196557	en/27602084.json	the water's own article, read for the physical features table	stored		
+Q22072012	reader	en	Ilha Solteira Dam	28736693	1371550523	en/28736693.json	the water's own article, read for the physical features table	stored		
+Q18630700	reader	en	Serra da Mesa Dam	28867714	1362099861	en/28867714.json	the water's own article, read for the physical features table	stored		
+Q1628912	reader	en	MacKay Lake (Northwest Territories)	30676540	1372208821	en/30676540.json	the water's own article, read for the physical features table	stored		
+Q46717729	reader	en	Danjiangkou Reservoir	30907108	1365986176	en/30907108.json	the water's own article, read for the physical features table	stored		
+	reader	en	Grand Ethiopian Renaissance Dam	31522012	1378516773	en/31522012.json	the water's own article, read for the physical features table	stored		
+Q1494924	reader	en	Opinaca Reservoir	46424898	1366594939	en/46424898.json	the water's own article, read for the physical features table	stored		
+	reader	en	Julius Nyerere Hydropower Station	57026470	1380705244	en/57026470.json	the water's own article, read for the physical features table	stored		
+Q6514	reader	en	Dardanelles	8073	1385544776	en/8073.json	the water's own article, read for the physical features table	stored		
+Q11769	reader	en	Bering Strait	53212	1391697274	en/53212.json	the water's own article, read for the physical features table	stored		
+Q104662	reader	en	Øresund	55268	1377459662	en/55268.json	the water's own article, read for the physical features table	stored		
+Q110802	reader	en	Strait of Tartary	59120	1380620490	en/59120.json	the water's own article, read for the physical features table	stored		
+Q83318	reader	en	Bab al-Mandab Strait	62138	1380777431	en/62138.json	the water's own article, read for the physical features table	stored		
+Q5023	reader	en	Cook Strait	72164	1391860906	en/72164.json	the water's own article, read for the physical features table	stored		
+Q134705	reader	en	Strait of Messina	79564	1392522389	en/79564.json	the water's own article, read for the physical features table	stored		
+Q159898	reader	en	Strait of Dover	152559	1385305364	en/152559.json	the water's own article, read for the physical features table	stored		
+Q192790	reader	en	Sunda Strait	177179	1387951798	en/177179.json	the water's own article, read for the physical features table	stored		
+Q186299	reader	en	Palk Strait	373152	1388102905	en/373152.json	the water's own article, read for the physical features table	stored		
+Q271521	reader	en	Tsugaru Strait	387937	1388625268	en/387937.json	the water's own article, read for the physical features table	stored		
+Q206975	reader	en	Strait of Sicily	1348796	1378463982	en/1348796.json	the water's own article, read for the physical features table	stored		
+Q164070	reader	en	Strait of Otranto	3254768	1379801782	en/3254768.json	the water's own article, read for the physical features table	stored		
+Q272463	reader	fr	Lac Athabasca	119502	241578122	fr/119502.json	the water's French article, read for its native name in the physical features table	stored		
+Q81136	reader	fr	Passage du Nord-Ouest	462750	241053010	fr/462750.json	the water's French article, read for its native name in the physical features table	stored		
+Q1974744	reader	fr	Golfe d'Amundsen	686112	239443451	fr/686112.json	the water's French article, read for its native name in the physical features table	stored		
+Q1134446	reader	fr	Lac Reindeer	1469820	241588113	fr/1469820.json	the water's French article, read for its native name in the physical features table	stored		
+Q1132211	reader	fr	Lac Nettilling	1481240	241581149	fr/1481240.json	the water's French article, read for its native name in the physical features table	stored		
+Q452088	reader	fr	Lac Amadjuak	1484124	241578076	fr/1484124.json	the water's French article, read for its native name in the physical features table	stored		
+Q845217	reader	fr	Bassin de Foxe	1484156	238181771	fr/1484156.json	the water's French article, read for its native name in the physical features table	stored		
+Q1262967	reader	fr	Lac Dubawnt	1502377	241579351	fr/1502377.json	the water's French article, read for its native name in the physical features table	stored		
+Q1004067	reader	fr	Baie de Frobisher	1855711	235282934	fr/1855711.json	the water's French article, read for its native name in the physical features table	stored		
+Q1135336	reader	fr	Détroit de McClure	1859041	241815709	fr/1859041.json	the water's French article, read for its native name in the physical features table	stored		
+Q919520	reader	fr	Golfe de Boothia	1859043	225420033	fr/1859043.json	the water's French article, read for its native name in the physical features table	stored		
+Q1699973	reader	fr	Lac Wiyâshâkimî	3158724	241853146	fr/3158724.json	the water's French article, read for its native name in the physical features table	stored		
+Q756106	reader	fr	Réservoir Manicouagan	3478832	235929691	fr/3478832.json	the water's French article, read for its native name in the physical features table	stored		
+Q5605258	reader	fr	Détroit du Vicomte-Melville	3819058	234114620	fr/3819058.json	the water's French article, read for its native name in the physical features table	stored		
+Q1391737	reader	fr	Lac Baker (Nunavut)	4654731	215926900	fr/4654731.json	the water's French article, read for its native name in the physical features table	stored		
+Q938327	reader	fr	Baie Cumberland (Canada)	4695125	235282629	fr/4695125.json	the water's French article, read for its native name in the physical features table	stored		
+Q319492	reader	fr	Lac Aberdeen (Nunavut)	5140526	241577971	fr/5140526.json	the water's French article, read for its native name in the physical features table	stored		
+Q17347103	reader	fr	Lac Cowan (Australie)	7926649	221409128	fr/7926649.json	the water's area article, read for its native name in the physical features table	stored		
+Q1514307	reader	fr	Lac Nueltin	7958833	215927224	fr/7958833.json	the water's French article, read for its native name in the physical features table	stored		
+Q719538	reader	fr	Lac Kasba	7958887	215927137	fr/7958887.json	the water's French article, read for its native name in the physical features table	stored		
+Q1516443	reader	fr	Lac La Martre	7960566	238375456	fr/7960566.json	the water's French article, read for its native name in the physical features table	stored		
+Q2179011	reader	fr	Réservoir La Grande 3	9740749	215712669	fr/9740749.json	the water's French article, read for its native name in the physical features table	stored		
+Q793085	reader	fr	Lac Aylmer	10507364	241578183	fr/10507364.json	the water's French article, read for its native name in the physical features table	stored		
+Q1546823	reader	fr	Lac Napaktulik	10507430	241581112	fr/10507430.json	the water's French article, read for its native name in the physical features table	stored		
+Q4275770	reader	fr	Baie Mackenzie	12520093	213687342	fr/12520093.json	the water's French article, read for its native name in the physical features table	stored		
+Q15241273	reader	fr	Laguna Madre (Mexique)	15813605	242239516	fr/15813605.json	the water's area article, read for its native name in the physical features table	stored		
+Q844917	reader	gu	કચ્છનો અખાત	16622	878492	gu/16622.json	the water's Gujarati article, read for its native name in the physical features table	stored		
+Q1459954	reader	es	Golfo San Matías	796718	176251825	es/796718.json	the water's Spanish article, read for its native name in the physical features table	stored		
+Q193260	reader	es	Canal de Yucatán	810300	176529629	es/810300.json	the water's Spanish article, read for its native name in the physical features table	stored		
+Q3276492	reader	es	Lago Rincón del Bonete	2193047	175519637	es/2193047.json	the water's Spanish article, read for its native name in the physical features table	stored		
+Q16535342	reader	es	Bahía Grande	6042179	175783516	es/6042179.json	the water's Spanish article, read for its native name in the physical features table	stored		
+Q15241273	reader	es	Laguna Madre (Tamaulipas)	6259909	171323402	es/6259909.json	the water's Spanish article, read for its native name in the physical features table	stored		
+Q654010	reader	hi	खंभात की खाड़ी	228545	5311793	hi/228545.json	the water's Hindi article, read for its native name in the physical features table	stored		
+Q216621	reader	ru	Зайсан (озеро)	375150	155587779	ru/375150.json	the water's Russian article, read for its native name in the physical features table	stored		
+Q1291135	reader	ru	Эяси	385066	152844639	ru/385066.json	the water's area article, read for its native name in the physical features table	stored		
+Q310547	reader	ru	Алаколь	533540	154261709	ru/533540.json	the water's Russian article, read for its native name in the physical features table	stored		
+Q1112158	reader	ru	Капчагайское водохранилище	641938	155883970	ru/641938.json	the water's area article, read for its native name in the physical features table	stored		
+Q203536	reader	ru	Цимлянское водохранилище	820063	149268201	ru/820063.json	the water's area article, read for its native name in the physical features table	stored		
+Q1973182	reader	ru	Усть-Илимское водохранилище	1066452	155475665	ru/1066452.json	the water's Russian article, read for its native name in the physical features table	stored		
+Q2450069	reader	ru	Камчатский залив	1163824	153501480	ru/1163824.json	the water's Russian article, read for its native name in the physical features table	stored		
+Q2326240	reader	ru	Кроноцкий залив	1163864	144016270	ru/1163864.json	the water's Russian article, read for its native name in the physical features table	stored		
+Q965973	reader	ru	Гэрднер	1710929	149216623	ru/1710929.json	the water's area article, read for its native name in the physical features table	stored		
+Q779468	reader	ru	Воткинское водохранилище	1867892	153839419	ru/1867892.json	the water's Russian article, read for its native name in the physical features table	stored		
+Q1786720	reader	ru	Красноярское водохранилище	1907810	152834868	ru/1907810.json	the water's Russian article, read for its native name in the physical features table	stored		
+Q625412	reader	ru	Хантайское водохранилище	2083379	153362249	ru/2083379.json	the water's area article, read for its native name in the physical features table	stored		
+Q1154914	reader	ru	Хунцзэху	2133353	152298251	ru/2133353.json	the water's area article, read for its native name in the physical features table	stored		
+Q2065167	reader	ru	Вилюйское водохранилище	2177197	149214767	ru/2177197.json	the water's Russian article, read for its native name in the physical features table	stored		
+Q4089907	reader	ru	Богучанское водохранилище	3366826	156061670	ru/3366826.json	the water's area article, read for its native name in the physical features table	stored		
+Q2656096	reader	af	St. Helenabaai	54820	3408412	af/54820.json	the water's Afrikaans article, read for its native name in the physical features table	stored		
+Q1143935	reader	sw	Rukwa (ziwa)	3131	1578619	sw/3131.json	the water's Swahili article, read for its native name in the physical features table	stored		
+Q124978	reader	sw	Ziwa Kyoga	34617	1146722	sw/34617.json	the water's Swahili article, read for its native name in the physical features table	stored		
+Q1457581	reader	pt	Usina Hidrelétrica de Três Marias	1309516	73330769	pt/1309516.json	the water's Portuguese article, read for its native name in the physical features table	stored		
+Q1973182	reader	de	Ust-Ilimsker Stausee	1368141	210273800	de/1368141.json	the water's area article, read for its native name in the physical features table	stored		
+Q779468	reader	de	Wotkinsker Stausee	4411539	215357489	de/4411539.json	the water's area article, read for its native name in the physical features table	stored		
+Q21886613	reader	de	Lake Moore	6387788	269297135	de/6387788.json	the water's area article, read for its native name in the physical features table	stored		
+Q6475174	reader	de	Lake Carey (Western Australia)	7704202	273295694	de/7704202.json	the water's area article, read for its native name in the physical features table	stored		
+Q207690	reader	zh	鄱阳湖	16251	92186273	zh/16251.json	the water's Mandarin Chinese article, read for its native name in the physical features table	stored		
+Q1154914	reader	zh	洪泽湖	18881	95334730	zh/18881.json	the water's Mandarin Chinese article, read for its native name in the physical features table	stored		
+Q201294	reader	zh	青海湖	69354	95608567	zh/69354.json	the water's Mandarin Chinese article, read for its native name in the physical features table	stored		
+Q213769	reader	sv	Päijänne	324353	59790858	sv/324353.json	the water's Swedish article, read for its native name in the physical features table	stored		
+Q545559	reader	sv	Pyhäjärvi, Birkaland	987675	58388309	sv/987675.json	the water's Swedish article, read for its native name in the physical features table	stored		
+Q464945	reader	ay	Pü Pü Quta	4074	80632	ay/4074.json	the water's Aymara article, read for its native name in the physical features table	stored		
+Q537374	reader	mn	Хөлөн нуур	36989	834828	mn/36989.json	the water's Mongolian article, read for its native name in the physical features table	stored		
+Q651294	reader	bo	གནམ་མཚོ་ཕྱུག་མོ།	7233	130224	bo/7233.json	the water's Tibetan article, read for its native name in the physical features table	stored		
+Q926100	reader	nl	Brokopondostuwmeer	56590	72077348	nl/56590.json	the water's Dutch article, read for its native name in the physical features table	stored		
+Q182137	reader	es	Lago de Maracaibo	107797	176452531	es/107797.json	the water's Spanish article, read for its native name in the physical features table	stored		
+Q661235	reader	pt	Lagoa dos Patos	47405	73655106	pt/47405.json	the water's Portuguese article, read for its native name in the physical features table	stored		
+Q18630700	reader	pt	Lago de Serra da Mesa	55810	68301670	pt/55810.json	the water's Portuguese article, read for its native name in the physical features table	stored		
+Q239379	reader	tk	Garabogazköl Aylagy	20754	252240	tk/20754.json	the water's Turkmen article, read for its native name in the physical features table	stored		
+Q110802	reader	ru	Татарский пролив	95157	155916648	ru/95157.json	the water's Russian article, read for its native name in the physical features table	stored		
+Q1425346	reader	ru	Нижнекамское водохранилище	1911836	155472860	ru/1911836.json	the water's Russian article, read for its native name in the physical features table	stored		
+Q1112158	reader	kk	Қапшағай су қоймасы	42947	3136556	kk/42947.json	the water's Kazakh article, read for its native name in the physical features table	stored		
+Q2179016	reader	fr	Réservoir Laforge 1	8837164	242460766	fr/8837164.json	the water's French article, read for its native name in the physical features table	stored		
+Q1494924	reader	fr	Réservoir Opinaca	8848730	235790020	fr/8848730.json	the water's French article, read for its native name in the physical features table	stored		
+Q7797505	reader	zh	长江三峡水利枢纽工程	1436	95608642	zh/1436.json	the water's Mandarin Chinese article, read for its native name in the physical features table	stored	三峡库区	
+Q216083	reader	zh	洞庭湖	64324	95502911	zh/64324.json	the water's Mandarin Chinese article, read for its native name in the physical features table	stored		
+Q46717729	reader	zh	丹江口水库	433973	94413291	zh/433973.json	the water's Mandarin Chinese article, read for its native name in the physical features table	stored		
+Q1578612	reader	zh	乌伦古湖	1010148	96110845	zh/1010148.json	the water's Mandarin Chinese article, read for its native name in the physical features table	stored		
+Q1578612	reader	ug	ئۇلۇنگۇر كۆلى	17426	164262	ug/17426.json	the water's Uyghur article, read for its native name in the physical features table	stored		
+Q6514	reader	tr	Çanakkale Boğazı	127372	38110099	tr/127372.json	the water's Turkish article, read for its native name in the physical features table	stored		
+Q192790	reader	id	Selat Sunda	15008	29737995	id/15008.json	the water's Indonesian article, read for its native name in the physical features table	stored		
+Q271521	reader	ja	津軽海峡	44315	111438885	ja/44315.json	the water's Japanese article, read for its native name in the physical features table	stored		
+Q134705	reader	it	Stretto di Messina	3920	153667641	it/3920.json	the water's Italian article, read for its native name in the physical features table	stored		
+Q152058	reader	en	Denmark Strait	431682	1364312685	en/431682.json	the water's own article, read for the physical features table	stored		
+Q48365	reader	en	Strait of Magellan	299035	1393159660	en/299035.json	the water's own article, read for the physical features table	stored		
+ZA-DC24	reader	en	Dundee	8828	1389337497	en/8828.json	cited in the tables	stored		cited
+ZA-BUF	reader	enwiktionary	Buffalo	116953	94535100	enwiktionary/116953@94535100.json	cited in the tables	stored		cited
+PH-09	reader	enwiktionary	Zamboanga	2228106	93504456	enwiktionary/2228106.json	cited in the tables	stored		cited
+MU-CC	reader	enwiktionary	brandon	2437657	89678738	enwiktionary/2437657.json	cited in the tables	stored		cited
+ZA-DC35	reader	enwiktionary	Capricorn	248788	91356103	enwiktionary/248788@91356103.json	cited in the tables	stored		cited
+SGP.4_1	reader	enwiktionary	laut	248820	92943512	enwiktionary/248820.json	cited in the tables	stored		cited
+PH-18	reader	enwiktionary	pulo	272746	93668676	enwiktionary/272746.json	cited in the tables	stored		cited
+SGP.3_1	reader	enwiktionary	utara	277304	93498826	enwiktionary/277304.json	cited in the tables	stored		cited
+PH-18	reader	enwiktionary	Negros	324603	87978528	enwiktionary/324603.json	cited in the tables	stored		cited
+PH-09 PH-18	reader	enwiktionary	ng	43356	92775872	enwiktionary/43356.json	cited in the tables	stored		cited
+ZA-DC6	reader	enwiktionary	springbok	52591	95421200	enwiktionary/52591@95421200.json	cited in the tables	stored		cited
+PH-11	reader	enwiktionary	dabaw	5565912	92923808	enwiktionary/5565912.json	cited in the tables	stored		cited
+PH-09	reader	enwiktionary	tangway	5864268	89301819	enwiktionary/5864268.json	cited in the tables	stored		cited
+ZA-ETH	reader	enwiktionary	iTheku	5954135	95739003	enwiktionary/5954135@95739003.json	cited in the tables	stored		cited
+ZA-DC21	reader	enwiktionary	ugu	6026883	91793578	enwiktionary/6026883@91793578.json	cited in the tables	stored		cited
+ZA-DC29	reader	enwiktionary	ilembe	6850484	71845369	enwiktionary/6850484@71845369.json	cited in the tables	stored		cited
+ZA-DC22 ZA-KZN	reader	enwiktionary	uMgungundlovu	7171100	95739023	enwiktionary/7171100@95739023.json	cited in the tables	stored		cited
+ZA-BUF	reader	enwiktionary	buffalo	8209	96344930	enwiktionary/8209@96344930.json	cited in the tables	stored		cited
+NU-TO	reader	enwiktionary	Toi	8215667	89199743	enwiktionary/8215667@89199743.json	cited in the tables	stored		cited
+SGP.2_1 SGP.4_1	reader	enwiktionary	timur	849874	92700918	enwiktionary/849874.json	cited in the tables	stored		cited
+Q280231	reader	en	Etosha Pan	1839039	1391421149	en/1839039.json	the water's own article, read for the physical features table	stored		
+Q611729	reader	en	Hamun Lake	2176802	1391421706	en/2176802.json	the water's own article, read for the physical features table	stored		
+Q6476726	reader	en	Lake Macleod	2405752	1366230463	en/2405752.json	the water's own article, read for the physical features table	stored		
+Q849143	reader	en	Chott el Djerid	6205201	1391085858	en/6205201.json	the water's own article, read for the physical features table	stored		
+Q584255	reader	en	Chott Melrhir	6246992	1391425336	en/6246992.json	the water's own article, read for the physical features table	stored		
+Q295272	reader	en	Namak Lake	14334551	1381869493	en/14334551.json	the water's own article, read for the physical features table	stored		
+Q195389	reader	en	Hamun-e Jaz Murian	27592127	1366022648	en/27592127.json	the water's own article, read for the physical features table	stored		
+Q225004	reader	no	Boknafjorden	63895	23994521	no/63895.json	the fjord's Norwegian article, read for its limits	stored		
+Q225004	reader	nn	Boknafjorden	2000	3635146	nn/2000.json	the fjord's Norwegian article, read for its limits	stored		
+Q105356320	reader	en	Nigat Lake	81009950	1332378011	en/81009950.json	the water's own article, read for the physical features table	stored		

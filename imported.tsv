@@ -5156,6 +5156,7 @@ BH-13	category
 BH-13	ccTld
 BH-13	currency
 BH-13	otherLanguages
+BH-13	placeIPA
 BH-13	placeOri
 BH-13	status
 BH-14	callingCode
@@ -5284,6 +5285,7 @@ BJ-AL	placeOri
 BJ-AL	status
 BJ-AQ	callingCode
 BJ-AQ	capitalEng
+BJ-AQ	capitalIPA
 BJ-AQ	capitalOri
 BJ-AQ	category
 BJ-AQ	ccTld
@@ -6572,6 +6574,7 @@ BT-15	ccTld
 BT-15	currency
 BT-15	otherLanguages
 BT-15	placeEng
+BT-15	placeIPA
 BT-15	status
 BT-21	callingCode
 BT-21	capitalCoord
@@ -7387,6 +7390,7 @@ CD-KC	category
 CD-KC	ccTld
 CD-KC	currency
 CD-KC	otherLanguages
+CD-KC	placeIPA
 CD-KC	status
 CD-KE	callingCode
 CD-KE	capitalCoord
@@ -7718,6 +7722,7 @@ CF-MB	ccTld
 CF-MB	currency
 CF-MB	language
 CF-MB	otherLanguages
+CF-MB	placeIPA
 CF-MB	placeOri
 CF-MB	status
 CF-MP	callingCode
@@ -8483,6 +8488,7 @@ CI-R03	status
 CI-R04	callingCode
 CI-R04	capitalCoord
 CI-R04	capitalEng
+CI-R04	capitalIPA
 CI-R04	capitalOri
 CI-R04	category
 CI-R04	ccTld
@@ -8514,6 +8520,7 @@ CI-R06	currency
 CI-R06	language
 CI-R06	otherLanguages
 CI-R06	placeEng
+CI-R06	placeIPA
 CI-R06	placeOri
 CI-R06	status
 CI-R07	callingCode
@@ -8526,6 +8533,7 @@ CI-R07	currency
 CI-R07	language
 CI-R07	otherLanguages
 CI-R07	placeEng
+CI-R07	placeIPA
 CI-R07	placeOri
 CI-R07	status
 CI-R08	callingCode
@@ -8580,6 +8588,7 @@ CI-R11	status
 CI-R12	callingCode
 CI-R12	capitalCoord
 CI-R12	capitalEng
+CI-R12	capitalIPA
 CI-R12	capitalOri
 CI-R12	category
 CI-R12	ccTld
@@ -8722,6 +8731,7 @@ CI-R23	currency
 CI-R23	language
 CI-R23	otherLanguages
 CI-R23	placeEng
+CI-R23	placeIPA
 CI-R23	placeOri
 CI-R23	status
 CI-R24	callingCode
@@ -8808,6 +8818,7 @@ CI-R30	currency
 CI-R30	language
 CI-R30	otherLanguages
 CI-R30	placeEng
+CI-R30	placeIPA
 CI-R30	placeOri
 CI-R30	status
 CI-R31	callingCode
@@ -10565,6 +10576,7 @@ CV-BR	category
 CV-BR	ccTld
 CV-BR	currency
 CV-BR	otherLanguages
+CV-BR	placeIPA
 CV-BR	status
 CV-BV	callingCode
 CV-BV	capitalCoord
@@ -10707,6 +10719,7 @@ CV-SL	category
 CV-SL	ccTld
 CV-SL	currency
 CV-SL	otherLanguages
+CV-SL	placeIPA
 CV-SL	status
 CV-SM	callingCode
 CV-SM	capitalCoord
@@ -10937,11 +10950,13 @@ CYN	placeOri
 CYN	status
 CYN.1_1	callingCode
 CYN.1_1	capitalCoord
+CYN.1_1	capitalIPA
 CYN.1_1	category
 CYN.1_1	ccTld
 CYN.1_1	currency
 CYN.1_1	otherLanguages
 CYN.1_1	placeEng
+CYN.1_1	placeIPA
 CYN.1_1	placeOri
 CYN.1_1	status
 CYN.2_1	callingCode
@@ -11485,6 +11500,7 @@ DEU	status
 DJ-AR	callingCode
 DJ-AR	capitalCoord
 DJ-AR	capitalEng
+DJ-AR	capitalIPA
 DJ-AR	capitalOri
 DJ-AR	category
 DJ-AR	ccTld
@@ -11510,6 +11526,7 @@ DJ-AS	status
 DJ-DI	callingCode
 DJ-DI	capitalCoord
 DJ-DI	capitalEng
+DJ-DI	capitalIPA
 DJ-DI	capitalOri
 DJ-DI	category
 DJ-DI	ccTld
@@ -14989,22 +15006,26 @@ ESH	placeIPA
 ESH	status
 ESH.1_1	callingCode
 ESH.1_1	capitalCoord
+ESH.1_1	capitalIPA
 ESH.1_1	category
 ESH.1_1	ccTld
 ESH.1_1	currency
 ESH.1_1	note
 ESH.1_1	otherLanguages
 ESH.1_1	placeEng
+ESH.1_1	placeIPA
 ESH.1_1	placeOri
 ESH.1_1	status
 ESH.2_1	callingCode
 ESH.2_1	capitalCoord
+ESH.2_1	capitalIPA
 ESH.2_1	category
 ESH.2_1	ccTld
 ESH.2_1	currency
 ESH.2_1	note
 ESH.2_1	otherLanguages
 ESH.2_1	placeEng
+ESH.2_1	placeIPA
 ESH.2_1	placeOri
 ESH.2_1	status
 ESH.3_1	callingCode
@@ -16553,6 +16574,7 @@ FR-51	status
 FR-52	callingCode
 FR-52	capitalCoord
 FR-52	capitalEng
+FR-52	capitalIPA
 FR-52	capitalOri
 FR-52	category
 FR-52	ccTld
@@ -19574,6 +19596,7 @@ HKG	status
 HKG.10_1	callingCode
 HKG.10_1	capitalCoord
 HKG.10_1	capitalEng
+HKG.10_1	capitalIPA
 HKG.10_1	capitalOri
 HKG.10_1	category
 HKG.10_1	ccTld
@@ -19587,6 +19610,7 @@ HKG.10_1	status
 HKG.11_1	callingCode
 HKG.11_1	capitalCoord
 HKG.11_1	capitalEng
+HKG.11_1	capitalIPA
 HKG.11_1	capitalOri
 HKG.11_1	category
 HKG.11_1	ccTld
@@ -19600,6 +19624,7 @@ HKG.11_1	status
 HKG.12_1	callingCode
 HKG.12_1	capitalCoord
 HKG.12_1	capitalEng
+HKG.12_1	capitalIPA
 HKG.12_1	capitalOri
 HKG.12_1	category
 HKG.12_1	ccTld
@@ -19613,6 +19638,7 @@ HKG.12_1	status
 HKG.13_1	callingCode
 HKG.13_1	capitalCoord
 HKG.13_1	capitalEng
+HKG.13_1	capitalIPA
 HKG.13_1	capitalOri
 HKG.13_1	category
 HKG.13_1	ccTld
@@ -19626,6 +19652,7 @@ HKG.13_1	status
 HKG.14_1	callingCode
 HKG.14_1	capitalCoord
 HKG.14_1	capitalEng
+HKG.14_1	capitalIPA
 HKG.14_1	capitalOri
 HKG.14_1	category
 HKG.14_1	ccTld
@@ -19639,6 +19666,7 @@ HKG.14_1	status
 HKG.15_1	callingCode
 HKG.15_1	capitalCoord
 HKG.15_1	capitalEng
+HKG.15_1	capitalIPA
 HKG.15_1	capitalOri
 HKG.15_1	category
 HKG.15_1	ccTld
@@ -19652,6 +19680,7 @@ HKG.15_1	status
 HKG.16_1	callingCode
 HKG.16_1	capitalCoord
 HKG.16_1	capitalEng
+HKG.16_1	capitalIPA
 HKG.16_1	capitalOri
 HKG.16_1	category
 HKG.16_1	ccTld
@@ -19665,6 +19694,7 @@ HKG.16_1	status
 HKG.17_1	callingCode
 HKG.17_1	capitalCoord
 HKG.17_1	capitalEng
+HKG.17_1	capitalIPA
 HKG.17_1	capitalOri
 HKG.17_1	category
 HKG.17_1	ccTld
@@ -19678,6 +19708,7 @@ HKG.17_1	status
 HKG.18_1	callingCode
 HKG.18_1	capitalCoord
 HKG.18_1	capitalEng
+HKG.18_1	capitalIPA
 HKG.18_1	capitalOri
 HKG.18_1	category
 HKG.18_1	ccTld
@@ -19691,6 +19722,7 @@ HKG.18_1	status
 HKG.1_1	callingCode
 HKG.1_1	capitalCoord
 HKG.1_1	capitalEng
+HKG.1_1	capitalIPA
 HKG.1_1	capitalOri
 HKG.1_1	category
 HKG.1_1	ccTld
@@ -19704,6 +19736,7 @@ HKG.1_1	status
 HKG.2_1	callingCode
 HKG.2_1	capitalCoord
 HKG.2_1	capitalEng
+HKG.2_1	capitalIPA
 HKG.2_1	capitalOri
 HKG.2_1	category
 HKG.2_1	ccTld
@@ -19717,6 +19750,7 @@ HKG.2_1	status
 HKG.3_1	callingCode
 HKG.3_1	capitalCoord
 HKG.3_1	capitalEng
+HKG.3_1	capitalIPA
 HKG.3_1	capitalOri
 HKG.3_1	category
 HKG.3_1	ccTld
@@ -19731,6 +19765,7 @@ HKG.3_1	status
 HKG.4_1	callingCode
 HKG.4_1	capitalCoord
 HKG.4_1	capitalEng
+HKG.4_1	capitalIPA
 HKG.4_1	capitalOri
 HKG.4_1	category
 HKG.4_1	ccTld
@@ -19744,6 +19779,7 @@ HKG.4_1	status
 HKG.5_1	callingCode
 HKG.5_1	capitalCoord
 HKG.5_1	capitalEng
+HKG.5_1	capitalIPA
 HKG.5_1	capitalOri
 HKG.5_1	category
 HKG.5_1	ccTld
@@ -19757,6 +19793,7 @@ HKG.5_1	status
 HKG.6_1	callingCode
 HKG.6_1	capitalCoord
 HKG.6_1	capitalEng
+HKG.6_1	capitalIPA
 HKG.6_1	capitalOri
 HKG.6_1	category
 HKG.6_1	ccTld
@@ -19770,6 +19807,7 @@ HKG.6_1	status
 HKG.7_1	callingCode
 HKG.7_1	capitalCoord
 HKG.7_1	capitalEng
+HKG.7_1	capitalIPA
 HKG.7_1	capitalOri
 HKG.7_1	category
 HKG.7_1	ccTld
@@ -19783,6 +19821,7 @@ HKG.7_1	status
 HKG.8_1	callingCode
 HKG.8_1	capitalCoord
 HKG.8_1	capitalEng
+HKG.8_1	capitalIPA
 HKG.8_1	capitalOri
 HKG.8_1	category
 HKG.8_1	ccTld
@@ -19796,6 +19835,7 @@ HKG.8_1	status
 HKG.9_1	callingCode
 HKG.9_1	capitalCoord
 HKG.9_1	capitalEng
+HKG.9_1	capitalIPA
 HKG.9_1	capitalOri
 HKG.9_1	category
 HKG.9_1	ccTld
@@ -21773,12 +21813,14 @@ IMN.10_2	category
 IMN.10_2	ccTld
 IMN.10_2	currency
 IMN.10_2	otherLanguages
+IMN.10_2	placeIPA
 IMN.10_2	status
 IMN.11_2	callingCode
 IMN.11_2	category
 IMN.11_2	ccTld
 IMN.11_2	currency
 IMN.11_2	otherLanguages
+IMN.11_2	placeIPA
 IMN.11_2	status
 IMN.12_2	callingCode
 IMN.12_2	capitalCoord
@@ -21795,13 +21837,16 @@ IMN.13_2	category
 IMN.13_2	ccTld
 IMN.13_2	currency
 IMN.13_2	otherLanguages
+IMN.13_2	placeIPA
 IMN.13_2	status
 IMN.14_2	callingCode
 IMN.14_2	capitalCoord
+IMN.14_2	capitalIPA
 IMN.14_2	category
 IMN.14_2	ccTld
 IMN.14_2	currency
 IMN.14_2	otherLanguages
+IMN.14_2	placeIPA
 IMN.14_2	status
 IMN.15_2	callingCode
 IMN.15_2	capitalCoord
@@ -21809,6 +21854,7 @@ IMN.15_2	category
 IMN.15_2	ccTld
 IMN.15_2	currency
 IMN.15_2	otherLanguages
+IMN.15_2	placeIPA
 IMN.15_2	status
 IMN.16_2	callingCode
 IMN.16_2	capitalCoord
@@ -21816,20 +21862,25 @@ IMN.16_2	category
 IMN.16_2	ccTld
 IMN.16_2	currency
 IMN.16_2	otherLanguages
+IMN.16_2	placeIPA
 IMN.16_2	status
 IMN.17_2	callingCode
 IMN.17_2	capitalCoord
+IMN.17_2	capitalIPA
 IMN.17_2	category
 IMN.17_2	ccTld
 IMN.17_2	currency
 IMN.17_2	otherLanguages
+IMN.17_2	placeIPA
 IMN.17_2	status
 IMN.18_2	callingCode
 IMN.18_2	capitalCoord
+IMN.18_2	capitalIPA
 IMN.18_2	category
 IMN.18_2	ccTld
 IMN.18_2	currency
 IMN.18_2	otherLanguages
+IMN.18_2	placeIPA
 IMN.18_2	status
 IMN.19_2	callingCode
 IMN.19_2	capitalCoord
@@ -21851,10 +21902,12 @@ IMN.1_2	placeIPA
 IMN.1_2	status
 IMN.20_2	callingCode
 IMN.20_2	capitalCoord
+IMN.20_2	capitalIPA
 IMN.20_2	category
 IMN.20_2	ccTld
 IMN.20_2	currency
 IMN.20_2	otherLanguages
+IMN.20_2	placeIPA
 IMN.20_2	status
 IMN.21_2	callingCode
 IMN.21_2	capitalCoord
@@ -21862,6 +21915,7 @@ IMN.21_2	category
 IMN.21_2	ccTld
 IMN.21_2	currency
 IMN.21_2	otherLanguages
+IMN.21_2	placeIPA
 IMN.21_2	status
 IMN.2_2	callingCode
 IMN.2_2	capitalCoord
@@ -21873,6 +21927,7 @@ IMN.2_2	placeEng
 IMN.2_2	status
 IMN.3_2	callingCode
 IMN.3_2	capitalCoord
+IMN.3_2	capitalIPA
 IMN.3_2	category
 IMN.3_2	ccTld
 IMN.3_2	currency
@@ -21884,14 +21939,17 @@ IMN.4_2	category
 IMN.4_2	ccTld
 IMN.4_2	currency
 IMN.4_2	otherLanguages
+IMN.4_2	placeIPA
 IMN.4_2	status
 IMN.5_2	callingCode
 IMN.5_2	capitalCoord
+IMN.5_2	capitalIPA
 IMN.5_2	capitalOri
 IMN.5_2	category
 IMN.5_2	ccTld
 IMN.5_2	currency
 IMN.5_2	otherLanguages
+IMN.5_2	placeIPA
 IMN.5_2	status
 IMN.6_2	callingCode
 IMN.6_2	capitalCoord
@@ -21909,6 +21967,7 @@ IMN.7_2	otherLanguages
 IMN.7_2	status
 IMN.8_2	callingCode
 IMN.8_2	capitalCoord
+IMN.8_2	capitalIPA
 IMN.8_2	category
 IMN.8_2	ccTld
 IMN.8_2	currency
@@ -25666,6 +25725,7 @@ JO-IR	ccTld
 JO-IR	currency
 JO-IR	otherLanguages
 JO-IR	placeEng
+JO-IR	placeIPA
 JO-IR	placeOri
 JO-IR	status
 JO-JA	callingCode
@@ -26643,6 +26703,7 @@ KE-17	currency
 KE-17	language
 KE-17	otherLanguages
 KE-17	placeEng
+KE-17	placeIPA
 KE-17	placeOri
 KE-17	status
 KE-18	callingCode
@@ -26805,6 +26866,7 @@ KE-31	currency
 KE-31	language
 KE-31	otherLanguages
 KE-31	placeEng
+KE-31	placeIPA
 KE-31	placeOri
 KE-31	status
 KE-32	callingCode
@@ -27541,6 +27603,7 @@ KN-06	placeOri
 KN-06	status
 KN-07	callingCode
 KN-07	capitalCoord
+KN-07	capitalIPA
 KN-07	category
 KN-07	ccTld
 KN-07	currency
@@ -28089,6 +28152,7 @@ KW-JA	placeOri
 KW-JA	status
 KW-KU	callingCode
 KW-KU	capitalCoord
+KW-KU	capitalIPA
 KW-KU	category
 KW-KU	ccTld
 KW-KU	currency
@@ -28519,6 +28583,7 @@ LB-AS	category
 LB-AS	ccTld
 LB-AS	currency
 LB-AS	otherLanguages
+LB-AS	placeIPA
 LB-AS	placeOri
 LB-AS	status
 LB-BA	callingCode
@@ -28866,11 +28931,13 @@ LK-11	placeOri
 LK-11	status
 LK-12	callingCode
 LK-12	capitalCoord
+LK-12	capitalIPA
 LK-12	category
 LK-12	ccTld
 LK-12	currency
 LK-12	otherLanguages
 LK-12	placeEng
+LK-12	placeIPA
 LK-12	placeOri
 LK-12	status
 LK-13	callingCode
@@ -29296,6 +29363,7 @@ LR-SI	status
 LS-A	callingCode
 LS-A	capitalCoord
 LS-A	capitalEng
+LS-A	capitalIPA
 LS-A	capitalOri
 LS-A	category
 LS-A	ccTld
@@ -29303,6 +29371,7 @@ LS-A	currency
 LS-A	language
 LS-A	otherLanguages
 LS-A	placeEng
+LS-A	placeIPA
 LS-A	placeOri
 LS-A	status
 LS-B	callingCode
@@ -29793,6 +29862,7 @@ LV-015	status
 LV-016	callingCode
 LV-016	capitalCoord
 LV-016	capitalEng
+LV-016	capitalIPA
 LV-016	capitalOri
 LV-016	category
 LV-016	ccTld
@@ -29924,6 +29994,7 @@ LV-062	status
 LV-067	callingCode
 LV-067	capitalCoord
 LV-067	capitalEng
+LV-067	capitalIPA
 LV-067	capitalOri
 LV-067	category
 LV-067	ccTld
@@ -29992,6 +30063,7 @@ LV-089	status
 LV-091	callingCode
 LV-091	capitalCoord
 LV-091	capitalEng
+LV-091	capitalIPA
 LV-091	capitalOri
 LV-091	category
 LV-091	ccTld
@@ -30412,6 +30484,7 @@ MA-01	currency
 MA-01	language
 MA-01	otherLanguages
 MA-01	placeEng
+MA-01	placeIPA
 MA-01	placeOri
 MA-01	status
 MA-02	callingCode
@@ -30436,6 +30509,7 @@ MA-03	ccTld
 MA-03	currency
 MA-03	language
 MA-03	otherLanguages
+MA-03	placeIPA
 MA-03	placeOri
 MA-03	status
 MA-04	callingCode
@@ -30447,6 +30521,7 @@ MA-04	currency
 MA-04	language
 MA-04	otherLanguages
 MA-04	placeEng
+MA-04	placeIPA
 MA-04	placeOri
 MA-04	status
 MA-05	callingCode
@@ -30459,6 +30534,7 @@ MA-05	ccTld
 MA-05	currency
 MA-05	language
 MA-05	otherLanguages
+MA-05	placeIPA
 MA-05	placeOri
 MA-05	status
 MA-06	callingCode
@@ -30471,6 +30547,7 @@ MA-06	ccTld
 MA-06	currency
 MA-06	language
 MA-06	otherLanguages
+MA-06	placeIPA
 MA-06	placeOri
 MA-06	status
 MA-07	callingCode
@@ -30483,6 +30560,7 @@ MA-07	currency
 MA-07	language
 MA-07	otherLanguages
 MA-07	placeEng
+MA-07	placeIPA
 MA-07	placeOri
 MA-07	status
 MA-08	callingCode
@@ -35022,10 +35100,12 @@ MT-44	otherLanguages
 MT-44	status
 MT-45	callingCode
 MT-45	capitalCoord
+MT-45	capitalIPA
 MT-45	category
 MT-45	ccTld
 MT-45	currency
 MT-45	otherLanguages
+MT-45	placeIPA
 MT-45	status
 MT-46	callingCode
 MT-46	capitalCoord
@@ -37208,6 +37288,7 @@ NE-7	currency
 NE-7	language
 NE-7	otherLanguages
 NE-7	placeEng
+NE-7	placeIPA
 NE-7	placeOri
 NE-7	status
 NE-8	callingCode
@@ -38585,6 +38666,7 @@ NRU	status
 NU-AN	callingCode
 NU-AN	capitalCoord
 NU-AN	capitalEng
+NU-AN	capitalIPA
 NU-AN	capitalOri
 NU-AN	category
 NU-AN	ccTld
@@ -38592,11 +38674,13 @@ NU-AN	currency
 NU-AN	language
 NU-AN	otherLanguages
 NU-AN	placeEng
+NU-AN	placeIPA
 NU-AN	placeOri
 NU-AN	status
 NU-AS	callingCode
 NU-AS	capitalCoord
 NU-AS	capitalEng
+NU-AS	capitalIPA
 NU-AS	capitalOri
 NU-AS	category
 NU-AS	ccTld
@@ -38604,6 +38688,7 @@ NU-AS	currency
 NU-AS	language
 NU-AS	otherLanguages
 NU-AS	placeEng
+NU-AS	placeIPA
 NU-AS	placeOri
 NU-AS	status
 NU-AV	callingCode
@@ -38625,6 +38710,7 @@ NU-HK	capitalOri
 NU-HK	category
 NU-HK	ccTld
 NU-HK	currency
+NU-HK	flagMeaning1
 NU-HK	language
 NU-HK	otherLanguages
 NU-HK	placeEng
@@ -39822,6 +39908,7 @@ PG-MPM	currency
 PG-MPM	language
 PG-MPM	otherLanguages
 PG-MPM	placeEng
+PG-MPM	placeIPA
 PG-MPM	placeOri
 PG-MPM	status
 PG-MRL	callingCode
@@ -40011,6 +40098,7 @@ PH-05	status
 PH-06	callingCode
 PH-06	capitalCoord
 PH-06	capitalEng
+PH-06	capitalIPA
 PH-06	category
 PH-06	ccTld
 PH-06	currency
@@ -40047,6 +40135,7 @@ PH-09	currency
 PH-09	language
 PH-09	note
 PH-09	otherLanguages
+PH-09	placeIPA
 PH-09	status
 PH-10	callingCode
 PH-10	capitalCoord
@@ -40063,6 +40152,7 @@ PH-10	status
 PH-11	callingCode
 PH-11	capitalCoord
 PH-11	capitalEng
+PH-11	capitalIPA
 PH-11	category
 PH-11	ccTld
 PH-11	currency
@@ -40096,6 +40186,7 @@ PH-13	status
 PH-14	callingCode
 PH-14	capitalCoord
 PH-14	capitalEng
+PH-14	capitalIPA
 PH-14	capitalOri
 PH-14	category
 PH-14	ccTld
@@ -40112,6 +40203,7 @@ PH-15	ccTld
 PH-15	currency
 PH-15	language
 PH-15	otherLanguages
+PH-15	placeIPA
 PH-15	status
 PH-18	callingCode
 PH-18	capitalCoord
@@ -40122,6 +40214,7 @@ PH-18	currency
 PH-18	language
 PH-18	note
 PH-18	otherLanguages
+PH-18	placeIPA
 PH-18	status
 PH-40	callingCode
 PH-40	capitalCoord
@@ -41379,6 +41472,7 @@ PK-IS	ccTld
 PK-IS	currency
 PK-IS	language
 PK-IS	otherLanguages
+PK-IS	placeIPA
 PK-IS	placeOri
 PK-IS	status
 PK-JK	callingCode
@@ -43200,6 +43294,7 @@ PYF	placeOri
 PYF	status
 PYF.1_1	callingCode
 PYF.1_1	capitalCoord
+PYF.1_1	capitalIPA
 PYF.1_1	category
 PYF.1_1	ccTld
 PYF.1_1	currency
@@ -43218,6 +43313,7 @@ PYF.3_1	category
 PYF.3_1	ccTld
 PYF.3_1	currency
 PYF.3_1	otherLanguages
+PYF.3_1	placeIPA
 PYF.3_1	status
 PYF.4_1	callingCode
 PYF.4_1	capitalCoord
@@ -45735,6 +45831,7 @@ SB-CH	currency
 SB-CH	language
 SB-CH	otherLanguages
 SB-CH	placeEng
+SB-CH	placeIPA
 SB-CH	placeOri
 SB-CH	status
 SB-CT	callingCode
@@ -45962,6 +46059,7 @@ SC-12	status
 SC-13	callingCode
 SC-13	capitalCoord
 SC-13	capitalEng
+SC-13	capitalIPA
 SC-13	capitalOri
 SC-13	category
 SC-13	ccTld
@@ -45973,6 +46071,7 @@ SC-13	placeOri
 SC-13	status
 SC-14	callingCode
 SC-14	capitalCoord
+SC-14	capitalIPA
 SC-14	capitalOri
 SC-14	category
 SC-14	ccTld
@@ -46652,6 +46751,7 @@ SGP.2_1	ccTld
 SGP.2_1	currency
 SGP.2_1	language
 SGP.2_1	otherLanguages
+SGP.2_1	placeIPA
 SGP.2_1	placeOri
 SGP.2_1	status
 SGP.3_1	callingCode
@@ -46661,6 +46761,7 @@ SGP.3_1	ccTld
 SGP.3_1	currency
 SGP.3_1	language
 SGP.3_1	otherLanguages
+SGP.3_1	placeIPA
 SGP.3_1	placeOri
 SGP.3_1	status
 SGP.4_1	callingCode
@@ -46670,6 +46771,7 @@ SGP.4_1	ccTld
 SGP.4_1	currency
 SGP.4_1	language
 SGP.4_1	otherLanguages
+SGP.4_1	placeIPA
 SGP.4_1	placeOri
 SGP.4_1	status
 SGP.5_1	callingCode
@@ -46763,6 +46865,7 @@ SJM	otherLanguages
 SJM	status
 SJM.1_1	callingCode
 SJM.1_1	capitalCoord
+SJM.1_1	capitalIPA
 SJM.1_1	category
 SJM.1_1	ccTld
 SJM.1_1	currency
@@ -48773,6 +48876,7 @@ TG-S	ccTld
 TG-S	currency
 TG-S	otherLanguages
 TG-S	placeEng
+TG-S	placeIPA
 TG-S	placeOri
 TG-S	status
 TGO	callingCode
@@ -55684,21 +55788,27 @@ ZA-BUF	capitalOri
 ZA-BUF	category
 ZA-BUF	ccTld
 ZA-BUF	currency
+ZA-BUF	emblemMeaning1
+ZA-BUF	flagMeaning1
 ZA-BUF	language
 ZA-BUF	otherLanguages
 ZA-BUF	placeEng
+ZA-BUF	placeIPA
 ZA-BUF	placeOri
 ZA-BUF	status
 ZA-CPT	callingCode
 ZA-CPT	capitalCoord
 ZA-CPT	capitalEng
+ZA-CPT	capitalIPA
 ZA-CPT	capitalOri
 ZA-CPT	category
 ZA-CPT	ccTld
 ZA-CPT	currency
+ZA-CPT	emblemMeaning1
 ZA-CPT	language
 ZA-CPT	otherLanguages
 ZA-CPT	placeEng
+ZA-CPT	placeIPA
 ZA-CPT	placeOri
 ZA-CPT	status
 ZA-DC1	callingCode
@@ -55716,6 +55826,7 @@ ZA-DC1	status
 ZA-DC10	callingCode
 ZA-DC10	capitalCoord
 ZA-DC10	capitalEng
+ZA-DC10	capitalIPA
 ZA-DC10	capitalOri
 ZA-DC10	category
 ZA-DC10	ccTld
@@ -55724,6 +55835,7 @@ ZA-DC10	language
 ZA-DC10	note
 ZA-DC10	otherLanguages
 ZA-DC10	placeEng
+ZA-DC10	placeIPA
 ZA-DC10	placeOri
 ZA-DC10	status
 ZA-DC12	callingCode
@@ -55766,6 +55878,7 @@ ZA-DC14	status
 ZA-DC15	callingCode
 ZA-DC15	capitalCoord
 ZA-DC15	capitalEng
+ZA-DC15	capitalIPA
 ZA-DC15	capitalOri
 ZA-DC15	category
 ZA-DC15	ccTld
@@ -55782,6 +55895,8 @@ ZA-DC16	capitalOri
 ZA-DC16	category
 ZA-DC16	ccTld
 ZA-DC16	currency
+ZA-DC16	emblemMeaning1
+ZA-DC16	flagMeaning1
 ZA-DC16	language
 ZA-DC16	otherLanguages
 ZA-DC16	placeEng
@@ -55790,6 +55905,7 @@ ZA-DC16	status
 ZA-DC18	callingCode
 ZA-DC18	capitalCoord
 ZA-DC18	capitalEng
+ZA-DC18	capitalIPA
 ZA-DC18	capitalOri
 ZA-DC18	category
 ZA-DC18	ccTld
@@ -55806,6 +55922,7 @@ ZA-DC19	capitalOri
 ZA-DC19	category
 ZA-DC19	ccTld
 ZA-DC19	currency
+ZA-DC19	emblemMeaning1
 ZA-DC19	language
 ZA-DC19	otherLanguages
 ZA-DC19	placeEng
@@ -55814,6 +55931,7 @@ ZA-DC19	status
 ZA-DC2	callingCode
 ZA-DC2	capitalCoord
 ZA-DC2	capitalEng
+ZA-DC2	capitalIPA
 ZA-DC2	capitalOri
 ZA-DC2	category
 ZA-DC2	ccTld
@@ -55845,11 +55963,13 @@ ZA-DC21	currency
 ZA-DC21	language
 ZA-DC21	otherLanguages
 ZA-DC21	placeEng
+ZA-DC21	placeIPA
 ZA-DC21	placeOri
 ZA-DC21	status
 ZA-DC22	callingCode
 ZA-DC22	capitalCoord
 ZA-DC22	capitalEng
+ZA-DC22	capitalIPA
 ZA-DC22	capitalOri
 ZA-DC22	category
 ZA-DC22	ccTld
@@ -55857,6 +55977,7 @@ ZA-DC22	currency
 ZA-DC22	language
 ZA-DC22	otherLanguages
 ZA-DC22	placeEng
+ZA-DC22	placeIPA
 ZA-DC22	placeOri
 ZA-DC22	status
 ZA-DC23	callingCode
@@ -55874,6 +55995,7 @@ ZA-DC23	status
 ZA-DC24	callingCode
 ZA-DC24	capitalCoord
 ZA-DC24	capitalEng
+ZA-DC24	capitalIPA
 ZA-DC24	capitalOri
 ZA-DC24	category
 ZA-DC24	ccTld
@@ -55886,6 +56008,7 @@ ZA-DC24	status
 ZA-DC25	callingCode
 ZA-DC25	capitalCoord
 ZA-DC25	capitalEng
+ZA-DC25	capitalIPA
 ZA-DC25	capitalOri
 ZA-DC25	category
 ZA-DC25	ccTld
@@ -55902,9 +56025,11 @@ ZA-DC26	capitalOri
 ZA-DC26	category
 ZA-DC26	ccTld
 ZA-DC26	currency
+ZA-DC26	flagMeaning1
 ZA-DC26	language
 ZA-DC26	otherLanguages
 ZA-DC26	placeEng
+ZA-DC26	placeIPA
 ZA-DC26	placeOri
 ZA-DC26	status
 ZA-DC27	callingCode
@@ -55928,6 +56053,7 @@ ZA-DC28	currency
 ZA-DC28	language
 ZA-DC28	otherLanguages
 ZA-DC28	placeEng
+ZA-DC28	placeIPA
 ZA-DC28	placeOri
 ZA-DC28	status
 ZA-DC29	callingCode
@@ -55937,6 +56063,8 @@ ZA-DC29	capitalOri
 ZA-DC29	category
 ZA-DC29	ccTld
 ZA-DC29	currency
+ZA-DC29	emblemMeaning1
+ZA-DC29	flagMeaning1
 ZA-DC29	language
 ZA-DC29	otherLanguages
 ZA-DC29	placeEng
@@ -55945,6 +56073,7 @@ ZA-DC29	status
 ZA-DC3	callingCode
 ZA-DC3	capitalCoord
 ZA-DC3	capitalEng
+ZA-DC3	capitalIPA
 ZA-DC3	capitalOri
 ZA-DC3	category
 ZA-DC3	ccTld
@@ -56017,6 +56146,7 @@ ZA-DC34	status
 ZA-DC35	callingCode
 ZA-DC35	capitalCoord
 ZA-DC35	capitalEng
+ZA-DC35	capitalIPA
 ZA-DC35	capitalOri
 ZA-DC35	category
 ZA-DC35	ccTld
@@ -56024,6 +56154,7 @@ ZA-DC35	currency
 ZA-DC35	language
 ZA-DC35	otherLanguages
 ZA-DC35	placeEng
+ZA-DC35	placeIPA
 ZA-DC35	placeOri
 ZA-DC35	status
 ZA-DC36	callingCode
@@ -56041,6 +56172,7 @@ ZA-DC36	status
 ZA-DC37	callingCode
 ZA-DC37	capitalCoord
 ZA-DC37	capitalEng
+ZA-DC37	capitalIPA
 ZA-DC37	capitalOri
 ZA-DC37	category
 ZA-DC37	ccTld
@@ -56065,6 +56197,7 @@ ZA-DC38	status
 ZA-DC39	callingCode
 ZA-DC39	capitalCoord
 ZA-DC39	capitalEng
+ZA-DC39	capitalIPA
 ZA-DC39	capitalOri
 ZA-DC39	category
 ZA-DC39	ccTld
@@ -56077,6 +56210,7 @@ ZA-DC39	status
 ZA-DC4	callingCode
 ZA-DC4	capitalCoord
 ZA-DC4	capitalEng
+ZA-DC4	capitalIPA
 ZA-DC4	capitalOri
 ZA-DC4	category
 ZA-DC4	ccTld
@@ -56089,6 +56223,7 @@ ZA-DC4	status
 ZA-DC40	callingCode
 ZA-DC40	capitalCoord
 ZA-DC40	capitalEng
+ZA-DC40	capitalIPA
 ZA-DC40	capitalOri
 ZA-DC40	category
 ZA-DC40	ccTld
@@ -56101,6 +56236,7 @@ ZA-DC40	status
 ZA-DC42	callingCode
 ZA-DC42	capitalCoord
 ZA-DC42	capitalEng
+ZA-DC42	capitalIPA
 ZA-DC42	capitalOri
 ZA-DC42	category
 ZA-DC42	ccTld
@@ -56168,6 +56304,7 @@ ZA-DC48	currency
 ZA-DC48	language
 ZA-DC48	otherLanguages
 ZA-DC48	placeEng
+ZA-DC48	placeIPA
 ZA-DC48	placeOri
 ZA-DC48	status
 ZA-DC5	callingCode
@@ -56185,6 +56322,7 @@ ZA-DC5	status
 ZA-DC6	callingCode
 ZA-DC6	capitalCoord
 ZA-DC6	capitalEng
+ZA-DC6	capitalIPA
 ZA-DC6	capitalOri
 ZA-DC6	category
 ZA-DC6	ccTld
@@ -56221,6 +56359,7 @@ ZA-DC8	status
 ZA-DC9	callingCode
 ZA-DC9	capitalCoord
 ZA-DC9	capitalEng
+ZA-DC9	capitalIPA
 ZA-DC9	capitalOri
 ZA-DC9	category
 ZA-DC9	ccTld
@@ -56241,15 +56380,18 @@ ZA-EC	currency
 ZA-EC	language
 ZA-EC	otherLanguages
 ZA-EC	placeEng
+ZA-EC	placeIPA
 ZA-EC	placeOri
 ZA-EC	status
 ZA-EKU	callingCode
 ZA-EKU	capitalCoord
 ZA-EKU	capitalEng
+ZA-EKU	capitalIPA
 ZA-EKU	capitalOri
 ZA-EKU	category
 ZA-EKU	ccTld
 ZA-EKU	currency
+ZA-EKU	emblemMeaning1
 ZA-EKU	language
 ZA-EKU	otherLanguages
 ZA-EKU	placeEng
@@ -56258,10 +56400,12 @@ ZA-EKU	status
 ZA-ETH	callingCode
 ZA-ETH	capitalCoord
 ZA-ETH	capitalEng
+ZA-ETH	capitalIPA
 ZA-ETH	capitalOri
 ZA-ETH	category
 ZA-ETH	ccTld
 ZA-ETH	currency
+ZA-ETH	flagMeaning1
 ZA-ETH	language
 ZA-ETH	otherLanguages
 ZA-ETH	placeEng
@@ -56277,6 +56421,7 @@ ZA-FS	currency
 ZA-FS	language
 ZA-FS	otherLanguages
 ZA-FS	placeEng
+ZA-FS	placeIPA
 ZA-FS	placeOri
 ZA-FS	status
 ZA-GP	callingCode
@@ -56296,13 +56441,17 @@ ZA-GP	status
 ZA-JHB	callingCode
 ZA-JHB	capitalCoord
 ZA-JHB	capitalEng
+ZA-JHB	capitalIPA
 ZA-JHB	capitalOri
 ZA-JHB	category
 ZA-JHB	ccTld
 ZA-JHB	currency
+ZA-JHB	emblemMeaning1
+ZA-JHB	flagMeaning1
 ZA-JHB	language
 ZA-JHB	otherLanguages
 ZA-JHB	placeEng
+ZA-JHB	placeIPA
 ZA-JHB	placeOri
 ZA-JHB	status
 ZA-KZN	callingCode
@@ -56336,6 +56485,7 @@ ZA-LP	status
 ZA-MAN	callingCode
 ZA-MAN	capitalCoord
 ZA-MAN	capitalEng
+ZA-MAN	capitalIPA
 ZA-MAN	capitalOri
 ZA-MAN	category
 ZA-MAN	ccTld
@@ -56375,10 +56525,13 @@ ZA-NC	status
 ZA-NMA	callingCode
 ZA-NMA	capitalCoord
 ZA-NMA	capitalEng
+ZA-NMA	capitalIPA
 ZA-NMA	capitalOri
 ZA-NMA	category
 ZA-NMA	ccTld
 ZA-NMA	currency
+ZA-NMA	emblemMeaning1
+ZA-NMA	flagMeaning1
 ZA-NMA	language
 ZA-NMA	otherLanguages
 ZA-NMA	placeEng
@@ -56399,13 +56552,16 @@ ZA-NW	status
 ZA-TSH	callingCode
 ZA-TSH	capitalCoord
 ZA-TSH	capitalEng
+ZA-TSH	capitalIPA
 ZA-TSH	capitalOri
 ZA-TSH	category
 ZA-TSH	ccTld
 ZA-TSH	currency
+ZA-TSH	emblemMeaning1
 ZA-TSH	language
 ZA-TSH	otherLanguages
 ZA-TSH	placeEng
+ZA-TSH	placeIPA
 ZA-TSH	placeOri
 ZA-TSH	status
 ZA-WC	callingCode

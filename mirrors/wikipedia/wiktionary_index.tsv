@@ -225,7 +225,7 @@ KE-22	wiktionary	enwiktionary	Machakos	9573303	94634051		exact title: KE-22 plac
 PG-MPM	wiktionary	enwiktionary	Madang	9468029	89423951		exact title: PG-MPM capitalOri half 1 `Madang` (Tok Pisin / English)	no-transcription	
 LV-059	wiktionary	enwiktionary	Madona	8161324	92040301		exact title: LV-059 capitalOri half 1 `Madona` (Latvian)	no-transcription	
 UG-W	wiktionary	enwiktionary	Magharibi	12852012	94609520		exact title: UG-W placeOri half 1 less the type word `Mkoa wa`: `Magharibi` (Swahili / English)	no-transcription	
-ZA-NW	wiktionary	enwiktionary	Mahikeng	7593162	75375656		exact title: ZA-NW capitalOri half 1 `Mahikeng` (Tswana / Sotho / English)	no-transcription	
+ZA-DC38 ZA-NW	wiktionary	enwiktionary	Mahikeng	7593162	75375656		exact title: ZA-NW capitalOri half 1 `Mahikeng` (Tswana / Sotho / English); ZA-DC38 capitalOri half 1 `Mahikeng` (English)	no-transcription	
 CV-MA	wiktionary	enwiktionary	Maio	4588619	89719250		exact title: CV-MA placeOri half 1 `Maio` (Portuguese)	no-transcription	
 SL-N	wiktionary	enwiktionary	Makeni	11553543	89895759		exact title: SL-N capitalOri half 1 `Makeni` (English)	no-transcription	
 KE-23	wiktionary	enwiktionary	Makueni	9573229	94634059		exact title: KE-23 placeOri half 1 less the type word `Kaunti ya`: `Makueni` (Swahili / English)	no-transcription	
@@ -260,7 +260,7 @@ COK.5_1	wiktionary	enwiktionary	Mauke	4975321	92273473	enwiktionary/4975321.json
 BW-NW	wiktionary	enwiktionary	Maun	5867428	92380863	enwiktionary/5867428.json	exact title: BW-NW capitalOri half 1 `Maun` (English)	stored	cited
 BS-MG	wiktionary	enwiktionary	Mayaguana	5234152	92416707		exact title: BS-MG placeOri half 1 `Mayaguana` (English)	no-transcription	
 TT-MRC	wiktionary	enwiktionary	Mayaro–Rio Claro	9000465	81105588		exact title: TT-MRC placeOri half 1 `Mayaro–Rio Claro` (English)	no-transcription	
-ZA-MP	wiktionary	enwiktionary	Mbombela	9413890	87806918		exact title: ZA-MP capitalOri half 1 `Mbombela` (Swazi / Southern Ndebele / English)	no-transcription	
+ZA-DC32 ZA-MP	wiktionary	enwiktionary	Mbombela	9413890	87806918		exact title: ZA-MP capitalOri half 1 `Mbombela` (Swazi / Southern Ndebele / English); ZA-DC32 capitalOri half 1 `Mbombela` (Swazi / English)	no-transcription	
 CF-MB	wiktionary	enwiktionary	Mbomou	10923492	87687062		exact title: CF-MB placeOri half 2 `Mbomou` (French)	no-transcription	
 MG-44	wiktionary	enwiktionary	Melaky	10841816	85421223		exact title: MG-44 placeOri half 1 `Melaky` (Malagasy / French)	no-transcription	
 PG-SHM	wiktionary	enwiktionary	Mendi	10783022	94541595		exact title: PG-SHM capitalOri half 1 `Mendi` (Tok Pisin / English)	no-transcription	
@@ -323,7 +323,7 @@ CG-12	wiktionary	enwiktionary	Pool	148131	92177258	enwiktionary/148131.json	exac
 NG-RI	wiktionary	enwiktionary	Port Harcourt	3797500	95465210		exact title: NG-RI capitalOri half 1 `Port Harcourt` (English)	no-transcription	
 SL-NW	wiktionary	enwiktionary	Port Loko	11555288	89904222		exact title: SL-NW capitalOri half 1 `Port Loko` (English)	no-transcription	
 JM-05	wiktionary	enwiktionary	Port Maria	7824094	60945583		exact title: JM-05 capitalOri half 1 `Port Maria` (English)	no-transcription	
-PG-CPM PG-NCD	wiktionary	enwiktionary	Pot Mosbi	3853551	87998705		exact title: PG-NCD capitalOri half 1 `Pot Mosbi` (Tok Pisin / English); PG-CPM capitalOri half 1 `Pot Mosbi` (Tok Pisin / English)	no-transcription	
+PG-CPM PG-NCD PNG	wiktionary	enwiktionary	Pot Mosbi	3853551	87998705		exact title: PG-NCD capitalOri half 1 `Pot Mosbi` (Tok Pisin / English); PG-CPM capitalOri half 1 `Pot Mosbi` (Tok Pisin / English); PNG capitalOri half 1 `Pot Mosbi` (Tok Pisin / Hiri Motu / English)	no-transcription	
 AIA.16_1	wiktionary	enwiktionary	Prickly Pear Cays	11543153	89843076		exact title: AIA.16_1 placeOri half 1 `Prickly Pear Cays` (English)	no-transcription	
 COK.9_1	wiktionary	enwiktionary	Pukapuka	9975191	88267198		exact title: COK.9_1 placeOri half 1 `Pukapuka` (Pukapukan / Cook Islands Māori / English)	no-transcription	
 BZ-TOL	wiktionary	enwiktionary	Punta Gorda	6657376	92289908		exact title: BZ-TOL capitalOri half 1 `Punta Gorda` (English)	no-transcription	
@@ -637,7 +637,7 @@ SO-BK	wiktionary	enwiktionary	Bakool	11530807	90026871		exact title: SO-BK place
 US-NV	wiktionary	enwiktionary	Carson City	337649	88000256		exact title: US-NV capitalOri half 1 `Carson City` (English)	no-transcription	
 XNI	wiktionary	enwiktionary	Null Island	11482687	91017801		exact title: XNI placeOri half 1 `Null Island` (English)	no-transcription	
 FR-52	wiktionary	enwiktionary	Chaumont	8183586	94562789		exact title: FR-52 capitalOri half 1 `Chaumont` (French)	no-transcription	
-FR-52	wiktionary	frwiktionary	Chaumont	1029096	39258715	frwiktionary/1029096.json	exact title: FR-52 capitalOri half 1 `Chaumont` (French)	stored	
+FR-52	wiktionary	frwiktionary	Chaumont	1029096	39258715	frwiktionary/1029096.json	exact title: FR-52 capitalOri half 1 `Chaumont` (French)	stored	cited
 BA-01	wiktionary	enwiktionary	Bihać	11277240	92359662	enwiktionary/11277240.json	exact title: BA-01 capitalOri half 1 `Bihać` (Bosnian / Croatian)	stored	
 BA-05	wiktionary	enwiktionary	Goražde	11583819	90358241	enwiktionary/11583819.json	exact title: BA-05 capitalOri half 1 `Goražde` (Bosnian / Croatian)	stored	cited
 BA-10	wiktionary	enwiktionary	Livno	11574885	90358250	enwiktionary/11574885.json	exact title: BA-10 capitalOri half 1 `Livno` (Croatian)	stored	cited
@@ -710,14 +710,828 @@ BD-61	wiktionary	bnwiktionary	সুনামগঞ্জ জেলা	12270	884
 BD-61	wiktionary	bnwiktionary	সুনামগঞ্জ	170603	514051	bnwiktionary/170603.json	exact title: BD-61 placeOri half 1 less the type word `জেলা`: `সুনামগঞ্জ` (Bengali); BD-61 capitalOri half 1 `সুনামগঞ্জ` (Bengali)	stored	cited
 BD-62	wiktionary	bnwiktionary	শরীয়তপুর	170626	514078	bnwiktionary/170626.json	exact title: BD-62 placeOri half 1 less the type word `জেলা`: `শরীয়তপুর` (Bengali); BD-62 capitalOri half 1 `শরীয়তপুর` (Bengali)	stored	cited
 CI-R04	wiktionary	enwiktionary	Bafing	9981614	77560208		exact title: CI-R04 placeOri half 1 less the type word `Région du`: `Bafing` (French)	no-transcription	
-CI-R04	wiktionary	enwiktionary	Touba	6571730	87874545		exact title: CI-R04 capitalOri half 1 `Touba` (French)	no-transcription	
-CI-R06	wiktionary	enwiktionary	Bélier	1428198	90297521	enwiktionary/1428198.json	exact title: CI-R06 placeOri half 1 less the type word `Région du`: `Bélier` (French)	stored	
+CI-R04 SN-DB	wiktionary	enwiktionary	Touba	6571730	87874545		exact title: CI-R04 capitalOri half 1 `Touba` (French); SN-DB city Touba native name half 1 `Touba` (French)	no-transcription	
+CI-R06	wiktionary	enwiktionary	Bélier	1428198	90297521	enwiktionary/1428198.json	exact title: CI-R06 placeOri half 1 less the type word `Région du`: `Bélier` (French)	stored	cited
 CI-R11	wiktionary	enwiktionary	Gbêkê	9456923	75261055		exact title: CI-R11 placeOri half 1 `Gbêkê` (French)	no-transcription	
 CI-R13	wiktionary	enwiktionary	Gôh	8429114	83549130		exact title: CI-R13 placeOri half 1 `Gôh` (French)	no-transcription	
 CI-R28	wiktionary	enwiktionary	Poro	6608866	95989966	enwiktionary/6608866.json	exact title: CI-R28 placeOri half 1 less the type word `Région du`: `Poro` (French)	stored	
 CI-R04	wiktionary	frwiktionary	Bafing	7642918	38594412		exact title: CI-R04 placeOri half 1 less the type word `Région du`: `Bafing` (French)	no-transcription	
-CI-R04	wiktionary	frwiktionary	Touba	3701424	39162000	frwiktionary/3701424.json	exact title: CI-R04 capitalOri half 1 `Touba` (French)	stored	
+CI-R04 SN-DB	wiktionary	frwiktionary	Touba	3701424	39162000	frwiktionary/3701424.json	exact title: CI-R04 capitalOri half 1 `Touba` (French); SN-DB city Touba native name half 1 `Touba` (French)	stored	cited
 CI-R06	wiktionary	frwiktionary	Bélier	353590	39819723	frwiktionary/353590.json	exact title: CI-R06 placeOri half 1 less the type word `Région du`: `Bélier` (French)	stored	
-CI-R07	wiktionary	frwiktionary	Béré	2813073	39248119	frwiktionary/2813073.json	exact title: CI-R07 placeOri half 1 less the type word `Région du`: `Béré` (French)	stored	
+CI-R07	wiktionary	frwiktionary	Béré	2813073	39248119	frwiktionary/2813073.json	exact title: CI-R07 placeOri half 1 less the type word `Région du`: `Béré` (French)	stored	cited
 CI-R08	wiktionary	frwiktionary	Bouna	5402052	39729071		exact title: CI-R08 capitalOri half 1 `Bouna` (French)	no-transcription	
 NU-TO	wiktionary	enwiktionary	Toi	8215667	89199743		exact title: NU-TO placeOri half 1 `Toi` (Niuean / English)	no-transcription	
+HKG.2_1	wiktionary	enwiktionary	西灣河	7263793	96572057	enwiktionary/7263793.json	exact title: HKG.2_1 capitalOri half 1 `西灣河` (Cantonese / English)	stored	cited
+HKG.11_1	wiktionary	enwiktionary	香港仔	6099432	96572101	enwiktionary/6099432.json	exact title: HKG.11_1 capitalOri half 1 `香港仔` (Cantonese / English)	stored	cited
+CN-3503 CN-FJ	wiktionary	enwiktionary	莆田	4650137	95956203	enwiktionary/4650137.json	exact title: CN-3503 capitalOri half 1 `莆田` (Mandarin Chinese); CN-FJ city Putian native name half 1 `莆田` (Mandarin Chinese)	stored	
+CN-3504	wiktionary	enwiktionary	三明	3057629	96157416	enwiktionary/3057629.json	exact title: CN-3504 capitalOri half 1 `三明` (Mandarin Chinese)	stored	
+CN-3507	wiktionary	enwiktionary	南平	4650145	95956204	enwiktionary/4650145.json	exact title: CN-3507 capitalOri half 1 `南平` (Mandarin Chinese)	stored	
+CN-3508	wiktionary	enwiktionary	龙岩	6093947	49364839		exact title: CN-3508 capitalOri half 1 `龙岩` (Mandarin Chinese)	no-transcription	
+CN-3509	wiktionary	enwiktionary	宁德	6093950	44618138		exact title: CN-3509 capitalOri half 1 `宁德` (Mandarin Chinese)	no-transcription	
+CN-3603	wiktionary	enwiktionary	萍乡	6093956	44618144		exact title: CN-3603 capitalOri half 1 `萍乡` (Mandarin Chinese)	no-transcription	
+CN-3605	wiktionary	enwiktionary	新余	6093958	96050799	enwiktionary/6093958.json	exact title: CN-3605 capitalOri half 1 `新余` (Mandarin Chinese)	stored	
+CN-3606	wiktionary	enwiktionary	鹰潭	6093960	44618146		exact title: CN-3606 capitalOri half 1 `鹰潭` (Mandarin Chinese)	no-transcription	
+CN-3607 CN-JX	wiktionary	enwiktionary	赣州	6093966	44618147		exact title: CN-3607 capitalOri half 1 `赣州` (Mandarin Chinese); CN-JX city Ganzhou native name half 1 `赣州` (Mandarin Chinese)	no-transcription	
+CN-3608	wiktionary	enwiktionary	吉安	6093964	96037687	enwiktionary/6093964.json	exact title: CN-3608 capitalOri half 1 `吉安` (Mandarin Chinese)	stored	
+CN-3609 CN-JX	wiktionary	enwiktionary	宜春	6093968	87972902	enwiktionary/6093968.json	exact title: CN-3609 capitalOri half 1 `宜春` (Mandarin Chinese); CN-JX city Yichun native name half 1 `宜春` (Mandarin Chinese)	stored	
+CN-3610	wiktionary	enwiktionary	抚州	5584577	40659348		exact title: CN-3610 capitalOri half 1 `抚州` (Mandarin Chinese)	no-transcription	
+CN-3611	wiktionary	enwiktionary	上饶	6093977	44555307		exact title: CN-3611 capitalOri half 1 `上饶` (Mandarin Chinese)	no-transcription	
+CN-3704	wiktionary	enwiktionary	枣庄	4650114	32746585		exact title: CN-3704 capitalOri half 1 `枣庄` (Mandarin Chinese)	no-transcription	
+CN-3705	wiktionary	enwiktionary	东营	6093973	44618153		exact title: CN-3705 capitalOri half 1 `东营` (Mandarin Chinese)	no-transcription	
+CN-3707	wiktionary	enwiktionary	潍坊	4649708	40650639		exact title: CN-3707 capitalOri half 1 `潍坊` (Mandarin Chinese)	no-transcription	
+CN-3708	wiktionary	enwiktionary	济宁	4649716	32747579		exact title: CN-3708 capitalOri half 1 `济宁` (Mandarin Chinese)	no-transcription	
+CN-3709	wiktionary	enwiktionary	泰安	4649749	89331501	enwiktionary/4649749.json	exact title: CN-3709 capitalOri half 1 `泰安` (Mandarin Chinese)	stored	
+CN-3710	wiktionary	enwiktionary	威海	4650134	96042376	enwiktionary/4650134.json	exact title: CN-3710 capitalOri half 1 `威海` (Mandarin Chinese)	stored	
+CN-3713 CN-SD	wiktionary	enwiktionary	临沂	4617699	40616913		exact title: CN-3713 capitalOri half 1 `临沂` (Mandarin Chinese); CN-SD city Linyi native name half 1 `临沂` (Mandarin Chinese)	no-transcription	
+CN-3714	wiktionary	enwiktionary	德州	929003	96046354	enwiktionary/929003.json	exact title: CN-3714 capitalOri half 1 `德州` (Mandarin Chinese)	stored	
+CN-3715	wiktionary	enwiktionary	聊城	4649743	96065807	enwiktionary/4649743.json	exact title: CN-3715 capitalOri half 1 `聊城` (Mandarin Chinese)	stored	
+CN-4102 CN-HA	wiktionary	enwiktionary	开封	1872672	46340770		exact title: CN-4102 capitalOri half 1 `开封` (Mandarin Chinese); CN-HA city Kaifeng native name half 1 `开封` (Mandarin Chinese)	no-transcription	
+CN-4104	wiktionary	enwiktionary	平顶山	4649757	40652494		exact title: CN-4104 capitalOri half 1 `平顶山` (Mandarin Chinese)	no-transcription	
+CN-4109	wiktionary	enwiktionary	濮阳	1551010	40656676		exact title: CN-4109 capitalOri half 1 `濮阳` (Mandarin Chinese)	no-transcription	
+CN-4111 CN-HA	wiktionary	enwiktionary	漯河	6093979	87972967	enwiktionary/6093979.json	exact title: CN-4111 capitalOri half 1 `漯河` (Mandarin Chinese); CN-HA city Luohe native name half 1 `漯河` (Mandarin Chinese)	stored	
+CN-4112	wiktionary	enwiktionary	三门峡	1780060	44550378		exact title: CN-4112 capitalOri half 1 `三门峡` (Mandarin Chinese)	no-transcription	
+CN-4113	wiktionary	enwiktionary	南阳	726324	40658759		exact title: CN-4113 capitalOri half 1 `南阳` (Mandarin Chinese)	no-transcription	
+CN-4115	wiktionary	enwiktionary	信阳	3861258	40640024		exact title: CN-4115 capitalOri half 1 `信阳` (Mandarin Chinese)	no-transcription	
+CN-4116	wiktionary	enwiktionary	周口	4649711	87962440	enwiktionary/4649711.json	exact title: CN-4116 capitalOri half 1 `周口` (Mandarin Chinese)	stored	
+CN-4117	wiktionary	enwiktionary	驻马店	6093982	44618156		exact title: CN-4117 capitalOri half 1 `驻马店` (Mandarin Chinese)	no-transcription	
+CN-4202	wiktionary	enwiktionary	黄石	4650151	40611337		exact title: CN-4202 capitalOri half 1 `黄石` (Mandarin Chinese)	no-transcription	
+CN-4203 CN-HB	wiktionary	enwiktionary	十堰	6093985	87973015	enwiktionary/6093985.json	exact title: CN-4203 capitalOri half 1 `十堰` (Mandarin Chinese); CN-HB city Shiyan native name half 1 `十堰` (Mandarin Chinese)	stored	
+CN-4206	wiktionary	enwiktionary	襄阳	1145648	40631744		exact title: CN-4206 capitalOri half 1 `襄阳` (Mandarin Chinese)	no-transcription	
+CN-4208	wiktionary	enwiktionary	荆门	6093986	52135475		exact title: CN-4208 capitalOri half 1 `荆门` (Mandarin Chinese)	no-transcription	
+CN-4209	wiktionary	enwiktionary	孝感	3157923	87975642	enwiktionary/3157923.json	exact title: CN-4209 capitalOri half 1 `孝感` (Mandarin Chinese)	stored	
+CN-4210	wiktionary	enwiktionary	荆州	4594285	40627895		exact title: CN-4210 capitalOri half 1 `荆州` (Mandarin Chinese)	no-transcription	
+CN-4212	wiktionary	enwiktionary	咸宁	5943657	41751244		exact title: CN-4212 capitalOri half 1 `咸宁` (Mandarin Chinese)	no-transcription	
+CN-4213	wiktionary	enwiktionary	随州	6093990	44618164		exact title: CN-4213 capitalOri half 1 `随州` (Mandarin Chinese)	no-transcription	
+CN-4228	wiktionary	enwiktionary	恩施土家族苗族自治州	6095522	87977390	enwiktionary/6095522.json	exact title: CN-4228 placeOri half 1 `恩施土家族苗族自治州` (Mandarin Chinese)	stored	
+CN-4228	wiktionary	enwiktionary	恩施	6095523	87977410	enwiktionary/6095523.json	exact title: CN-4228 capitalOri half 1 `恩施` (Mandarin Chinese)	stored	
+CN-4305	wiktionary	enwiktionary	邵阳	4649736	40651615		exact title: CN-4305 capitalOri half 1 `邵阳` (Mandarin Chinese)	no-transcription	
+CN-4309	wiktionary	enwiktionary	益阳	6093997	44618169		exact title: CN-4309 capitalOri half 1 `益阳` (Mandarin Chinese)	no-transcription	
+CN-4310	wiktionary	enwiktionary	郴州	6093995	87973093	enwiktionary/6093995.json	exact title: CN-4310 capitalOri half 1 `郴州` (Mandarin Chinese)	stored	
+CN-4312	wiktionary	enwiktionary	怀化	6093998	44618173		exact title: CN-4312 capitalOri half 1 `怀化` (Mandarin Chinese)	no-transcription	
+CN-4313	wiktionary	enwiktionary	娄底	6093999	44618177		exact title: CN-4313 capitalOri half 1 `娄底` (Mandarin Chinese)	no-transcription	
+CN-4407	wiktionary	enwiktionary	江门	4647603	40651803		exact title: CN-4407 capitalOri half 1 `江门` (Mandarin Chinese)	no-transcription	
+CN-4408	wiktionary	enwiktionary	湛江	6094005	96056650	enwiktionary/6094005.json	exact title: CN-4408 capitalOri half 1 `湛江` (Mandarin Chinese)	stored	
+CN-4409	wiktionary	enwiktionary	茂名	4649741	96067730	enwiktionary/4649741.json	exact title: CN-4409 capitalOri half 1 `茂名` (Mandarin Chinese)	stored	
+CN-4414	wiktionary	enwiktionary	梅州	6094006	96053215	enwiktionary/6094006.json	exact title: CN-4414 capitalOri half 1 `梅州` (Mandarin Chinese)	stored	
+CN-4501	wiktionary	enwiktionary	Namzningz	6091153	87723524	enwiktionary/6091153.json	exact title: CN-4501 capitalOri half 1 `Namzningz` (Zhuang)	stored	
+CN-4501	wiktionary	enwiktionary	南宁	1173661	44755562		exact title: CN-4501 capitalOri half 2 `南宁` (Mandarin Chinese)	no-transcription	
+CN-4502 CN-GX	wiktionary	enwiktionary	Liujcouh	6844270	96024363	enwiktionary/6844270.json	exact title: CN-4502 capitalOri half 1 `Liujcouh` (Zhuang); CN-GX city Liuzhou native name half 1 `Liujcouh` (Zhuang)	stored	
+CN-4502 CN-GX	wiktionary	enwiktionary	柳州	4650110	93408133	enwiktionary/4650110.json	exact title: CN-4502 capitalOri half 2 `柳州` (Mandarin Chinese); CN-GX city Liuzhou native name half 1 `柳州` (Mandarin Chinese); CN-GX city Liuzhou native name half 2 `柳州` (Mandarin Chinese)	stored	
+CN-4503	wiktionary	enwiktionary	Gveilinz	6116450	96024308	enwiktionary/6116450.json	exact title: CN-4503 capitalOri half 1 `Gveilinz` (Zhuang)	stored	
+CN-4503	wiktionary	enwiktionary	桂林	4649760	96053175	enwiktionary/4649760.json	exact title: CN-4503 capitalOri half 2 `桂林` (Mandarin Chinese)	stored	
+CN-4504	wiktionary	enwiktionary	Vuzcouh	6844277	96026064	enwiktionary/6844277.json	exact title: CN-4504 capitalOri half 1 `Vuzcouh` (Zhuang)	stored	
+CN-4504	wiktionary	enwiktionary	梧州	5978589	87996185	enwiktionary/5978589.json	exact title: CN-4504 capitalOri half 2 `梧州` (Mandarin Chinese)	stored	
+CN-4505	wiktionary	enwiktionary	Bwzhaij	6844279	96024491	enwiktionary/6844279.json	exact title: CN-4505 capitalOri half 1 `Bwzhaij` (Zhuang)	stored	
+CN-4505	wiktionary	enwiktionary	北海	470650	96036025	enwiktionary/470650.json	exact title: CN-4505 capitalOri half 2 `北海` (Mandarin Chinese)	stored	
+CN-4506	wiktionary	enwiktionary	Fangzcwngzgangj	6844281	96025265	enwiktionary/6844281.json	exact title: CN-4506 capitalOri half 1 `Fangzcwngzgangj` (Zhuang)	stored	
+CN-4506	wiktionary	enwiktionary	防城港	5978595	87996232	enwiktionary/5978595.json	exact title: CN-4506 capitalOri half 2 `防城港` (Mandarin Chinese)	stored	
+CN-4507	wiktionary	enwiktionary	Ginhcouh	6844285	96024421	enwiktionary/6844285.json	exact title: CN-4507 capitalOri half 1 `Ginhcouh` (Zhuang)	stored	
+CN-4507	wiktionary	enwiktionary	钦州	5978604	41903298		exact title: CN-4507 capitalOri half 2 `钦州` (Mandarin Chinese)	no-transcription	
+CN-4508	wiktionary	enwiktionary	Gveigangj	6844287	96024306	enwiktionary/6844287.json	exact title: CN-4508 capitalOri half 1 `Gveigangj` (Zhuang)	stored	
+CN-4508	wiktionary	enwiktionary	贵港	4220214	40620235		exact title: CN-4508 capitalOri half 2 `贵港` (Mandarin Chinese)	no-transcription	
+CN-4509	wiktionary	enwiktionary	Yilinz	6844302	96026390	enwiktionary/6844302.json	exact title: CN-4509 capitalOri half 1 `Yilinz` (Zhuang)	stored	
+CN-4509	wiktionary	enwiktionary	玉林	4650122	96059192	enwiktionary/4650122.json	exact title: CN-4509 capitalOri half 2 `玉林` (Mandarin Chinese)	stored	
+CN-4510	wiktionary	enwiktionary	Bwzswz	7491042	96024495	enwiktionary/7491042.json	exact title: CN-4510 capitalOri half 1 `Bwzswz` (Zhuang)	stored	
+CN-4510	wiktionary	enwiktionary	百色	5978592	87996206	enwiktionary/5978592.json	exact title: CN-4510 capitalOri half 2 `百色` (Mandarin Chinese)	stored	
+CN-4511	wiktionary	enwiktionary	Hocouh	6844292	96024206	enwiktionary/6844292.json	exact title: CN-4511 capitalOri half 1 `Hocouh` (Zhuang)	stored	
+CN-4511	wiktionary	enwiktionary	贺州	5978603	41903285		exact title: CN-4511 capitalOri half 2 `贺州` (Mandarin Chinese)	no-transcription	
+CN-4512	wiktionary	enwiktionary	Hozciz	6844294	96024221	enwiktionary/6844294.json	exact title: CN-4512 capitalOri half 1 `Hozciz` (Zhuang)	stored	
+CN-4512	wiktionary	enwiktionary	河池	5978593	87996215	enwiktionary/5978593.json	exact title: CN-4512 capitalOri half 2 `河池` (Mandarin Chinese)	stored	
+CN-4513	wiktionary	enwiktionary	Laizbinh	6844303	96024575	enwiktionary/6844303.json	exact title: CN-4513 capitalOri half 1 `Laizbinh` (Zhuang)	stored	
+CN-4513	wiktionary	enwiktionary	来宾	4363354	46546097		exact title: CN-4513 capitalOri half 2 `来宾` (Mandarin Chinese)	no-transcription	
+CN-4514	wiktionary	enwiktionary	Cungzcoj	6844307	96024528	enwiktionary/6844307.json	exact title: CN-4514 capitalOri half 1 `Cungzcoj` (Zhuang)	stored	
+CN-4514	wiktionary	enwiktionary	崇左	5978590	96044481	enwiktionary/5978590.json	exact title: CN-4514 capitalOri half 2 `崇左` (Mandarin Chinese)	stored	
+CN-4604	wiktionary	enwiktionary	儋州	6094010	96033440	enwiktionary/6094010.json	exact title: CN-4604 capitalOri half 1 `儋州` (Mandarin Chinese)	stored	
+CN-3503 CN-FJ	wiktionary	zhwiktionary	莆田市	1315168	9120497	zhwiktionary/1315168.json	exact title: CN-3503 placeOri half 1 `莆田市` (Mandarin Chinese); CN-FJ city Putian native name half 1 `莆田市` (Mandarin Chinese)	stored	
+CN-3503 CN-FJ	wiktionary	zhwiktionary	莆田	1315168	9120497	zhwiktionary/1315168.json	exact title: CN-3503 capitalOri half 1 `莆田` (Mandarin Chinese); CN-FJ city Putian native name half 1 `莆田` (Mandarin Chinese)	reused	
+CN-3504	wiktionary	zhwiktionary	三明市	1053646	9921889	zhwiktionary/1053646.json	exact title: CN-3504 placeOri half 1 `三明市` (Mandarin Chinese)	stored	
+CN-3504	wiktionary	zhwiktionary	三明	1053646	9921889	zhwiktionary/1053646.json	exact title: CN-3504 capitalOri half 1 `三明` (Mandarin Chinese)	reused	
+CN-3507	wiktionary	zhwiktionary	南平市	681426	9030713	zhwiktionary/681426.json	exact title: CN-3507 placeOri half 1 `南平市` (Mandarin Chinese)	stored	
+CN-3507	wiktionary	zhwiktionary	南平	681426	9030713	zhwiktionary/681426.json	exact title: CN-3507 capitalOri half 1 `南平` (Mandarin Chinese)	reused	
+CN-3605	wiktionary	zhwiktionary	新余市	1227824	10367579	zhwiktionary/1227824.json	exact title: CN-3605 placeOri half 1 `新余市` (Mandarin Chinese)	stored	
+CN-3605	wiktionary	zhwiktionary	新余	1227824	10367579	zhwiktionary/1227824.json	exact title: CN-3605 capitalOri half 1 `新余` (Mandarin Chinese)	reused	
+CN-3608	wiktionary	zhwiktionary	吉安市	1159192	10366864	zhwiktionary/1159192.json	exact title: CN-3608 placeOri half 1 `吉安市` (Mandarin Chinese)	stored	
+CN-3608	wiktionary	zhwiktionary	吉安	1159192	10366864	zhwiktionary/1159192.json	exact title: CN-3608 capitalOri half 1 `吉安` (Mandarin Chinese)	reused	
+CN-3609 CN-JX	wiktionary	zhwiktionary	宜春市	1185896	6976685		exact title: CN-3609 placeOri half 1 `宜春市` (Mandarin Chinese); CN-JX city Yichun native name half 1 `宜春市` (Mandarin Chinese)	no-transcription	
+CN-3609 CN-JX	wiktionary	zhwiktionary	宜春	1112613	8543755	zhwiktionary/1112613.json	exact title: CN-3609 capitalOri half 1 `宜春` (Mandarin Chinese); CN-JX city Yichun native name half 1 `宜春` (Mandarin Chinese)	stored	
+CN-3704	wiktionary	zhwiktionary	枣庄	1262369	8655181	zhwiktionary/1262369.json	exact title: CN-3704 capitalOri half 1 `枣庄` (Mandarin Chinese)	stored	
+CN-3709	wiktionary	zhwiktionary	泰安市	1274138	9135155	zhwiktionary/1274138.json	exact title: CN-3709 placeOri half 1 `泰安市` (Mandarin Chinese)	stored	
+CN-3709	wiktionary	zhwiktionary	泰安	1274138	9135155	zhwiktionary/1274138.json	exact title: CN-3709 capitalOri half 1 `泰安` (Mandarin Chinese)	reused	
+CN-3710	wiktionary	zhwiktionary	威海市	1175093	6973260		exact title: CN-3710 placeOri half 1 `威海市` (Mandarin Chinese)	no-transcription	
+CN-3710	wiktionary	zhwiktionary	威海	1176617	6973788		exact title: CN-3710 capitalOri half 1 `威海` (Mandarin Chinese)	no-transcription	
+CN-3714	wiktionary	zhwiktionary	德州市	1198053	9004358	zhwiktionary/1198053.json	exact title: CN-3714 placeOri half 1 `德州市` (Mandarin Chinese)	stored	
+CN-3714	wiktionary	zhwiktionary	德州	1198053	9004358	zhwiktionary/1198053.json	exact title: CN-3714 capitalOri half 1 `德州` (Mandarin Chinese)	reused	
+CN-3715	wiktionary	zhwiktionary	聊城市	1310936	8545964	zhwiktionary/1310936.json	exact title: CN-3715 placeOri half 1 `聊城市` (Mandarin Chinese)	stored	
+CN-3715	wiktionary	zhwiktionary	聊城	1310936	8545964	zhwiktionary/1310936.json	exact title: CN-3715 capitalOri half 1 `聊城` (Mandarin Chinese)	reused	
+CN-4111 CN-HA	wiktionary	zhwiktionary	漯河市	1276903	6999960		exact title: CN-4111 placeOri half 1 `漯河市` (Mandarin Chinese); CN-HA city Luohe native name half 1 `漯河市` (Mandarin Chinese)	no-transcription	
+CN-4111 CN-HA	wiktionary	zhwiktionary	漯河	1278862	7000836		exact title: CN-4111 capitalOri half 1 `漯河` (Mandarin Chinese); CN-HA city Luohe native name half 1 `漯河` (Mandarin Chinese)	no-transcription	
+CN-4112	wiktionary	zhwiktionary	三门峡	1132240	7811585	zhwiktionary/1132240.json	exact title: CN-4112 capitalOri half 1 `三门峡` (Mandarin Chinese)	stored	
+CN-4116	wiktionary	zhwiktionary	周口市	1159932	7563928	zhwiktionary/1159932.json	exact title: CN-4116 placeOri half 1 `周口市` (Mandarin Chinese)	stored	
+CN-4116	wiktionary	zhwiktionary	周口	1159932	7563928	zhwiktionary/1159932.json	exact title: CN-4116 capitalOri half 1 `周口` (Mandarin Chinese)	reused	
+CN-4203 CN-HB	wiktionary	zhwiktionary	十堰市	1150592	7576490	zhwiktionary/1150592.json	exact title: CN-4203 placeOri half 1 `十堰市` (Mandarin Chinese); CN-HB city Shiyan native name half 1 `十堰市` (Mandarin Chinese)	stored	
+CN-4203 CN-HB	wiktionary	zhwiktionary	十堰	1150592	7576490	zhwiktionary/1150592.json	exact title: CN-4203 capitalOri half 1 `十堰` (Mandarin Chinese); CN-HB city Shiyan native name half 1 `十堰` (Mandarin Chinese)	reused	
+CN-4209	wiktionary	zhwiktionary	孝感市	1076303	9031677	zhwiktionary/1076303.json	exact title: CN-4209 placeOri half 1 `孝感市` (Mandarin Chinese)	stored	
+CN-4209	wiktionary	zhwiktionary	孝感	1076303	9031677	zhwiktionary/1076303.json	exact title: CN-4209 capitalOri half 1 `孝感` (Mandarin Chinese)	reused	
+CN-4228	wiktionary	zhwiktionary	恩施土家族苗族自治州	1200921	7076603	zhwiktionary/1200921.json	exact title: CN-4228 placeOri half 1 `恩施土家族苗族自治州` (Mandarin Chinese)	stored	
+CN-4228	wiktionary	zhwiktionary	恩施	614654	9903235	zhwiktionary/614654.json	exact title: CN-4228 capitalOri half 1 `恩施` (Mandarin Chinese)	stored	
+CN-4310	wiktionary	zhwiktionary	郴州市	185705	8024359	zhwiktionary/185705.json	exact title: CN-4310 placeOri half 1 `郴州市` (Mandarin Chinese)	stored	
+CN-4310	wiktionary	zhwiktionary	郴州	185705	8024359	zhwiktionary/185705.json	exact title: CN-4310 capitalOri half 1 `郴州` (Mandarin Chinese)	reused	
+CN-4407	wiktionary	zhwiktionary	江门	1272584	6998117		exact title: CN-4407 capitalOri half 1 `江门` (Mandarin Chinese)	no-transcription	
+CN-4408	wiktionary	zhwiktionary	湛江市	1275891	10367903	zhwiktionary/1275891.json	exact title: CN-4408 placeOri half 1 `湛江市` (Mandarin Chinese)	stored	
+CN-4408	wiktionary	zhwiktionary	湛江	1275891	10367903	zhwiktionary/1275891.json	exact title: CN-4408 capitalOri half 1 `湛江` (Mandarin Chinese)	reused	
+CN-4409	wiktionary	zhwiktionary	茂名市	1315554	7891377	zhwiktionary/1315554.json	exact title: CN-4409 placeOri half 1 `茂名市` (Mandarin Chinese)	stored	
+CN-4409	wiktionary	zhwiktionary	茂名	1315554	7891377	zhwiktionary/1315554.json	exact title: CN-4409 capitalOri half 1 `茂名` (Mandarin Chinese)	reused	
+CN-4414	wiktionary	zhwiktionary	梅州市	1207109	10367421	zhwiktionary/1207109.json	exact title: CN-4414 placeOri half 1 `梅州市` (Mandarin Chinese)	stored	
+CN-4414	wiktionary	zhwiktionary	梅州	1207109	10367421	zhwiktionary/1207109.json	exact title: CN-4414 capitalOri half 1 `梅州` (Mandarin Chinese)	reused	
+CN-4501	wiktionary	zhwiktionary	南宁	681422	10362004	zhwiktionary/681422.json	exact title: CN-4501 capitalOri half 2 `南宁` (Mandarin Chinese)	stored	
+CN-4502 CN-GX	wiktionary	zhwiktionary	柳州市	1257685	7615029	zhwiktionary/1257685.json	exact title: CN-4502 placeOri half 2 `柳州市` (Mandarin Chinese); CN-GX city Liuzhou native name half 2 `柳州市` (Mandarin Chinese)	stored	
+CN-4502 CN-GX	wiktionary	zhwiktionary	柳州	1257685	7615029	zhwiktionary/1257685.json	exact title: CN-4502 capitalOri half 2 `柳州` (Mandarin Chinese); CN-GX city Liuzhou native name half 1 `柳州` (Mandarin Chinese); CN-GX city Liuzhou native name half 2 `柳州` (Mandarin Chinese)	reused	
+CN-4503	wiktionary	zhwiktionary	桂林市	1260071	8512169	zhwiktionary/1260071.json	exact title: CN-4503 placeOri half 2 `桂林市` (Mandarin Chinese)	stored	
+CN-4503	wiktionary	zhwiktionary	桂林	1260071	8512169	zhwiktionary/1260071.json	exact title: CN-4503 capitalOri half 2 `桂林` (Mandarin Chinese)	reused	
+CN-4504	wiktionary	zhwiktionary	梧州市	1261899	6996504		exact title: CN-4504 placeOri half 2 `梧州市` (Mandarin Chinese)	no-transcription	
+CN-4504	wiktionary	zhwiktionary	梧州	1261898	9031802	zhwiktionary/1261898.json	exact title: CN-4504 capitalOri half 2 `梧州` (Mandarin Chinese)	stored	
+CN-4505	wiktionary	zhwiktionary	北海市	578815	10347821	zhwiktionary/578815.json	exact title: CN-4505 placeOri half 2 `北海市` (Mandarin Chinese)	stored	
+CN-4505	wiktionary	zhwiktionary	北海	578815	10347821	zhwiktionary/578815.json	exact title: CN-4505 capitalOri half 2 `北海` (Mandarin Chinese)	reused	
+CN-4506	wiktionary	zhwiktionary	防城港市	1331620	7015663		exact title: CN-4506 placeOri half 2 `防城港市` (Mandarin Chinese)	no-transcription	
+CN-4506	wiktionary	zhwiktionary	防城港	1331067	7015441		exact title: CN-4506 capitalOri half 2 `防城港` (Mandarin Chinese)	no-transcription	
+CN-4509	wiktionary	zhwiktionary	玉林市	1281999	10368025	zhwiktionary/1281999.json	exact title: CN-4509 placeOri half 2 `玉林市` (Mandarin Chinese)	stored	
+CN-4509	wiktionary	zhwiktionary	玉林	1281999	10368025	zhwiktionary/1281999.json	exact title: CN-4509 capitalOri half 2 `玉林` (Mandarin Chinese)	reused	
+CN-4510	wiktionary	zhwiktionary	百色市	1285018	9032733	zhwiktionary/1285018.json	exact title: CN-4510 placeOri half 2 `百色市` (Mandarin Chinese)	stored	
+CN-4510	wiktionary	zhwiktionary	百色	1285018	9032733	zhwiktionary/1285018.json	exact title: CN-4510 capitalOri half 2 `百色` (Mandarin Chinese)	reused	
+CN-4512	wiktionary	zhwiktionary	河池市	1273680	9644801	zhwiktionary/1273680.json	exact title: CN-4512 placeOri half 2 `河池市` (Mandarin Chinese)	stored	
+CN-4512	wiktionary	zhwiktionary	河池	1273680	9644801	zhwiktionary/1273680.json	exact title: CN-4512 capitalOri half 2 `河池` (Mandarin Chinese)	reused	
+CN-4513	wiktionary	zhwiktionary	来宾	646320	9017508	zhwiktionary/646320.json	exact title: CN-4513 capitalOri half 2 `来宾` (Mandarin Chinese)	stored	
+CN-4514	wiktionary	zhwiktionary	崇左市	1186998	10367236	zhwiktionary/1186998.json	exact title: CN-4514 placeOri half 2 `崇左市` (Mandarin Chinese)	stored	
+CN-4514	wiktionary	zhwiktionary	崇左	1186998	10367236	zhwiktionary/1186998.json	exact title: CN-4514 capitalOri half 2 `崇左` (Mandarin Chinese)	reused	
+CN-4604	wiktionary	zhwiktionary	儋州市	1142198	10366507	zhwiktionary/1142198.json	exact title: CN-4604 placeOri half 1 `儋州市` (Mandarin Chinese)	stored	
+CN-4604	wiktionary	zhwiktionary	儋州	1142198	10366507	zhwiktionary/1142198.json	exact title: CN-4604 capitalOri half 1 `儋州` (Mandarin Chinese)	reused	
+CN-3508	wiktionary	enwiktionary	龍巖	6143266	95958222	enwiktionary/6143266.json	exact title: CN-3508 placeOri half 1 `龍巖` (Mandarin Chinese); CN-3508 capitalOri half 1 `龍巖` (Mandarin Chinese)	stored	
+CN-3508	wiktionary	enwiktionary	龍岩	6093949	49364838		exact title: CN-3508 placeOri half 2 `龍岩` (Mandarin Chinese)	no-transcription	
+CN-3509	wiktionary	enwiktionary	寧德	6094704	95958119	enwiktionary/6094704.json	exact title: CN-3509 placeOri half 1 `寧德` (Mandarin Chinese); CN-3509 capitalOri half 1 `寧德` (Mandarin Chinese)	stored	
+CN-3603	wiktionary	enwiktionary	萍鄉	6093957	87972827	enwiktionary/6093957.json	exact title: CN-3603 placeOri half 1 `萍鄉` (Mandarin Chinese); CN-3603 capitalOri half 1 `萍鄉` (Mandarin Chinese)	stored	
+CN-3606	wiktionary	enwiktionary	鷹潭	6093963	87972854	enwiktionary/6093963.json	exact title: CN-3606 placeOri half 1 `鷹潭` (Mandarin Chinese); CN-3606 capitalOri half 1 `鷹潭` (Mandarin Chinese)	stored	
+CN-3607 CN-JX	wiktionary	enwiktionary	贛州	6093967	87972884	enwiktionary/6093967.json	exact title: CN-3607 placeOri half 1 `贛州` (Mandarin Chinese); CN-3607 capitalOri half 1 `贛州` (Mandarin Chinese); CN-JX city Ganzhou native name, its traditional spelling half 1 `贛州` (Mandarin Chinese)	stored	
+CN-3610	wiktionary	enwiktionary	撫州	5584578	87978327	enwiktionary/5584578.json	exact title: CN-3610 placeOri half 1 `撫州` (Mandarin Chinese); CN-3610 capitalOri half 1 `撫州` (Mandarin Chinese)	stored	
+CN-3611	wiktionary	enwiktionary	上饒	6093978	87972951	enwiktionary/6093978.json	exact title: CN-3611 placeOri half 1 `上饒` (Mandarin Chinese); CN-3611 capitalOri half 1 `上饒` (Mandarin Chinese)	stored	
+CN-3705	wiktionary	enwiktionary	東營	6093974	89331449	enwiktionary/6093974.json	exact title: CN-3705 placeOri half 1 `東營` (Mandarin Chinese); CN-3705 capitalOri half 1 `東營` (Mandarin Chinese)	stored	
+CN-3707	wiktionary	enwiktionary	濰坊	4649707	89324210	enwiktionary/4649707.json	exact title: CN-3707 placeOri half 1 `濰坊` (Mandarin Chinese); CN-3707 capitalOri half 1 `濰坊` (Mandarin Chinese)	stored	
+CN-3708	wiktionary	enwiktionary	濟寧	4649715	89331485	enwiktionary/4649715.json	exact title: CN-3708 placeOri half 1 `濟寧` (Mandarin Chinese); CN-3708 capitalOri half 1 `濟寧` (Mandarin Chinese)	stored	
+CN-3713 CN-SD	wiktionary	enwiktionary	臨沂	4617698	96066827	enwiktionary/4617698.json	exact title: CN-3713 placeOri half 1 `臨沂` (Mandarin Chinese); CN-3713 capitalOri half 1 `臨沂` (Mandarin Chinese); CN-SD city Linyi native name, its traditional spelling half 1 `臨沂` (Mandarin Chinese)	stored	
+CN-4102 CN-HA	wiktionary	enwiktionary	開封	1882452	96075328	enwiktionary/1882452.json	exact title: CN-4102 placeOri half 1 `開封` (Mandarin Chinese); CN-4102 capitalOri half 1 `開封` (Mandarin Chinese); CN-HA city Kaifeng native name, its traditional spelling half 1 `開封` (Mandarin Chinese)	stored	
+CN-4104	wiktionary	enwiktionary	平頂山	4649756	91803538	enwiktionary/4649756.json	exact title: CN-4104 placeOri half 1 `平頂山` (Mandarin Chinese); CN-4104 capitalOri half 1 `平頂山` (Mandarin Chinese)	stored	
+CN-4109	wiktionary	enwiktionary	濮陽	1551009	87988883	enwiktionary/1551009.json	exact title: CN-4109 placeOri half 1 `濮陽` (Mandarin Chinese); CN-4109 capitalOri half 1 `濮陽` (Mandarin Chinese)	stored	
+CN-4113	wiktionary	enwiktionary	南陽	726323	89806532	enwiktionary/726323.json	exact title: CN-4113 placeOri half 1 `南陽` (Mandarin Chinese); CN-4113 capitalOri half 1 `南陽` (Mandarin Chinese)	stored	
+CN-4115	wiktionary	enwiktionary	信陽	3861122	87980133	enwiktionary/3861122.json	exact title: CN-4115 placeOri half 1 `信陽` (Mandarin Chinese); CN-4115 capitalOri half 1 `信陽` (Mandarin Chinese)	stored	
+CN-4117	wiktionary	enwiktionary	駐馬店	6093983	87973003	enwiktionary/6093983.json	exact title: CN-4117 placeOri half 1 `駐馬店` (Mandarin Chinese); CN-4117 capitalOri half 1 `駐馬店` (Mandarin Chinese)	stored	
+CN-4202	wiktionary	enwiktionary	黃石	4650150	96079416	enwiktionary/4650150.json	exact title: CN-4202 placeOri half 1 `黃石` (Mandarin Chinese); CN-4202 capitalOri half 1 `黃石` (Mandarin Chinese)	stored	
+CN-4206	wiktionary	enwiktionary	襄陽	1145640	96069982	enwiktionary/1145640.json	exact title: CN-4206 placeOri half 1 `襄陽` (Mandarin Chinese); CN-4206 capitalOri half 1 `襄陽` (Mandarin Chinese)	stored	
+CN-4208	wiktionary	enwiktionary	荊門	6093987	87973031	enwiktionary/6093987.json	exact title: CN-4208 placeOri half 1 `荊門` (Mandarin Chinese); CN-4208 capitalOri half 1 `荊門` (Mandarin Chinese)	stored	
+CN-4210	wiktionary	enwiktionary	荊州	700993	96067955	enwiktionary/700993.json	exact title: CN-4210 placeOri half 1 `荊州` (Mandarin Chinese); CN-4210 capitalOri half 1 `荊州` (Mandarin Chinese)	stored	
+CN-4212	wiktionary	enwiktionary	咸寧	5943656	96038284	enwiktionary/5943656.json	exact title: CN-4212 placeOri half 1 `咸寧` (Mandarin Chinese); CN-4212 capitalOri half 1 `咸寧` (Mandarin Chinese)	stored	
+CN-4213	wiktionary	enwiktionary	隨州	6093991	87973067	enwiktionary/6093991.json	exact title: CN-4213 placeOri half 1 `隨州` (Mandarin Chinese); CN-4213 capitalOri half 1 `隨州` (Mandarin Chinese)	stored	
+CN-4305	wiktionary	enwiktionary	邵陽	4649735	87962577	enwiktionary/4649735.json	exact title: CN-4305 placeOri half 1 `邵陽` (Mandarin Chinese); CN-4305 capitalOri half 1 `邵陽` (Mandarin Chinese)	stored	
+CN-4309	wiktionary	enwiktionary	益陽	6094000	87973123	enwiktionary/6094000.json	exact title: CN-4309 placeOri half 1 `益陽` (Mandarin Chinese); CN-4309 capitalOri half 1 `益陽` (Mandarin Chinese)	stored	
+CN-4312	wiktionary	enwiktionary	懷化	6094001	87973138	enwiktionary/6094001.json	exact title: CN-4312 placeOri half 1 `懷化` (Mandarin Chinese); CN-4312 capitalOri half 1 `懷化` (Mandarin Chinese)	stored	
+CN-4313	wiktionary	enwiktionary	婁底	6094002	87973152	enwiktionary/6094002.json	exact title: CN-4313 placeOri half 1 `婁底` (Mandarin Chinese); CN-4313 capitalOri half 1 `婁底` (Mandarin Chinese)	stored	
+CN-4407	wiktionary	enwiktionary	江門	4647601	95956182	enwiktionary/4647601.json	exact title: CN-4407 placeOri half 1 `江門` (Mandarin Chinese); CN-4407 capitalOri half 1 `江門` (Mandarin Chinese)	stored	
+CN-4508	wiktionary	enwiktionary	貴港	4220213	96071501	enwiktionary/4220213.json	exact title: CN-4508 placeOri half 1 `貴港` (Mandarin Chinese); CN-4508 capitalOri half 1 `貴港` (Mandarin Chinese)	stored	
+CN-4511	wiktionary	enwiktionary	賀州	5978591	87996198	enwiktionary/5978591.json	exact title: CN-4511 placeOri half 1 `賀州` (Mandarin Chinese); CN-4511 capitalOri half 1 `賀州` (Mandarin Chinese)	stored	
+CN-4402	wiktionary	enwiktionary	韶關	6094004	95958110	enwiktionary/6094004.json	exact title: CN-4402 placeOri half 1 `韶關` (Mandarin Chinese); CN-4402 capitalOri half 1 `韶關` (Mandarin Chinese)	stored	
+CN-5101	wiktionary	enwiktionary	成都	2234873	96047435	enwiktionary/2234873.json	exact title: CN-5101 capitalOri half 1 `成都` (Mandarin Chinese)	stored	
+CN-5103	wiktionary	enwiktionary	自贡	4650142	40658079		exact title: CN-5103 capitalOri half 1 `自贡` (Mandarin Chinese)	no-transcription	
+CN-5104	wiktionary	enwiktionary	攀枝花	6094011	87973255	enwiktionary/6094011.json	exact title: CN-5104 capitalOri half 1 `攀枝花` (Mandarin Chinese)	stored	
+CN-5105	wiktionary	enwiktionary	泸州	6094012	44618183		exact title: CN-5105 capitalOri half 1 `泸州` (Mandarin Chinese)	no-transcription	
+CN-5106	wiktionary	enwiktionary	德阳	6094014	44618186		exact title: CN-5106 capitalOri half 1 `德阳` (Mandarin Chinese)	no-transcription	
+CN-5107	wiktionary	enwiktionary	绵阳	4419811	40641966		exact title: CN-5107 capitalOri half 1 `绵阳` (Mandarin Chinese)	no-transcription	
+CN-5108	wiktionary	enwiktionary	广元	6094016	44618188		exact title: CN-5108 capitalOri half 1 `广元` (Mandarin Chinese)	no-transcription	
+CN-5109	wiktionary	enwiktionary	遂宁	6094018	44618189		exact title: CN-5109 capitalOri half 1 `遂宁` (Mandarin Chinese)	no-transcription	
+CN-5110	wiktionary	enwiktionary	内江	4650116	71730125		exact title: CN-5110 capitalOri half 1 `内江` (Mandarin Chinese)	no-transcription	
+CN-5111	wiktionary	enwiktionary	乐山	6094020	44618190		exact title: CN-5111 capitalOri half 1 `乐山` (Mandarin Chinese)	no-transcription	
+CN-5113 CN-SC	wiktionary	enwiktionary	南充	4649737	87962591	enwiktionary/4649737.json	exact title: CN-5113 capitalOri half 1 `南充` (Mandarin Chinese); CN-SC city Nanchong native name half 1 `南充` (Mandarin Chinese)	stored	
+CN-5114	wiktionary	enwiktionary	眉山	5918275	96061374	enwiktionary/5918275.json	exact title: CN-5114 capitalOri half 1 `眉山` (Mandarin Chinese)	stored	
+CN-5115	wiktionary	enwiktionary	宜宾	4649765	40643545		exact title: CN-5115 capitalOri half 1 `宜宾` (Mandarin Chinese)	no-transcription	
+CN-5116	wiktionary	enwiktionary	广安	6094022	45575916		exact title: CN-5116 capitalOri half 1 `广安` (Mandarin Chinese)	no-transcription	
+CN-5117	wiktionary	enwiktionary	达州	6094025	44618194		exact title: CN-5117 capitalOri half 1 `达州` (Mandarin Chinese)	no-transcription	
+CN-5118	wiktionary	enwiktionary	雅安	6094027	87973360	enwiktionary/6094027.json	exact title: CN-5118 capitalOri half 1 `雅安` (Mandarin Chinese)	stored	
+CN-5119	wiktionary	enwiktionary	巴中	4650123	87963189	enwiktionary/4650123.json	exact title: CN-5119 capitalOri half 1 `巴中` (Mandarin Chinese)	stored	
+CN-5120	wiktionary	enwiktionary	资阳	6094028	44618196		exact title: CN-5120 capitalOri half 1 `资阳` (Mandarin Chinese)	no-transcription	
+CN-5132	wiktionary	enwiktionary	阿坝藏族羌族自治州	6095529	44618743		exact title: CN-5132 placeOri half 1 `阿坝藏族羌族自治州` (Mandarin Chinese)	no-transcription	
+CN-5132	wiktionary	enwiktionary	马尔康	7500766	58669990		exact title: CN-5132 capitalOri half 1 `马尔康` (Mandarin Chinese)	no-transcription	
+CN-5133	wiktionary	enwiktionary	甘孜藏族自治州	6095536	87977484	enwiktionary/6095536.json	exact title: CN-5133 placeOri half 1 `甘孜藏族自治州` (Mandarin Chinese)	stored	
+CN-5133	wiktionary	enwiktionary	康定	6116093	96045483	enwiktionary/6116093.json	exact title: CN-5133 capitalOri half 1 `康定` (Mandarin Chinese)	stored	
+CN-5134	wiktionary	enwiktionary	凉山彝族自治州	6095538	45165113		exact title: CN-5134 placeOri half 2 `凉山彝族自治州` (Mandarin Chinese)	no-transcription	
+CN-5134	wiktionary	enwiktionary	ꀒꎂ	9384404	77809486	enwiktionary/9384404.json	exact title: CN-5134 capitalOri half 1 `ꀒꎂ` (Nuosu)	stored	
+CN-5134	wiktionary	enwiktionary	西昌	5881062	96070010	enwiktionary/5881062.json	exact title: CN-5134 capitalOri half 2 `西昌` (Mandarin Chinese)	stored	
+CN-5201	wiktionary	enwiktionary	贵阳	4617682	46593283		exact title: CN-5201 capitalOri half 1 `贵阳` (Mandarin Chinese)	no-transcription	
+CN-5202	wiktionary	enwiktionary	六盘水	6094030	44618201		exact title: CN-5202 capitalOri half 1 `六盘水` (Mandarin Chinese)	no-transcription	
+CN-5203 CN-GZ	wiktionary	enwiktionary	遵义	6094032	44618204		exact title: CN-5203 capitalOri half 1 `遵义` (Mandarin Chinese); CN-GZ city Zunyi native name half 1 `遵义` (Mandarin Chinese)	no-transcription	
+CN-5204	wiktionary	enwiktionary	安顺	4807231	40640323		exact title: CN-5204 capitalOri half 1 `安顺` (Mandarin Chinese)	no-transcription	
+CN-5205	wiktionary	enwiktionary	毕节	6094035	44618200		exact title: CN-5205 capitalOri half 1 `毕节` (Mandarin Chinese)	no-transcription	
+CN-5206	wiktionary	enwiktionary	铜仁	6094037	44618203		exact title: CN-5206 capitalOri half 1 `铜仁` (Mandarin Chinese)	no-transcription	
+CN-5223	wiktionary	enwiktionary	黔西南布依族苗族自治州	6095541	87977540	enwiktionary/6095541.json	exact title: CN-5223 placeOri half 1 `黔西南布依族苗族自治州` (Mandarin Chinese)	stored	
+CN-5223	wiktionary	enwiktionary	兴义	6685855	49594470		exact title: CN-5223 capitalOri half 1 `兴义` (Mandarin Chinese)	no-transcription	
+CN-5226	wiktionary	enwiktionary	黔东南苗族侗族自治州	6095547	44618754		exact title: CN-5226 placeOri half 1 `黔东南苗族侗族自治州` (Mandarin Chinese)	no-transcription	
+CN-5226	wiktionary	enwiktionary	凯里	6116262	42800331		exact title: CN-5226 capitalOri half 1 `凯里` (Mandarin Chinese)	no-transcription	
+CN-5227	wiktionary	enwiktionary	黔南布依族苗族自治州	6095552	87977593	enwiktionary/6095552.json	exact title: CN-5227 placeOri half 1 `黔南布依族苗族自治州` (Mandarin Chinese)	stored	
+CN-5227	wiktionary	enwiktionary	都匀	6685856	49594471		exact title: CN-5227 capitalOri half 1 `都匀` (Mandarin Chinese)	no-transcription	
+CN-5301	wiktionary	enwiktionary	昆明	2234846	95951622	enwiktionary/2234846.json	exact title: CN-5301 capitalOri half 1 `昆明` (Mandarin Chinese)	stored	
+CN-5303	wiktionary	enwiktionary	曲靖	4649739	87962604	enwiktionary/4649739.json	exact title: CN-5303 capitalOri half 1 `曲靖` (Mandarin Chinese)	stored	
+CN-5304	wiktionary	enwiktionary	玉溪	6094039	87973447	enwiktionary/6094039.json	exact title: CN-5304 capitalOri half 1 `玉溪` (Mandarin Chinese)	stored	
+CN-5305	wiktionary	enwiktionary	保山	6094040	87973465	enwiktionary/6094040.json	exact title: CN-5305 capitalOri half 1 `保山` (Mandarin Chinese)	stored	
+CN-5306	wiktionary	enwiktionary	昭通	6094041	87973482	enwiktionary/6094041.json	exact title: CN-5306 capitalOri half 1 `昭通` (Mandarin Chinese)	stored	
+CN-5307	wiktionary	enwiktionary	丽江	6094042	44618207		exact title: CN-5307 capitalOri half 1 `丽江` (Mandarin Chinese)	no-transcription	
+CN-5308	wiktionary	enwiktionary	普洱	4833129	95774136	enwiktionary/4833129.json	exact title: CN-5308 capitalOri half 1 `普洱` (Mandarin Chinese)	stored	
+CN-5309	wiktionary	enwiktionary	临沧	6094045	44679604		exact title: CN-5309 capitalOri half 1 `临沧` (Mandarin Chinese)	no-transcription	
+CN-5323	wiktionary	enwiktionary	楚雄彝族自治州	6095554	87977618	enwiktionary/6095554.json	exact title: CN-5323 placeOri half 1 `楚雄彝族自治州` (Mandarin Chinese)	stored	
+CN-5323	wiktionary	enwiktionary	楚雄	6095555	87977632	enwiktionary/6095555.json	exact title: CN-5323 capitalOri half 1 `楚雄` (Mandarin Chinese)	stored	
+CN-5325	wiktionary	enwiktionary	红河哈尼族彝族自治州	6095556	44618756		exact title: CN-5325 placeOri half 2 `红河哈尼族彝族自治州` (Mandarin Chinese)	no-transcription	
+CN-5325	wiktionary	enwiktionary	蒙自	7004564	87995274	enwiktionary/7004564.json	exact title: CN-5325 capitalOri half 1 `蒙自` (Mandarin Chinese)	stored	
+CN-5326	wiktionary	enwiktionary	文山壮族苗族自治州	6095563	44618759		exact title: CN-5326 placeOri half 2 `文山壮族苗族自治州` (Mandarin Chinese)	no-transcription	
+CN-5326	wiktionary	enwiktionary	文山	6095568	87977678	enwiktionary/6095568.json	exact title: CN-5326 capitalOri half 1 `文山` (Zhuang / Mandarin Chinese)	stored	
+CN-5328	wiktionary	enwiktionary	西双版纳傣族自治州	6095569	44618761		exact title: CN-5328 placeOri half 1 `西双版纳傣族自治州` (Mandarin Chinese)	no-transcription	
+CN-5328	wiktionary	enwiktionary	景洪	6116289	95384336	enwiktionary/6116289.json	exact title: CN-5328 capitalOri half 1 `景洪` (Mandarin Chinese)	stored	
+CN-5329	wiktionary	enwiktionary	大理白族自治州	6095572	87977706	enwiktionary/6095572.json	exact title: CN-5329 placeOri half 1 `大理白族自治州` (Mandarin Chinese)	stored	
+CN-5329	wiktionary	enwiktionary	大理	5882242	96041251	enwiktionary/5882242.json	exact title: CN-5329 capitalOri half 1 `大理` (Mandarin Chinese)	stored	
+CN-5331	wiktionary	enwiktionary	德宏傣族景颇族自治州	6095573	44618763		exact title: CN-5331 placeOri half 1 `德宏傣族景颇族自治州` (Mandarin Chinese)	no-transcription	
+CN-5331	wiktionary	enwiktionary	芒市	6685846	96067441	enwiktionary/6685846.json	exact title: CN-5331 capitalOri half 1 `芒市` (Mandarin Chinese)	stored	
+CN-5333	wiktionary	enwiktionary	怒江傈僳族自治州	6095576	87977746	enwiktionary/6095576.json	exact title: CN-5333 placeOri half 1 `怒江傈僳族自治州` (Mandarin Chinese)	stored	
+CN-5334	wiktionary	enwiktionary	迪庆藏族自治州	6095579	44618772		exact title: CN-5334 placeOri half 1 `迪庆藏族自治州` (Mandarin Chinese)	no-transcription	
+CN-5334	wiktionary	enwiktionary	香格里拉	6103050	96078021	enwiktionary/6103050.json	exact title: CN-5334 capitalOri half 1 `香格里拉` (Mandarin Chinese)	stored	
+CN-5401	wiktionary	enwiktionary	ལྷ་ས	1743317	90091612	enwiktionary/1743317.json	exact title: CN-5401 capitalOri half 1 `ལྷ་ས` (Tibetan)	stored	
+CN-5401	wiktionary	enwiktionary	拉萨	1999592	45379986		exact title: CN-5401 capitalOri half 2 `拉萨` (Mandarin Chinese)	no-transcription	
+CN-5402	wiktionary	enwiktionary	གཞིས་ཀ་རྩེ	5836837	88007758	enwiktionary/5836837.json	exact title: CN-5402 capitalOri half 1 `གཞིས་ཀ་རྩེ` (Tibetan)	stored	
+CN-5402	wiktionary	enwiktionary	日喀则	5663446	46690889		exact title: CN-5402 capitalOri half 2 `日喀则` (Mandarin Chinese)	no-transcription	
+CN-5403	wiktionary	enwiktionary	ཆབ་མདོ	8041780	87932864	enwiktionary/8041780.json	exact title: CN-5403 capitalOri half 1 `ཆབ་མདོ` (Tibetan)	stored	
+CN-5403	wiktionary	enwiktionary	昌都	3031849	96051256	enwiktionary/3031849.json	exact title: CN-5403 capitalOri half 2 `昌都` (Mandarin Chinese)	stored	
+CN-5404	wiktionary	enwiktionary	ཉིང་ཁྲི	6424996	96028760	enwiktionary/6424996.json	exact title: CN-5404 capitalOri half 1 `ཉིང་ཁྲི` (Tibetan)	stored	
+CN-5404	wiktionary	enwiktionary	林芝	6094047	96052760	enwiktionary/6094047.json	exact title: CN-5404 capitalOri half 2 `林芝` (Mandarin Chinese)	stored	
+CN-5405	wiktionary	enwiktionary	山南	6094048	87973537	enwiktionary/6094048.json	exact title: CN-5405 capitalOri half 2 `山南` (Mandarin Chinese)	stored	
+CN-5406	wiktionary	enwiktionary	那曲	6095585	87977799	enwiktionary/6095585.json	exact title: CN-5406 capitalOri half 2 `那曲` (Mandarin Chinese)	stored	
+CN-5425	wiktionary	enwiktionary	阿里地区	5946123	96082051	enwiktionary/5946123.json	exact title: CN-5425 placeOri half 2 `阿里地区` (Mandarin Chinese)	stored	
+CN-5425	wiktionary	enwiktionary	狮泉河	8014999	62019787		exact title: CN-5425 capitalOri half 1 `狮泉河` (Tibetan / Mandarin Chinese)	no-transcription	
+CN-6101	wiktionary	enwiktionary	西安	1999573	95951306	enwiktionary/1999573.json	exact title: CN-6101 capitalOri half 1 `西安` (Mandarin Chinese)	stored	
+CN-6102	wiktionary	enwiktionary	铜川	6094049	44618212		exact title: CN-6102 capitalOri half 1 `铜川` (Mandarin Chinese)	no-transcription	
+CN-6103	wiktionary	enwiktionary	宝鸡	4345124	40644242		exact title: CN-6103 capitalOri half 1 `宝鸡` (Mandarin Chinese)	no-transcription	
+CN-6104	wiktionary	enwiktionary	咸阳	4647607	40618029		exact title: CN-6104 capitalOri half 1 `咸阳` (Mandarin Chinese)	no-transcription	
+CN-6105	wiktionary	enwiktionary	渭南	6094052	87973569	enwiktionary/6094052.json	exact title: CN-6105 capitalOri half 1 `渭南` (Mandarin Chinese)	stored	
+CN-6106	wiktionary	enwiktionary	延安	1178171	87985314	enwiktionary/1178171.json	exact title: CN-6106 capitalOri half 1 `延安` (Mandarin Chinese)	stored	
+CN-6107	wiktionary	enwiktionary	汉中	6094054	44618215		exact title: CN-6107 capitalOri half 1 `汉中` (Mandarin Chinese)	no-transcription	
+CN-6108	wiktionary	enwiktionary	榆林	6094057	87973600	enwiktionary/6094057.json	exact title: CN-6108 capitalOri half 1 `榆林` (Mandarin Chinese)	stored	
+CN-6109	wiktionary	enwiktionary	安康	3881178	95954152	enwiktionary/3881178.json	exact title: CN-6109 capitalOri half 1 `安康` (Mandarin Chinese)	stored	
+CN-6110	wiktionary	enwiktionary	商洛	6094058	87973613	enwiktionary/6094058.json	exact title: CN-6110 capitalOri half 1 `商洛` (Mandarin Chinese)	stored	
+CN-6201	wiktionary	enwiktionary	兰州	1174167	46261727		exact title: CN-6201 capitalOri half 1 `兰州` (Mandarin Chinese)	no-transcription	
+CN-6202	wiktionary	enwiktionary	嘉峪关	6094059	44618217		exact title: CN-6202 capitalOri half 1 `嘉峪关` (Mandarin Chinese)	no-transcription	
+CN-6203	wiktionary	enwiktionary	金昌	6094061	96074422	enwiktionary/6094061.json	exact title: CN-6203 capitalOri half 1 `金昌` (Mandarin Chinese)	stored	
+CN-6204	wiktionary	enwiktionary	白银	5470539	46681107		exact title: CN-6204 capitalOri half 1 `白银` (Mandarin Chinese)	no-transcription	
+CN-6205	wiktionary	enwiktionary	天水	4220327	96041557	enwiktionary/4220327.json	exact title: CN-6205 capitalOri half 1 `天水` (Mandarin Chinese)	stored	
+CN-6206	wiktionary	enwiktionary	武威	6094062	87973660	enwiktionary/6094062.json	exact title: CN-6206 capitalOri half 1 `武威` (Mandarin Chinese)	stored	
+CN-6207	wiktionary	enwiktionary	张掖	6094063	44618222		exact title: CN-6207 capitalOri half 1 `张掖` (Mandarin Chinese)	no-transcription	
+CN-6208	wiktionary	enwiktionary	平凉	6094065	44618230		exact title: CN-6208 capitalOri half 1 `平凉` (Mandarin Chinese)	no-transcription	
+CN-6209	wiktionary	enwiktionary	酒泉	6094067	87973710	enwiktionary/6094067.json	exact title: CN-6209 capitalOri half 1 `酒泉` (Mandarin Chinese)	stored	
+CN-6210	wiktionary	enwiktionary	庆阳	6094068	44618226		exact title: CN-6210 capitalOri half 1 `庆阳` (Mandarin Chinese)	no-transcription	
+CN-6211	wiktionary	enwiktionary	定西	6094070	87973736	enwiktionary/6094070.json	exact title: CN-6211 capitalOri half 1 `定西` (Mandarin Chinese)	stored	
+CN-6212	wiktionary	enwiktionary	陇南	6094072	44618233		exact title: CN-6212 capitalOri half 1 `陇南` (Mandarin Chinese)	no-transcription	
+CN-6229	wiktionary	enwiktionary	临夏回族自治州	6095591	44618771		exact title: CN-6229 placeOri half 1 `临夏回族自治州` (Mandarin Chinese)	no-transcription	
+CN-6229	wiktionary	enwiktionary	临夏	6095598	44618776		exact title: CN-6229 capitalOri half 1 `临夏` (Mandarin Chinese)	no-transcription	
+CN-6230	wiktionary	enwiktionary	甘南藏族自治州	6095601	87977844	enwiktionary/6095601.json	exact title: CN-6230 placeOri half 1 `甘南藏族自治州` (Mandarin Chinese)	stored	
+CN-6230	wiktionary	enwiktionary	合作	904821	96037632	enwiktionary/904821.json	exact title: CN-6230 capitalOri half 1 `合作` (Mandarin Chinese)	stored	
+CN-6301	wiktionary	enwiktionary	西宁	4833132	44221281		exact title: CN-6301 capitalOri half 1 `西宁` (Mandarin Chinese)	no-transcription	
+CN-6322	wiktionary	enwiktionary	海北藏族自治州	6095606	87977871	enwiktionary/6095606.json	exact title: CN-6322 placeOri half 2 `海北藏族自治州` (Mandarin Chinese)	stored	
+CN-6322	wiktionary	enwiktionary	西海	3723424	96070032	enwiktionary/3723424.json	exact title: CN-6322 capitalOri half 1 `西海` (Tibetan / Mandarin Chinese)	stored	
+CN-6323	wiktionary	enwiktionary	黄南藏族自治州	6095608	44618781		exact title: CN-6323 placeOri half 2 `黄南藏族自治州` (Mandarin Chinese)	no-transcription	
+CN-6323	wiktionary	enwiktionary	同仁	4289463	78610231	enwiktionary/4289463.json	exact title: CN-6323 capitalOri half 2 `同仁` (Mandarin Chinese)	stored	
+CN-6325	wiktionary	enwiktionary	海南藏族自治州	6095613	87977907	enwiktionary/6095613.json	exact title: CN-6325 placeOri half 2 `海南藏族自治州` (Mandarin Chinese)	stored	
+CN-6326	wiktionary	enwiktionary	果洛藏族自治州	6095614	87977920	enwiktionary/6095614.json	exact title: CN-6326 placeOri half 2 `果洛藏族自治州` (Mandarin Chinese)	stored	
+CN-6326	wiktionary	enwiktionary	大武	7179117	87967097	enwiktionary/7179117.json	exact title: CN-6326 capitalOri half 1 `大武` (Tibetan / Mandarin Chinese)	stored	
+CN-6327	wiktionary	enwiktionary	玉树藏族自治州	6095616	45722821		exact title: CN-6327 placeOri half 2 `玉树藏族自治州` (Mandarin Chinese)	no-transcription	
+CN-6327	wiktionary	enwiktionary	玉树	6095627	45722676		exact title: CN-6327 capitalOri half 2 `玉树` (Mandarin Chinese)	no-transcription	
+CN-6328	wiktionary	enwiktionary	海西蒙古族藏族自治州	6095628	87977987	enwiktionary/6095628.json	exact title: CN-6328 placeOri half 2 `海西蒙古族藏族自治州` (Mandarin Chinese)	stored	
+CN-6328	wiktionary	enwiktionary	德令哈	6669817	87975425	enwiktionary/6669817.json	exact title: CN-6328 capitalOri half 2 `德令哈` (Mandarin Chinese)	stored	
+CN-6401	wiktionary	enwiktionary	银川	3863728	46488395		exact title: CN-6401 capitalOri half 1 `银川` (Mandarin Chinese)	no-transcription	
+CN-6402	wiktionary	enwiktionary	石嘴山	5663450	87981537	enwiktionary/5663450.json	exact title: CN-6402 capitalOri half 1 `石嘴山` (Mandarin Chinese)	stored	
+CN-6403	wiktionary	enwiktionary	吴忠	5663455	40610262		exact title: CN-6403 capitalOri half 1 `吴忠` (Mandarin Chinese)	no-transcription	
+CN-6404	wiktionary	enwiktionary	固原	5663452	87981567	enwiktionary/5663452.json	exact title: CN-6404 capitalOri half 1 `固原` (Mandarin Chinese)	stored	
+CN-6405	wiktionary	enwiktionary	中卫	5663460	46690893		exact title: CN-6405 capitalOri half 1 `中卫` (Mandarin Chinese)	no-transcription	
+CN-6501	wiktionary	enwiktionary	ئۈرۈمچى	4219758	95808663		exact title: CN-6501 capitalOri half 1 `ئۈرۈمچى` (Uyghur)	no-transcription	
+CN-6501	wiktionary	enwiktionary	乌鲁木齐	1524949	61663608		exact title: CN-6501 capitalOri half 2 `乌鲁木齐` (Mandarin Chinese)	no-transcription	
+CN-6502	wiktionary	enwiktionary	克拉玛依	5645337	40618074		exact title: CN-6502 capitalOri half 2 `克拉玛依` (Mandarin Chinese)	no-transcription	
+CN-6504	wiktionary	enwiktionary	تۇرپان	10211188	89785355	enwiktionary/10211188.json	exact title: CN-6504 capitalOri half 1 `تۇرپان` (Uyghur)	stored	
+CN-6504	wiktionary	enwiktionary	吐鲁番	1035079	46249255		exact title: CN-6504 capitalOri half 2 `吐鲁番` (Mandarin Chinese)	no-transcription	
+CN-6505	wiktionary	enwiktionary	哈密	5645311	90979417	enwiktionary/5645311.json	exact title: CN-6505 capitalOri half 2 `哈密` (Mandarin Chinese)	stored	
+CN-6523	wiktionary	enwiktionary	昌吉回族自治州	6095630	87978019	enwiktionary/6095630.json	exact title: CN-6523 placeOri half 2 `昌吉回族自治州` (Mandarin Chinese)	stored	
+CN-6523	wiktionary	enwiktionary	昌吉	5645317	96051233	enwiktionary/5645317.json	exact title: CN-6523 capitalOri half 2 `昌吉` (Mandarin Chinese)	stored	
+CN-6527	wiktionary	enwiktionary	博尔塔拉蒙古自治州	6095631	45316815		exact title: CN-6527 placeOri half 2 `博尔塔拉蒙古自治州` (Mandarin Chinese)	no-transcription	
+CN-6527	wiktionary	enwiktionary	博乐	5645341	46688775		exact title: CN-6527 capitalOri half 2 `博乐` (Mandarin Chinese)	no-transcription	
+CN-6528	wiktionary	enwiktionary	巴音郭楞蒙古自治州	6095636	87978067	enwiktionary/6095636.json	exact title: CN-6528 placeOri half 2 `巴音郭楞蒙古自治州` (Mandarin Chinese)	stored	
+CN-6528	wiktionary	enwiktionary	库尔勒	5645342	44504486		exact title: CN-6528 capitalOri half 2 `库尔勒` (Mandarin Chinese)	no-transcription	
+CN-6529	wiktionary	enwiktionary	阿克苏地区	4345117	46544245		exact title: CN-6529 placeOri half 2 `阿克苏地区` (Mandarin Chinese)	no-transcription	
+CN-6529	wiktionary	enwiktionary	阿克苏	4345117	46544245		exact title: CN-6529 capitalOri half 2 `阿克苏` (Mandarin Chinese)	no-transcription	
+CN-6530	wiktionary	enwiktionary	克孜勒苏柯尔克孜自治州	6095639	44618798		exact title: CN-6530 placeOri half 2 `克孜勒苏柯尔克孜自治州` (Mandarin Chinese)	no-transcription	
+CN-6530	wiktionary	enwiktionary	阿图什	5645343	46688779		exact title: CN-6530 capitalOri half 2 `阿图什` (Mandarin Chinese)	no-transcription	
+CN-6531	wiktionary	enwiktionary	喀什地区	1167218	89187681	enwiktionary/1167218.json	exact title: CN-6531 placeOri half 2 `喀什地区` (Mandarin Chinese)	stored	
+CN-6531	wiktionary	enwiktionary	قەشقەر	7579735	67565190		exact title: CN-6531 capitalOri half 1 `قەشقەر` (Uyghur)	no-transcription	
+CN-6531	wiktionary	enwiktionary	喀什	1167218	89187681	enwiktionary/1167218.json	exact title: CN-6531 capitalOri half 2 `喀什` (Mandarin Chinese)	reused	
+CN-6532	wiktionary	enwiktionary	和田地区	3055917	96038220	enwiktionary/3055917.json	exact title: CN-6532 placeOri half 2 `和田地区` (Mandarin Chinese)	stored	
+CN-6532	wiktionary	enwiktionary	خوتەن	9587463	91714238	enwiktionary/9587463.json	exact title: CN-6532 capitalOri half 1 `خوتەن` (Uyghur)	stored	
+CN-6532	wiktionary	enwiktionary	和田	3055917	96038220	enwiktionary/3055917.json	exact title: CN-6532 capitalOri half 2 `和田` (Mandarin Chinese)	reused	
+CN-6540	wiktionary	enwiktionary	伊犁哈萨克自治州	6095646	44618802		exact title: CN-6540 placeOri half 2 `伊犁哈萨克自治州` (Mandarin Chinese)	no-transcription	
+CN-6540	wiktionary	enwiktionary	伊宁	5645340	44504485		exact title: CN-6540 capitalOri half 2 `伊宁` (Mandarin Chinese)	no-transcription	
+CN-6542	wiktionary	enwiktionary	塔城地区	5645314	96040316	enwiktionary/5645314.json	exact title: CN-6542 placeOri half 2 `塔城地区` (Mandarin Chinese)	stored	
+CN-6542	wiktionary	enwiktionary	塔城	5645314	96040316	enwiktionary/5645314.json	exact title: CN-6542 capitalOri half 2 `塔城` (Mandarin Chinese)	reused	
+CN-6543	wiktionary	enwiktionary	阿勒泰地区	4647598	87961833	enwiktionary/4647598.json	exact title: CN-6543 placeOri half 2 `阿勒泰地区` (Mandarin Chinese)	stored	
+CN-6543	wiktionary	enwiktionary	阿勒泰	4647598	87961833	enwiktionary/4647598.json	exact title: CN-6543 capitalOri half 2 `阿勒泰` (Mandarin Chinese)	reused	
+CN-5101	wiktionary	zhwiktionary	成都市	583722	10358881	zhwiktionary/583722.json	exact title: CN-5101 placeOri half 1 `成都市` (Mandarin Chinese)	stored	
+CN-5101	wiktionary	zhwiktionary	成都	583722	10358881	zhwiktionary/583722.json	exact title: CN-5101 capitalOri half 1 `成都` (Mandarin Chinese)	reused	
+CN-5104	wiktionary	zhwiktionary	攀枝花市	1221815	9034711	zhwiktionary/1221815.json	exact title: CN-5104 placeOri half 1 `攀枝花市` (Mandarin Chinese)	stored	
+CN-5104	wiktionary	zhwiktionary	攀枝花	1221815	9034711	zhwiktionary/1221815.json	exact title: CN-5104 capitalOri half 1 `攀枝花` (Mandarin Chinese)	reused	
+CN-5113 CN-SC	wiktionary	zhwiktionary	南充市	1150897	7841963	zhwiktionary/1150897.json	exact title: CN-5113 placeOri half 1 `南充市` (Mandarin Chinese); CN-SC city Nanchong native name half 1 `南充市` (Mandarin Chinese)	stored	
+CN-5113 CN-SC	wiktionary	zhwiktionary	南充	1150897	7841963	zhwiktionary/1150897.json	exact title: CN-5113 capitalOri half 1 `南充` (Mandarin Chinese); CN-SC city Nanchong native name half 1 `南充` (Mandarin Chinese)	reused	
+CN-5114	wiktionary	zhwiktionary	眉山市	1285980	7003606		exact title: CN-5114 placeOri half 1 `眉山市` (Mandarin Chinese)	no-transcription	
+CN-5114	wiktionary	zhwiktionary	眉山	676080	6851329	zhwiktionary/676080.json	exact title: CN-5114 capitalOri half 1 `眉山` (Mandarin Chinese)	stored	
+CN-5118	wiktionary	zhwiktionary	雅安市	1332818	9030011	zhwiktionary/1332818.json	exact title: CN-5118 placeOri half 1 `雅安市` (Mandarin Chinese)	stored	
+CN-5118	wiktionary	zhwiktionary	雅安	1332818	9030011	zhwiktionary/1332818.json	exact title: CN-5118 capitalOri half 1 `雅安` (Mandarin Chinese)	reused	
+CN-5119	wiktionary	zhwiktionary	巴中市	1185300	7577658	zhwiktionary/1185300.json	exact title: CN-5119 placeOri half 1 `巴中市` (Mandarin Chinese)	stored	
+CN-5119	wiktionary	zhwiktionary	巴中	1185300	7577658	zhwiktionary/1185300.json	exact title: CN-5119 capitalOri half 1 `巴中` (Mandarin Chinese)	reused	
+CN-5133	wiktionary	zhwiktionary	甘孜藏族自治州	1282599	7002304		exact title: CN-5133 placeOri half 1 `甘孜藏族自治州` (Mandarin Chinese)	no-transcription	
+CN-5133	wiktionary	zhwiktionary	康定	642181	6834911	zhwiktionary/642181.json	exact title: CN-5133 capitalOri half 1 `康定` (Mandarin Chinese)	stored	
+CN-5134	wiktionary	zhwiktionary	西昌	1321087	10368559	zhwiktionary/1321087.json	exact title: CN-5134 capitalOri half 2 `西昌` (Mandarin Chinese)	stored	
+CN-5201	wiktionary	zhwiktionary	贵阳	615431	8103648	zhwiktionary/615431.json	exact title: CN-5201 capitalOri half 1 `贵阳` (Mandarin Chinese)	stored	
+CN-5203 CN-GZ	wiktionary	zhwiktionary	遵义	1125178	8103594	zhwiktionary/1125178.json	exact title: CN-5203 capitalOri half 1 `遵义` (Mandarin Chinese); CN-GZ city Zunyi native name half 1 `遵义` (Mandarin Chinese)	stored	
+CN-5205	wiktionary	zhwiktionary	毕节	1283080	8103602	zhwiktionary/1283080.json	exact title: CN-5205 capitalOri half 1 `毕节` (Mandarin Chinese)	stored	
+CN-5223	wiktionary	zhwiktionary	黔西南布依族苗族自治州	1340002	8041345	zhwiktionary/1340002.json	exact title: CN-5223 placeOri half 1 `黔西南布依族苗族自治州` (Mandarin Chinese)	stored	
+CN-5227	wiktionary	zhwiktionary	黔南布依族苗族自治州	1340647	8041346	zhwiktionary/1340647.json	exact title: CN-5227 placeOri half 1 `黔南布依族苗族自治州` (Mandarin Chinese)	stored	
+CN-5301	wiktionary	zhwiktionary	昆明市	1229399	6991448		exact title: CN-5301 placeOri half 1 `昆明市` (Mandarin Chinese)	no-transcription	
+CN-5301	wiktionary	zhwiktionary	昆明	645625	8553728	zhwiktionary/645625.json	exact title: CN-5301 capitalOri half 1 `昆明` (Mandarin Chinese)	stored	
+CN-5303	wiktionary	zhwiktionary	曲靖市	1248722	9033400	zhwiktionary/1248722.json	exact title: CN-5303 placeOri half 1 `曲靖市` (Mandarin Chinese)	stored	
+CN-5303	wiktionary	zhwiktionary	曲靖	1248722	9033400	zhwiktionary/1248722.json	exact title: CN-5303 capitalOri half 1 `曲靖` (Mandarin Chinese)	reused	
+CN-5304	wiktionary	zhwiktionary	玉溪市	1283241	9024199	zhwiktionary/1283241.json	exact title: CN-5304 placeOri half 1 `玉溪市` (Mandarin Chinese)	stored	
+CN-5304	wiktionary	zhwiktionary	玉溪	1283241	9024199	zhwiktionary/1283241.json	exact title: CN-5304 capitalOri half 1 `玉溪` (Mandarin Chinese)	reused	
+CN-5305	wiktionary	zhwiktionary	保山市	578167	8912611	zhwiktionary/578167.json	exact title: CN-5305 placeOri half 1 `保山市` (Mandarin Chinese)	stored	
+CN-5305	wiktionary	zhwiktionary	保山	578167	8912611	zhwiktionary/578167.json	exact title: CN-5305 capitalOri half 1 `保山` (Mandarin Chinese)	reused	
+CN-5306	wiktionary	zhwiktionary	昭通市	1229873	6991646		exact title: CN-5306 placeOri half 1 `昭通市` (Mandarin Chinese)	no-transcription	
+CN-5306	wiktionary	zhwiktionary	昭通	1229871	6991645	zhwiktionary/1229871.json	exact title: CN-5306 capitalOri half 1 `昭通` (Mandarin Chinese)	stored	
+CN-5307	wiktionary	zhwiktionary	丽江	1340504	9030613	zhwiktionary/1340504.json	exact title: CN-5307 capitalOri half 1 `丽江` (Mandarin Chinese)	stored	
+CN-5308	wiktionary	zhwiktionary	普洱市	1235681	8301252	zhwiktionary/1235681.json	exact title: CN-5308 placeOri half 1 `普洱市` (Mandarin Chinese)	stored	
+CN-5308	wiktionary	zhwiktionary	普洱	1235681	8301252	zhwiktionary/1235681.json	exact title: CN-5308 capitalOri half 1 `普洱` (Mandarin Chinese)	reused	
+CN-5309	wiktionary	zhwiktionary	临沧	1313469	7008358		exact title: CN-5309 capitalOri half 1 `临沧` (Mandarin Chinese)	no-transcription	
+CN-5323	wiktionary	zhwiktionary	楚雄	1263525	6996729		exact title: CN-5323 capitalOri half 1 `楚雄` (Mandarin Chinese)	no-transcription	
+CN-5325	wiktionary	zhwiktionary	蒙自	1316216	7009326		exact title: CN-5325 capitalOri half 1 `蒙自` (Mandarin Chinese)	no-transcription	
+CN-5326	wiktionary	zhwiktionary	文山	1225904	9150579	zhwiktionary/1225904.json	exact title: CN-5326 capitalOri half 1 `文山` (Zhuang / Mandarin Chinese)	stored	
+CN-5328	wiktionary	zhwiktionary	景洪	1235729	6994298	zhwiktionary/1235729.json	exact title: CN-5328 capitalOri half 1 `景洪` (Mandarin Chinese)	stored	
+CN-5329	wiktionary	zhwiktionary	大理白族自治州	1171417	8041304	zhwiktionary/1171417.json	exact title: CN-5329 placeOri half 1 `大理白族自治州` (Mandarin Chinese)	stored	
+CN-5329	wiktionary	zhwiktionary	大理	597752	10359531	zhwiktionary/597752.json	exact title: CN-5329 capitalOri half 1 `大理` (Mandarin Chinese)	stored	
+CN-5331	wiktionary	zhwiktionary	芒市	2513067	10374018	zhwiktionary/2513067.json	exact title: CN-5331 capitalOri half 1 `芒市` (Mandarin Chinese)	stored	
+CN-5333	wiktionary	zhwiktionary	怒江傈僳族自治州	1204845	6982611		exact title: CN-5333 placeOri half 1 `怒江傈僳族自治州` (Mandarin Chinese)	no-transcription	
+CN-5334	wiktionary	zhwiktionary	香格里拉	1338631	10368961	zhwiktionary/1338631.json	exact title: CN-5334 capitalOri half 1 `香格里拉` (Mandarin Chinese)	stored	
+CN-5401	wiktionary	zhwiktionary	拉萨	646000	10361310	zhwiktionary/646000.json	exact title: CN-5401 capitalOri half 2 `拉萨` (Mandarin Chinese)	stored	
+CN-5403	wiktionary	zhwiktionary	昌都	595203	6787782		exact title: CN-5403 capitalOri half 2 `昌都` (Mandarin Chinese)	no-transcription	
+CN-5404	wiktionary	zhwiktionary	林芝	1259530	10367715	zhwiktionary/1259530.json	exact title: CN-5404 capitalOri half 2 `林芝` (Mandarin Chinese)	stored	
+CN-5405	wiktionary	zhwiktionary	山南	1186917	6977033		exact title: CN-5405 capitalOri half 2 `山南` (Mandarin Chinese)	no-transcription	
+CN-5406	wiktionary	zhwiktionary	那曲市	680940	9612157	zhwiktionary/680940.json	exact title: CN-5406 placeOri half 2 `那曲市` (Mandarin Chinese)	stored	
+CN-5406	wiktionary	zhwiktionary	那曲	680940	9612157	zhwiktionary/680940.json	exact title: CN-5406 capitalOri half 2 `那曲` (Mandarin Chinese)	reused	
+CN-6101	wiktionary	zhwiktionary	西安市	1106784	10365464	zhwiktionary/1106784.json	exact title: CN-6101 placeOri half 1 `西安市` (Mandarin Chinese)	stored	
+CN-6101	wiktionary	zhwiktionary	西安	1106784	10365464	zhwiktionary/1106784.json	exact title: CN-6101 capitalOri half 1 `西安` (Mandarin Chinese)	reused	
+CN-6105	wiktionary	zhwiktionary	渭南市	1276444	8915121	zhwiktionary/1276444.json	exact title: CN-6105 placeOri half 1 `渭南市` (Mandarin Chinese)	stored	
+CN-6105	wiktionary	zhwiktionary	渭南	1276444	8915121	zhwiktionary/1276444.json	exact title: CN-6105 capitalOri half 1 `渭南` (Mandarin Chinese)	reused	
+CN-6106	wiktionary	zhwiktionary	延安市	1198888	9295082	zhwiktionary/1198888.json	exact title: CN-6106 placeOri half 1 `延安市` (Mandarin Chinese)	stored	
+CN-6106	wiktionary	zhwiktionary	延安	1198888	9295082	zhwiktionary/1198888.json	exact title: CN-6106 capitalOri half 1 `延安` (Mandarin Chinese)	reused	
+CN-6108	wiktionary	zhwiktionary	榆林市	1270330	8962657	zhwiktionary/1270330.json	exact title: CN-6108 placeOri half 1 `榆林市` (Mandarin Chinese)	stored	
+CN-6108	wiktionary	zhwiktionary	榆林	1270330	8962657	zhwiktionary/1270330.json	exact title: CN-6108 capitalOri half 1 `榆林` (Mandarin Chinese)	reused	
+CN-6109	wiktionary	zhwiktionary	安康市	574160	9925359	zhwiktionary/574160.json	exact title: CN-6109 placeOri half 1 `安康市` (Mandarin Chinese)	stored	
+CN-6109	wiktionary	zhwiktionary	安康	574160	9925359	zhwiktionary/574160.json	exact title: CN-6109 capitalOri half 1 `安康` (Mandarin Chinese)	reused	
+CN-6110	wiktionary	zhwiktionary	商洛市	1161302	6966711		exact title: CN-6110 placeOri half 1 `商洛市` (Mandarin Chinese)	no-transcription	
+CN-6110	wiktionary	zhwiktionary	商洛	1162728	6967285		exact title: CN-6110 capitalOri half 1 `商洛` (Mandarin Chinese)	no-transcription	
+CN-6201	wiktionary	zhwiktionary	兰州	655382	10361333	zhwiktionary/655382.json	exact title: CN-6201 capitalOri half 1 `兰州` (Mandarin Chinese)	stored	
+CN-6203	wiktionary	zhwiktionary	金昌市	1330080	10368746	zhwiktionary/1330080.json	exact title: CN-6203 placeOri half 1 `金昌市` (Mandarin Chinese)	stored	
+CN-6203	wiktionary	zhwiktionary	金昌	1330080	10368746	zhwiktionary/1330080.json	exact title: CN-6203 capitalOri half 1 `金昌` (Mandarin Chinese)	reused	
+CN-6204	wiktionary	zhwiktionary	白银	982939	10271192	zhwiktionary/982939.json	exact title: CN-6204 capitalOri half 1 `白银` (Mandarin Chinese)	stored	
+CN-6205	wiktionary	zhwiktionary	天水市	947504	10362804	zhwiktionary/947504.json	exact title: CN-6205 placeOri half 1 `天水市` (Mandarin Chinese)	stored	
+CN-6205	wiktionary	zhwiktionary	天水	947504	10362804	zhwiktionary/947504.json	exact title: CN-6205 capitalOri half 1 `天水` (Mandarin Chinese)	reused	
+CN-6206	wiktionary	zhwiktionary	武威市	1270755	9030016	zhwiktionary/1270755.json	exact title: CN-6206 placeOri half 1 `武威市` (Mandarin Chinese)	stored	
+CN-6206	wiktionary	zhwiktionary	武威	1270755	9030016	zhwiktionary/1270755.json	exact title: CN-6206 capitalOri half 1 `武威` (Mandarin Chinese)	reused	
+CN-6209	wiktionary	zhwiktionary	酒泉市	1329887	7014917		exact title: CN-6209 placeOri half 1 `酒泉市` (Mandarin Chinese)	no-transcription	
+CN-6209	wiktionary	zhwiktionary	酒泉	1331803	9030577	zhwiktionary/1331803.json	exact title: CN-6209 capitalOri half 1 `酒泉` (Mandarin Chinese)	stored	
+CN-6211	wiktionary	zhwiktionary	定西市	1178777	9033421	zhwiktionary/1178777.json	exact title: CN-6211 placeOri half 1 `定西市` (Mandarin Chinese)	stored	
+CN-6211	wiktionary	zhwiktionary	定西	1178777	9033421	zhwiktionary/1178777.json	exact title: CN-6211 capitalOri half 1 `定西` (Mandarin Chinese)	reused	
+CN-6229	wiktionary	zhwiktionary	临夏	1313459	8022022	zhwiktionary/1313459.json	exact title: CN-6229 capitalOri half 1 `临夏` (Mandarin Chinese)	stored	
+CN-6230	wiktionary	zhwiktionary	甘南藏族自治州	1282594	7002300		exact title: CN-6230 placeOri half 1 `甘南藏族自治州` (Mandarin Chinese)	no-transcription	
+CN-6230	wiktionary	zhwiktionary	合作	145776	10357620	zhwiktionary/145776.json	exact title: CN-6230 capitalOri half 1 `合作` (Mandarin Chinese)	stored	
+CN-6322	wiktionary	zhwiktionary	海北藏族自治州	1275231	6999214		exact title: CN-6322 placeOri half 2 `海北藏族自治州` (Mandarin Chinese)	no-transcription	
+CN-6322	wiktionary	zhwiktionary	西海	1321746	7011535		exact title: CN-6322 capitalOri half 1 `西海` (Tibetan / Mandarin Chinese)	no-transcription	
+CN-6323	wiktionary	zhwiktionary	同仁	1080246	8299021	zhwiktionary/1080246.json	exact title: CN-6323 capitalOri half 2 `同仁` (Mandarin Chinese)	stored	
+CN-6325	wiktionary	zhwiktionary	海南藏族自治州	1275233	8103676	zhwiktionary/1275233.json	exact title: CN-6325 placeOri half 2 `海南藏族自治州` (Mandarin Chinese)	stored	
+CN-6326	wiktionary	zhwiktionary	果洛藏族自治州	1259568	6996153		exact title: CN-6326 placeOri half 2 `果洛藏族自治州` (Mandarin Chinese)	no-transcription	
+CN-6326	wiktionary	zhwiktionary	大武	1170222	9136100	zhwiktionary/1170222.json	exact title: CN-6326 capitalOri half 1 `大武` (Tibetan / Mandarin Chinese)	stored	
+CN-6328	wiktionary	zhwiktionary	海西蒙古族藏族自治州	1274918	9015064	zhwiktionary/1274918.json	exact title: CN-6328 placeOri half 2 `海西蒙古族藏族自治州` (Mandarin Chinese)	stored	
+CN-6328	wiktionary	zhwiktionary	德令哈	1211553	9644802	zhwiktionary/1211553.json	exact title: CN-6328 capitalOri half 2 `德令哈` (Mandarin Chinese)	stored	
+CN-6402	wiktionary	zhwiktionary	石嘴山市	1286833	8268853	zhwiktionary/1286833.json	exact title: CN-6402 placeOri half 1 `石嘴山市` (Mandarin Chinese)	stored	
+CN-6402	wiktionary	zhwiktionary	石嘴山	1286833	8268853	zhwiktionary/1286833.json	exact title: CN-6402 capitalOri half 1 `石嘴山` (Mandarin Chinese)	reused	
+CN-6404	wiktionary	zhwiktionary	固原市	1162343	7563815	zhwiktionary/1162343.json	exact title: CN-6404 placeOri half 1 `固原市` (Mandarin Chinese)	stored	
+CN-6404	wiktionary	zhwiktionary	固原	1162343	7563815	zhwiktionary/1162343.json	exact title: CN-6404 capitalOri half 1 `固原` (Mandarin Chinese)	reused	
+CN-6501	wiktionary	zhwiktionary	乌鲁木齐	1101652	5806199		exact title: CN-6501 capitalOri half 2 `乌鲁木齐` (Mandarin Chinese)	no-transcription	
+CN-6505	wiktionary	zhwiktionary	哈密市	617433	9161977	zhwiktionary/617433.json	exact title: CN-6505 placeOri half 2 `哈密市` (Mandarin Chinese)	stored	
+CN-6505	wiktionary	zhwiktionary	哈密	617433	9161977	zhwiktionary/617433.json	exact title: CN-6505 capitalOri half 2 `哈密` (Mandarin Chinese)	reused	
+CN-6523	wiktionary	zhwiktionary	昌吉回族自治州	1237238	8024529	zhwiktionary/1237238.json	exact title: CN-6523 placeOri half 2 `昌吉回族自治州` (Mandarin Chinese)	stored	
+CN-6523	wiktionary	zhwiktionary	昌吉	595209	10359383	zhwiktionary/595209.json	exact title: CN-6523 capitalOri half 2 `昌吉` (Mandarin Chinese)	stored	
+CN-6528	wiktionary	zhwiktionary	巴音郭楞蒙古自治州	575549	9274901	zhwiktionary/575549.json	exact title: CN-6528 placeOri half 2 `巴音郭楞蒙古自治州` (Mandarin Chinese)	stored	
+CN-6531	wiktionary	zhwiktionary	喀什	641431	7123027	zhwiktionary/641431.json	exact title: CN-6531 capitalOri half 2 `喀什` (Mandarin Chinese)	stored	
+CN-6532	wiktionary	zhwiktionary	和田	627421	9232987	zhwiktionary/627421.json	exact title: CN-6532 capitalOri half 2 `和田` (Mandarin Chinese)	stored	
+CN-6542	wiktionary	zhwiktionary	塔城	1069493	6899853	zhwiktionary/1069493.json	exact title: CN-6542 capitalOri half 2 `塔城` (Mandarin Chinese)	stored	
+CN-6543	wiktionary	zhwiktionary	阿勒泰	1331153	8917715	zhwiktionary/1331153.json	exact title: CN-6543 capitalOri half 2 `阿勒泰` (Mandarin Chinese)	stored	
+CN-6501	wiktionary	ugwiktionary	ئۈرۈمچى	3745	30088		exact title: CN-6501 capitalOri half 1 `ئۈرۈمچى` (Uyghur)	no-transcription	
+CN-6504	wiktionary	ugwiktionary	تۇرپان	3743	27914		exact title: CN-6504 capitalOri half 1 `تۇرپان` (Uyghur)	no-transcription	
+CN-6531	wiktionary	ugwiktionary	قەشقەر	3744	30231		exact title: CN-6531 capitalOri half 1 `قەشقەر` (Uyghur)	no-transcription	
+CN-6532	wiktionary	ugwiktionary	خوتەن	5770	28258		exact title: CN-6532 capitalOri half 1 `خوتەن` (Uyghur)	no-transcription	
+CN-5132	wiktionary	enwiktionary	阿壩藏族羌族自治州	6095531	87977454	enwiktionary/6095531.json	exact title: CN-5132 placeOri half 1 `阿壩藏族羌族自治州` (Mandarin Chinese)	stored	
+CN-5132	wiktionary	enwiktionary	馬爾康	7500765	87984369	enwiktionary/7500765.json	exact title: CN-5132 capitalOri half 1 `馬爾康` (Mandarin Chinese)	stored	
+CN-5202	wiktionary	enwiktionary	六盤水	6094031	88782256	enwiktionary/6094031.json	exact title: CN-5202 placeOri half 1 `六盤水` (Mandarin Chinese); CN-5202 capitalOri half 1 `六盤水` (Mandarin Chinese)	stored	
+CN-5206	wiktionary	enwiktionary	銅仁	6094038	87973433	enwiktionary/6094038.json	exact title: CN-5206 placeOri half 1 `銅仁` (Mandarin Chinese); CN-5206 capitalOri half 1 `銅仁` (Mandarin Chinese)	stored	
+CN-5309	wiktionary	enwiktionary	臨滄	6094046	87973510	enwiktionary/6094046.json	exact title: CN-5309 placeOri half 1 `臨滄` (Mandarin Chinese); CN-5309 capitalOri half 1 `臨滄` (Mandarin Chinese)	stored	
+CN-5325	wiktionary	enwiktionary	紅河哈尼族彝族自治州	6095558	87977647	enwiktionary/6095558.json	exact title: CN-5325 placeOri half 1 `紅河哈尼族彝族自治州` (Mandarin Chinese)	stored	
+CN-5331	wiktionary	enwiktionary	德宏傣族景頗族自治州	6095574	87977715	enwiktionary/6095574.json	exact title: CN-5331 placeOri half 1 `德宏傣族景頗族自治州` (Mandarin Chinese)	stored	
+CN-5334	wiktionary	enwiktionary	迪慶藏族自治州	6095581	87977773	enwiktionary/6095581.json	exact title: CN-5334 placeOri half 1 `迪慶藏族自治州` (Mandarin Chinese)	stored	
+CN-6102	wiktionary	enwiktionary	銅川	6094051	87973552	enwiktionary/6094051.json	exact title: CN-6102 placeOri half 1 `銅川` (Mandarin Chinese); CN-6102 capitalOri half 1 `銅川` (Mandarin Chinese)	stored	
+CN-6207	wiktionary	enwiktionary	張掖	6094064	87973677	enwiktionary/6094064.json	exact title: CN-6207 placeOri half 1 `張掖` (Mandarin Chinese); CN-6207 capitalOri half 1 `張掖` (Mandarin Chinese)	stored	
+CN-6208	wiktionary	enwiktionary	平涼	6094066	87973693	enwiktionary/6094066.json	exact title: CN-6208 placeOri half 1 `平涼` (Mandarin Chinese); CN-6208 capitalOri half 1 `平涼` (Mandarin Chinese)	stored	
+CN-6210	wiktionary	enwiktionary	慶陽	6094069	87973721	enwiktionary/6094069.json	exact title: CN-6210 placeOri half 1 `慶陽` (Mandarin Chinese); CN-6210 capitalOri half 1 `慶陽` (Mandarin Chinese)	stored	
+CN-6212	wiktionary	enwiktionary	隴南	6094073	87973754	enwiktionary/6094073.json	exact title: CN-6212 placeOri half 1 `隴南` (Mandarin Chinese); CN-6212 capitalOri half 1 `隴南` (Mandarin Chinese)	stored	
+CN-6229	wiktionary	enwiktionary	臨夏回族自治州	6095594	87977813	enwiktionary/6095594.json	exact title: CN-6229 placeOri half 1 `臨夏回族自治州` (Mandarin Chinese)	stored	
+CN-6301	wiktionary	enwiktionary	西寧	3861125	96100468	enwiktionary/3861125.json	exact title: CN-6301 placeOri half 1 `西寧` (Mandarin Chinese); CN-6301 capitalOri half 1 `西寧` (Mandarin Chinese)	stored	
+CN-6323	wiktionary	enwiktionary	黃南藏族自治州	6095609	74091990	enwiktionary/6095609.json	exact title: CN-6323 placeOri half 1 `黃南藏族自治州` (Mandarin Chinese)	stored	
+CN-6403	wiktionary	enwiktionary	吳忠	5663451	87981550	enwiktionary/5663451.json	exact title: CN-6403 placeOri half 1 `吳忠` (Mandarin Chinese); CN-6403 capitalOri half 1 `吳忠` (Mandarin Chinese)	stored	
+CN-6405	wiktionary	enwiktionary	中衛	5663453	87981589	enwiktionary/5663453.json	exact title: CN-6405 placeOri half 1 `中衛` (Mandarin Chinese); CN-6405 capitalOri half 1 `中衛` (Mandarin Chinese)	stored	
+CN-6502	wiktionary	enwiktionary	克拉瑪依	5645307	87980340	enwiktionary/5645307.json	exact title: CN-6502 placeOri half 1 `克拉瑪依` (Mandarin Chinese); CN-6502 capitalOri half 1 `克拉瑪依` (Mandarin Chinese)	stored	
+CN-6504	wiktionary	enwiktionary	吐魯番	1022535	96037902	enwiktionary/1022535.json	exact title: CN-6504 placeOri half 1 `吐魯番` (Mandarin Chinese); CN-6504 capitalOri half 1 `吐魯番` (Mandarin Chinese)	stored	
+CN-6527	wiktionary	enwiktionary	博爾塔拉蒙古自治州	6095633	87978034	enwiktionary/6095633.json	exact title: CN-6527 placeOri half 1 `博爾塔拉蒙古自治州` (Mandarin Chinese)	stored	
+CN-6528	wiktionary	enwiktionary	庫爾勒	5645319	87980510	enwiktionary/5645319.json	exact title: CN-6528 capitalOri half 1 `庫爾勒` (Mandarin Chinese)	stored	
+CN-6529	wiktionary	enwiktionary	阿克蘇	4345116	89738537	enwiktionary/4345116.json	exact title: CN-6529 capitalOri half 1 `阿克蘇` (Mandarin Chinese)	stored	
+CN-6530	wiktionary	enwiktionary	克孜勒蘇	6095641	96033676	enwiktionary/6095641.json	exact title: CN-6530 placeOri half 1 `克孜勒蘇` (Mandarin Chinese)	stored	
+CN-6530	wiktionary	enwiktionary	阿圖什	5645320	87980526	enwiktionary/5645320.json	exact title: CN-6530 capitalOri half 1 `阿圖什` (Mandarin Chinese)	stored	
+CN-6540	wiktionary	enwiktionary	伊犁哈薩克自治州	6095647	87978130	enwiktionary/6095647.json	exact title: CN-6540 placeOri half 1 `伊犁哈薩克自治州` (Mandarin Chinese)	stored	
+CN-6540	wiktionary	enwiktionary	伊寧	5645313	96032061	enwiktionary/5645313.json	exact title: CN-6540 capitalOri half 1 `伊寧` (Mandarin Chinese)	stored	
+CN-5132	wiktionary	zhwiktionary	阿壩藏族羌族自治州	1331168	7015490		exact title: CN-5132 placeOri half 1 `阿壩藏族羌族自治州` (Mandarin Chinese)	no-transcription	
+CN-5132	wiktionary	zhwiktionary	馬爾康	669385	9020488	zhwiktionary/669385.json	exact title: CN-5132 capitalOri half 1 `馬爾康` (Mandarin Chinese)	stored	
+CN-5202	wiktionary	zhwiktionary	六盤水	1144890	7563851	zhwiktionary/1144890.json	exact title: CN-5202 placeOri half 1 `六盤水` (Mandarin Chinese); CN-5202 capitalOri half 1 `六盤水` (Mandarin Chinese)	stored	
+CN-5206	wiktionary	zhwiktionary	銅仁	1328661	7800130	zhwiktionary/1328661.json	exact title: CN-5206 placeOri half 1 `銅仁` (Mandarin Chinese); CN-5206 capitalOri half 1 `銅仁` (Mandarin Chinese)	stored	
+CN-5309	wiktionary	zhwiktionary	臨滄	1377578	7023453	zhwiktionary/1377578.json	exact title: CN-5309 placeOri half 1 `臨滄` (Mandarin Chinese); CN-5309 capitalOri half 1 `臨滄` (Mandarin Chinese)	stored	
+CN-5331	wiktionary	zhwiktionary	德宏傣族景頗族自治州	1202711	6981881		exact title: CN-5331 placeOri half 1 `德宏傣族景頗族自治州` (Mandarin Chinese)	no-transcription	
+CN-5334	wiktionary	zhwiktionary	迪慶藏族自治州	1324749	8020071	zhwiktionary/1324749.json	exact title: CN-5334 placeOri half 1 `迪慶藏族自治州` (Mandarin Chinese)	stored	
+CN-6102	wiktionary	zhwiktionary	銅川	1328667	9047356	zhwiktionary/1328667.json	exact title: CN-6102 placeOri half 1 `銅川` (Mandarin Chinese); CN-6102 capitalOri half 1 `銅川` (Mandarin Chinese)	stored	
+CN-6207	wiktionary	zhwiktionary	張掖	1202366	7566469	zhwiktionary/1202366.json	exact title: CN-6207 placeOri half 1 `張掖` (Mandarin Chinese); CN-6207 capitalOri half 1 `張掖` (Mandarin Chinese)	stored	
+CN-6208	wiktionary	zhwiktionary	平涼	1191840	8556647	zhwiktionary/1191840.json	exact title: CN-6208 placeOri half 1 `平涼` (Mandarin Chinese); CN-6208 capitalOri half 1 `平涼` (Mandarin Chinese)	stored	
+CN-6210	wiktionary	zhwiktionary	慶陽	1205664	7563814	zhwiktionary/1205664.json	exact title: CN-6210 placeOri half 1 `慶陽` (Mandarin Chinese); CN-6210 capitalOri half 1 `慶陽` (Mandarin Chinese)	stored	
+CN-6212	wiktionary	zhwiktionary	隴南	1332768	9031763	zhwiktionary/1332768.json	exact title: CN-6212 placeOri half 1 `隴南` (Mandarin Chinese); CN-6212 capitalOri half 1 `隴南` (Mandarin Chinese)	stored	
+CN-6229	wiktionary	zhwiktionary	臨夏回族自治州	1312905	8022024	zhwiktionary/1312905.json	exact title: CN-6229 placeOri half 1 `臨夏回族自治州` (Mandarin Chinese)	stored	
+CN-6301	wiktionary	zhwiktionary	西寧	1107118	8191032	zhwiktionary/1107118.json	exact title: CN-6301 placeOri half 1 `西寧` (Mandarin Chinese); CN-6301 capitalOri half 1 `西寧` (Mandarin Chinese)	stored	
+CN-6323	wiktionary	zhwiktionary	黃南藏族自治州	1339813	7019058		exact title: CN-6323 placeOri half 1 `黃南藏族自治州` (Mandarin Chinese)	no-transcription	
+CN-6403	wiktionary	zhwiktionary	吳忠	1158582	6965785		exact title: CN-6403 placeOri half 1 `吳忠` (Mandarin Chinese); CN-6403 capitalOri half 1 `吳忠` (Mandarin Chinese)	no-transcription	
+CN-6405	wiktionary	zhwiktionary	中衛	1109825	8121420	zhwiktionary/1109825.json	exact title: CN-6405 placeOri half 1 `中衛` (Mandarin Chinese); CN-6405 capitalOri half 1 `中衛` (Mandarin Chinese)	stored	
+CN-6502	wiktionary	zhwiktionary	克拉瑪依	1143165	9644093	zhwiktionary/1143165.json	exact title: CN-6502 placeOri half 1 `克拉瑪依` (Mandarin Chinese); CN-6502 capitalOri half 1 `克拉瑪依` (Mandarin Chinese)	stored	
+CN-6504	wiktionary	zhwiktionary	吐魯番	1085578	8137150	zhwiktionary/1085578.json	exact title: CN-6504 placeOri half 1 `吐魯番` (Mandarin Chinese); CN-6504 capitalOri half 1 `吐魯番` (Mandarin Chinese)	stored	
+CN-6527	wiktionary	zhwiktionary	博爾塔拉蒙古自治州	1153021	9644975	zhwiktionary/1153021.json	exact title: CN-6527 placeOri half 1 `博爾塔拉蒙古自治州` (Mandarin Chinese)	stored	
+CN-6528	wiktionary	zhwiktionary	庫爾勒	644583	8229761	zhwiktionary/644583.json	exact title: CN-6528 capitalOri half 1 `庫爾勒` (Mandarin Chinese)	stored	
+CN-6529	wiktionary	zhwiktionary	阿克蘇	573398	9051671	zhwiktionary/573398.json	exact title: CN-6529 capitalOri half 1 `阿克蘇` (Mandarin Chinese)	stored	
+CN-6530	wiktionary	zhwiktionary	克孜勒蘇	1143156	6960865		exact title: CN-6530 placeOri half 1 `克孜勒蘇` (Mandarin Chinese)	no-transcription	
+CN-6530	wiktionary	zhwiktionary	阿圖什	573557	8205554		exact title: CN-6530 capitalOri half 1 `阿圖什` (Mandarin Chinese)	no-transcription	
+CN-6540	wiktionary	zhwiktionary	伊犁哈薩克自治州	1138591	8031996	zhwiktionary/1138591.json	exact title: CN-6540 placeOri half 1 `伊犁哈薩克自治州` (Mandarin Chinese)	stored	
+CN-6540	wiktionary	zhwiktionary	伊寧	1111385	9645739	zhwiktionary/1111385.json	exact title: CN-6540 capitalOri half 1 `伊寧` (Mandarin Chinese)	stored	
+CN-5105	wiktionary	enwiktionary	瀘州	6094013	87973268	enwiktionary/6094013.json	soft redirect: CN-5105 capitalOri half 1 `泸州`, whose entry sends its Chinese to `瀘州` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-5106	wiktionary	enwiktionary	德陽	6094015	87973280	enwiktionary/6094015.json	soft redirect: CN-5106 capitalOri half 1 `德阳`, whose entry sends its Chinese to `德陽` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-5108	wiktionary	enwiktionary	廣元	6094017	87973293	enwiktionary/6094017.json	soft redirect: CN-5108 capitalOri half 1 `广元`, whose entry sends its Chinese to `廣元` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-5109	wiktionary	enwiktionary	遂寧	6094019	87973306	enwiktionary/6094019.json	soft redirect: CN-5109 capitalOri half 1 `遂宁`, whose entry sends its Chinese to `遂寧` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-5110	wiktionary	enwiktionary	內江	4650115	87963124	enwiktionary/4650115.json	soft redirect: CN-5110 capitalOri half 1 `内江`, whose entry sends its Chinese to `內江` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-5115	wiktionary	enwiktionary	宜賓	4649764	87962904	enwiktionary/4649764.json	soft redirect: CN-5115 capitalOri half 1 `宜宾`, whose entry sends its Chinese to `宜賓` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-5116	wiktionary	enwiktionary	廣安	6094024	87973332	enwiktionary/6094024.json	soft redirect: CN-5116 capitalOri half 1 `广安`, whose entry sends its Chinese to `廣安` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-5117	wiktionary	enwiktionary	達州	6094026	87973346	enwiktionary/6094026.json	soft redirect: CN-5117 capitalOri half 1 `达州`, whose entry sends its Chinese to `達州` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-5120	wiktionary	enwiktionary	資陽	6094029	87973377	enwiktionary/6094029.json	soft redirect: CN-5120 capitalOri half 1 `资阳`, whose entry sends its Chinese to `資陽` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-5204	wiktionary	enwiktionary	安順	4807230	87967241	enwiktionary/4807230.json	soft redirect: CN-5204 capitalOri half 1 `安顺`, whose entry sends its Chinese to `安順` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-5223	wiktionary	enwiktionary	興義	6685850	87978364	enwiktionary/6685850.json	soft redirect: CN-5223 capitalOri half 1 `兴义`, whose entry sends its Chinese to `興義` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-5226	wiktionary	enwiktionary	黔東南苗族侗族自治州	6095549	87977563	enwiktionary/6095549.json	soft redirect: CN-5226 placeOri half 1 `黔东南苗族侗族自治州`, whose entry sends its Chinese to `黔東南苗族侗族自治州` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-5226	wiktionary	enwiktionary	凱里	6116265	87990928	enwiktionary/6116265.json	soft redirect: CN-5226 capitalOri half 1 `凯里`, whose entry sends its Chinese to `凱里` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-5227	wiktionary	enwiktionary	都勻	6685851	87978379	enwiktionary/6685851.json	soft redirect: CN-5227 capitalOri half 1 `都匀`, whose entry sends its Chinese to `都勻` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-5326	wiktionary	enwiktionary	文山壯族苗族自治州	6095565	87977662	enwiktionary/6095565.json	soft redirect: CN-5326 placeOri half 2 `文山壮族苗族自治州`, whose entry sends its Chinese to `文山壯族苗族自治州` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-5425	wiktionary	enwiktionary	獅泉河	8014998	96059109	enwiktionary/8014998.json	soft redirect: CN-5425 capitalOri half 1 `狮泉河`, whose entry sends its Chinese to `獅泉河` ({{zh-see}}) (Tibetan / Mandarin Chinese)	stored	
+CN-6202	wiktionary	enwiktionary	嘉峪關	6094060	87973631	enwiktionary/6094060.json	soft redirect: CN-6202 capitalOri half 1 `嘉峪关`, whose entry sends its Chinese to `嘉峪關` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-6327	wiktionary	enwiktionary	玉樹	6095618	96059217	enwiktionary/6095618.json	soft redirect: CN-6327 capitalOri half 2 `玉树`, whose entry sends its Chinese to `玉樹` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-6527	wiktionary	enwiktionary	博樂	5645316	87980465	enwiktionary/5645316.json	soft redirect: CN-6527 capitalOri half 2 `博乐`, whose entry sends its Chinese to `博樂` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-6530	wiktionary	enwiktionary	克孜勒蘇柯爾克孜自治州	6095640	87978098	enwiktionary/6095640.json	soft redirect: CN-6530 placeOri half 2 `克孜勒苏柯尔克孜自治州`, whose entry sends its Chinese to `克孜勒蘇柯爾克孜自治州` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-6302	wiktionary	enwiktionary	海东	4717376	40626798		exact title: CN-6302 capitalOri half 1 `海东` (Mandarin Chinese)	no-transcription	
+CN-6302	wiktionary	enwiktionary	海東	4717375	96056126	enwiktionary/4717375.json	soft redirect: CN-6302 capitalOri half 1 `海东`, whose entry sends its Chinese to `海東` ({{zh-see}}) (Mandarin Chinese)	stored	
+CN-4331	wiktionary	enwiktionary	湘西土家族苗族自治州	6095525	87977425	enwiktionary/6095525.json	exact title: CN-4331 placeOri half 1 `湘西土家族苗族自治州` (Mandarin Chinese)	stored	
+CN-4331	wiktionary	enwiktionary	吉首	6685887	90110412	enwiktionary/6685887.json	exact title: CN-4331 capitalOri half 1 `吉首` (Mandarin Chinese)	stored	
+AR-S	wiktionary	enwiktionary	Rosario	1564203	93487576	enwiktionary/1564203.json	exact title: AR-S city Rosario native name half 1 `Rosario` (Spanish)	stored	
+BD-C	wiktionary	enwiktionary	সাভার	9319387	92271774	enwiktionary/9319387.json	exact title: BD-C city Savar Upazila native name half 1 `সাভার` (Bengali)	stored	
+BR-SP	wiktionary	enwiktionary	Campinas	3224483	96366213	enwiktionary/3224483.json	exact title: BR-SP city Campinas native name half 1 `Campinas` (Portuguese)	stored	
+BR-RJ	wiktionary	enwiktionary	Niterói	5002846	93055615	enwiktionary/5002846.json	exact title: BR-RJ city Niterói native name half 1 `Niterói` (Portuguese)	stored	
+BR-SP	wiktionary	enwiktionary	Santos	3521091	95832083	enwiktionary/3521091.json	exact title: BR-SP city Santos native name half 1 `Santos` (Portuguese)	stored	
+CA-QC	wiktionary	enwiktionary	Montréal	239755	93599805	enwiktionary/239755.json	exact title: CA-QC city Montreal native name half 1 `Montréal` (French)	stored	
+CA-BC	wiktionary	enwiktionary	Vancouver	35496	96319505	enwiktionary/35496.json	exact title: CA-BC city Vancouver native name half 1 `Vancouver` (English)	stored	
+CA-AB	wiktionary	enwiktionary	Calgary	246331	92131855	enwiktionary/246331.json	exact title: CA-AB city Calgary native name half 1 `Calgary` (English)	stored	
+CN-JS	wiktionary	enwiktionary	苏州	1437088	46300480		exact title: CN-JS city Suzhou native name half 1 `苏州` (Mandarin Chinese)	no-transcription	
+CN-GD	wiktionary	enwiktionary	汕头	1785921	45619879		exact title: CN-GD city Shantou native name half 1 `汕头` (Mandarin Chinese)	no-transcription	
+CN-ZJ	wiktionary	enwiktionary	温州	853975	88110807	enwiktionary/853975.json	exact title: CN-ZJ city Wenzhou native name half 1 `温州` (Mandarin Chinese)	stored	
+CN-SD	wiktionary	enwiktionary	青岛	2222593	46381045		exact title: CN-SD city Qingdao native name half 1 `青岛` (Mandarin Chinese)	no-transcription	
+CN-LN	wiktionary	enwiktionary	大连	1999577	46356222		exact title: CN-LN city Dalian native name half 1 `大连` (Mandarin Chinese)	no-transcription	
+CN-FJ	wiktionary	enwiktionary	泉州	1437930	95950656	enwiktionary/1437930.json	exact title: CN-FJ city Quanzhou native name half 1 `泉州` (Mandarin Chinese)	stored	
+CN-ZJ	wiktionary	enwiktionary	宁波	69062	31928491		exact title: CN-ZJ city Ningbo native name half 1 `宁波` (Mandarin Chinese)	no-transcription	
+CN-JS	wiktionary	enwiktionary	常州	4617674	95638379	enwiktionary/4617674.json	exact title: CN-JS city Changzhou native name half 1 `常州` (Mandarin Chinese)	stored	
+CN-HE	wiktionary	enwiktionary	唐山	1424358	96038492	enwiktionary/1424358.json	exact title: CN-HE city Tangshan native name half 1 `唐山` (Mandarin Chinese)	stored	
+CN-JS	wiktionary	enwiktionary	南通	4617679	87960063	enwiktionary/4617679.json	exact title: CN-JS city Nantong native name half 1 `南通` (Mandarin Chinese)	stored	
+CN-GD	wiktionary	enwiktionary	珠海	6056870	96059295	enwiktionary/6056870.json	exact title: CN-GD city Zhuhai native name half 1 `珠海` (Mandarin Chinese)	stored	
+CN-AH	wiktionary	enwiktionary	芜湖	4650121	40620224		exact title: CN-AH city Wuhu native name half 1 `芜湖` (Mandarin Chinese)	no-transcription	
+CN-HE	wiktionary	enwiktionary	邯郸	4646844	40651513		exact title: CN-HE city Handan native name half 1 `邯郸` (Mandarin Chinese)	no-transcription	
+CN-HA	wiktionary	enwiktionary	许昌	737868	40630585		exact title: CN-HA city Xuchang native name half 1 `许昌` (Mandarin Chinese)	no-transcription	
+CN-HA	wiktionary	enwiktionary	安阳	1173632	46261653		exact title: CN-HA city Anyang native name half 1 `安阳` (Mandarin Chinese)	no-transcription	
+CN-JS	wiktionary	enwiktionary	淮安	4617685	87960100	enwiktionary/4617685.json	exact title: CN-JS city Huai'an native name half 1 `淮安` (Mandarin Chinese)	stored	
+CN-SD	wiktionary	enwiktionary	淄博	3930372	87981729	enwiktionary/3930372.json	exact title: CN-SD city Zibo native name half 1 `淄博` (Mandarin Chinese)	stored	
+CN-FJ	wiktionary	enwiktionary	厦门	545714	45336189		exact title: CN-FJ city Xiamen native name half 1 `厦门` (Mandarin Chinese)	no-transcription	
+CN-NM	wiktionary	enwiktionary	包头	4650144	46610205		exact title: CN-NM city Baotou native name half 1 `包头` (Mandarin Chinese); CN-NM city Baotou native name half 2 `包头` (Mandarin Chinese)	no-transcription	
+CN-HA	wiktionary	enwiktionary	洛阳	694598	40620562		exact title: CN-HA city Luoyang native name half 1 `洛阳` (Mandarin Chinese)	no-transcription	
+CN-HB	wiktionary	enwiktionary	宜昌	1851503	87962380	enwiktionary/1851503.json	exact title: CN-HB city Yichang native name half 1 `宜昌` (Mandarin Chinese)	stored	
+CN-SX	wiktionary	enwiktionary	大同	2493566	96041091	enwiktionary/2493566.json	exact title: CN-SX city Datong native name half 1 `大同` (Mandarin Chinese)	stored	
+CN-FJ	wiktionary	enwiktionary	漳州	4649759	95956192	enwiktionary/4649759.json	exact title: CN-FJ city Zhangzhou native name half 1 `漳州` (Mandarin Chinese)	stored	
+CN-LN	wiktionary	enwiktionary	鞍山	3939086	87981930	enwiktionary/3939086.json	exact title: CN-LN city Anshan native name half 1 `鞍山` (Mandarin Chinese)	stored	
+CN-JL	wiktionary	enwiktionary	吉林	250487	96037736	enwiktionary/250487.json	exact title: CN-JL city Jilin City native name half 1 `吉林` (Mandarin Chinese)	stored	
+CN-ZJ	wiktionary	enwiktionary	慈溪	7961164	61745176		exact title: CN-ZJ city Cixi native name half 1 `慈溪` (Mandarin Chinese)	no-transcription	
+CN-ZJ	wiktionary	enwiktionary	台州	4617676	87960047	enwiktionary/4617676.json	exact title: CN-ZJ city Taizhou native name half 1 `台州` (Mandarin Chinese)	stored	
+CN-JS	wiktionary	enwiktionary	徐州	700989	95638446	enwiktionary/700989.json	exact title: CN-JS city Xuzhou native name half 1 `徐州` (Mandarin Chinese)	stored	
+CN-JS	wiktionary	enwiktionary	盐城	4649725	40661350		exact title: CN-JS city Yancheng native name half 1 `盐城` (Mandarin Chinese)	no-transcription	
+CN-ZJ	wiktionary	enwiktionary	金华	4543837	40616824		exact title: CN-ZJ city Jinhua native name half 1 `金华` (Mandarin Chinese)	no-transcription	
+CN-AH	wiktionary	enwiktionary	淮南	1475037	90038726	enwiktionary/1475037.json	exact title: CN-AH city Huainan native name half 1 `淮南` (Mandarin Chinese)	stored	
+CN-ZJ	wiktionary	enwiktionary	乐清	6116609	42802008		exact title: CN-ZJ city Yueqing native name half 1 `乐清` (Mandarin Chinese)	no-transcription	
+CN-JS	wiktionary	enwiktionary	张家港	6685710	49594226		exact title: CN-JS city Shazhou native name half 1 `张家港` (Mandarin Chinese)	no-transcription	
+CN-HA	wiktionary	enwiktionary	邓州	6685982	49594633		exact title: CN-HA city Dengzhou native name half 1 `邓州` (Mandarin Chinese)	no-transcription	
+CN-SX	wiktionary	enwiktionary	临汾	4650101	40616825		exact title: CN-SX city Linfen native name half 1 `临汾` (Mandarin Chinese)	no-transcription	
+CN-AH	wiktionary	enwiktionary	马鞍山	6093933	44618128		exact title: CN-AH city Ma'anshan native name half 1 `马鞍山` (Mandarin Chinese)	no-transcription	
+CN-GD	wiktionary	enwiktionary	惠州	4617709	95956116	enwiktionary/4617709.json	exact title: CN-GD city Huizhou native name half 1 `惠州` (Mandarin Chinese)	stored	
+CN-SD	wiktionary	enwiktionary	滕州	6685660	96056816	enwiktionary/6685660.json	exact title: CN-SD city Tengzhou native name half 1 `滕州` (Mandarin Chinese)	stored	
+CN-AH	wiktionary	enwiktionary	阜阳	4649721	40615211		exact title: CN-AH city Fuyang native name half 1 `阜阳` (Mandarin Chinese)	no-transcription	
+CN-HN	wiktionary	enwiktionary	株洲	4650109	87963062	enwiktionary/4650109.json	exact title: CN-HN city Zhuzhou native name half 1 `株洲` (Mandarin Chinese)	stored	
+CD-NK	wiktionary	enwiktionary	Beni	7664775	87820331	enwiktionary/7664775.json	exact title: CD-NK city Beni native name half 1 `Beni` (French)	stored	
+CR-P	wiktionary	enwiktionary	Barranca	7661679	89778598	enwiktionary/7661679.json	exact title: CR-P city Barranca native name half 1 `Barranca` (Spanish)	stored	
+DE-NW	wiktionary	enwiktionary	Essen	126318	95630465	enwiktionary/126318.json	exact title: DE-NW city Essen native name half 1 `Essen` (German)	stored	
+DE-NW	wiktionary	enwiktionary	Köln	102800	96342163	enwiktionary/102800.json	exact title: DE-NW city Cologne native name half 1 `Köln` (German)	stored	
+DK-82	wiktionary	enwiktionary	Aarhus	252650	95981208	enwiktionary/252650.json	exact title: DK-82 city Aarhus native name half 1 `Aarhus` (Danish)	stored	
+DK-83	wiktionary	enwiktionary	Odense	1625904	95981321	enwiktionary/1625904.json	exact title: DK-83 city Odense native name half 1 `Odense` (Danish)	stored	
+GB-ENG	wiktionary	enwiktionary	Birmingham	74018	95934992	enwiktionary/74018.json	exact title: GB-ENG city Birmingham native name half 1 `Birmingham` (English)	stored	
+GB-ENG	wiktionary	enwiktionary	Manchester	74636	96388532	enwiktionary/74636.json	exact title: GB-ENG city Manchester native name half 1 `Manchester` (English)	stored	cited
+GB-ENG	wiktionary	enwiktionary	Liverpool	35345	96182189	enwiktionary/35345.json	exact title: GB-ENG city Liverpool native name half 1 `Liverpool` (English)	stored	
+GB-ENG	wiktionary	enwiktionary	Leeds	276235	96388547	enwiktionary/276235.json	exact title: GB-ENG city Leeds native name half 1 `Leeds` (English)	stored	
+GM-W	wiktionary	enwiktionary	Serekunda	9463296	75376472		exact title: GM-W city Serekunda native name half 1 `Serekunda` (English)	no-transcription	
+GQ-BN	wiktionary	enwiktionary	Malabo	272069	94541430	enwiktionary/272069.json	exact title: GQ-BN city Malabo native name half 1 `Malabo` (Spanish); GQ-BN city Malabo native name half 2 `Malabo` (French)	stored	
+ID-JB	wiktionary	enwiktionary	Tasikmalaya	2001894	92948755	enwiktionary/2001894.json	exact title: ID-JB city Tasikmalaya native name half 1 `Tasikmalaya` (Indonesian)	stored	
+ID-JI	wiktionary	enwiktionary	Malang	9965820	89510725	enwiktionary/9965820.json	exact title: ID-JI city Malang native name half 1 `Malang` (Indonesian)	stored	
+ID-JB	wiktionary	enwiktionary	Cirebon	9147958	93936924	enwiktionary/9147958.json	exact title: ID-JB city Cirebon native name half 1 `Cirebon` (Indonesian)	stored	
+ID-JT	wiktionary	enwiktionary	Surakarta	2028786	91916984	enwiktionary/2028786.json	exact title: ID-JT city Surakarta native name half 1 `Surakarta` (Indonesian)	stored	
+ID-JT	wiktionary	enwiktionary	Tegal	9184580	89510701		exact title: ID-JT city Tegal native name half 1 `Tegal` (Indonesian)	no-transcription	
+ID-JB	wiktionary	enwiktionary	Garut	12217353	92948797	enwiktionary/12217353.json	exact title: ID-JB city Garut native name half 1 `Garut` (Indonesian)	stored	
+ID-KR	wiktionary	enwiktionary	Batam	8857733	93575165	enwiktionary/8857733.json	exact title: ID-KR city Batam native name half 1 `Batam` (Indonesian)	stored	
+ID-JT	wiktionary	enwiktionary	Pekalongan	9974218	89510693		exact title: ID-JT city Pekalongan native name half 1 `Pekalongan` (Indonesian)	no-transcription	
+ID-JT	wiktionary	enwiktionary	Purwokerto	10021634	87712976	enwiktionary/10021634.json	exact title: ID-JT city Purwokerto native name half 1 `Purwokerto` (Indonesian)	stored	
+IN-BR	wiktionary	enwiktionary	मुज़फ़्फ़रपुर	7793680	96251239	enwiktionary/7793680.json	exact title: IN-BR city Muzaffarpur native name half 1 `मुज़फ़्फ़रपुर` (Hindi)	stored	
+IN-GJ	wiktionary	enwiktionary	અમદાવાદ	6454705	87834804	enwiktionary/6454705.json	exact title: IN-GJ city Ahmedabad native name half 1 `અમદાવાદ` (Gujarati)	stored	
+IN-KL	wiktionary	enwiktionary	കോഴിക്കോട്	8264569	92278753	enwiktionary/8264569.json	exact title: IN-KL city Kozhikode native name half 1 `കോഴിക്കോട്` (Malayalam)	stored	
+IN-GJ	wiktionary	enwiktionary	સુરત	6458803	96560413	enwiktionary/6458803.json	exact title: IN-GJ city Surat native name half 1 `સુરત` (Gujarati)	stored	
+IN-MH	wiktionary	enwiktionary	पुणे	6288294	96327963	enwiktionary/6288294.json	exact title: IN-MH city Pune native name half 1 `पुणे` (Marathi)	stored	
+IN-KL	wiktionary	enwiktionary	കൊച്ചി	8257389	90768399	enwiktionary/8257389.json	exact title: IN-KL city Kochi native name half 1 `കൊച്ചി` (Malayalam)	stored	
+IN-UP	wiktionary	enwiktionary	कानपुर	6278415	96375429	enwiktionary/6278415.json	exact title: IN-UP city Kanpur native name half 1 `कानपुर` (Hindi)	stored	
+IN-UP	wiktionary	enwiktionary	वाराणसी	4984190	96375618	enwiktionary/4984190.json	exact title: IN-UP city Varanasi native name half 1 `वाराणसी` (Hindi)	stored	
+IN-UP	wiktionary	enwiktionary	وارانسی	6529920	96309297	enwiktionary/6529920.json	exact title: IN-UP city Varanasi native name half 2 `وارانسی` (Urdu)	stored	
+IN-KL	wiktionary	enwiktionary	കൊല്ലം	8242179	90768402	enwiktionary/8242179.json	exact title: IN-KL city Kollam native name half 1 `കൊല്ലം` (Malayalam)	stored	
+IN-MH	wiktionary	enwiktionary	कल्याण	6100291	96245129	enwiktionary/6100291.json	exact title: IN-MH city Kalyan-Dombivli native name half 1 `कल्याण` (Marathi)	stored	
+IN-BR	wiktionary	enwiktionary	महाराजगंज	11247751	96250977	enwiktionary/11247751.json	exact title: IN-BR city Maharajganj native name half 1 `महाराजगंज` (Hindi)	stored	
+IN-UP	wiktionary	enwiktionary	आगरा	5407214	89787415	enwiktionary/5407214.json	exact title: IN-UP city Agra native name half 1 `आगरा` (Hindi)	stored	
+IN-UP	wiktionary	enwiktionary	آگرہ	385047	87548738	enwiktionary/385047.json	exact title: IN-UP city Agra native name half 2 `آگرہ` (Urdu)	stored	
+IN-TN	wiktionary	enwiktionary	கோயம்புத்தூர்	7343316	96451342	enwiktionary/7343316.json	exact title: IN-TN city Coimbatore native name half 1 `கோயம்புத்தூர்` (Tamil)	stored	
+IN-UP	wiktionary	enwiktionary	प्रयागराज	9187566	96327992	enwiktionary/9187566.json	exact title: IN-UP city Allahabad native name half 1 `प्रयागराज` (Hindi)	stored	
+IN-PB	wiktionary	enwiktionary	ਲੁਧਿਆਣਾ	9391063	87801558	enwiktionary/9391063.json	exact title: IN-PB city Ludhiana native name half 1 `ਲੁਧਿਆਣਾ` (Punjabi)	stored	
+IN-GJ	wiktionary	enwiktionary	વડોદરા	9380677	89155225	enwiktionary/9380677.json	exact title: IN-GJ city Vadodara native name half 1 `વડોદરા` (Gujarati)	stored	
+IN-TN	wiktionary	enwiktionary	மதுரை	8058152	95726117	enwiktionary/8058152.json	exact title: IN-TN city Madurai native name half 1 `மதுரை` (Tamil)	stored	
+IN-UP	wiktionary	enwiktionary	मेरठ	5412427	96375582	enwiktionary/5412427.json	exact title: IN-UP city Meerut native name half 1 `मेरठ` (Hindi)	stored	
+IN-JH	wiktionary	enwiktionary	धनबाद	6686868	96248142	enwiktionary/6686868.json	exact title: IN-JH city Dhanbad native name half 1 `धनबाद` (Hindi)	stored	
+IN-JH	wiktionary	enwiktionary	जमशेदपुर	6646704	87903601	enwiktionary/6646704.json	exact title: IN-JH city Jamshedpur native name half 1 `जमशेदपुर` (Hindi)	stored	
+IN-MH	wiktionary	enwiktionary	नाशिक	6454868	87834991	enwiktionary/6454868.json	exact title: IN-MH city Nashik native name half 1 `नाशिक` (Marathi)	stored	
+IN-UP	wiktionary	enwiktionary	अलीगढ़	6574811	87877376	enwiktionary/6574811.json	exact title: IN-UP city Aligarh native name half 1 `अलीगढ़` (Hindi)	stored	
+IN-AP	wiktionary	enwiktionary	విశాఖపట్నం	3481873	96375721	enwiktionary/3481873.json	exact title: IN-AP city Visakhapatnam native name half 1 `విశాఖపట్నం` (Telugu)	stored	
+IN-MP	wiktionary	enwiktionary	जबलपुर	6454192	87834549	enwiktionary/6454192.json	exact title: IN-MP city Jabalpur native name half 1 `जबलपुर` (Hindi)	stored	
+IN-UP	wiktionary	enwiktionary	बरेली	6419546	89912417	enwiktionary/6419546.json	exact title: IN-UP city Bareilly native name half 1 `बरेली` (Hindi)	stored	
+IN-GJ	wiktionary	enwiktionary	રાજકોટ	9524939	96375711	enwiktionary/9524939.json	exact title: IN-GJ city Rajkot native name half 1 `રાજકોટ` (Gujarati)	stored	
+IN-MH	wiktionary	enwiktionary	छत्रपती संभाजीनगर	9610950	87867963	enwiktionary/9610950.json	exact title: IN-MH city Aurangabad native name half 1 `छत्रपती संभाजीनगर` (Marathi)	stored	
+IN-RJ	wiktionary	enwiktionary	जोधपुर	6278290	87778085	enwiktionary/6278290.json	exact title: IN-RJ city Jodhpur native name half 1 `जोधपुर` (Hindi)	stored	
+IN-MP	wiktionary	enwiktionary	ग्वालियर	6282664	87515123	enwiktionary/6282664.json	exact title: IN-MP city Gwalior native name half 1 `ग्वालियर` (Hindi)	stored	
+IN-UP	wiktionary	enwiktionary	गोरखपुर	10464373	89912397	enwiktionary/10464373.json	exact title: IN-UP city Gorakhpur native name half 1 `गोरखपुर` (Hindi)	stored	
+IN-UP	wiktionary	enwiktionary	मुरादाबाद	6492447	89912450	enwiktionary/6492447.json	exact title: IN-UP city Moradabad native name half 1 `मुरादाबाद` (Hindi)	stored	
+IN-TN	wiktionary	enwiktionary	திருச்சிராப்பள்ளி	9089649	95727671	enwiktionary/9089649.json	exact title: IN-TN city Tiruchirappalli native name half 1 `திருச்சிராப்பள்ளி` (Tamil)	stored	
+IN-AS	wiktionary	enwiktionary	গুৱাহাটী	6417515	96375684	enwiktionary/6417515.json	exact title: IN-AS city Guwahati native name half 1 `গুৱাহাটী` (Assamese)	stored	
+IN-PB	wiktionary	enwiktionary	ਅੰਮ੍ਰਿਤਸਰ	5113265	96328531	enwiktionary/5113265.json	exact title: IN-PB city Amritsar native name half 1 `ਅੰਮ੍ਰਿਤਸਰ` (Punjabi)	stored	
+IN-TN	wiktionary	enwiktionary	சேலம்	8981709	96375720	enwiktionary/8981709.json	exact title: IN-TN city Salem native name half 1 `சேலம்` (Tamil)	stored	
+IN-KA	wiktionary	enwiktionary	ಮೈಸೂರು	2020141	82735591	enwiktionary/2020141.json	exact title: IN-KA city Mysore native name half 1 `ಮೈಸೂರು` (Kannada)	stored	
+IN-UP	wiktionary	enwiktionary	सहारनपुर	10464376	89912456	enwiktionary/10464376.json	exact title: IN-UP city Saharanpur native name half 1 `सहारनपुर` (Hindi)	stored	
+IN-AP	wiktionary	enwiktionary	విజయవాడ	9542711	96281055	enwiktionary/9542711.json	exact title: IN-AP city Vijayawada native name half 1 `విజయవాడ` (Telugu)	stored	
+IN-RJ	wiktionary	enwiktionary	कोटा	6403059	96245574	enwiktionary/6403059.json	exact title: IN-RJ city Kota native name half 1 `कोटा` (Hindi)	stored	
+IN-PB	wiktionary	enwiktionary	ਜਲੰਧਰ	6496631	96271629		exact title: IN-PB city Jalandhar native name half 1 `ਜਲੰਧਰ` (Punjabi)	no-transcription	
+IN-TN	wiktionary	enwiktionary	திருப்பூர்	9089658	88197325	enwiktionary/9089658.json	exact title: IN-TN city Tiruppur native name half 1 `திருப்பூர்` (Tamil)	stored	
+IN-MH	wiktionary	enwiktionary	सोलापूर	6471977	96256241	enwiktionary/6471977.json	exact title: IN-MH city Solapur native name half 1 `सोलापूर` (Marathi)	stored	
+JM-14	wiktionary	enwiktionary	Portmore	1181830	89554019		exact title: JM-14 city Portmore native name half 1 `Portmore` (English)	no-transcription	
+JP-40	wiktionary	enwiktionary	北九州	4090655	87983930	enwiktionary/4090655.json	exact title: JP-40 city Kitakyushu native name half 1 `北九州` (Japanese)	stored	
+MX-BCN	wiktionary	enwiktionary	Tijuana	741400	96342700	enwiktionary/741400.json	exact title: MX-BCN city Tijuana native name half 1 `Tijuana` (Spanish)	stored	
+MX-GUA	wiktionary	enwiktionary	León	231101	92635579	enwiktionary/231101.json	exact title: MX-GUA city León native name half 1 `León` (Spanish)	stored	
+MX-COA	wiktionary	enwiktionary	Torreón	10047288	78058116		exact title: MX-COA city Torreón native name half 1 `Torreón` (Spanish)	no-transcription	
+MX-CHH	wiktionary	enwiktionary	Ciudad Juárez	3521140	95847429	enwiktionary/3521140.json	exact title: MX-CHH city Ciudad Juárez native name half 1 `Ciudad Juárez` (Spanish)	stored	
+MW-MZ	wiktionary	enwiktionary	Mzuzu	7153113	89045877	enwiktionary/7153113.json	exact title: MW-MZ city Mzuzu native name half 1 `Mzuzu` (English)	stored	
+NA-ER	wiktionary	enwiktionary	Walvis Bay	8176894	88571937		exact title: NA-ER city Walvis Bay native name half 1 `Walvis Bay` (English)	no-transcription	
+NG-AN	wiktionary	enwiktionary	Onitsha	6342916	87799315		exact title: NG-AN city Onitsha native name half 1 `Onitsha` (English)	no-transcription	
+NG-DE	wiktionary	enwiktionary	Warri	7692888	89361532		exact title: NG-DE city Warri native name half 1 `Warri` (English)	no-transcription	
+NG-AB	wiktionary	enwiktionary	Aba	107209	96181912	enwiktionary/107209.json	exact title: NG-AB city Aba native name half 1 `Aba` (English)	stored	
+NG-IM	wiktionary	enwiktionary	Aboh	10607876	84811961		exact title: NG-IM city Aboh native name half 1 `Aboh` (English)	no-transcription	
+NL-ZH	wiktionary	enwiktionary	Rotterdam	312571	95491561	enwiktionary/312571.json	exact title: NL-ZH city Rotterdam native name half 1 `Rotterdam` (Dutch)	stored	
+NO-50	wiktionary	enwiktionary	Trondheim	219182	94592088	enwiktionary/219182.json	exact title: NO-50 city Trondheim native name half 1 `Trondheim` (Norwegian)	stored	
+PK-PB	wiktionary	enwiktionary	فیصل آباد	9198086	96326102	enwiktionary/9198086.json	exact title: PK-PB city Faisalabad native name half 1 `فیصل آباد` (Urdu)	stored	
+PK-PB	wiktionary	enwiktionary	گوجرانوالہ	9198103	87730818	enwiktionary/9198103.json	exact title: PK-PB city Gujranwala native name half 1 `گوجرانوالہ` (Urdu)	stored	
+PK-PB	wiktionary	enwiktionary	ملتان	9198111	91105950	enwiktionary/9198111.json	exact title: PK-PB city Multan native name half 1 `ملتان` (Urdu)	stored	
+PK-SD	wiktionary	enwiktionary	حیدرآباد	8813019	93453551	enwiktionary/8813019.json	exact title: PK-SD city Hyderabad native name half 2 `حیدرآباد` (Urdu)	stored	
+PK-PB	wiktionary	enwiktionary	سیالکوٹ	9198507	87730972	enwiktionary/9198507.json	exact title: PK-PB city Sialkot native name half 1 `سیالکوٹ` (Urdu)	stored	
+PK-KP	wiktionary	enwiktionary	مردان	1210053	88654918	enwiktionary/1210053.json	exact title: PK-KP city Mardan native name half 1 `مردان` (Urdu)	stored	
+PK-PB	wiktionary	enwiktionary	سرگودھا	9198155	87730857	enwiktionary/9198155.json	exact title: PK-PB city Sargodha native name half 1 `سرگودھا` (Urdu)	stored	
+PA-10	wiktionary	enwiktionary	Arraiján	9956451	77438417		exact title: PA-10 city Arraiján native name half 1 `Arraiján` (Spanish)	no-transcription	
+PH-03	wiktionary	enwiktionary	Angeles	5580787	89771014	enwiktionary/5580787.json	exact title: PH-03 city Angeles City native name half 1 `Angeles` (Filipino)	stored	
+PT-15	wiktionary	enwiktionary	Almada	3704969	93016463	enwiktionary/3704969.json	exact title: PT-15 city Almada native name half 1 `Almada` (Portuguese)	stored	
+RW-04	wiktionary	enwiktionary	Gisenyi	10688838	87867450		exact title: RW-04 city Gisenyi native name half 2 `Gisenyi` (French)	no-transcription	
+SA-02	wiktionary	enwiktionary	جدة	315053	95942046	enwiktionary/315053.json	exact title: SA-02 city Jeddah native name half 1 `جدة` (Arabic)	stored	
+SN-TH	wiktionary	enwiktionary	Mbour	6570967	87873847		exact title: SN-TH city M'Bour native name half 1 `Mbour` (French)	no-transcription	
+SGP.3_1	wiktionary	enwiktionary	Woodlands	6135466	93771588	enwiktionary/6135466.json	exact title: SGP.3_1 city Woodlands native name half 1 `Woodlands` (Malay)	stored	
+SGP.3_1	wiktionary	enwiktionary	兀兰	6451980	48109197		exact title: SGP.3_1 city Woodlands native name half 2 `兀兰` (Mandarin Chinese)	no-transcription	
+SS-EE	wiktionary	enwiktionary	Nimule	4447584	76143273		exact title: SS-EE city Nimule native name half 1 `Nimule` (English)	no-transcription	
+SVN.8_1	wiktionary	enwiktionary	Maribor	8946525	95414290	enwiktionary/8946525.json	exact title: SVN.8_1 city Maribor native name half 1 `Maribor` (Slovene)	stored	
+TG-C	wiktionary	enwiktionary	Blitta	10875265	84553866		exact title: TG-C city Blitta Prefecture native name half 1 `Blitta` (French)	no-transcription	
+TJ-SU	wiktionary	enwiktionary	Гулистон	11554029	93752880	enwiktionary/11554029.json	exact title: TJ-SU city Qayraqqum native name half 2 `Гулистон` (Russian)	stored	
+TR-06	wiktionary	enwiktionary	Sincan	9041691	93000524	enwiktionary/9041691.json	exact title: TR-06 city Sincan native name half 1 `Sincan` (Turkish)	stored	
+UY-CA	wiktionary	enwiktionary	Las Piedras	10321238	80728930		exact title: UY-CA city Las Piedras native name half 1 `Las Piedras` (Spanish)	no-transcription	
+US-NY	wiktionary	enwiktionary	New York City	194139	95683450		exact title: US-NY city New York City native name half 1 `New York City` (English)	no-transcription	
+US-CA	wiktionary	enwiktionary	Los Angeles	35346	96333328	enwiktionary/35346.json	exact title: US-CA city Los Angeles native name half 1 `Los Angeles` (English)	stored	
+US-FL	wiktionary	enwiktionary	Miami	90751	96408494	enwiktionary/90751.json	exact title: US-FL city Miami native name half 1 `Miami` (English)	stored	
+US-IL	wiktionary	enwiktionary	Chicago	77400	96366218	enwiktionary/77400.json	exact title: US-IL city Chicago native name half 1 `Chicago` (English)	stored	
+US-CA	wiktionary	enwiktionary	San Francisco	35411	94543239	enwiktionary/35411.json	exact title: US-CA city San Francisco native name half 1 `San Francisco` (English)	stored	
+US-TX	wiktionary	enwiktionary	Houston	317894	94540146	enwiktionary/317894.json	exact title: US-TX city Houston native name half 1 `Houston` (English)	stored	
+US-TX	wiktionary	enwiktionary	Dallas	317935	96336607	enwiktionary/317935.json	exact title: US-TX city Dallas native name half 1 `Dallas` (English)	stored	
+US-NV	wiktionary	enwiktionary	Las Vegas	741384	96342180	enwiktionary/741384.json	exact title: US-NV city Las Vegas native name half 1 `Las Vegas` (English)	stored	
+US-PA	wiktionary	enwiktionary	Philadelphia	35386	96576528	enwiktionary/35386.json	exact title: US-PA city Philadelphia native name half 1 `Philadelphia` (English)	stored	
+US-WA	wiktionary	enwiktionary	Seattle	178672	96576674	enwiktionary/178672.json	exact title: US-WA city Seattle native name half 1 `Seattle` (English)	stored	
+US-CA	wiktionary	enwiktionary	San Diego	264903	95967970	enwiktionary/264903.json	exact title: US-CA city San Diego native name half 1 `San Diego` (English)	stored	
+US-MI	wiktionary	enwiktionary	Detroit	94011	96576111	enwiktionary/94011.json	exact title: US-MI city Detroit native name half 1 `Detroit` (English)	stored	
+US-OR	wiktionary	enwiktionary	Portland	218931	96416058	enwiktionary/218931.json	exact title: US-OR city Portland native name half 1 `Portland` (English)	stored	cited
+US-AZ	wiktionary	enwiktionary	Mesa	3061405	92233559		exact title: US-AZ city Mesa native name half 1 `Mesa` (English)	no-transcription	
+US-TX	wiktionary	enwiktionary	San Antonio	2922045	96342581	enwiktionary/2922045.json	exact title: US-TX city San Antonio native name half 1 `San Antonio` (English)	stored	
+US-FL	wiktionary	enwiktionary	Orlando	308708	95435783	enwiktionary/308708.json	exact title: US-FL city Orlando native name half 1 `Orlando` (English)	stored	
+US-MN	wiktionary	enwiktionary	Minneapolis	335612	96576435	enwiktionary/335612.json	exact title: US-MN city Minneapolis native name half 1 `Minneapolis` (English)	stored	
+US-MD	wiktionary	enwiktionary	Baltimore	91131	96101404	enwiktionary/91131.json	exact title: US-MD city Baltimore native name half 1 `Baltimore` (English)	stored	
+ZM-08	wiktionary	enwiktionary	Kitwe	8240205	63800423		exact title: ZM-08 city Kitwe native name half 1 `Kitwe` (English)	no-transcription	
+CN-GD	wiktionary	zhwiktionary	汕头	141991	10434599	zhwiktionary/141991.json	exact title: CN-GD city Shantou native name half 1 `汕头` (Mandarin Chinese)	stored	
+CN-ZJ	wiktionary	zhwiktionary	温州	1671163	10467892	zhwiktionary/1671163.json	exact title: CN-ZJ city Wenzhou native name half 1 `温州` (Mandarin Chinese)	stored	
+CN-LN	wiktionary	zhwiktionary	大连	597768	10438792	zhwiktionary/597768.json	exact title: CN-LN city Dalian native name half 1 `大连` (Mandarin Chinese)	stored	
+CN-FJ	wiktionary	zhwiktionary	泉州市	1275035	10504823		exact title: CN-FJ city Quanzhou native name half 1 `泉州市` (Mandarin Chinese)	no-transcription	
+CN-FJ	wiktionary	zhwiktionary	泉州	226400	10435665	zhwiktionary/226400.json	exact title: CN-FJ city Quanzhou native name half 1 `泉州` (Mandarin Chinese)	stored	
+CN-JS	wiktionary	zhwiktionary	常州市	137286	10434341	zhwiktionary/137286.json	exact title: CN-JS city Changzhou native name half 1 `常州市` (Mandarin Chinese)	stored	
+CN-JS	wiktionary	zhwiktionary	常州	137286	10434341	zhwiktionary/137286.json	exact title: CN-JS city Changzhou native name half 1 `常州` (Mandarin Chinese)	reused	
+CN-HE	wiktionary	zhwiktionary	唐山市	1160301	10451097	zhwiktionary/1160301.json	exact title: CN-HE city Tangshan native name half 1 `唐山市` (Mandarin Chinese)	stored	
+CN-HE	wiktionary	zhwiktionary	唐山	1160301	10451097	zhwiktionary/1160301.json	exact title: CN-HE city Tangshan native name half 1 `唐山` (Mandarin Chinese)	reused	
+CN-JS	wiktionary	zhwiktionary	南通市	1152596	10450683	zhwiktionary/1152596.json	exact title: CN-JS city Nantong native name half 1 `南通市` (Mandarin Chinese)	stored	
+CN-JS	wiktionary	zhwiktionary	南通	1152596	10450683	zhwiktionary/1152596.json	exact title: CN-JS city Nantong native name half 1 `南通` (Mandarin Chinese)	reused	
+CN-GD	wiktionary	zhwiktionary	珠海市	1281179	10453543	zhwiktionary/1281179.json	exact title: CN-GD city Zhuhai native name half 1 `珠海市` (Mandarin Chinese)	stored	
+CN-GD	wiktionary	zhwiktionary	珠海	1281179	10453543	zhwiktionary/1281179.json	exact title: CN-GD city Zhuhai native name half 1 `珠海` (Mandarin Chinese)	reused	
+CN-AH	wiktionary	zhwiktionary	芜湖	1316392	10454763	zhwiktionary/1316392.json	exact title: CN-AH city Wuhu native name half 1 `芜湖` (Mandarin Chinese)	stored	
+CN-HA	wiktionary	zhwiktionary	安阳	2957	10431315	zhwiktionary/2957.json	exact title: CN-HA city Anyang native name half 1 `安阳` (Mandarin Chinese)	stored	
+CN-JS	wiktionary	zhwiktionary	淮安市	1278786	10505365		exact title: CN-JS city Huai'an native name half 1 `淮安市` (Mandarin Chinese)	no-transcription	
+CN-JS	wiktionary	zhwiktionary	淮安	1275500	10504893		exact title: CN-JS city Huai'an native name half 1 `淮安` (Mandarin Chinese)	no-transcription	
+CN-SD	wiktionary	zhwiktionary	淄博市	1277433	10505181		exact title: CN-SD city Zibo native name half 1 `淄博市` (Mandarin Chinese)	no-transcription	
+CN-SD	wiktionary	zhwiktionary	淄博	1275415	10504892		exact title: CN-SD city Zibo native name half 1 `淄博` (Mandarin Chinese)	no-transcription	
+CN-FJ	wiktionary	zhwiktionary	厦门	1113553	10449128	zhwiktionary/1113553.json	exact title: CN-FJ city Xiamen native name half 1 `厦门` (Mandarin Chinese)	stored	
+CN-HA	wiktionary	zhwiktionary	洛阳	1274587	10453195	zhwiktionary/1274587.json	exact title: CN-HA city Luoyang native name half 1 `洛阳` (Mandarin Chinese)	stored	
+CN-HB	wiktionary	zhwiktionary	宜昌市	1195468	10502256		exact title: CN-HB city Yichang native name half 1 `宜昌市` (Mandarin Chinese)	no-transcription	
+CN-HB	wiktionary	zhwiktionary	宜昌	1182003	10501704		exact title: CN-HB city Yichang native name half 1 `宜昌` (Mandarin Chinese)	no-transcription	
+CN-SX	wiktionary	zhwiktionary	大同市	598080	10438802	zhwiktionary/598080.json	exact title: CN-SX city Datong native name half 1 `大同市` (Mandarin Chinese)	stored	
+CN-SX	wiktionary	zhwiktionary	大同	598080	10438802	zhwiktionary/598080.json	exact title: CN-SX city Datong native name half 1 `大同` (Mandarin Chinese)	reused	
+CN-FJ	wiktionary	zhwiktionary	漳州市	1276913	10505092	zhwiktionary/1276913.json	exact title: CN-FJ city Zhangzhou native name half 1 `漳州市` (Mandarin Chinese)	stored	
+CN-FJ	wiktionary	zhwiktionary	漳州	1279105	10505418	zhwiktionary/1279105.json	exact title: CN-FJ city Zhangzhou native name half 1 `漳州` (Mandarin Chinese)	stored	
+CN-LN	wiktionary	zhwiktionary	鞍山市	1335925	10455690	zhwiktionary/1335925.json	exact title: CN-LN city Anshan native name half 1 `鞍山市` (Mandarin Chinese)	stored	
+CN-LN	wiktionary	zhwiktionary	鞍山	1335925	10455690	zhwiktionary/1335925.json	exact title: CN-LN city Anshan native name half 1 `鞍山` (Mandarin Chinese)	reused	
+CN-JL	wiktionary	zhwiktionary	吉林市	636039	10439937	zhwiktionary/636039.json	exact title: CN-JL city Jilin City native name half 1 `吉林市` (Mandarin Chinese)	stored	
+CN-JL	wiktionary	zhwiktionary	吉林	636039	10439937	zhwiktionary/636039.json	exact title: CN-JL city Jilin City native name half 1 `吉林` (Mandarin Chinese)	reused	
+CN-ZJ	wiktionary	zhwiktionary	慈溪市	1201974	10502548		exact title: CN-ZJ city Cixi native name half 1 `慈溪市` (Mandarin Chinese)	no-transcription	
+CN-ZJ	wiktionary	zhwiktionary	慈溪	1205518	10502643		exact title: CN-ZJ city Cixi native name half 1 `慈溪` (Mandarin Chinese)	no-transcription	
+CN-ZJ	wiktionary	zhwiktionary	台州市	1156559	10450887	zhwiktionary/1156559.json	exact title: CN-ZJ city Taizhou native name half 1 `台州市` (Mandarin Chinese)	stored	
+CN-ZJ	wiktionary	zhwiktionary	台州	1156559	10450887	zhwiktionary/1156559.json	exact title: CN-ZJ city Taizhou native name half 1 `台州` (Mandarin Chinese)	reused	
+CN-JS	wiktionary	zhwiktionary	徐州市	149096	10435044	zhwiktionary/149096.json	exact title: CN-JS city Xuzhou native name half 1 `徐州市` (Mandarin Chinese)	stored	
+CN-JS	wiktionary	zhwiktionary	徐州	149096	10435044	zhwiktionary/149096.json	exact title: CN-JS city Xuzhou native name half 1 `徐州` (Mandarin Chinese)	reused	
+CN-AH	wiktionary	zhwiktionary	淮南市	631540	10439807	zhwiktionary/631540.json	exact title: CN-AH city Huainan native name half 1 `淮南市` (Mandarin Chinese)	stored	
+CN-AH	wiktionary	zhwiktionary	淮南	631540	10439807	zhwiktionary/631540.json	exact title: CN-AH city Huainan native name half 1 `淮南` (Mandarin Chinese)	reused	
+CN-GD	wiktionary	zhwiktionary	惠州市	1207718	10452196	zhwiktionary/1207718.json	exact title: CN-GD city Huizhou native name half 1 `惠州市` (Mandarin Chinese)	stored	
+CN-GD	wiktionary	zhwiktionary	惠州	1207718	10452196	zhwiktionary/1207718.json	exact title: CN-GD city Huizhou native name half 1 `惠州` (Mandarin Chinese)	reused	
+CN-SD	wiktionary	zhwiktionary	滕州市	1278833	10505376		exact title: CN-SD city Tengzhou native name half 1 `滕州市` (Mandarin Chinese)	no-transcription	
+CN-SD	wiktionary	zhwiktionary	滕州	1276667	10453290	zhwiktionary/1276667.json	exact title: CN-SD city Tengzhou native name half 1 `滕州` (Mandarin Chinese)	stored	
+CN-HN	wiktionary	zhwiktionary	株洲市	1269796	10504129		exact title: CN-HN city Zhuzhou native name half 1 `株洲市` (Mandarin Chinese)	no-transcription	
+CN-HN	wiktionary	zhwiktionary	株洲	1257825	10452820	zhwiktionary/1257825.json	exact title: CN-HN city Zhuzhou native name half 1 `株洲` (Mandarin Chinese)	stored	
+IN-UP	wiktionary	hiwiktionary	वाराणसी	261908	320680		exact title: IN-UP city Varanasi native name half 1 `वाराणसी` (Hindi)	no-transcription	
+IN-RJ	wiktionary	hiwiktionary	कोटा	170822	454359		exact title: IN-RJ city Kota native name half 1 `कोटा` (Hindi)	no-transcription	
+ID-JB	wiktionary	idwiktionary	Cirebon	216032	1440471		exact title: ID-JB city Cirebon native name half 1 `Cirebon` (Indonesian)	no-transcription	
+ID-JT	wiktionary	idwiktionary	Surakarta	45208	1134134		exact title: ID-JT city Surakarta native name half 1 `Surakarta` (Indonesian)	no-transcription	
+ID-JT	wiktionary	idwiktionary	Tegal	61202	1475462		exact title: ID-JT city Tegal native name half 1 `Tegal` (Indonesian)	no-transcription	
+CA-QC	wiktionary	frwiktionary	Montréal	205975	39872540	frwiktionary/205975.json	exact title: CA-QC city Montreal native name half 1 `Montréal` (French)	stored	
+CD-NK	wiktionary	frwiktionary	Beni	1796793	34626945		exact title: CD-NK city Beni native name half 1 `Beni` (French)	no-transcription	
+GQ-BN	wiktionary	frwiktionary	Malabo	3614990	38086618	frwiktionary/3614990.json	exact title: GQ-BN city Malabo native name half 1 `Malabo` (Spanish); GQ-BN city Malabo native name half 2 `Malabo` (French)	stored	
+REU.2_1	wiktionary	frwiktionary	Le Port	1036092	39494017		exact title: REU.2_1 city Le Port native name half 1 `Le Port` (French)	no-transcription	
+REU.4_1	wiktionary	frwiktionary	Le Tampon	1036167	38153333		exact title: REU.4_1 city Le Tampon native name half 1 `Le Tampon` (French)	no-transcription	
+AR-S	wiktionary	eswiktionary	Rosario	20226	5195773		exact title: AR-S city Rosario native name half 1 `Rosario` (Spanish)	no-transcription	
+GQ-BN	wiktionary	eswiktionary	Malabo	19247	6400766		exact title: GQ-BN city Malabo native name half 1 `Malabo` (Spanish); GQ-BN city Malabo native name half 2 `Malabo` (French)	no-transcription	
+MX-BCN	wiktionary	eswiktionary	Tijuana	48553	5586091		exact title: MX-BCN city Tijuana native name half 1 `Tijuana` (Spanish)	no-transcription	
+MX-GUA	wiktionary	eswiktionary	León	85437	6336745		exact title: MX-GUA city León native name half 1 `León` (Spanish)	no-transcription	
+MX-COA	wiktionary	eswiktionary	Torreón	55242	5974098		exact title: MX-COA city Torreón native name half 1 `Torreón` (Spanish)	no-transcription	
+MX-CHH	wiktionary	eswiktionary	Ciudad Juárez	29523	5192290		exact title: MX-CHH city Ciudad Juárez native name half 1 `Ciudad Juárez` (Spanish)	no-transcription	
+AE-AZ	wiktionary	arwiktionary	العين	154698	1131245		exact title: AE-AZ city Al Ain native name half 1 `العين` (Arabic)	no-transcription	
+SA-02	wiktionary	arwiktionary	جدة	101675	1131909		exact title: SA-02 city Jeddah native name half 1 `جدة` (Arabic)	no-transcription	
+BD-C	wiktionary	bnwiktionary	সাভার	134958	460965	bnwiktionary/134958.json	exact title: BD-C city Savar Upazila native name half 1 `সাভার` (Bengali)	stored	
+IN-TN	wiktionary	tawiktionary	கோயம்புத்தூர்	201480	1634219		exact title: IN-TN city Coimbatore native name half 1 `கோயம்புத்தூர்` (Tamil)	no-transcription	
+IN-TN	wiktionary	tawiktionary	மதுரை	111740	2000296		exact title: IN-TN city Madurai native name half 1 `மதுரை` (Tamil)	no-transcription	
+IN-TN	wiktionary	tawiktionary	சேலம்	350631	1641210		exact title: IN-TN city Salem native name half 1 `சேலம்` (Tamil)	no-transcription	
+IN-TN	wiktionary	tawiktionary	குளச்சல்	194421	1050887		exact title: IN-TN city Colachel native name half 1 `குளச்சல்` (Tamil)	no-transcription	
+IN-KL	wiktionary	mlwiktionary	കോഴിക്കോട്	58186	550398		exact title: IN-KL city Kozhikode native name half 1 `കോഴിക്കോട്` (Malayalam)	no-transcription	
+IN-KL	wiktionary	mlwiktionary	കൊച്ചി	57221	552980		exact title: IN-KL city Kochi native name half 1 `കൊച്ചി` (Malayalam)	no-transcription	
+IN-KL	wiktionary	mlwiktionary	കൊല്ലം	1802	554879		exact title: IN-KL city Kollam native name half 1 `കൊല്ലം` (Malayalam)	no-transcription	
+IN-KL	wiktionary	mlwiktionary	പൊന്നാനി	107128	568181		exact title: IN-KL city Ponnani native name half 1 `പൊന്നാനി` (Malayalam)	no-transcription	
+IN-KL	wiktionary	mlwiktionary	തൃശ്ശൂർ	111329	553476		exact title: IN-KL city Thrissur native name half 1 `തൃശ്ശൂർ` (Malayalam)	no-transcription	
+BR-SP	wiktionary	ptwiktionary	Campinas	135899	3377179		exact title: BR-SP city Campinas native name half 1 `Campinas` (Portuguese)	no-transcription	
+BR-RJ	wiktionary	ptwiktionary	Niterói	144243	3376630		exact title: BR-RJ city Niterói native name half 1 `Niterói` (Portuguese)	no-transcription	
+BR-SP	wiktionary	ptwiktionary	Santos	137071	3385867		exact title: BR-SP city Santos native name half 1 `Santos` (Portuguese)	no-transcription	
+PT-15	wiktionary	ptwiktionary	Almada	146752	3332643		exact title: PT-15 city Almada native name half 1 `Almada` (Portuguese)	no-transcription	
+IN-PB	wiktionary	pawiktionary	ਜਲੰਧਰ	3714	34537		exact title: IN-PB city Jalandhar native name half 1 `ਜਲੰਧਰ` (Punjabi)	no-transcription	
+TJ-SU	wiktionary	ruwiktionary	Гулистон	2827713	13126398		exact title: TJ-SU city Qayraqqum native name half 2 `Гулистон` (Russian)	no-transcription	
+XTR	wiktionary	ruwiktionary	Рыбница	935431	14625772		exact title: XTR city Rîbnița native name half 1 `Рыбница` (Russian)	no-transcription	
+DK-82	wiktionary	dawiktionary	Aarhus	36278	348699	dawiktionary/36278.json	exact title: DK-82 city Aarhus native name half 1 `Aarhus` (Danish)	stored	
+DK-83	wiktionary	dawiktionary	Odense	3578	255753	dawiktionary/3578.json	exact title: DK-83 city Odense native name half 1 `Odense` (Danish)	stored	
+DE-NW	wiktionary	dewiktionary	Essen	13762	10851290		exact title: DE-NW city Essen native name half 1 `Essen` (German)	no-transcription	
+DE-NW	wiktionary	dewiktionary	Köln	33098	10850483		exact title: DE-NW city Cologne native name half 1 `Köln` (German)	no-transcription	
+JP-40	wiktionary	jawiktionary	北九州市	9957	2202867	jawiktionary/9957.json	exact title: JP-40 city Kitakyushu native name half 1 `北九州市` (Japanese)	stored	
+JP-40	wiktionary	jawiktionary	北九州	465082	1972611		exact title: JP-40 city Kitakyushu native name half 1 `北九州` (Japanese)	no-transcription	
+IN-AP	wiktionary	tewiktionary	విజయవాడ	98593	960086		exact title: IN-AP city Vijayawada native name half 1 `విజయవాడ` (Telugu)	no-transcription	
+NL-ZH	wiktionary	nlwiktionary	Rotterdam	254291	5304879		exact title: NL-ZH city Rotterdam native name half 1 `Rotterdam` (Dutch)	no-transcription	
+NO-50	wiktionary	nowiktionary	Trondheim	3853	1166368		exact title: NO-50 city Trondheim native name half 1 `Trondheim` (Norwegian)	no-transcription	
+ET-OR	wiktionary	omwiktionary	Adaamaa	39431	53683		exact title: ET-OR city Adama native name half 1 `Adaamaa` (Oromo)	no-transcription	
+TR-06	wiktionary	trwiktionary	Sincan	22181	6815775	trwiktionary/22181.json	exact title: TR-06 city Sincan native name half 1 `Sincan` (Turkish)	stored	
+NO-50	wiktionary	enwiktionary	Tråante	13700885	96205252		exact title: NO-50 city Trondheim native name half 1 `Tråante` (Southern Sámi)	no-transcription	
+KH-22	wiktionary	kmwiktionary	អន្លង់វែង	35108	78684		exact title: KH-22 city Anlong Veng native name half 1 `អន្លង់វែង` (Khmer)	no-transcription	
+CN-HA	wiktionary	enwiktionary	洛陽	694597	96055874	enwiktionary/694597.json	exact title: CN-HA city Luoyang native name, its traditional spelling half 1 `洛陽` (Mandarin Chinese)	stored	
+CN-TJ	wiktionary	enwiktionary	濱海	4321619	93630293	enwiktionary/4321619.json	exact title: CN-TJ city Binhai native name, its traditional spelling half 1 `濱海` (Mandarin Chinese)	stored	
+CN-JS	wiktionary	enwiktionary	鹽城	4649724	87962516	enwiktionary/4649724.json	exact title: CN-JS city Yancheng native name, its traditional spelling half 1 `鹽城` (Mandarin Chinese)	stored	
+CN-GZ	wiktionary	enwiktionary	遵義	6094033	87973408	enwiktionary/6094033.json	exact title: CN-GZ city Zunyi native name, its traditional spelling half 1 `遵義` (Mandarin Chinese)	stored	
+CN-ZJ	wiktionary	enwiktionary	樂清	6116611	87991726	enwiktionary/6116611.json	exact title: CN-ZJ city Yueqing native name, its traditional spelling half 1 `樂清` (Mandarin Chinese)	stored	
+CN-JS	wiktionary	enwiktionary	張家港	6685703	87977492	enwiktionary/6685703.json	exact title: CN-JS city Zhangjiagang native name, its traditional spelling half 1 `張家港` (Mandarin Chinese)	stored	
+CN-HA	wiktionary	enwiktionary	鄧州	6685975	87979467	enwiktionary/6685975.json	exact title: CN-HA city Dengzhou native name, its traditional spelling half 1 `鄧州` (Mandarin Chinese)	stored	
+CN-SX	wiktionary	enwiktionary	臨汾	4650100	87962999	enwiktionary/4650100.json	exact title: CN-SX city Linfen native name, its traditional spelling half 1 `臨汾` (Mandarin Chinese)	stored	
+CN-AH	wiktionary	enwiktionary	阜陽	4649720	87962499	enwiktionary/4649720.json	exact title: CN-AH city Fuyang native name, its traditional spelling half 1 `阜陽` (Mandarin Chinese)	stored	
+CN-AH	wiktionary	enwiktionary	蕪湖	4650120	96068676	enwiktionary/4650120.json	exact title: CN-AH city Wuhu native name, its traditional spelling half 1 `蕪湖` (Mandarin Chinese)	stored	
+US-NY	wiktionary	enwiktionary	New York	35375	96410402	enwiktionary/35375.json	exact title: US-NY city New York City native name, one word of it half 1 `New York` (English)	stored	
+IN-JK	wiktionary	enwiktionary	جۆم تہٕ کٔشیٖر	11440027	96382642	enwiktionary/11440027.json	exact title: IN-JK placeOri half 1 `جۆم تہٕ کٔشیٖر` (Kashmiri / Hindi / English)	stored	
+IN-ML	wiktionary	enwiktionary	Meghalaya	6056	93567553	enwiktionary/6056.json	exact title: IN-ML placeOri half 1 `Meghalaya` (Khasi / Garo / English)	stored	
+IN-MZ	wiktionary	enwiktionary	Mizoram	6054	92740374	enwiktionary/6054.json	exact title: IN-MZ placeOri half 1 `Mizoram` (Mizo / English)	stored	
+MNP.3_1	wiktionary	enwiktionary	Saipan	6165660	92156501	enwiktionary/6165660.json	exact title: MNP.3_1 placeOri half 1 `Saipan` (Chamorro / English)	stored	
+MU-SA	wiktionary	enwiktionary	Savanne	696615	92637720	enwiktionary/696615.json	exact title: MU-SA placeOri half 1 less the type word `District de`: `Savanne` (French / English)	stored	
+MU-MO	wiktionary	enwiktionary	Moka	1386577	92004308		exact title: MU-MO placeOri half 1 less the type word `District de`: `Moka` (French / English)	no-transcription	
+NIU	wiktionary	enwiktionary	Niuē	8159742	92749419	enwiktionary/8159742.json	exact title: NIU placeOri half 1 `Niuē` (Niuean / English)	stored	
+PCN	wiktionary	enwiktionary	Adamstown	4439653	96341521	enwiktionary/4439653.json	exact title: PCN capitalOri half 1 `Adamstown` (Pitkern / English)	stored	
+PK-JK	wiktionary	enwiktionary	آزاد کشمیر	9174473	95852075	enwiktionary/9174473.json	exact title: PK-JK placeOri half 1 `آزاد کشمیر` (Urdu)	stored	
+PNG	wiktionary	enwiktionary	Papua Niugini	37334	78747945		exact title: PNG placeOri half 1 `Papua Niugini` (Tok Pisin / Hiri Motu / English)	no-transcription	
+SHN	wiktionary	enwiktionary	Saint Helena, Ascension and Tristan da Cunha	10924305	92054011		exact title: SHN placeOri half 1 `Saint Helena, Ascension and Tristan da Cunha` (English)	no-transcription	
+SE-D	wiktionary	enwiktionary	Södermanlands län	11088219	85776403		exact title: SE-D placeOri half 1 `Södermanlands län` (Swedish)	no-transcription	
+TKL	wiktionary	enwiktionary	Tokelau	3112	96181753	enwiktionary/3112.json	exact title: TKL placeOri half 1 `Tokelau` (Tokelauan / English)	stored	
+UGA	wiktionary	enwiktionary	Kampala	310001	96438787	enwiktionary/310001.json	exact title: UGA capitalOri half 1 `Kampala` (Swahili / English)	stored	
+VIR	wiktionary	enwiktionary	United States Virgin Islands	568930	96181768		exact title: VIR placeOri half 1 `United States Virgin Islands` (English)	no-transcription	
+ID-KT	wiktionary	enwiktionary	Palangka Raya	9964915	90124080	enwiktionary/9964915.json	exact title: ID-KT capitalOri half 1 `Palangka Raya` (Indonesian)	stored	
+ZA-DC19	wiktionary	enwiktionary	Phuthaditjhaba	9311009	72650374		exact title: ZA-DC19 capitalOri half 1 `Phuthaditjhaba` (Sotho / Afrikaans)	no-transcription	
+ZA-DC26	wiktionary	enwiktionary	Ulundi	13565291	95440716		exact title: ZA-DC26 capitalOri half 1 `Ulundi` (Zulu / Afrikaans / English)	no-transcription	
+ZA-DC30	wiktionary	enwiktionary	Ermelo	6441518	87831627	enwiktionary/6441518.json	exact title: ZA-DC30 capitalOri half 1 `Ermelo` (English)	stored	
+ZA-DC31	wiktionary	enwiktionary	Middelburg	6441591	87832014	enwiktionary/6441591.json	exact title: ZA-DC31 capitalOri half 1 `Middelburg` (English)	stored	
+ZA-DC34	wiktionary	enwiktionary	Thohoyandou	9975240	77524023		exact title: ZA-DC34 capitalOri half 1 `Thohoyandou` (Northern Sotho / English)	no-transcription	
+ZA-DC43	wiktionary	enwiktionary	Ixopo	7687294	59728077		exact title: ZA-DC43 capitalOri half 1 `Ixopo` (Zulu / Afrikaans / English)	no-transcription	
+ZA-DC48	wiktionary	enwiktionary	Randfontein	10841801	84390350		exact title: ZA-DC48 capitalOri half 1 `Randfontein` (English)	no-transcription	
+ZA-DC6	wiktionary	enwiktionary	Springbok	158414	88151121		exact title: ZA-DC6 capitalOri half 1 `Springbok` (Afrikaans / English)	no-transcription	
+ZA-DC7	wiktionary	enwiktionary	De Aar	8176857	89313599		exact title: ZA-DC7 capitalOri half 1 `De Aar` (Afrikaans / English)	no-transcription	
+ZA-DC8	wiktionary	enwiktionary	Upington	8177736	63632650		exact title: ZA-DC8 capitalOri half 1 `Upington` (Afrikaans / English)	no-transcription	
+ZA-EKU	wiktionary	enwiktionary	Germiston	8177877	94539614		exact title: ZA-EKU capitalOri half 1 `Germiston` (English)	no-transcription	
+MU-SA	wiktionary	frwiktionary	Savanne	221180	30647234	frwiktionary/221180.json	exact title: MU-SA placeOri half 1 less the type word `District de`: `Savanne` (French / English)	stored	
+MU-MO	wiktionary	frwiktionary	Moka	2788701	33226021		exact title: MU-MO placeOri half 1 less the type word `District de`: `Moka` (French / English)	no-transcription	
+MU-PA	wiktionary	frwiktionary	Pamplemousses	4112356	34651552	frwiktionary/4112356.json	exact title: MU-PA placeOri half 1 less the type word `District de`: `Pamplemousses` (French / English)	stored	
+UGA	wiktionary	swwiktionary	Kampala	83655	254178		exact title: UGA capitalOri half 1 `Kampala` (Swahili / English)	no-transcription	
+EE-37	wiktionary	etwiktionary	Harju maakond	115813	941725		exact title: EE-37 placeOri half 1 `Harju maakond` (Estonian)	no-transcription	
+EE-45	wiktionary	etwiktionary	Ida-Viru maakond	115816	588579		exact title: EE-45 placeOri half 1 `Ida-Viru maakond` (Estonian)	no-transcription	
+EE-50	wiktionary	etwiktionary	Jõgeva maakond	115815	942674		exact title: EE-50 placeOri half 1 `Jõgeva maakond` (Estonian)	no-transcription	
+EE-71	wiktionary	etwiktionary	Rapla maakond	115812	945701		exact title: EE-71 placeOri half 1 `Rapla maakond` (Estonian)	no-transcription	
+LT-VL	wiktionary	ltwiktionary	Vilniaus apskritis	10592	427183		exact title: LT-VL placeOri half 1 `Vilniaus apskritis` (Lithuanian)	no-transcription	
+LT-AL	wiktionary	ltwiktionary	Alytaus apskritis	10583	424178		exact title: LT-AL placeOri half 1 `Alytaus apskritis` (Lithuanian)	no-transcription	
+LT-KU	wiktionary	ltwiktionary	Kauno apskritis	10584	431051		exact title: LT-KU placeOri half 1 `Kauno apskritis` (Lithuanian)	no-transcription	
+LT-KL	wiktionary	ltwiktionary	Klaipėdos apskritis	10585	433326		exact title: LT-KL placeOri half 1 `Klaipėdos apskritis` (Lithuanian)	no-transcription	
+LT-MR	wiktionary	ltwiktionary	Marijampolės apskritis	10586	436484		exact title: LT-MR placeOri half 1 `Marijampolės apskritis` (Lithuanian)	no-transcription	
+LT-PN	wiktionary	ltwiktionary	Panevėžio apskritis	10587	439464		exact title: LT-PN placeOri half 1 `Panevėžio apskritis` (Lithuanian)	no-transcription	
+LT-SA	wiktionary	ltwiktionary	Šiaulių apskritis	10588	174426		exact title: LT-SA placeOri half 1 `Šiaulių apskritis` (Lithuanian)	no-transcription	
+LT-TE	wiktionary	ltwiktionary	Telšių apskritis	10590	425404		exact title: LT-TE placeOri half 1 `Telšių apskritis` (Lithuanian)	no-transcription	
+LT-UT	wiktionary	ltwiktionary	Utenos apskritis	10591	426948		exact title: LT-UT placeOri half 1 `Utenos apskritis` (Lithuanian)	no-transcription	
+IN-JK	wiktionary	kswiktionary	جۆم تہٕ کٔشیٖر	9520	31827	kswiktionary/9520.json	exact title: IN-JK placeOri half 1 `جۆم تہٕ کٔشیٖر` (Kashmiri / Hindi / English)	stored	

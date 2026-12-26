@@ -1457,6 +1457,703 @@ CM-SW	CMR	Q607499	en	Southwest Region (Cameroon)	3028638	1388072945	en/3028638.j
 CM-SW	CMR	Q607499	fr	Région du Sud-Ouest (Cameroun)	674970	241793391	fr/674970.json	native:French=fr (row language)	cited
 CMR	CMR	Q1009	en	Cameroon	5447	1390189084	en/5447.json	english + native:English=en (row language)	cited
 CMR	CMR	Q1009	fr	Cameroun	717	242100083	fr/717.json	native:French=fr (row language)	
+CN-1301	CHN	Q58401	en	Shijiazhuang	412727	1391276981	en/412727.json	english	cited
+CN-1301	CHN	Q58401	zh	石家庄市	12729	96191925	zh/12729.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-1302	CHN	Q58422	en	Tangshan	478443	1376949799	en/478443.json	english	
+CN-1302	CHN	Q58422	zh	唐山市	12719	96077771	zh/12719.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1303	CHN	Q58560	en	Qinhuangdao	164256	1391163486	en/164256.json	english	
+CN-1303	CHN	Q58560	zh	秦皇岛市	12721	96077773	zh/12721.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1304	CHN	Q58570	en	Handan	1375980	1391162764	en/1375980.json	english	
+CN-1304	CHN	Q58570	zh	邯郸市	4616	96077778	zh/4616.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1305	CHN	Q58576	en	Xingtai	2638286	1385221269	en/2638286.json	english	
+CN-1305	CHN	Q58576	zh	邢台市	12727	96077779	zh/12727.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1306	CHN	Q58584	en	Baoding	576409	1389444329	en/576409.json	english	
+CN-1306	CHN	Q58584	zh	保定市	12726	96077782	zh/12726.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1307	CHN	Q58650	en	Zhangjiakou	970556	1379954874	en/970556.json	english	
+CN-1307	CHN	Q58650	zh	张家口市	12722	96077784	zh/12722.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1308	CHN	Q58675	en	Chengde	882148	1392749281	en/882148.json	english	
+CN-1308	CHN	Q58675	zh	承德市	34493	96077786	zh/34493.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1309	CHN	Q58695	en	Cangzhou	1549953	1383734337	en/1549953.json	english	
+CN-1309	CHN	Q58695	zh	沧州市	12724	96196611	zh/12724.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1310	CHN	Q58710	en	Langfang	1728129	1391163119	en/1728129.json	english	
+CN-1310	CHN	Q58710	zh	廊坊市	12725	96077792	zh/12725.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1311	CHN	Q58724	en	Hengshui	1720081	1378134351	en/1720081.json	english	
+CN-1311	CHN	Q58724	zh	衡水市	12728	96077798	zh/12728.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1401	CHN	Q72778	en	Taiyuan	401079	1392063078	en/401079.json	english	cited
+CN-1401	CHN	Q72778	zh	太原市	13063	96077870	zh/13063.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-1402	CHN	Q72877	en	Datong	489847	1384515727	en/489847.json	english	
+CN-1402	CHN	Q72877	zh	大同市	99210	96126889	zh/99210.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1403	CHN	Q72907	en	Yangquan	4243110	1388417049	en/4243110.json	english	
+CN-1403	CHN	Q72907	zh	阳泉市	44668	96077876	zh/44668.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1404	CHN	Q72945	en	Changzhi	1789817	1391164205	en/1789817.json	english	
+CN-1404	CHN	Q72945	zh	长治市	44674	96077881	zh/44674.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1405	CHN	Q72990	en	Jincheng	1894887	1392691413	en/1894887.json	english	
+CN-1405	CHN	Q72990	zh	晋城市	44677	96077887	zh/44677.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1406	CHN	Q73020	en	Shuozhou	3818995	1374933530	en/3818995.json	english	
+CN-1406	CHN	Q73020	zh	朔州市	44685	96077890	zh/44685.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1407	CHN	Q73045	en	Jinzhong	1895091	1377395247	en/1895091.json	english	
+CN-1407	CHN	Q73045	zh	晋中市	18565	96077894	zh/18565.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1408	CHN	Q73073	en	Yuncheng	2219143	1384008851	en/2219143.json	english	
+CN-1408	CHN	Q73073	zh	运城市	33680	96077899	zh/33680.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1409	CHN	Q73119	en	Xinzhou	7130981	1391163942	en/7130981.json	english	
+CN-1409	CHN	Q73119	zh	忻州市	44683	96128930	zh/44683.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1410	CHN	Q73156	en	Linfen	1797559	1389306268	en/1797559.json	english	
+CN-1410	CHN	Q73156	zh	临汾市	14178	96077909	zh/14178.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1411	CHN	Q73186	en	Lüliang	4064504	1389922909	en/4064504.json	english	
+CN-1411	CHN	Q73186	zh	吕梁市	44681	96077914	zh/44681.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1501	CHN	Q535534	en	Hohhot	261864	1391164276	en/261864.json	english	cited
+CN-1501	CHN	Q535534	mn	Хөх хот	3428	854301	mn/3428.json	native:Mongolian=mn (parent row language)	
+CN-1501	CHN	Q535534	zh	呼和浩特市	2235	96078105	zh/2235.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-1502	CHN	Q569907	en	Baotou	1149172	1391164190	en/1149172.json	english	
+CN-1502	CHN	Q569907	mn	Бугат хот	12361	804020	mn/12361.json	native:Mongolian=mn (parent row language)	
+CN-1502	CHN	Q569907	zh	包头市	2421	96078110	zh/2421.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1503	CHN	Q570768	en	Wuhai	1646963	1381851820	en/1646963.json	english	
+CN-1503	CHN	Q570768	mn	Үхай	16992	800247	mn/16992.json	native:Mongolian=mn (parent row language)	
+CN-1503	CHN	Q570768	zh	乌海市	44688	96078115	zh/44688.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1504	CHN	Q570829	en	Chifeng	1674149	1391164218	en/1674149.json	english	
+CN-1504	CHN	Q570829	mn	Улаанхад	12379	852433	mn/12379.json	native:Mongolian=mn (parent row language)	
+CN-1504	CHN	Q570829	zh	赤峰市	42828	96078117	zh/42828.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1505	CHN	Q570884	en	Tongliao	2060227	1391163779	en/2060227.json	english	
+CN-1505	CHN	Q570884	mn	Тонляо хот	16990	852363	mn/16990.json	native:Mongolian=mn (parent row language)	
+CN-1505	CHN	Q570884	zh	通辽市	44690	96078122	zh/44690.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1506	CHN	Q570937	en	Ordos City	2249698	1391163386	en/2249698.json	english	
+CN-1506	CHN	Q570937	mn	Ордос хот	12355	872972	mn/12355.json	native:Mongolian=mn (parent row language)	
+CN-1506	CHN	Q570937	zh	鄂尔多斯市	44692	96078124	zh/44692.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1507	CHN	Q571033	en	Hulunbuir	1763076	1391164280	en/1763076.json	english	
+CN-1507	CHN	Q571033	mn	Хөлөнбуйр	12380	873791	mn/12380.json	native:Mongolian=mn (parent row language)	
+CN-1507	CHN	Q571033	zh	呼伦贝尔市	44694	96078127	zh/44694.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1508	CHN	Q571126	en	Bayannur	9734651	1378243099	en/9734651.json	english	
+CN-1508	CHN	Q571126	mn	Баяннуур хот	12360	852009	mn/12360.json	native:Mongolian=mn (parent row language)	
+CN-1508	CHN	Q571126	zh	巴彦淖尔市	44699	96078147	zh/44699.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1509	CHN	Q571219	en	Ulanqab	1794057	1386245650	en/1794057.json	english	
+CN-1509	CHN	Q571219	mn	Улаанцав	12373	872047	mn/12373.json	native:Mongolian=mn (parent row language)	
+CN-1509	CHN	Q571219	zh	乌兰察布市	44697	96078141	zh/44697.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1522	CHN	Q1619433	en	Hinggan League	1794242	1384003839	en/1794242.json	english	
+CN-1522	CHN	Q1619433	mn	Хянган аймаг	12372	762760	mn/12372.json	native:Mongolian=mn (parent row language)	
+CN-1522	CHN	Q1619433	zh	兴安盟	44700	96078154	zh/44700.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1525	CHN	Q573124	en	Xilingol League	6759141	1388609337	en/6759141.json	english	
+CN-1525	CHN	Q573124	mn	Шилийн Гол аймаг	12362	873800	mn/12362.json	native:Mongolian=mn (parent row language)	
+CN-1525	CHN	Q573124	zh	锡林郭勒盟	44703	96078158	zh/44703.json	native:Mandarin Chinese=zh (parent row language)	
+CN-1529	CHN	Q449963	en	Alxa League	11150414	1389817133	en/11150414.json	english	
+CN-1529	CHN	Q449963	mn	Алшаа аймаг	8689	871896	mn/8689.json	native:Mongolian=mn (parent row language)	
+CN-1529	CHN	Q449963	zh	阿拉善盟	44809	96078163	zh/44809.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2101	CHN	Q11720	en	Shenyang	180264	1392641260	en/180264.json	english	cited
+CN-2101	CHN	Q11720	zh	沈阳市	6948	96183849	zh/6948.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-2102	CHN	Q74881	en	Dalian	250109	1392658335	en/250109.json	english	
+CN-2102	CHN	Q74881	zh	大连市	3493	96197211	zh/3493.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2103	CHN	Q74957	en	Anshan	175782	1391162328	en/175782.json	english	
+CN-2103	CHN	Q74957	zh	鞍山市	12711	96077216	zh/12711.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2104	CHN	Q75026	en	Fushun	1516358	1390630957	en/1516358.json	english	
+CN-2104	CHN	Q75026	zh	抚顺市	501	96077220	zh/501.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2105	CHN	Q75091	en	Benxi	1257619	1390627328	en/1257619.json	english	
+CN-2105	CHN	Q75091	zh	本溪市	44930	96077226	zh/44930.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2106	CHN	Q75110	en	Dandong	614115	1390666538	en/614115.json	english	
+CN-2106	CHN	Q75110	zh	丹东市	42254	96077238	zh/42254.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2107	CHN	Q28996	en	Jinzhou	296777	1392538318	en/296777.json	english	
+CN-2107	CHN	Q28996	zh	锦州市	12714	96077244	zh/12714.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2108	CHN	Q75150	en	Yingkou	1331885	1391071209	en/1331885.json	english	
+CN-2108	CHN	Q75150	zh	营口市	44932	96077267	zh/44932.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2109	CHN	Q34750	en	Fuxin	1508183	1390027831	en/1508183.json	english	
+CN-2109	CHN	Q34750	zh	阜新市	12718	96077278	zh/12718.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2110	CHN	Q75203	en	Liaoyang	919756	1390629071	en/919756.json	english	
+CN-2110	CHN	Q75203	zh	辽阳市	12717	96077292	zh/12717.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2111	CHN	Q75230	en	Panjin	2017989	1391163399	en/2017989.json	english	
+CN-2111	CHN	Q75230	zh	盘锦市	23120	96077282	zh/23120.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2112	CHN	Q75268	en	Tieling	1977523	1377124039	en/1977523.json	english	
+CN-2112	CHN	Q75268	zh	铁岭市	12712	96077298	zh/12712.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2113	CHN	Q75336	en	Chaoyang, Liaoning	2019511	1389191007	en/2019511.json	english	
+CN-2113	CHN	Q75336	zh	朝阳市	44931	96077301	zh/44931.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2114	CHN	Q75379	en	Huludao	2417785	1380554982	en/2417785.json	english	
+CN-2114	CHN	Q75379	zh	葫芦岛市	12713	96077314	zh/12713.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2201	CHN	Q92161	en	Changchun	250126	1391162389	en/250126.json	english	cited
+CN-2201	CHN	Q92161	zh	长春市	1322	96078173	zh/1322.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-2202	CHN	Q92277	en	Jilin City	894692	1391162957	en/894692.json	english	
+CN-2202	CHN	Q92277	zh	吉林市	12694	96078176	zh/12694.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2203	CHN	Q92297	en	Siping, Jilin	2107083	1374934346	en/2107083.json	english	
+CN-2203	CHN	Q92297	zh	四平市	12695	96078178	zh/12695.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2204	CHN	Q92311	en	Liaoyuan	2103146	1377867673	en/2103146.json	english	
+CN-2204	CHN	Q92311	zh	辽源市	44938	96078180	zh/44938.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2205	CHN	Q92324	en	Tonghua	7314963	1376747137	en/7314963.json	english	
+CN-2205	CHN	Q92324	zh	通化市	12700	96078182	zh/12700.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2206	CHN	Q92348	en	Baishan	2019333	1388136810	en/2019333.json	english	
+CN-2206	CHN	Q92348	zh	白山市 (吉林省)	12697	96078185	zh/12697.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2207	CHN	Q92364	en	Songyuan	15113522	1376880414	en/15113522.json	english	
+CN-2207	CHN	Q92364	zh	松原市 (吉林省)	7596	96160120	zh/7596.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2208	CHN	Q92381	en	Baicheng	2102426	1373583609	en/2102426.json	english	
+CN-2208	CHN	Q92381	zh	白城市	44941	96078190	zh/44941.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2224	CHN	Q714984	en	Yanbian Korean Autonomous Prefecture	244642	1390623177	en/244642.json	english	
+CN-2224	CHN	Q714984	zh	延边朝鲜族自治州	44942	96078192	zh/44942.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2301	CHN	Q42956	en	Harbin	143373	1392648520	en/143373.json	english	cited
+CN-2301	CHN	Q42956	zh	哈尔滨市	3515	96157723	zh/3515.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-2302	CHN	Q205922	en	Qiqihar	763232	1384516190	en/763232.json	english	
+CN-2302	CHN	Q205922	zh	齐齐哈尔市	8240	96078225	zh/8240.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2303	CHN	Q28979	en	Jixi	2123225	1382629072	en/2123225.json	english	
+CN-2303	CHN	Q28979	zh	鸡西市	12686	96078233	zh/12686.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2304	CHN	Q349982	en	Hegang	1834138	1389449012	en/1834138.json	english	
+CN-2304	CHN	Q349982	zh	鹤岗市	12687	96078243	zh/12687.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2305	CHN	Q349973	en	Shuangyashan	691019	1378462403	en/691019.json	english	
+CN-2305	CHN	Q349973	zh	双鸭山市	45340	96078245	zh/45340.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2306	CHN	Q304848	en	Daqing	638354	1379703851	en/638354.json	english	
+CN-2306	CHN	Q304848	zh	大庆市	12688	96078248	zh/12688.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2307	CHN	Q349976	en	Yichun, Heilongjiang	2119471	1389685826	en/2119471.json	english	
+CN-2307	CHN	Q349976	zh	伊春市	45342	96078251	zh/45342.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2308	CHN	Q29003	en	Jiamusi	657013	1373644855	en/657013.json	english	
+CN-2308	CHN	Q29003	zh	佳木斯市	45338	96078255	zh/45338.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2309	CHN	Q349979	en	Qitaihe	2129837	1373645812	en/2129837.json	english	
+CN-2309	CHN	Q349979	zh	七台河市	45341	96078258	zh/45341.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2310	CHN	Q217646	en	Mudanjiang	2014301	1384148847	en/2014301.json	english	
+CN-2310	CHN	Q217646	zh	牡丹江市	45339	96078261	zh/45339.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2311	CHN	Q349983	en	Heihe	1325896	1391684371	en/1325896.json	english	
+CN-2311	CHN	Q349983	zh	黑河市	45344	96078263	zh/45344.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2312	CHN	Q349985	en	Suihua	2127526	1383996099	en/2127526.json	english	
+CN-2312	CHN	Q349985	zh	绥化市	45345	96078265	zh/45345.json	native:Mandarin Chinese=zh (parent row language)	
+CN-2327	CHN	Q984457	en	Daxing'anling Prefecture	11045550	1375756802	en/11045550.json	english	
+CN-2327	CHN	Q984457	zh	大兴安岭地区	45346	96078268	zh/45346.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3201	CHN	Q16666	en	Nanjing	21791	1392938907	en/21791.json	english	cited
+CN-3201	CHN	Q16666	zh	南京市	2980	96108414	zh/2980.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-3202	CHN	Q42651	en	Wuxi	427264	1391880242	en/427264.json	english	
+CN-3202	CHN	Q42651	zh	无锡市	10832	96187494	zh/10832.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3203	CHN	Q57719	en	Xuzhou	930120	1392598211	en/930120.json	english	
+CN-3203	CHN	Q57719	zh	徐州市	18411	96076165	zh/18411.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3204	CHN	Q57970	en	Changzhou	1818912	1391880203	en/1818912.json	english	
+CN-3204	CHN	Q57970	zh	常州市	17407	96076147	zh/17407.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3205	CHN	Q42622	en	Suzhou	292011	1392803882	en/292011.json	english	
+CN-3205	CHN	Q42622	zh	苏州市	1168	96076105	zh/1168.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3206	CHN	Q57947	en	Nantong	1108103	1391880327	en/1108103.json	english	
+CN-3206	CHN	Q57947	zh	南通市	12565	96076177	zh/12565.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3207	CHN	Q57756	en	Lianyungang	915469	1392602451	en/915469.json	english	
+CN-3207	CHN	Q57756	zh	连云港市	37596	96076186	zh/37596.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3208	CHN	Q57818	en	Huai'an	427390	1391162845	en/427390.json	english	
+CN-3208	CHN	Q57818	zh	淮安市	45356	96076193	zh/45356.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3209	CHN	Q57866	en	Yancheng	796451	1392888247	en/796451.json	english	
+CN-3209	CHN	Q57866	zh	盐城市	19316	96076196	zh/19316.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3210	CHN	Q57906	en	Yangzhou	959398	1392441912	en/959398.json	english	
+CN-3210	CHN	Q57906	zh	扬州市	17588	96076214	zh/17588.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3211	CHN	Q57958	en	Zhenjiang	432572	1391164095	en/432572.json	english	
+CN-3211	CHN	Q57958	zh	镇江市	25360	96076232	zh/25360.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3212	CHN	Q57931	en	Taizhou, Jiangsu	2576699	1391879965	en/2576699.json	english	
+CN-3212	CHN	Q57931	zh	泰州市	45352	96076255	zh/45352.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3213	CHN	Q57787	en	Suqian	2659164	1391163721	en/2659164.json	english	
+CN-3213	CHN	Q57787	zh	宿迁市	45353	96076264	zh/45353.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3301	CHN	Q4970	en	Hangzhou	158185	1392441308	en/158185.json	english	cited
+CN-3301	CHN	Q4970	zh	杭州市	4651	96078596	zh/4651.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-3302	CHN	Q42780	en	Ningbo	250022	1392892549	en/250022.json	english	
+CN-3302	CHN	Q42780	zh	宁波市	10997	96202157	zh/10997.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3303	CHN	Q42635	en	Wenzhou	481447	1392064672	en/481447.json	english	
+CN-3303	CHN	Q42635	zh	温州市	10244	96077156	zh/10244.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3304	CHN	Q58178	en	Jiaxing	393275	1392500345	en/393275.json	english	
+CN-3304	CHN	Q58178	zh	嘉兴市	25172	96076298	zh/25172.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3305	CHN	Q42664	en	Huzhou	1808775	1391164291	en/1808775.json	english	
+CN-3305	CHN	Q42664	zh	湖州市	12533	96076308	zh/12533.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3306	CHN	Q42666	en	Shaoxing	301263	1391163609	en/301263.json	english	
+CN-3306	CHN	Q42666	zh	绍兴市	6652	96172312	zh/6652.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3307	CHN	Q58210	en	Jinhua	2853114	1391296665	en/2853114.json	english	
+CN-3307	CHN	Q58210	zh	金华市	301104	96076327	zh/301104.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3308	CHN	Q58235	en	Quzhou	945497	1391295939	en/945497.json	english	
+CN-3308	CHN	Q58235	zh	衢州市	15445	96076331	zh/15445.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3309	CHN	Q58324	en	Zhoushan	328768	1391296779	en/328768.json	english	
+CN-3309	CHN	Q58324	zh	舟山市	44552	96076341	zh/44552.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3310	CHN	Q58273	en	Taizhou, Zhejiang	1834307	1391466137	en/1834307.json	english	
+CN-3310	CHN	Q58273	zh	台州市	45443	96076349	zh/45443.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3311	CHN	Q58294	en	Lishui	747878	1391298916	en/747878.json	english	
+CN-3311	CHN	Q58294	zh	丽水市	15601	96076382	zh/15601.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3401	CHN	Q185684	en	Hefei	144777	1392944020	en/144777.json	english	cited
+CN-3401	CHN	Q185684	zh	合肥市	657	96076388	zh/657.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-3402	CHN	Q359990	en	Wuhu	2251614	1392691339	en/2251614.json	english	
+CN-3402	CHN	Q359990	zh	芜湖市	884929	96076399	zh/884929.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3403	CHN	Q360069	en	Bengbu	885790	1391162355	en/885790.json	english	
+CN-3403	CHN	Q360069	zh	蚌埠市	8498	96076426	zh/8498.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3404	CHN	Q360178	en	Huainan	2099531	1392692271	en/2099531.json	english	
+CN-3404	CHN	Q360178	zh	淮南市	42829	96076443	zh/42829.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3405	CHN	Q360235	en	Ma'anshan	556829	1392691499	en/556829.json	english	
+CN-3405	CHN	Q360235	zh	马鞍山市	46158	96076452	zh/46158.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3406	CHN	Q360268	en	Huaibei	2095927	1391162847	en/2095927.json	english	
+CN-3406	CHN	Q360268	zh	淮北市	46160	96076461	zh/46160.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3407	CHN	Q360326	en	Tongling	235908	1392690939	en/235908.json	english	
+CN-3407	CHN	Q360326	zh	铜陵市	46159	96076478	zh/46159.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3408	CHN	Q360374	en	Anqing	1976898	1392691831	en/1976898.json	english	
+CN-3408	CHN	Q360374	zh	安庆市	11208	96123423	zh/11208.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3410	CHN	Q180470	en	Huangshan City	2311387	1392090325	en/2311387.json	english	
+CN-3410	CHN	Q180470	zh	黄山市	9952	96158071	zh/9952.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3411	CHN	Q114045	en	Chuzhou	1982739	1392691993	en/1982739.json	english	
+CN-3411	CHN	Q114045	zh	滁州市	12771	96076515	zh/12771.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3412	CHN	Q360584	en	Fuyang	1839111	1391162654	en/1839111.json	english	
+CN-3412	CHN	Q360584	zh	阜阳市	26078	96076526	zh/26078.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3413	CHN	Q360643	en	Suzhou, Anhui	2896168	1391163734	en/2896168.json	english	
+CN-3413	CHN	Q360643	zh	宿州市	46162	96076543	zh/46162.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3415	CHN	Q360702	en	Lu'an	2896352	1392692065	en/2896352.json	english	
+CN-3415	CHN	Q360702	zh	六安市	40492	96076570	zh/40492.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3416	CHN	Q360769	en	Bozhou	321001	1384515650	en/321001.json	english	
+CN-3416	CHN	Q360769	zh	亳州市	192	96076577	zh/192.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3417	CHN	Q360870	en	Chizhou	2896235	1392690211	en/2896235.json	english	
+CN-3417	CHN	Q360870	zh	池州市	46163	96168706	zh/46163.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3418	CHN	Q360942	en	Xuancheng	1841320	1392690365	en/1841320.json	english	
+CN-3418	CHN	Q360942	zh	宣城市	16476	96076665	zh/16476.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3501	CHN	Q68481	en	Fuzhou	241002	1392144076	en/241002.json	english	cited
+CN-3501	CHN	Q68481	zh	福州市	8299	96145100	zh/8299.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-3502	CHN	Q68744	en	Xiamen	143881	1391467447	en/143881.json	english	
+CN-3502	CHN	Q68744	zh	厦门市	12160	96128402	zh/12160.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3503	CHN	Q68579	en	Putian	1848403	1391880986	en/1848403.json	english	
+CN-3503	CHN	Q68579	zh	莆田市	46322	96202153	zh/46322.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3504	CHN	Q68614	en	Sanming	2100151	1391163574	en/2100151.json	english	
+CN-3504	CHN	Q68614	zh	三明市	46323	96076685	zh/46323.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3505	CHN	Q68695	en	Quanzhou	503737	1391417615	en/503737.json	english	
+CN-3505	CHN	Q68695	zh	泉州市	16623	96149211	zh/16623.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3506	CHN	Q68814	en	Zhangzhou	869215	1391164058	en/869215.json	english	
+CN-3506	CHN	Q68814	zh	漳州市	19936	96076699	zh/19936.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3507	CHN	Q68534	en	Nanping	2100327	1380213022	en/2100327.json	english	
+CN-3507	CHN	Q68534	zh	南平市	46331	96076710	zh/46331.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3508	CHN	Q68862	en	Longyan	1204998	1391672072	en/1204998.json	english	
+CN-3508	CHN	Q68862	zh	龙岩市	46335	96076719	zh/46335.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3509	CHN	Q68919	en	Ningde	2013618	1391467515	en/2013618.json	english	
+CN-3509	CHN	Q68919	zh	宁德市	46336	96076728	zh/46336.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3601	CHN	Q171943	en	Nanchang	386882	1391878192	en/386882.json	english	cited
+CN-3601	CHN	Q171943	zh	南昌市	13048	96202374	zh/13048.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-3602	CHN	Q34405	en	Jingdezhen	253276	1392394896	en/253276.json	english	
+CN-3602	CHN	Q34405	zh	景德镇市	46472	96076758	zh/46472.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3603	CHN	Q362865	en	Pingxiang	2955410	1392394219	en/2955410.json	english	
+CN-3603	CHN	Q362865	zh	萍乡市	46473	96076828	zh/46473.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3604	CHN	Q216077	en	Jiujiang	736321	1392395762	en/736321.json	english	
+CN-3604	CHN	Q216077	zh	九江市	24982	96076838	zh/24982.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3605	CHN	Q362959	en	Xinyu	4006193	1392396776	en/4006193.json	english	
+CN-3605	CHN	Q362959	zh	新余市	46474	96076850	zh/46474.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3606	CHN	Q363076	en	Yingtan	228372	1391663592	en/228372.json	english	
+CN-3606	CHN	Q363076	zh	鹰潭市	46475	96076859	zh/46475.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3607	CHN	Q363166	en	Ganzhou	937324	1392395357	en/937324.json	english	
+CN-3607	CHN	Q363166	zh	赣州市	36809	96076866	zh/36809.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3608	CHN	Q363262	en	Ji'an	2099816	1392394026	en/2099816.json	english	
+CN-3608	CHN	Q363262	zh	吉安市	46484	96076872	zh/46484.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3609	CHN	Q363326	en	Yichun, Jiangxi	2098199	1377809090	en/2098199.json	english	
+CN-3609	CHN	Q363326	zh	宜春市	46483	96076882	zh/46483.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3610	CHN	Q363391	en	Fuzhou, Jiangxi	2058882	1390681279	en/2058882.json	english	
+CN-3610	CHN	Q363391	zh	抚州市	46485	96076893	zh/46485.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3611	CHN	Q363479	en	Shangrao	1300525	1391546149	en/1300525.json	english	
+CN-3611	CHN	Q363479	zh	上饶市	31052	96076897	zh/31052.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3701	CHN	Q170247	en	Jinan	250092	1392661101	en/250092.json	english	cited
+CN-3701	CHN	Q170247	zh	济南市	1146	96077811	zh/1146.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-3702	CHN	Q170322	en	Qingdao	250171	1392657791	en/250171.json	english	
+CN-3702	CHN	Q170322	zh	青岛市	3254	96077818	zh/3254.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3703	CHN	Q198370	en	Zibo	1619787	1391164157	en/1619787.json	english	
+CN-3703	CHN	Q198370	zh	淄博市	15428	96077822	zh/15428.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3704	CHN	Q147187	en	Zaozhuang	1619854	1389755147	en/1619854.json	english	
+CN-3704	CHN	Q147187	zh	枣庄市	9845	96077824	zh/9845.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3705	CHN	Q372414	en	Dongying	638366	1391162583	en/638366.json	english	
+CN-3705	CHN	Q372414	zh	东营市	4166	96077826	zh/4166.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3706	CHN	Q210493	en	Yantai	261441	1392661378	en/261441.json	english	
+CN-3706	CHN	Q210493	zh	烟台市	3109	96077831	zh/3109.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3707	CHN	Q217698	en	Weifang	613594	1391163800	en/613594.json	english	
+CN-3707	CHN	Q217698	zh	潍坊市	4022	96077837	zh/4022.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3708	CHN	Q372791	en	Jining	1944463	1391163054	en/1944463.json	english	
+CN-3708	CHN	Q372791	zh	济宁市	10793	96077840	zh/10793.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3709	CHN	Q217681	en	Tai'an	1699444	1391163738	en/1699444.json	english	
+CN-3709	CHN	Q217681	zh	泰安市	10792	96077842	zh/10792.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3710	CHN	Q373023	en	Weihai	1241716	1391164389	en/1241716.json	english	
+CN-3710	CHN	Q373023	zh	威海市	3230	96077844	zh/3230.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3711	CHN	Q373101	en	Rizhao	2887316	1391163541	en/2887316.json	english	
+CN-3711	CHN	Q373101	zh	日照市	37325	96077846	zh/37325.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3713	CHN	Q373346	en	Linyi	1971233	1392611137	en/1971233.json	english	
+CN-3713	CHN	Q373346	zh	临沂市	36525	96077849	zh/36525.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3714	CHN	Q162880	en	Dezhou	1193047	1392863126	en/1193047.json	english	
+CN-3714	CHN	Q162880	zh	德州市	12749	96077852	zh/12749.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3715	CHN	Q373564	en	Liaocheng	2882076	1384516066	en/2882076.json	english	
+CN-3715	CHN	Q373564	zh	聊城市	51957	96077853	zh/51957.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3716	CHN	Q373687	en	Binzhou	2887468	1386588385	en/2887468.json	english	
+CN-3716	CHN	Q373687	zh	滨州市	51954	96077855	zh/51954.json	native:Mandarin Chinese=zh (parent row language)	
+CN-3717	CHN	Q332753	en	Heze	1829330	1389449118	en/1829330.json	english	
+CN-3717	CHN	Q332753	zh	菏泽市	24823	96077861	zh/24823.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4101	CHN	Q30340	en	Zhengzhou	288264	1392662570	en/288264.json	english	cited
+CN-4101	CHN	Q30340	zh	郑州市	8352	96077632	zh/8352.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-4102	CHN	Q208471	en	Kaifeng	244481	1390390559	en/244481.json	english	
+CN-4102	CHN	Q208471	zh	开封市	12730	96077642	zh/12730.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4103	CHN	Q187136	en	Luoyang	166420	1391164335	en/166420.json	english	
+CN-4103	CHN	Q187136	zh	洛阳市	4447	96164184	zh/4447.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4104	CHN	Q404116	en	Pingdingshan	1890145	1391164364	en/1890145.json	english	
+CN-4104	CHN	Q404116	zh	平顶山市	12740	96077654	zh/12740.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4105	CHN	Q324293	en	Anyang	478502	1389750258	en/478502.json	english	
+CN-4105	CHN	Q324293	zh	安阳市	12732	96077674	zh/12732.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4106	CHN	Q404301	en	Hebi	2114567	1388275072	en/2114567.json	english	
+CN-4106	CHN	Q404301	zh	鹤壁市	12745	96077679	zh/12745.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4107	CHN	Q404362	en	Xinxiang	682999	1391164427	en/682999.json	english	
+CN-4107	CHN	Q404362	zh	新乡市	12733	96176345	zh/12733.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4108	CHN	Q404429	en	Jiaozuo	2114239	1391297588	en/2114239.json	english	
+CN-4108	CHN	Q404429	zh	焦作市	12741	96077694	zh/12741.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4109	CHN	Q404484	en	Puyang	2638448	1391163450	en/2638448.json	english	
+CN-4109	CHN	Q404484	zh	濮阳市	95470	96077704	zh/95470.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4110	CHN	Q404529	en	Xuchang	994821	1391325193	en/994821.json	english	
+CN-4110	CHN	Q404529	zh	许昌市	12734	96077716	zh/12734.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4111	CHN	Q404599	en	Luohe	1821328	1391164328	en/1821328.json	english	
+CN-4111	CHN	Q404599	zh	漯河市	12736	96157861	zh/12736.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4112	CHN	Q404636	en	Sanmenxia	2114035	1391945855	en/2114035.json	english	
+CN-4112	CHN	Q404636	zh	三门峡市	12739	96077731	zh/12739.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4113	CHN	Q404763	en	Nanyang, Henan	464885	1391163352	en/464885.json	english	
+CN-4113	CHN	Q404763	zh	南阳市	6893	96077733	zh/6893.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4114	CHN	Q404817	en	Shangqiu	2135222	1392442806	en/2135222.json	english	
+CN-4114	CHN	Q404817	zh	商丘市	12731	96077737	zh/12731.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4115	CHN	Q404873	en	Xinyang	2847477	1391163935	en/2847477.json	english	
+CN-4115	CHN	Q404873	zh	信阳市	12738	96077745	zh/12738.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4116	CHN	Q198061	en	Zhoukou	2844987	1377868585	en/2844987.json	english	
+CN-4116	CHN	Q198061	zh	周口市	12744	96077750	zh/12744.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4117	CHN	Q198240	en	Zhumadian	465945	1391164144	en/465945.json	english	
+CN-4117	CHN	Q198240	zh	驻马店市	12737	96077754	zh/12737.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4201	CHN	Q11746	en	Wuhan	82138	1392495421	en/82138.json	english	cited
+CN-4201	CHN	Q11746	zh	武汉市	7290	96114308	zh/7290.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-4202	CHN	Q71204	en	Huangshi	4310311	1374434172	en/4310311.json	english	
+CN-4202	CHN	Q71204	zh	黄石市	52958	96077578	zh/52958.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4203	CHN	Q71227	en	Shiyan	2099624	1391163695	en/2099624.json	english	
+CN-4203	CHN	Q71227	zh	十堰市	53627	96077583	zh/53627.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4205	CHN	Q71266	en	Yichang	1208851	1391164002	en/1208851.json	english	
+CN-4205	CHN	Q71266	zh	宜昌市	59102	96077565	zh/59102.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4206	CHN	Q71284	en	Xiangyang	2926292	1386064760	en/2926292.json	english	
+CN-4206	CHN	Q71284	zh	襄阳市	10735	96165076	zh/10735.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4207	CHN	Q71305	en	Ezhou	4308457	1392993674	en/4308457.json	english	
+CN-4207	CHN	Q71305	zh	鄂州市	95425	96077576	zh/95425.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4208	CHN	Q71323	en	Jingmen	1874012	1391163042	en/1874012.json	english	
+CN-4208	CHN	Q71323	zh	荆门市	41916	96077588	zh/41916.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4209	CHN	Q71339	en	Xiaogan	1884823	1391879809	en/1884823.json	english	
+CN-4209	CHN	Q71339	zh	孝感市	44643	96077600	zh/44643.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4210	CHN	Q71247	en	Jingzhou	887453	1384515995	en/887453.json	english	
+CN-4210	CHN	Q71247	zh	荆州市	2797	96077593	zh/2797.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4211	CHN	Q71355	en	Huanggang	4088485	1392992603	en/4088485.json	english	
+CN-4211	CHN	Q71355	zh	黄冈市	18935	96077612	zh/18935.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4212	CHN	Q71373	en	Xianning	4322454	1392992515	en/4322454.json	english	
+CN-4212	CHN	Q71373	zh	咸宁市	95426	96077615	zh/95426.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4213	CHN	Q71401	en	Suizhou	2932678	1384516288	en/2932678.json	english	
+CN-4213	CHN	Q71401	zh	随州市	95427	96077608	zh/95427.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4228	CHN	Q71415	en	Enshi Tujia and Miao Autonomous Prefecture	3473368	1389028918	en/3473368.json	english	
+CN-4228	CHN	Q71415	zh	恩施土家族苗族自治州	95428	96077619	zh/95428.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4301	CHN	Q174091	en	Changsha	203299	1392662812	en/203299.json	english	cited
+CN-4301	CHN	Q174091	zh	长沙市	4664	96077439	zh/4664.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-4302	CHN	Q198266	en	Zhuzhou	1619797	1392237733	en/1619797.json	english	
+CN-4302	CHN	Q198266	zh	株洲市	44570	96077448	zh/44570.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4303	CHN	Q215755	en	Xiangtan	30872851	1392237784	en/30872851.json	english	
+CN-4303	CHN	Q215755	zh	湘潭市	15916	96077461	zh/15916.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4304	CHN	Q144663	en	Hengyang	1260021	1392693891	en/1260021.json	english	
+CN-4304	CHN	Q144663	zh	衡阳市	15807	96077471	zh/15807.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4305	CHN	Q194531	en	Shaoyang	2135133	1376408357	en/2135133.json	english	
+CN-4305	CHN	Q194531	zh	邵阳市	300694	96077480	zh/300694.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4306	CHN	Q151958	en	Yueyang	610216	1391164031	en/610216.json	english	
+CN-4306	CHN	Q151958	zh	岳阳市	7233	96077485	zh/7233.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4307	CHN	Q416544	en	Changde	3236506	1391162395	en/3236506.json	english	
+CN-4307	CHN	Q416544	zh	常德市	5327	96077495	zh/5327.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4308	CHN	Q197379	en	Zhangjiajie	3235771	1378504955	en/3235771.json	english	
+CN-4308	CHN	Q197379	zh	张家界市	12790	96077501	zh/12790.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4309	CHN	Q416669	en	Yiyang	464876	1378476569	en/464876.json	english	
+CN-4309	CHN	Q416669	zh	益阳市	8228	96077504	zh/8228.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4310	CHN	Q416748	en	Chenzhou	3236521	1391465107	en/3236521.json	english	
+CN-4310	CHN	Q416748	zh	郴州市	16441	96077511	zh/16441.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4311	CHN	Q266014	en	Yongzhou	2804715	1392246888	en/2804715.json	english	
+CN-4311	CHN	Q266014	zh	永州市	16329	96148900	zh/16329.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4312	CHN	Q416922	en	Huaihua	2337587	1376111870	en/2337587.json	english	
+CN-4312	CHN	Q416922	zh	怀化市	16246	96170077	zh/16246.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4313	CHN	Q416988	en	Loudi	5417560	1392354390	en/5417560.json	english	
+CN-4313	CHN	Q416988	zh	娄底市	16446	96077541	zh/16446.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4331	CHN	Q763069	en	Xiangxi Tujia and Miao Autonomous Prefecture	1482240	1377187646	en/1482240.json	english	
+CN-4331	CHN	Q763069	zh	湘西土家族苗族自治州	6914	96077551	zh/6914.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4401	CHN	Q16572	en	Guangzhou	12537	1392791319	en/12537.json	english	cited
+CN-4401	CHN	Q16572	zh	广州市	1329	96076568	zh/1329.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-4402	CHN	Q59107	en	Shaoguan	946277	1391529288	en/946277.json	english	
+CN-4402	CHN	Q59107	zh	韶关市	46764	96207698	zh/46764.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4403	CHN	Q15174	en	Shenzhen	83368	1392923962	en/83368.json	english	
+CN-4403	CHN	Q15174	zh	深圳市	486	96077173	zh/486.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4404	CHN	Q59095	en	Zhuhai	268031	1391164137	en/268031.json	english	
+CN-4404	CHN	Q59095	zh	珠海市	13445	96076934	zh/13445.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4405	CHN	Q59100	en	Shantou	268030	1391880671	en/268030.json	english	
+CN-4405	CHN	Q59100	zh	汕头市	24816	96169981	zh/24816.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4406	CHN	Q34412	en	Foshan	1029003	1392843650	en/1029003.json	english	
+CN-4406	CHN	Q34412	zh	佛山市	15810	96117128	zh/15810.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4407	CHN	Q59132	en	Jiangmen	395935	1390342599	en/395935.json	english	
+CN-4407	CHN	Q59132	zh	江门市	35312	96167902	zh/35312.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4408	CHN	Q59144	en	Zhanjiang	612392	1391422926	en/612392.json	english	
+CN-4408	CHN	Q59144	zh	湛江市	72248	96076991	zh/72248.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4409	CHN	Q38927	en	Maoming	2114796	1391189649	en/2114796.json	english	
+CN-4409	CHN	Q38927	zh	茂名市	4749	96099619	zh/4749.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4412	CHN	Q59164	en	Zhaoqing	782665	1391465831	en/782665.json	english	
+CN-4412	CHN	Q59164	zh	肇庆市	15813	96077011	zh/15813.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4413	CHN	Q59173	en	Huizhou	1550381	1391162869	en/1550381.json	english	
+CN-4413	CHN	Q59173	zh	惠州市	52776	96077024	zh/52776.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4414	CHN	Q59184	en	Meizhou	660424	1391465259	en/660424.json	english	
+CN-4414	CHN	Q59184	zh	梅州市	26780	96132673	zh/26780.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4415	CHN	Q59189	en	Shanwei	2995213	1378460517	en/2995213.json	english	
+CN-4415	CHN	Q59189	zh	汕尾市	72065	96156724	zh/72065.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4416	CHN	Q59205	en	Heyuan	2118860	1382947270	en/2118860.json	english	
+CN-4416	CHN	Q59205	zh	河源市	18826	96077055	zh/18826.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4417	CHN	Q59209	en	Yangjiang	3034370	1385054579	en/3034370.json	english	
+CN-4417	CHN	Q59209	zh	阳江市	72245	96077059	zh/72245.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4418	CHN	Q59213	en	Qingyuan	2115229	1382949820	en/2115229.json	english	
+CN-4418	CHN	Q59213	zh	清远市	42301	96077069	zh/42301.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4419	CHN	Q59218	en	Dongguan	713742	1392640124	en/713742.json	english	
+CN-4419	CHN	Q59218	zh	东莞市	12232	96077091	zh/12232.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4420	CHN	Q59223	en	Zhongshan	250145	1391164114	en/250145.json	english	
+CN-4420	CHN	Q59223	zh	中山市	71687	96077100	zh/71687.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4451	CHN	Q59227	en	Chaozhou	147447	1391668185	en/147447.json	english	
+CN-4451	CHN	Q59227	zh	潮州市	18978	96077106	zh/18978.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4452	CHN	Q26323	en	Jieyang	1797112	1389450351	en/1797112.json	english	
+CN-4452	CHN	Q26323	zh	揭阳市	72063	96077110	zh/72063.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4453	CHN	Q59233	en	Yunfu	2995067	1382950360	en/2995067.json	english	
+CN-4453	CHN	Q59233	zh	云浮市	72232	96077118	zh/72232.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4501	CHN	Q179608	en	Nanning	412721	1391672868	en/412721.json	english	cited
+CN-4501	CHN	Q179608	zh	南宁市	4378	96077334	zh/4378.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-4502	CHN	Q38968	en	Liuzhou	1124071	1384516090	en/1124071.json	english	
+CN-4502	CHN	Q38968	zh	柳州市	4380	96077348	zh/4380.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4503	CHN	Q189633	en	Guilin	304460	1392236362	en/304460.json	english	
+CN-4503	CHN	Q189633	zh	桂林市	4379	96158583	zh/4379.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4504	CHN	Q571652	en	Wuzhou	2099684	1391295381	en/2099684.json	english	
+CN-4504	CHN	Q571652	zh	梧州市	4381	96077359	zh/4381.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4505	CHN	Q210365	en	Beihai	383485	1384515634	en/383485.json	english	
+CN-4505	CHN	Q210365	zh	北海市	4382	96077362	zh/4382.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4506	CHN	Q571712	en	Fangchenggang	4153780	1392958966	en/4153780.json	english	
+CN-4506	CHN	Q571712	zh	防城港市	54286	96077368	zh/54286.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4507	CHN	Q571766	en	Qinzhou	1804354	1378153391	en/1804354.json	english	
+CN-4507	CHN	Q571766	zh	钦州市	149428	96077373	zh/149428.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4508	CHN	Q571808	en	Guigang	4230349	1391278419	en/4230349.json	english	
+CN-4508	CHN	Q571808	zh	贵港市	87713	96077381	zh/87713.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4509	CHN	Q571918	en	Yulin, Guangxi	996106	1391277817	en/996106.json	english	
+CN-4509	CHN	Q571918	zh	玉林市	4383	96077388	zh/4383.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4510	CHN	Q571949	en	Baise	4155959	1387829832	en/4155959.json	english	
+CN-4510	CHN	Q571949	zh	百色市	87711	96077390	zh/87711.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4511	CHN	Q572014	en	Hezhou	4226727	1392092634	en/4226727.json	english	
+CN-4511	CHN	Q572014	zh	贺州市	139413	96077402	zh/139413.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4512	CHN	Q572089	en	Hechi	4208389	1389690231	en/4208389.json	english	
+CN-4512	CHN	Q572089	zh	河池市	149438	96077405	zh/149438.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4513	CHN	Q572140	en	Laibin	4162387	1392092452	en/4162387.json	english	
+CN-4513	CHN	Q572140	zh	来宾市	149443	96077410	zh/149443.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4514	CHN	Q572231	en	Chongzuo	4164494	1392093263	en/4164494.json	english	
+CN-4514	CHN	Q572231	zh	崇左市	149434	96077418	zh/149434.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4601	CHN	Q189823	en	Haikou	482949	1392144524	en/482949.json	english	cited
+CN-4601	CHN	Q189823	zh	海口市	41774	96077802	zh/41774.json	native:Mandarin Chinese=zh (row language)	cited
+CN-4602	CHN	Q319804	en	Sanya	1638437	1392554621	en/1638437.json	english	
+CN-4602	CHN	Q319804	zh	三亚市	149810	96077805	zh/149810.json	native:Mandarin Chinese=zh (parent row language)	
+CN-4604	CHN	Q1015132	en	Danzhou	13089241	1391466888	en/13089241.json	english	
+CN-4604	CHN	Q1015132	zh	儋州市	152495	96078497	zh/152495.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5101	CHN	Q30002	en	Chengdu	170375	1393013634	en/170375.json	english	cited
+CN-5101	CHN	Q30002	zh	成都市	2847	96118754	zh/2847.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-5103	CHN	Q29015	en	Zigong	1857050	1391164161	en/1857050.json	english	
+CN-5103	CHN	Q29015	zh	自贡市	33762	96078275	zh/33762.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5104	CHN	Q425415	en	Panzhihua	2506291	1390344773	en/2506291.json	english	
+CN-5104	CHN	Q425415	zh	攀枝花市	118316	96078278	zh/118316.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5105	CHN	Q425492	en	Luzhou	1862249	1391163256	en/1862249.json	english	
+CN-5105	CHN	Q425492	zh	泸州市	3973	96078280	zh/3973.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5106	CHN	Q425996	en	Deyang	1718347	1391162564	en/1718347.json	english	
+CN-5106	CHN	Q425996	zh	德阳市	22231	96078283	zh/22231.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5107	CHN	Q426130	en	Mianyang	1516496	1392152369	en/1516496.json	english	
+CN-5107	CHN	Q426130	zh	绵阳市	33763	96078291	zh/33763.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5108	CHN	Q426237	en	Guangyuan	2506893	1390344229	en/2506893.json	english	
+CN-5108	CHN	Q426237	zh	广元市	33765	96078293	zh/33765.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5109	CHN	Q426644	en	Suining	2135443	1391163716	en/2135443.json	english	
+CN-5109	CHN	Q426644	zh	遂宁市	33766	96078294	zh/33766.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5110	CHN	Q426756	en	Neijiang	2506634	1390343854	en/2506634.json	english	
+CN-5110	CHN	Q426756	zh	内江市	75348	96078298	zh/75348.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5111	CHN	Q426868	en	Leshan	2135993	1384516059	en/2135993.json	english	
+CN-5111	CHN	Q426868	zh	乐山市	39685	96078300	zh/39685.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5113	CHN	Q426996	en	Nanchong	2115374	1389301483	en/2115374.json	english	
+CN-5113	CHN	Q426996	zh	南充市	1213146	96078306	zh/1213146.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5114	CHN	Q427097	en	Meishan	1861967	1391163282	en/1861967.json	english	
+CN-5114	CHN	Q427097	zh	眉山市	95449	96078309	zh/95449.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5115	CHN	Q427265	en	Yibin	718354	1391163998	en/718354.json	english	
+CN-5115	CHN	Q427265	zh	宜宾市	13746	96078312	zh/13746.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5116	CHN	Q427367	en	Guang'an	4042590	1391162694	en/4042590.json	english	
+CN-5116	CHN	Q427367	zh	广安市	100297	96078315	zh/100297.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5117	CHN	Q427488	en	Dazhou	4050252	1390343346	en/4050252.json	english	
+CN-5117	CHN	Q427488	zh	达州市	95447	96109886	zh/95447.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5118	CHN	Q427557	en	Ya'an	1861896	1390343104	en/1861896.json	english	
+CN-5118	CHN	Q427557	zh	雅安市	37680	96172884	zh/37680.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5119	CHN	Q178945	en	Bazhong	4056630	1389444389	en/4056630.json	english	
+CN-5119	CHN	Q178945	zh	巴中市	95446	96078328	zh/95446.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5120	CHN	Q207030	en	Ziyang	2507054	1390343236	en/2507054.json	english	
+CN-5120	CHN	Q207030	zh	资阳市	95448	96078331	zh/95448.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5132	CHN	Q1012450	en	Ngawa Tibetan and Qiang Autonomous Prefecture	3178801	1390342993	en/3178801.json	english	
+CN-5132	CHN	Q1012450	zh	阿坝藏族羌族自治州	33456	96078333	zh/33456.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5133	CHN	Q128104	en	Garzê Tibetan Autonomous Prefecture	3437803	1388822952	en/3437803.json	english	
+CN-5133	CHN	Q128104	zh	甘孜藏族自治州	96324	96078335	zh/96324.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5134	CHN	Q666884	en	Liangshan Yi Autonomous Prefecture	3438004	1379532940	en/3438004.json	english	
+CN-5134	CHN	Q666884	zh	凉山彝族自治州	95456	96078339	zh/95456.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5201	CHN	Q192271	en	Guiyang	356195	1391164244	en/356195.json	english	cited
+CN-5201	CHN	Q192271	zh	贵阳市	4720	94240600	zh/4720.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-5202	CHN	Q485918	en	Liupanshui	8924851	1392851391	en/8924851.json	english	
+CN-5202	CHN	Q485918	zh	六盘水市	16907	96077929	zh/16907.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5203	CHN	Q28994	en	Zunyi	2672964	1392849432	en/2672964.json	english	
+CN-5203	CHN	Q28994	zh	遵义市	34722	96077931	zh/34722.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5204	CHN	Q486149	en	Anshun	6659349	1389923586	en/6659349.json	english	
+CN-5204	CHN	Q486149	zh	安顺市	52370	96077934	zh/52370.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5205	CHN	Q486319	en	Bijie	16194867	1392849501	en/16194867.json	english	
+CN-5205	CHN	Q486319	zh	毕节市	96638	96126579	zh/96638.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5206	CHN	Q486235	en	Tongren	1844387	1392693337	en/1844387.json	english	
+CN-5206	CHN	Q486235	zh	铜仁市	96635	96077943	zh/96635.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5223	CHN	Q988844	en	Qianxinan Buyei and Miao Autonomous Prefecture	3540893	1383990341	en/3540893.json	english	
+CN-5223	CHN	Q988844	zh	黔西南布依族苗族自治州	96634	96077946	zh/96634.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5226	CHN	Q770297	en	Qiandongnan Miao and Dong Autonomous Prefecture	3540784	1389233364	en/3540784.json	english	
+CN-5226	CHN	Q770297	zh	黔东南苗族侗族自治州	96631	96077947	zh/96631.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5227	CHN	Q1001390	en	Qiannan Buyei and Miao Autonomous Prefecture	3540869	1388901292	en/3540869.json	english	
+CN-5227	CHN	Q1001390	zh	黔南布依族苗族自治州	96632	96077949	zh/96632.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5301	CHN	Q182852	en	Kunming	197181	1392667208	en/197181.json	english	cited
+CN-5301	CHN	Q182852	zh	昆明市	824	96101519	zh/824.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-5303	CHN	Q496405	en	Qujing	3929666	1391163522	en/3929666.json	english	
+CN-5303	CHN	Q496405	zh	曲靖市	97134	96077955	zh/97134.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5304	CHN	Q496496	en	Yuxi	1858772	1390090217	en/1858772.json	english	
+CN-5304	CHN	Q496496	zh	玉溪市	53063	96077957	zh/53063.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5305	CHN	Q496576	en	Baoshan, Yunnan	3929614	1390468913	en/3929614.json	english	
+CN-5305	CHN	Q496576	zh	保山市	97139	96077959	zh/97139.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5306	CHN	Q197519	en	Zhaotong	3929655	1380974508	en/3929655.json	english	
+CN-5306	CHN	Q197519	zh	昭通市	97135	96077961	zh/97135.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5307	CHN	Q205914	en	Lijiang	481427	1389464953	en/481427.json	english	
+CN-5307	CHN	Q205914	zh	丽江市	56468	96077963	zh/56468.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5308	CHN	Q496765	en	Pu'er City	1858861	1391163436	en/1858861.json	english	
+CN-5308	CHN	Q496765	zh	普洱市	97136	96077967	zh/97136.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5309	CHN	Q496837	en	Lincang	1305147	1373577303	en/1305147.json	english	
+CN-5309	CHN	Q496837	zh	临沧市	78670	96077970	zh/78670.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5323	CHN	Q999163	en	Chuxiong Yi Autonomous Prefecture	3472695	1377155836	en/3472695.json	english	
+CN-5323	CHN	Q999163	zh	楚雄彝族自治州	97157	96085771	zh/97157.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5325	CHN	Q999102	en	Honghe Hani and Yi Autonomous Prefecture	3472730	1376107119	en/3472730.json	english	
+CN-5325	CHN	Q999102	zh	红河哈尼族彝族自治州	97156	96077974	zh/97156.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5326	CHN	Q999145	en	Wenshan Zhuang and Miao Autonomous Prefecture	3473408	1377168084	en/3473408.json	english	
+CN-5326	CHN	Q999145	zh	文山壮族苗族自治州	118914	96077985	zh/118914.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5328	CHN	Q868046	en	Xishuangbanna Dai Autonomous Prefecture	212316	1389544706	en/212316.json	english	
+CN-5328	CHN	Q868046	zh	西双版纳傣族自治州	831	96077980	zh/831.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5329	CHN	Q999156	en	Dali Bai Autonomous Prefecture	3473392	1390901560	en/3473392.json	english	
+CN-5329	CHN	Q999156	zh	大理白族自治州	97162	96077987	zh/97162.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5331	CHN	Q999132	en	Dehong Dai and Jingpo Autonomous Prefecture	2645890	1375772283	en/2645890.json	english	
+CN-5331	CHN	Q999132	zh	德宏傣族景颇族自治州	97141	96077988	zh/97141.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5333	CHN	Q767684	en	Nujiang Lisu Autonomous Prefecture	3472933	1384015431	en/3472933.json	english	
+CN-5333	CHN	Q767684	zh	怒江傈僳族自治州	97142	96077993	zh/97142.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5334	CHN	Q766073	en	Diqing Tibetan Autonomous Prefecture	3468419	1373644388	en/3468419.json	english	
+CN-5334	CHN	Q766073	zh	迪庆藏族自治州	97148	96077996	zh/97148.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5401	CHN	Q5869	bo	ལྷ་ས་གྲོང་ཁྱེར།	2227	158652	bo/2227.json	native:Tibetan=bo (parent row language)	cited
+CN-5401	CHN	Q5869	en	Lhasa (prefecture-level city)	45533592	1391163160	en/45533592.json	english	cited
+CN-5401	CHN	Q5869	zh	拉萨市	3255	96078444	zh/3255.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-5402	CHN	Q1211183	bo	གཞིས་ཀ་རྩེ་ས་ཁུལ།	3441	143065	bo/3441.json	native:Tibetan=bo (parent row language)	
+CN-5402	CHN	Q1211183	en	Shigatse	2199181	1384516276	en/2199181.json	english	
+CN-5402	CHN	Q1211183	zh	日喀则市	4120	96078446	zh/4120.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5403	CHN	Q1012419	bo	ཆབ་མདོ།	3406	143113	bo/3406.json	native:Tibetan=bo (parent row language)	
+CN-5403	CHN	Q1012419	en	Chamdo	3631238	1374267100	en/3631238.json	english	
+CN-5403	CHN	Q1012419	zh	昌都市	4018	96078447	zh/4018.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5404	CHN	Q1012465	bo	ཉིང་ཁྲི།	3418	162857	bo/3418.json	native:Tibetan=bo (parent row language)	
+CN-5404	CHN	Q1012465	en	Nyingchi	3951084	1377794648	en/3951084.json	english	
+CN-5404	CHN	Q1012465	zh	林芝市	4121	96078451	zh/4121.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5405	CHN	Q777171	bo	ལྷོ་ཁ་ས་ཁུལ།	3428	145050	bo/3428.json	native:Tibetan=bo (parent row language)	
+CN-5405	CHN	Q777171	en	Shannan, Tibet	3631518	1379471267	en/3631518.json	english	
+CN-5405	CHN	Q777171	zh	山南市	4020	96078452	zh/4020.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5406	CHN	Q1012460	bo	ནག་ཆུ་ས་ཁུལ།	2238	158655	bo/2238.json	native:Tibetan=bo (parent row language)	
+CN-5406	CHN	Q1012460	en	Nagqu	3474774	1389454688	en/3474774.json	english	
+CN-5406	CHN	Q1012460	zh	那曲市	4010	96078454	zh/4010.json	native:Mandarin Chinese=zh (parent row language)	
+CN-5425	CHN	Q577713	bo	མངའ་རིས་ས་ཁུལ།	3459	120363	bo/3459.json	native:Tibetan=bo (parent row language)	
+CN-5425	CHN	Q577713	en	Ngari Prefecture	3631275	1385953387	en/3631275.json	english	
+CN-5425	CHN	Q577713	zh	阿里地区	4008	96078455	zh/4008.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6101	CHN	Q5826	en	Xi'an	81263	1392993683	en/81263.json	english	cited
+CN-6101	CHN	Q5826	zh	西安市	7536	96207012	zh/7536.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-6102	CHN	Q514608	en	Tongchuan	8634780	1391163770	en/8634780.json	english	
+CN-6102	CHN	Q514608	zh	铜川市	106794	96078004	zh/106794.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6103	CHN	Q514796	en	Baoji	3954853	1391164185	en/3954853.json	english	
+CN-6103	CHN	Q514796	zh	宝鸡市	36781	96088261	zh/36781.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6104	CHN	Q497341	en	Xianyang	1544293	1391163900	en/1544293.json	english	
+CN-6104	CHN	Q497341	zh	咸阳市	24976	96078022	zh/24976.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6105	CHN	Q126995	en	Weinan	7628511	1377166728	en/7628511.json	english	
+CN-6105	CHN	Q126995	zh	渭南市	135981	96078024	zh/135981.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6106	CHN	Q515388	en	Yan'an	340901	1392246675	en/340901.json	english	
+CN-6106	CHN	Q515388	zh	延安市	5678	96078027	zh/5678.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6107	CHN	Q515573	en	Hanzhong	1097492	1384515834	en/1097492.json	english	
+CN-6107	CHN	Q515573	zh	汉中市	100342	96154858	zh/100342.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6108	CHN	Q515712	en	Yulin, Shaanxi	1861711	1384516478	en/1861711.json	english	
+CN-6108	CHN	Q515712	zh	榆林市	100338	96087740	zh/100338.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6109	CHN	Q515846	en	Ankang	1506515	1373583541	en/1506515.json	english	
+CN-6109	CHN	Q515846	zh	安康市	57468	96078042	zh/57468.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6110	CHN	Q515983	en	Shangluo	1861546	1373601933	en/1861546.json	english	
+CN-6110	CHN	Q515983	zh	商洛市	135996	96078045	zh/135996.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6201	CHN	Q183584	en	Lanzhou	250129	1391558055	en/250129.json	english	cited
+CN-6201	CHN	Q183584	zh	兰州市	13705	96184191	zh/13705.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-6202	CHN	Q532560	en	Jiayuguan City	1737476	1391162951	en/1737476.json	english	
+CN-6202	CHN	Q532560	zh	嘉峪关市	99671	96078053	zh/99671.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6203	CHN	Q532776	en	Jinchang	4075699	1392540190	en/4075699.json	english	
+CN-6203	CHN	Q532776	zh	金昌市	96866	96091464	zh/96866.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6204	CHN	Q532981	en	Baiyin	4065294	1392412654	en/4065294.json	english	
+CN-6204	CHN	Q532981	zh	白银市	53989	96078061	zh/53989.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6205	CHN	Q533157	en	Tianshui	1660540	1392693278	en/1660540.json	english	
+CN-6205	CHN	Q533157	zh	天水市	96868	96078063	zh/96868.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6206	CHN	Q249007	en	Wuwei, Gansu	4110134	1391068780	en/4110134.json	english	
+CN-6206	CHN	Q249007	zh	武威市	96873	96112730	zh/96873.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6207	CHN	Q197402	en	Zhangye	4097469	1384516481	en/4097469.json	english	
+CN-6207	CHN	Q197402	zh	张掖市	65051	96078066	zh/65051.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6208	CHN	Q533985	en	Pingliang	3484111	1383987118	en/3484111.json	english	
+CN-6208	CHN	Q533985	zh	平凉市	96875	96078075	zh/96875.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6209	CHN	Q533432	en	Jiuquan	1455588	1378154500	en/1455588.json	english	
+CN-6209	CHN	Q533432	zh	酒泉市	36726	96117300	zh/36726.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6210	CHN	Q533764	en	Qingyang, Gansu	4095531	1373633509	en/4095531.json	english	
+CN-6210	CHN	Q533764	zh	庆阳市	96877	96115208	zh/96877.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6211	CHN	Q186006	en	Dingxi	4072554	1377810467	en/4072554.json	english	
+CN-6211	CHN	Q186006	zh	定西市	96878	96092109	zh/96878.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6212	CHN	Q519810	en	Longnan	4081159	1391879615	en/4081159.json	english	
+CN-6212	CHN	Q519810	zh	陇南市	96881	96078087	zh/96881.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6229	CHN	Q1001396	en	Linxia Hui Autonomous Prefecture	3454302	1383987376	en/3454302.json	english	
+CN-6229	CHN	Q1001396	zh	临夏回族自治州	96890	96078090	zh/96890.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6230	CHN	Q1012462	en	Gannan Tibetan Autonomous Prefecture	3457395	1391392566	en/3457395.json	english	
+CN-6230	CHN	Q1012462	zh	甘南藏族自治州	96894	96078097	zh/96894.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6301	CHN	Q69060	en	Xining	503963	1391164532	en/503963.json	english	cited
+CN-6301	CHN	Q69060	zh	西宁市	36848	96078414	zh/36848.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-6302	CHN	Q984788	en	Haidong	5046987	1373583854	en/5046987.json	english	
+CN-6302	CHN	Q984788	zh	海东市	36853	96078420	zh/36853.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6322	CHN	Q508594	en	Haibei Tibetan Autonomous Prefecture	3524774	1374421872	en/3524774.json	english	
+CN-6322	CHN	Q508594	zh	海北藏族自治州	96905	96078423	zh/96905.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6323	CHN	Q130023	en	Huangnan Tibetan Autonomous Prefecture	3524859	1384004699	en/3524859.json	english	
+CN-6323	CHN	Q130023	zh	黄南藏族自治州	96907	96078424	zh/96907.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6325	CHN	Q1012428	en	Hainan Tibetan Autonomous Prefecture	3524842	1373644716	en/3524842.json	english	
+CN-6325	CHN	Q1012428	zh	海南藏族自治州	96906	96078426	zh/96906.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6326	CHN	Q115594	en	Golog Tibetan Autonomous Prefecture	3524814	1376722230	en/3524814.json	english	
+CN-6326	CHN	Q115594	zh	果洛藏族自治州	96908	96078432	zh/96908.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6327	CHN	Q602936	en	Yushu Tibetan Autonomous Prefecture	3473086	1374998450	en/3473086.json	english	
+CN-6327	CHN	Q602936	zh	玉树藏族自治州	96910	96078436	zh/96910.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6328	CHN	Q874334	en	Haixi Mongol and Tibetan Autonomous Prefecture	3472790	1387485794	en/3472790.json	english	
+CN-6328	CHN	Q874334	zh	海西蒙古族藏族自治州	96911	96078440	zh/96911.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6401	CHN	Q211243	en	Yinchuan	465955	1391164542	en/465955.json	english	cited
+CN-6401	CHN	Q211243	zh	银川市	21022	96078349	zh/21022.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-6402	CHN	Q604385	en	Shizuishan	1858987	1391164524	en/1858987.json	english	
+CN-6402	CHN	Q604385	zh	石嘴山市	151270	96078354	zh/151270.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6403	CHN	Q604517	en	Wuzhong, Ningxia	2059327	1391164526	en/2059327.json	english	
+CN-6403	CHN	Q604517	zh	吴忠市	151271	96078356	zh/151271.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6404	CHN	Q604625	en	Guyuan	7130653	1389448587	en/7130653.json	english	
+CN-6404	CHN	Q604625	zh	固原市	152513	96078357	zh/152513.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6405	CHN	Q197922	en	Zhongwei	16194953	1389463888	en/16194953.json	english	
+CN-6405	CHN	Q197922	zh	中卫市	152512	96078361	zh/152512.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6501	CHN	Q16959	en	Ürümqi	199155	1389546979	en/199155.json	english	cited
+CN-6501	CHN	Q16959	ug	ئۈرۈمچى شەھىرى	6511	174468	ug/6511.json	native:Uyghur=ug (parent row language)	
+CN-6501	CHN	Q16959	zh	乌鲁木齐市	3510	96181993	zh/3510.json	native:Mandarin Chinese=zh (parent row language)	cited
+CN-6502	CHN	Q658240	en	Karamay	1085629	1391164501	en/1085629.json	english	
+CN-6502	CHN	Q658240	ug	قاراماي شەھىرى	6690	171606	ug/6690.json	native:Uyghur=ug (parent row language)	
+CN-6502	CHN	Q658240	zh	克拉玛依市	52636	96078370	zh/52636.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6504	CHN	Q868527	en	Turpan	456614	1385569298	en/456614.json	english	
+CN-6504	CHN	Q868527	ug	تۇرپان شەھىرى	5286	176054	ug/5286.json	native:Uyghur=ug (parent row language)	
+CN-6504	CHN	Q868527	zh	吐鲁番市	96622	96078371	zh/96622.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6505	CHN	Q989892	en	Hami	1932771	1377785420	en/1932771.json	english	
+CN-6505	CHN	Q989892	ug	قۇمۇل شەھىرى	5287	176051	ug/5287.json	native:Uyghur=ug (parent row language)	
+CN-6505	CHN	Q989892	zh	哈密市	96623	96078375	zh/96623.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6523	CHN	Q989898	en	Changji Hui Autonomous Prefecture	2985087	1374267397	en/2985087.json	english	
+CN-6523	CHN	Q989898	ug	سانجى خۇيزۇ ئاپتونوم ئوبلاستى	8023	176046	ug/8023.json	native:Uyghur=ug (parent row language)	
+CN-6523	CHN	Q989898	zh	昌吉回族自治州	96626	96078379	zh/96626.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6527	CHN	Q874291	en	Bortala Mongol Autonomous Prefecture	2976424	1384011109	en/2976424.json	english	
+CN-6527	CHN	Q874291	ug	بورتالا موڭغۇل ئاپتونوم ئوبلاستى	8022	176045	ug/8022.json	native:Uyghur=ug (parent row language)	
+CN-6527	CHN	Q874291	zh	博尔塔拉蒙古自治州	96625	96078383	zh/96625.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6528	CHN	Q812564	en	Bayingolin Mongol Autonomous Prefecture	2985290	1382636980	en/2985290.json	english	
+CN-6528	CHN	Q812564	ug	بايىنغولىن موڭغۇل ئاپتونوم ئوبلاستى	8021	176047	ug/8021.json	native:Uyghur=ug (parent row language)	
+CN-6528	CHN	Q812564	zh	巴音郭楞蒙古自治州	96627	96078385	zh/96627.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6529	CHN	Q421638	en	Aksu Prefecture	2818635	1385533107	en/2818635.json	english	
+CN-6529	CHN	Q421638	ug	ئاقسۇ ۋىلايىتى	8020	176049	ug/8020.json	native:Uyghur=ug (parent row language)	
+CN-6529	CHN	Q421638	zh	阿克苏地区	96620	96078388	zh/96620.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6530	CHN	Q861035	en	Kizilsu Kyrgyz Autonomous Prefecture	2976501	1376420762	en/2976501.json	english	
+CN-6530	CHN	Q861035	ug	قىزىلسۇ قىرغىز ئاپتونوم ئوبلاستى	8024	176048	ug/8024.json	native:Uyghur=ug (parent row language)	
+CN-6530	CHN	Q861035	zh	克孜勒苏柯尔克孜自治州	96624	96078387	zh/96624.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6531	CHN	Q739890	en	Kashgar Prefecture	3536809	1392485048	en/3536809.json	english	
+CN-6531	CHN	Q739890	ug	قەشقەر ۋىلايىتى	8048	176050	ug/8048.json	native:Uyghur=ug (parent row language)	
+CN-6531	CHN	Q739890	zh	喀什地区	96619	96117225	zh/96619.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6532	CHN	Q989885	en	Hotan Prefecture	6878647	1377790805	en/6878647.json	english	
+CN-6532	CHN	Q989885	ug	خوتەن ۋىلايىتى	8027	176052	ug/8027.json	native:Uyghur=ug (parent row language)	
+CN-6532	CHN	Q989885	zh	和田地区	96621	96078393	zh/96621.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6540	CHN	Q848127	en	Ili Kazakh Autonomous Prefecture	414255	1376237669	en/414255.json	english	
+CN-6540	CHN	Q848127	ug	ئىلى قازاق ئاپتونوم ئوبلاستى	17785	177136	ug/17785.json	native:Uyghur=ug (parent row language)	
+CN-6540	CHN	Q848127	zh	伊犁哈萨克自治州	96628	96078396	zh/96628.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6542	CHN	Q644863	en	Tacheng Prefecture	3629673	1374551475	en/3629673.json	english	
+CN-6542	CHN	Q644863	ug	تارباغاتاي ۋىلايىتى	8040	176044	ug/8040.json	native:Uyghur=ug (parent row language)	
+CN-6542	CHN	Q644863	zh	塔城地区	117667	96078404	zh/117667.json	native:Mandarin Chinese=zh (parent row language)	
+CN-6543	CHN	Q776550	en	Altay Prefecture	3629358	1373583504	en/3629358.json	english	
+CN-6543	CHN	Q776550	ug	ئالتاي ۋىلايىتى	8026	176042	ug/8026.json	native:Uyghur=ug (parent row language)	
+CN-6543	CHN	Q776550	zh	阿勒泰地区	116452	96078408	zh/116452.json	native:Mandarin Chinese=zh (parent row language)	
 CN-AH	CHN	Q40956	en	Anhui	105059	1390599526	en/105059.json	english	cited
 CN-AH	CHN	Q40956	zh	安徽省	407	95799531	zh/407.json	native:Mandarin Chinese=zh (row language)	cited
 CN-BJ	CHN	Q956	en	Beijing	18603746	1389933951	en/18603746.json	english	cited
@@ -8811,26 +9508,26 @@ ZA-DC32	ZAF	Q1244497	en	Ehlanzeni District Municipality	4919583	1392529797	en/49
 ZA-DC32	ZAF	Q1244497	ss	Masipala Wesigodzi sase-Ehlanzeni	6085	40102	ss/6085.json	native:Swazi=ss (parent row language)	cited
 ZA-DC33	ZAF	Q611074	en	Mopani District Municipality	4942899	1392529621	en/4942899.json	english + native:English=en (parent row language)	cited
 ZA-DC33	ZAF	Q611074	nso	Mmasepala Setereke tša Mopani	2343	51831	nso/2343.json	native:Northern Sotho=nso (parent row language)	cited
-ZA-DC33	ZAF	Q611074	ve	Mopani District Municipality	4060	20759	ve/4060.json	native:Venda=ve (parent row language)	
+ZA-DC33	ZAF	Q611074	ve	Mopani District Municipality	4060	20759	ve/4060.json	native:Venda=ve (parent row language)	cited
 ZA-DC34	ZAF	Q2305610	en	Vhembe District Municipality	4942832	1392529683	en/4942832.json	english + native:English=en (parent row language)	cited
 ZA-DC34	ZAF	Q2305610	nso	Mmasepala Setereke tša Vhembe	2346	56530	nso/2346.json	native:Northern Sotho=nso (parent row language)	cited
-ZA-DC34	ZAF	Q2305610	ve	Vhembe District Municipality	4475	23328	ve/4475.json	native:Venda=ve (parent row language)	
+ZA-DC34	ZAF	Q2305610	ve	Vhembe District Municipality	4475	23328	ve/4475.json	native:Venda=ve (parent row language)	cited
 ZA-DC35	ZAF	Q692290	en	Capricorn District Municipality	4942960	1392529587	en/4942960.json	english + native:English=en (parent row language)	cited
 ZA-DC35	ZAF	Q692290	nso	Mmasepala Setereke tša Capricorn	2345	50527	nso/2345.json	native:Northern Sotho=nso (parent row language)	cited
 ZA-DC35	ZAF	Q692290	ve	Capricorn District Municipality	4476	19068	ve/4476.json	native:Venda=ve (parent row language)	
 ZA-DC36	ZAF	Q2096830	en	Waterberg District Municipality	4943003	1392529727	en/4943003.json	english + native:English=en (parent row language)	cited
 ZA-DC36	ZAF	Q2096830	nso	Mmasepala Setereke tša Waterberg	2347	48561	nso/2347.json	native:Northern Sotho=nso (parent row language)	cited
-ZA-DC36	ZAF	Q2096830	ve	Waterberg District Municipality	4474	17969	ve/4474.json	native:Venda=ve (parent row language)	
+ZA-DC36	ZAF	Q2096830	ve	Waterberg District Municipality	4474	17969	ve/4474.json	native:Venda=ve (parent row language)	cited
 ZA-DC37	ZAF	Q891165	en	Bojanala Platinum District Municipality	4942622	1392529258	en/4942622.json	english + native:English=en (parent row language)	cited
-ZA-DC37	ZAF	Q891165	tn	Bojanala Platinum District Municipality	4590	28188	tn/4590.json	native:Tswana=tn (parent row language)	
+ZA-DC37	ZAF	Q891165	tn	Bojanala Platinum District Municipality	4590	28188	tn/4590.json	native:Tswana=tn (parent row language)	cited
 ZA-DC38	ZAF	Q1984191	en	Ngaka Modiri Molema District Municipality	4763784	1392529296	en/4763784.json	english + native:English=en (parent row language)	cited
-ZA-DC38	ZAF	Q1984191	tn	Ngaka Modiri Molema District Municipality	4604	24349	tn/4604.json	native:Tswana=tn (parent row language)	
+ZA-DC38	ZAF	Q1984191	tn	Ngaka Modiri Molema District Municipality	4604	24349	tn/4604.json	native:Tswana=tn (parent row language)	cited
 ZA-DC39	ZAF	Q1254171	en	Dr Ruth Segomotsi Mompati District Municipality	4942695	1391382925	en/4942695.json	english + native:English=en (parent row language)	cited
-ZA-DC39	ZAF	Q1254171	tn	Dr Ruth Segomotsi Mompati District Municipality	4605	24347	tn/4605.json	native:Tswana=tn (parent row language)	
+ZA-DC39	ZAF	Q1254171	tn	Dr Ruth Segomotsi Mompati District Municipality	4605	24347	tn/4605.json	native:Tswana=tn (parent row language)	cited
 ZA-DC4	ZAF	Q220249	af	Tuinroete-distriksmunisipaliteit	37988	2850764	af/37988.json	native:Afrikaans=af (parent row language)	cited
 ZA-DC4	ZAF	Q220249	en	Garden Route District Municipality	4237801	1392529993	en/4237801.json	english + native:English=en (parent row language)	cited
 ZA-DC40	ZAF	Q1150452	en	Dr Kenneth Kaunda District Municipality	4942666	1392529214	en/4942666.json	english + native:English=en (parent row language)	cited
-ZA-DC40	ZAF	Q1150452	tn	Dr Kenneth Kaunda District Municipality	4606	29148	tn/4606.json	native:Tswana=tn (parent row language)	
+ZA-DC40	ZAF	Q1150452	tn	Dr Kenneth Kaunda District Municipality	4606	29148	tn/4606.json	native:Tswana=tn (parent row language)	cited
 ZA-DC42	ZAF	Q2038939	en	Sedibeng District Municipality	2731209	1390749975	en/2731209.json	english + native:English=en (parent row language)	cited
 ZA-DC42	ZAF	Q2038939	st	Mmasepala wa Setereke sa Sedibeng	10068	36363	st/10068.json	native:Sotho=st (parent row language)	cited
 ZA-DC43	ZAF	Q549746	af	Harry Gwala-distriksmunisipaliteit	38008	2902186	af/38008.json	native:Afrikaans=af (parent row language)	cited
@@ -8842,7 +9539,7 @@ ZA-DC45	ZAF	Q384731	af	John Taolo Gaetsewe-distriksmunisipaliteit	38117	2478186	
 ZA-DC45	ZAF	Q384731	en	John Taolo Gaetsewe District Municipality	4940195	1391382786	en/4940195.json	english + native:English=en (parent row language)	cited
 ZA-DC47	ZAF	Q1544445	en	Sekhukhune District Municipality	4942933	1377575549	en/4942933.json	english + native:English=en (parent row language)	cited
 ZA-DC47	ZAF	Q1544445	nso	Mmasepala Setereke tša Sekhukhune	2344	46711	nso/2344.json	native:Northern Sotho=nso (parent row language)	cited
-ZA-DC47	ZAF	Q1544445	ve	Sekhukhune District Municipality	4473	22522	ve/4473.json	native:Venda=ve (parent row language)	
+ZA-DC47	ZAF	Q1544445	ve	Sekhukhune District Municipality	4473	22522	ve/4473.json	native:Venda=ve (parent row language)	cited
 ZA-DC48	ZAF	Q1789890	en	West Rand District Municipality	1114017	1392529412	en/1114017.json	english + native:English=en (parent row language)	cited
 ZA-DC5	ZAF	Q1053888	af	Sentraal Karoo-distriksmunisipaliteit	38147	2975158	af/38147.json	native:Afrikaans=af (parent row language)	cited
 ZA-DC5	ZAF	Q1053888	en	Central Karoo District Municipality	1531961	1392529961	en/1531961.json	english + native:English=en (parent row language)	cited

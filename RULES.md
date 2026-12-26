@@ -255,6 +255,8 @@ Ruled 2026-09-30 by Jens Nordmark (@nordmarj); refined 2026-10-01.
   never part of the name.
 - **The title wins over the rule "Helmand, not Helmand Province"**, which once added a type word only as the
   country's other cards did.
+- **A title's word for the landform is not the unit's**: the Marshall Islands' municipalities are `Ailuk` and `Kili`, not
+  Ailuk Atoll and Kili Island (ruled 2026-12-25 by Jens Nordmark (@nordmarj)).
 - A released name follows its article when the article is renamed: Laâyoune's two articles became `Laayoune
   Province` and `Laayoune-Sakia El Hamra`, and the cards followed (ruled 2026-12-16 by Jens Nordmark (@nordmarj)).
 - **The Gambia ruling** (2026-10-03, by Jens Nordmark (@nordmarj)): for the Gambia, the country's constitution
@@ -310,7 +312,8 @@ Conventions of 2026-09-15, as amended since.
   applies.
 - <a id="bare-adjective"></a>**The bare-adjective convention** (2026-09-15) is **overturned**. It wrote Russia's
   oblasts as a bare adjective (`Челябинская`). See [the type-word rule](#type-word-rule).
-- A native name identical to the English one is still written.
+- A native name identical to the English one is still written. On a card in English alone, the native name is the English
+  one, spelling included: `Kemps Bay` in both fields (ruled 2026-12-25 by Jens Nordmark (@nordmarj)).
 
 <a id="type-word-rule"></a>
 #### The type-word rule
@@ -769,6 +772,9 @@ Ruled 2026-10-19 by Jens Nordmark (@nordmarj). `capital_points.tsv` holds R1's c
 - **A point outside its region that two sources agree on stands.**
 - **Two cards with the same capital share one point where it lies inside both**: the one the order above puts
   first (ruled 2026-12-21 by Jens Nordmark (@nordmarj); Labasa on Macuata and the Northern Division).
+- **A capital that no source reaches through a join is placed by hand from the GeoNames dump** (ruled 2026-12-19 by
+  Jens Nordmark (@nordmarj); Navua), and so is one whose GeoNames point the join missed (ruled 2026-12-25; George and
+  Hung Hom).
 - **A question is answered by writing the `capitalCoord` cell.** A row whose `#why` names a person is never
   overwritten.
 - A capital point is joined to its source by exact title or id, never by a search. A disambiguation page, or a
@@ -818,7 +824,14 @@ Ruled 2026-09-26 by Jens Nordmark (@nordmarj).
 - **An IPA must cover the whole name the card shows.** A partial one is `none-found`.
 - <a id="bilingual-rule"></a>**The bilingual rule** (ruled 2026-09-30 by Jens Nordmark (@nordmarj)). Where only
   one half of a bilingual name has a sourced IPA, that half stands, labelled, and the other half is left out.
-  The whole-name rule applies within each half.
+  The whole-name rule applies within each half. The label is the language the source gives (`Macedonian :
+  [ˈtɛtɔvɔ]` for `Tetovë / Тетово`). Several capitals in one cell, and one name in two scripts, take no label (ruled
+  2026-12-25 by Jens Nordmark (@nordmarj)).
+- <a id="same-capital-ipa"></a>**Two cards with the same capital carry the same IPA, the sourced one** (ruled 2026-12-19
+  by Jens Nordmark (@nordmarj)). A card's own language comes first: the City of Tshwane, a card in English, gives
+  Pretoria's English IPA, where South Africa's gives the Afrikaans one (ruled 2026-12-25 by Jens Nordmark (@nordmarj)).
+- **Where the source gives two variants, both may stand** (ruled 2026-12-25 by Jens Nordmark (@nordmarj)). A variant
+  that is only a fragment of the name is left out.
 - **An unsourced IPA is brought to its source's transcription, however small the difference** (ruled
   2026-09-30 by Jens Nordmark (@nordmarj)).
 - **An IPA may be composed by cutting the article or suffix that the card's name drops** from the sourced IPA
@@ -874,7 +887,7 @@ narrow, an IPA convention of 2026-10-18"); the numbers are the order they were r
 | 17 | the same applies where the phonemic form is on a separate line |
 | 7 | **"Another language of the place"** counts only where a stored source says the language is spoken in the region (not Yoruba for Imo) |
 | <a id="ipa-8"></a>8 | **An English IPA stands, labelled `English : […]`, where a native name spelled as in English has no native IPA**, until a native one is sourced. A line "approximating" the native pronunciation (Taranaki) stands unlabelled. *Bounded 2026-11-17: only where the native name is the English word* ([below](#ipa-2026-11-17)) |
-| <a id="ipa-9"></a>9 | **The accent rule (the Commonwealth convention)**: where an entry lists several accents, a Commonwealth English card takes Received Pronunciation, or a line naming the card's own country. Liberia takes the US line. Portuguese-speaking Africa takes "(Portugal)". Spanish takes the general line. Arabic and Persian take the standard or formal line. Vietnamese takes Hà Nội. Otherwise the first variant is taken. Chinese tone notation stays as written |
+| <a id="ipa-9"></a>9 | **The accent rule (the Commonwealth convention)**: where an entry lists several accents, a Commonwealth English card takes Received Pronunciation, or a line naming the card's own country. Liberia takes the US line. Portuguese-speaking Africa takes "(Portugal)". French in Canada takes the Canadian line (2026-12-25). Spanish takes the general line. Arabic and Persian take the standard or formal line. Vietnamese takes Hà Nội. Otherwise the first variant is taken. Chinese tone notation stays as written |
 | 11 | an entry defining only a surname, given name or demonym may supply the IPA, if it is in the card's own language section |
 | 12 | **a dialect-only line** stands only where the dialect is spoken in the region (Sidon takes the Levantine line) |
 | 13 | an obvious typo is fixed and noted (the typo rule) |
@@ -899,7 +912,12 @@ Ruled 2026-11-17 by Jens Nordmark (@nordmarj).
 - **An English IPA stands where the native name *is* the English word** (Pembroke, Malta: the town's own sense).
   It never stands where the name only looks English ([the Saba ruling](#saba-ruling)). Rotuma takes its
   article's English IPA, which overturns its drop of 2026-10-02.
+- **A Xhosa name keeps its Xhosa IPA**, labelled, on a card in Afrikaans and English (Gqeberha). **A half of a bilingual
+  name spelled as in English takes the English IPA** where no other is sourced (`ITheku / Durban`) (both ruled
+  2026-12-25 by Jens Nordmark (@nordmarj)).
 - A rule-derived IPA ignores a Wiktionary entry that was refused as another word.
+- **John Rhys's Manx notebooks of 1886-1893, as George Broderick edited them, are a source for Manx names**: the first
+  variant that fits the card's spelling, its stress and length marks written ˈ and ː (ruled 2026-12-25 by Jens Nordmark (@nordmarj)).
 - `مدينة` before a city's name is a kept type word, as `市` is: Gaza City is `/ɣaz.za/`.
 - **A place named by a common word takes that word's IPA** (Vingt-Cinq).
 - **A join that mixes `/…/` with `[…]` is written in brackets.** Slashes are used only where every part is in
@@ -976,6 +994,8 @@ native name, chosen in `audio.tsv`.
     joined to the halves written in those languages (ruled 2026-12-22 by Jens Nordmark (@nordmarj)). Lingua
     Libre's Afrikaans `welkom` and `springbok`, titled in lower case, were recorded as the words, not shown to name
     the towns: Welkom and Springbok take no recording (ruled the same day).
+  - A `Yue-` title that is only a romanised spelling, `Yue-waan1jai2.ogg`, is joined to a Cantonese capital by the
+    Jyutping its article gives, read in the Yale spelling the series uses (ruled 2026-12-25 by Jens Nordmark (@nordmarj)).
 - **Refused**: a recording over 10 s, one with no MP3 transcode, and four recordings in the wrong language.
 - **Order of choice**:
   1. tied to the item before spelling-only;
@@ -1218,6 +1238,8 @@ Ruled 2026-09-26 by Jens Nordmark (@nordmarj).
     `; also the capital of X` (Brussels, Chandigarh, Simferopol). Measured over the 109 pairs on 2026-11-29: the
     same cities lie 0-4.9 km apart, the nearest namesakes (Żebbuġ on Malta and on Gozo) 28.8 km; the threshold was
     ruled 2026-11-29 by Jens Nordmark (@nordmarj), "15 km", over the "about 30 km" first proposed;
+  - a name that ends with its type word takes "the" in that sentence, `the Flemish Region` (ruled 2026-11-29), `the
+    Sarah Baartman District Municipality` (ruled 2026-12-25 by Jens Nordmark (@nordmarj));
   - a farther one is a namesake: `; a city of the same name is the capital of X`, or `; cities of the same name are
     the capitals of X and Y`; a distance that cannot be measured is worded as a namesake.
 
@@ -1592,7 +1614,11 @@ Ruled 2026-09-26 by Jens Nordmark (@nordmarj).
   too (ruled 2026-10-06 by Jens Nordmark (@nordmarj); *the GPAA/CERS rule*).
 - **The rest of an official long name is the name too** (PH-14's `…MUSLIM MINDANAO`, GUM.16_1's `TUMON - HARMON`),
   **and so is a motto's word that names the place** (La Paz's `PAZ`) (ruled 2026-11-29 by Jens Nordmark (@nordmarj)). An authority's initials with its type
-  words are masked like a seal's (PH-00's `MMDA`).
+  words are masked like a seal's (PH-00's `MMDA`, Martinique's `CTM`, Zanzibar's `S M Z`).
+- **A unit's official number is the name too**, where it stands beside or for it: France's departments (2026-12-11),
+  Paraguay's and Chile's Coquimbo (`VIII DEPARTAMENTO`; ruled 2026-12-25 by Jens Nordmark (@nordmarj)).
+- **A Latin form is masked where it is almost the modern name** (`AGRIGENTV`, `Viterbum`, `MESSANÆ`; ruled 2026-12-25 by
+  Jens Nordmark (@nordmarj)), and kept where it is not (`OSCA` for Huesca; 2026-12-10).
 - **Another form of the name is masked only if a learner could read the answer off it**: `MNI SOTA` is masked;
   `CALPE` is not. `M.T.S.N.` is not the name (2026-09-29).
 - **Lettering in a script that no recogniser reads is still lettering.** It is masked by hand and checked by
@@ -1749,16 +1775,27 @@ a threshold worked out when the map is drawn.**
   - South Africa's tier is its 52 district and metropolitan municipalities, each with an elected council, keyed
     on the Municipal Demarcation Board's codes (`ZA-DC21`, `ZA-ETH`) and drawn from the Board's lines (ruled
     2026-12-21 by Jens Nordmark (@nordmarj)). A native name is written in the province's languages only where a
-    source writes it. A council that sits outside its district gives the district its capital, with a note.
+    source writes it. A council that sits outside its district gives the district its capital, with a note. The
+    country plans to reform its local government, so the tier is checked again before each release. Where a name
+    collides, a metropolitan municipality is qualified `municipality` and a district municipality `district`.
+  - South African names (ruled 2026-12-22 by Jens Nordmark (@nordmarj)): a title its source writes with a small first
+    letter is written so (`eThekwini Metropolitan Municipality`); a card with no sourced form in its province's
+    languages takes its English name as its native name; Limpopo's districts take the titles of the Northern Sotho
+    Wikipedia; `otherLanguages` is the province card's.
+  - South African capitals (ruled 2026-12-22 by Jens Nordmark (@nordmarj)): a seat renamed by law whose English article
+    keeps the old title gives the official name as its native name (Mafikeng, `Mahikeng`); a Zulu half is written as
+    the Zulu page writes it (`ITheku`); Cape Town's native name is `Kaapstad / iKapa`.
   - Hong Kong's 18 districts and Niue's 14 villages are first-level cards, each with a council of its own (ruled
     2026-12-21 by Jens Nordmark (@nordmarj)). Hong Kong's are keyed on GADM's identifiers, its names written in
     Traditional Chinese with 區, and a district's capital is its District Office's locality; Niue's are keyed on
     provisional letters (`NU-AN`), no source giving a code. Monaco's wards are planning areas with no council and
-    get no cards.
+    get no cards. Alofi North and Alofi South take their English names as native names, no source writing Niuean ones,
+    and Islands District's capital is Central, where its District Office sits, with a note (ruled 2026-12-22 by Jens Nordmark (@nordmarj)).
   - A Fijian province's capital is the town of its provincial council's office, named only where two sources agree
     (ruled 2026-12-18 by Jens Nordmark (@nordmarj)); where the office stands in a village beside a town, the card
     names it by the place the sources name it by, Lomanikoro for Rewa and Savusavu for Cakaudrove (ruled 2026-12-21
-    by Jens Nordmark (@nordmarj)). Ba, Bua and Namosi have none until two sources agree.
+    by Jens Nordmark (@nordmarj)). Ba, Bua and Namosi have none until two sources agree. A capital's Hindi half is
+    taken only from the capital's own Hindi Wikipedia page (ruled 2026-12-21 by Jens Nordmark (@nordmarj)).
 - <a id="repairs"></a>**Repairs are keyed on the defect, never on a region.** Each is guarded by a point from an
   independent source, and stops applying once the dataset is fixed. Examples:
   - Malta's MT-61/MT-63 swapped in geoBoundaries.
@@ -2059,7 +2096,8 @@ Each ruled by Jens Nordmark (@nordmarj). Tags are derived from the code, never h
 - **Every value cites its sources in `#why`.**
   - A Wikipedia or Wiktionary page is cited at the revision read: `wiki:en:<pageid>@<revid>`.
   - Any other web page is cited as a stored snapshot: `web:<sha16>`.
-  - A quote is copied exactly from the source.
+  - A quote is copied exactly from the source, in the source's own language; a translation follows it in brackets, marked
+    as such by standing outside the quotation (ruled 2026-12-25 by Jens Nordmark (@nordmarj)).
 - **Pages are found from ids, never from a name search.** A page's code is never read off its title.
 - **robots.txt is obeyed.** A published API used under its own etiquette is allowed where robots.txt bars
   crawling (ruled 2026-11-01 by Jens Nordmark (@nordmarj)).
@@ -2144,12 +2182,19 @@ card's is.
     written under Pound sterling; its unofficial code goes in the parent's note.
 - **`symbol` is the first sign the currency's article lists**, the others in `#why`; where none is official, it is
   the first abbreviation. The back shows the sign with the code, `$ (USD)`.
+  - Where the article gives the sign only as a picture, the first text form it gives is written (`руб` for the
+    Belarusian ruble).
+  - Where common fonts lack the character (the Saudi riyal's, the Omani rial's, the Maldivian rufiyaa's and the Kyrgyz
+    som's), the card draws the sign.
 - **`issuer` is the body the source names**; `-` only where a source says there is none. **`union` names the
   currency union**, where there is one. Both are shown on the back, with no card of their own.
 - **`adopted` is the date the current code or denomination took effect**, not the name's first use.
   - The currency's article wins over ISO 4217 List Three, which is cited beside it.
   - Where the code changed but the money did not (the Albanian lek), the denomination's date stays, and the code
-    change goes in `#why`.
+    change goes in `#why`. A new name at par is no new denomination either: the Omani rial dates from 1970, not 1973.
+  - A date the source marks as approximate is written so, `c. 800` for the pound sterling. Where the article gives two
+    dates, the year it calls the introduction stands; where no single date is certain, the cell is empty (ruled
+    2026-12-25 by Jens Nordmark (@nordmarj)).
 - **`ended` stays empty while List One lists the code.** An end in practice goes in the note (the Salvadoran
   colón).
 - **`note` is as brief as a Region card's note** ([the note ruling](#note-field)): one or two sentences, about 100
@@ -2161,15 +2206,20 @@ card's is.
 
 - **Three slots, `subunit1` to `subunit3`**, each with its fraction and sign.
   - They hold every subunit the source lists as current, informal and accounting units included (the mill). A
-    withdrawn subunit is left out; it may go in the note.
+    withdrawn subunit is left out; it may go in the note (the Icelandic eyrir, since 2007). A subunit defined but never
+    issued counts as nominal: the centime of Burundi and of Guinea (ruled 2026-12-25 by Jens Nordmark (@nordmarj)).
   - Slot 1 is the subunit at 1/100, or the official one; the others follow, largest first (dime before mill).
   - `-` where no subunit is in use.
+  - A subunit's sign is the first the article lists, also where it stands in brackets after the name (`piastre (p)`).
 - **The fraction is stored as its denominator** (`10`) and shown as `1/10`.
 - **A subunit's name is written in lower case, as English writes `cent`**, German nouns excepted (`Rappen`); the
   source's form is kept in `#why`. Tunisia's 1/1000 is `millime`, the English article's main form.
 - **Each slot's native form, IPA and recording follow the rules for the currency's own**:
+  - A native form is written only in the languages of the currency's own native name, so a currency whose native name
+    has no English half gets no English subunit there: the Kenyan shilling's `cent` stands as the English name alone
+    (ruled 2026-12-25 by Jens Nordmark (@nordmarj)). A subunit that shows one form takes no IPA label.
   - A recording counts where it says the native form the card shows, in that language. An English `cent` plays
-    for the United States dollar's cent, not the euro's.
+    for the United States dollar's cent and the euro's, not the Aruban florin's, whose `cent` is Dutch.
   - A recording in another accent of the same language counts, unless the IPA shown is another line's: Spain's
     `centésimo` is refused for Panama's and Uruguay's, whose IPA is Latin American.
 
@@ -2177,7 +2227,9 @@ card's is.
 ### The cards
 
 - **code -> currency and currency -> code**, where the currency has a code, an unofficial one included.
-- **sign -> currency**, only where the sign is this currency's alone: `$` asks nothing.
+- **sign -> currency**, only where the sign is this currency's alone: `$` asks nothing. Case, dots and spaces do not
+  tell two signs apart (`kr.` and `kr`), and a sign that another currency's article lists beside its own is shared too;
+  `currency_sign_exclusions.tsv` lists those (ruled 2026-12-25 by Jens Nordmark (@nordmarj)).
 - **currency and fraction -> the subunit's name**, one card per filled slot ("1/10 of the United States dollar":
   dime).
 - **the subunit's name -> currency**, only where the name is this currency's alone and
@@ -2426,7 +2478,10 @@ field the cell is about tells you which one applies.
 | 2026-12-15 | [second level](#second-level): Côte d'Ivoire's regions |
 | 2026-12-16 | [second level](#second-level): the notes of Western Sahara provinces split by the wall; Laayoune spelt as its articles now are |
 | 2026-12-17 | [second level](#second-level): a Moroccan card's language where only its capital has a Tifinagh half; the Philippine provinces' native names from their Tagalog articles; [part rings](#part-rings) cut by the map's edge; [a currency's name origin](#currency-origin); [a country-level card's currency from its own article](#currency-own-article), currencies without a code, Tristan da Cunha's sterling |
+| 2026-12-18 | [second level](#second-level): a Fijian province's capital, named where two sources agree |
 | 2026-12-19 | [licences](#licence-ruling): the provincial seals Cambodia sets by official order read as free; the Turkish governorships' logos redrawn where FOTW has no drawing of the logo in use |
 | 2026-12-19 | [the sea tint left off](#tint-background) where it would be a background colour |
-| 2026-12-19 | [recordings](#audio-rule): French titles joined whatever their case, one recording for a shared capital; [second level](#second-level): the type word in an Ivorian region's native name |
-| 2026-12-22 | [the Currency notes](#currency-notes): one note per currency, its names, code, sign, issuer and dates, three subunit slots, its cards and its deck; [an established unofficial code](#unofficial-code) counts (the Transnistrian ruble's PRB) |
+| 2026-12-19 | [recordings](#audio-rule): French titles joined whatever their case, one recording for a shared capital; [one IPA for a shared capital](#same-capital-ipa); [second level](#second-level): the type word in an Ivorian region's native name |
+| 2026-12-21 | [second level](#second-level): South Africa's district and metropolitan municipalities; Hong Kong's districts and Niue's villages; a Fijian council office named by its town; a capital's Hindi half from its own Hindi page; [recordings](#audio-rule): the `Zgh` series; [capital points](#r1): one point for a shared capital |
+| 2026-12-22 | [the Currency notes](#currency-notes): one note per currency, its names, code, sign, issuer and dates, three subunit slots, its cards and its deck; [an established unofficial code](#unofficial-code) counts (the Transnistrian ruble's PRB); [recordings](#audio-rule): `Yue-` titles are Cantonese; [second level](#second-level): South Africa's names and capitals, Alofi's two villages, Islands District's capital |
+| 2026-12-25 | [the Currency notes](#currency-notes): signs compared with case and dots aside, no English half in a subunit's native form, never-issued subunits, dates the sources leave open; [IPA](#whole-name-rule): one IPA of a bilingual name labelled, two variants kept, a card's own language first; [recordings](#audio-rule): the Jyutping join; [capital points](#r1) by hand from GeoNames; ["the" before a District Municipality](#namesake-capitals); the Marshall Islands' [short names](#title-rule); Manx and Canadian French [IPA](#ipa-2026-11-17); [numbers, initials and near-Latin names masked](#what-counts-as-the-name); translated [quotes](#sources) |
