@@ -1920,6 +1920,11 @@ a threshold worked out when the map is drawn.**
     70% of the main map's edge, the main map is drawn without the tint (ruled 2026-12-19 by Jens Nordmark
     (@nordmarj)). The zone's outline is then hardly seen, and the tint shows nothing. `sea_tint_cards.tsv` lists the
     cards. The maritime borders stay.
+  - <a id="zone-borders"></a>**Every sea zone has its maritime border on every map**, also the 14 that no country
+    card holds: Hawaii, Alaska, the Azores, Madeira, the Canary Islands, the Galápagos, the Andaman and Nicobar
+    Islands, Easter Island, Trindade, the Prince Edward Islands, Macquarie Island, Oecusse, and the Serrana and
+    Quitasueño banks (ruled 2026-12-27 by Jens Nordmark (@nordmarj)). Their tint is unchanged; a card that tints one
+    draws its outline with the tint. `zone_border_maps.tsv` lists the maps they add a line to.
 - **A contested or joint sea is tinted on the card that holds it**, as on land (ruled 2026-11-12 by Jens
   Nordmark (@nordmarj)). `disputed_seas.tsv` names each zone's holder. Where no one state holds it (the South
   China Sea), no card tints it.
