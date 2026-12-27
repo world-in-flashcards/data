@@ -3628,7 +3628,7 @@ CN-ZJ CN-JX CN-HN CN-FJ CN-AH CN-GX	reader	en	Pinghua Chinese	1600969	1391356656
 CN-ZJ CN-JS CN-SH CN-JX CN-HN CN-FJ CN-AH CN-HB	reader	zh	吴语	3725	96123779	zh/3725.json	speaker counts by province from the Language Atlas of China (2012) for otherLanguages	stored		
 CN-ZJ CN-JS CN-SH CN-JX CN-HN CN-FJ CN-AH CN-HB	reader	zh	贛語	69036	95018332	zh/69036.json	speaker counts by province from the Language Atlas of China (2012) for otherLanguages	stored	赣语	cited
 CN-ZJ CN-JS CN-SH CN-JX CN-HN CN-FJ CN-AH CN-HB	reader	zh	湘语	3760	95031378	zh/3760.json	speaker counts by province from the Language Atlas of China (2012) for otherLanguages	stored		cited
-CN-ZJ CN-JS CN-SH CN-JX CN-HN CN-FJ CN-AH CN-HB	reader	zh	客家话	40237	96039308	zh/40237.json	speaker counts by province from the Language Atlas of China (2012) for otherLanguages	stored	客家语	
+CN-ZJ CN-JS CN-SH CN-JX CN-HN CN-FJ CN-AH CN-HB	reader	zh	客家话	40237	96039308	zh/40237.json	speaker counts by province from the Language Atlas of China (2012) for otherLanguages	stored	客家语	cited
 CN-ZJ CN-JS CN-SH CN-JX CN-HN CN-FJ CN-AH CN-HB	reader	zh	闽语	4584	95815741	zh/4584.json	speaker counts by province from the Language Atlas of China (2012) for otherLanguages	stored		cited
 CN-ZJ CN-JS CN-SH CN-JX CN-HN CN-FJ CN-AH CN-HB	reader	zh	徽语	509225	94845180	zh/509225.json	speaker counts by province from the Language Atlas of China (2012) for otherLanguages	stored		
 CN-ZJ CN-JS CN-SH CN-JX CN-HN CN-FJ CN-AH CN-HB	reader	zh	江淮官话	3753	95636333	zh/3753.json	speaker counts by province from the Language Atlas of China (2012) for otherLanguages	stored		
@@ -5348,3 +5348,39 @@ CN-1529	reader	zh	巴彦浩特镇	1066952	94928595	zh/1066952@94928595.json	cite
 CN-1522	reader	zh	乌兰浩特市	152481	94774603	zh/152481@94774603.json	cited in the tables	stored		cited
 CN-1525	reader	zh	锡林浩特市	152484	94330285	zh/152484@94330285.json	cited in the tables	stored		cited
 CN-2327	reader	zh	加格达奇区	75789	85992736	zh/75789@85992736.json	cited in the tables	stored		cited
+CN-FJ	reader	en	Southern Min	198045	1392572239	en/198045.json	speakers of the Chinese varieties of Fujian, by variety and area	stored		
+CN-FJ	reader	en	Eastern Min	2271008	1391357875	en/2271008.json	speakers of the Chinese varieties of Fujian, by variety and area	stored		
+CN-FJ	reader	en	Hokkien	18978679	1393216965	en/18978679.json	speakers of the Chinese varieties of Fujian, by variety and area	stored		
+CN-FJ	reader	en	Pu–Xian Min	12003613	1393129657	en/12003613.json	speakers of the Chinese varieties of Fujian, by variety and area	stored		
+CN-FJ	reader	en	Northern Min	30865636	1391372075	en/30865636.json	speakers of the Chinese varieties of Fujian, by variety and area	stored		
+CN-FJ	reader	en	Central Min	6275085	1391361815	en/6275085.json	speakers of the Chinese varieties of Fujian, by variety and area	stored		
+CN-FJ	reader	zh	闽南语	4652	96242067	zh/4652.json	speakers of the Chinese varieties of Fujian, by variety and area	stored	闽南片	
+CN-FJ	reader	zh	侯官片	2989180	94166128	zh/2989180.json	speakers of the Chinese varieties of Fujian, by variety and area	stored		
+CN-FJ	reader	zh	福宁片	2989183	94297988	zh/2989183.json	speakers of the Chinese varieties of Fujian, by variety and area	stored		
+CN-FJ	reader	zh	莆仙话	391797	95687449		redirects to 莆仙語; speakers of the Chinese varieties of Fujian, by variety and area	stored		
+CN-SX	reader	zh	山西方言	219862	95864886		redirects to 晋语; speakers of Jin Chinese in Shanxi, by subgroup	stored		
+CN-HN	reader	en	New Xiang	31895227	1391372969	en/31895227.json	speakers of Xiang Chinese in Hunan, by subgroup	stored	Chang–Yi Xiang	
+CN-HN	reader	zh	长益片	7435792	94298440	zh/7435792.json	speakers of Xiang Chinese in Hunan, by subgroup	stored		cited
+CN-HN	reader	zh	湖南方言	2946	95346533		redirects to 湖南省; speakers of Xiang Chinese in Hunan, by subgroup	stored		
+CN-5328	reader	en	Jinghong	1255950	1391163018	en/1255950.json	the seat's name in Tai Lue	stored		cited
+CN-5328	reader	zh	景洪市	115894	95874237	zh/115894.json	the seat's name in Tai Lue	stored		cited
+CN-5331	reader	en	Mangshi	10114755	1389453964	en/10114755.json	the seat's name in Tai Nuea and Jingpho	stored		cited
+CN-5331	reader	zh	芒市	1386252	95646190	zh/1386252.json	the seat's name in Tai Nuea and Jingpho	stored		cited
+CN-5333	reader	en	Lushui	19714968	1383197227	en/19714968.json	the seat's name in Lisu	stored		cited
+CN-5333	reader	zh	泸水市	341689	94774005	zh/341689.json	the seat's name in Lisu	stored		cited
+CN-5334	reader	en	Shangri-La, Yunnan	1718061	1382532397	en/1718061.json	the seat's name in Tibetan	stored	Shangri-La City	cited
+CN-5334	reader	zh	香格里拉市	50416	93937676	zh/50416.json	the seat's name in Tibetan	stored		cited
+CN-6230	reader	en	Hezuo	3494597	1377380464	en/3494597.json	the seat's name in Tibetan	stored		cited
+CN-6230	reader	zh	合作市	48089	93132870	zh/48089.json	the seat's name in Tibetan	stored		
+CN-5328	reader	en	Tai Lue language	2005060	1391357468	en/2005060.json	the language's name and its speakers in China	stored		
+CN-5331	reader	en	Tai Nuea language	2006962	1391607713	en/2006962.json	the language's name and its speakers in China	stored		cited
+CN-5331	reader	en	Jingpo language	11398506	1391365396	en/11398506.json	the language's name and its speakers in China	stored	Jingpho language	
+CN-5333	reader	en	Lisu language	1649627	1391356719	en/1649627.json	the language's name and its speakers in China	stored		cited
+CN-5329	reader	en	Bai language	6980713	1391362262	en/6980713.json	the language's name and its speakers in China	stored		
+CN-6530	reader	en	Kyrgyz language	84933	1391877035	en/84933.json	the language's name and its speakers in China	stored		
+CN-5132	reader	en	Qiang language	3525970	1392573569	en/3525970.json	the language's name and its speakers	stored		
+CN-5132	reader	bo	རྔ་བ་བོད་རིགས་ཆ་བ༹ང་རིགས་རང་སྐྱོང་ཁུལ་	1058	159272	bo/1058.json	the language's name and its speakers	stored		cited
+CN-5133	reader	bo	དཀར་མཛེས་བོད་རིགས་རང་སྐྱོང་ཁུལ་	1060	161256	bo/1060.json	the prefecture's name in Tibetan	stored	དཀར་མཛེས་བོད་རིགས་རང་སྐྱོང་ཁུལ།	
+CN-5227	reader	en	Bouyei language	676317	1393472681	en/676317.json	the language's name	stored		
+CN-5227	reader	en	Hmu language	1424324	1391356348	en/1424324.json	the language's name and its speakers	stored		
+CN-5226	reader	en	Kam language	3152848	1391358895	en/3152848.json	the language's name and its speakers	stored		

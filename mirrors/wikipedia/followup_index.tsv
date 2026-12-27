@@ -1103,7 +1103,7 @@ CN-5101	capital	zh	武侯区	102764	96155968	zh/102764.json	sitelink of Q1356056
 CN-5132	capital	en	Barkam	17518717	1388660029	en/17518717.json	sitelink of Q808243: capital (P36) of Q1012450	stored	cited
 CN-5132	capital	zh	马尔康市	33460	93656161	zh/33460.json	sitelink of Q808243: capital (P36) of Q1012450	stored	
 CN-5133	capital	en	Kangding	7297674	1372927497	en/7297674.json	sitelink of Q1013814: capital (P36) of Q128104	stored	cited
-CN-5133	capital	zh	康定市	199058	95659161	zh/199058.json	sitelink of Q1013814: capital (P36) of Q128104	stored	
+CN-5133	capital	zh	康定市	199058	95659161	zh/199058.json	sitelink of Q1013814: capital (P36) of Q128104	stored	cited
 CN-5134	capital	en	Xichang	1452540	1391164416	en/1452540.json	sitelink of Q224603: capital (P36) of Q666884	stored	cited
 CN-5134	capital	zh	西昌市	103544	93133041	zh/103544.json	sitelink of Q224603: capital (P36) of Q666884	stored	
 CN-5325	capital	en	Mengzi City	3604223	1373580117	en/3604223.json	sitelink of Q1201056: capital (P36) of Q999102	stored	cited
@@ -6551,7 +6551,7 @@ ZA-DC39	capital	en	Vryburg	1553648	1386053640	en/1553648.json	sitelink of Q10272
 ZA-DC4	capital	af	George	7894	3394463	af/7894.json	sitelink of Q370456: capital (P36) of Q220249	stored	cited
 ZA-DC4	capital	en	George, South Africa	2303828	1392145349	en/2303828.json	sitelink of Q370456: capital (P36) of Q220249	stored	cited
 ZA-DC40	capital	en	Klerksdorp	918887	1390390738	en/918887.json	sitelink of Q1015647: capital (P36) of Q1150452	stored	cited
-ZA-DC40	capital	tn	Klerksdorp	4537	37265	tn/4537.json	sitelink of Q1015647: capital (P36) of Q1150452	stored	
+ZA-DC40	capital	tn	Klerksdorp	4537	37265	tn/4537.json	sitelink of Q1015647: capital (P36) of Q1150452	stored	cited
 ZA-DC42	capital	en	Vereeniging	1091769	1391143303	en/1091769.json	sitelink of Q503056: capital (P36) of Q2038939	stored	cited
 ZA-DC42	capital	st	Vereeniging	9368	31639	st/9368.json	sitelink of Q503056: capital (P36) of Q2038939	stored	cited
 ZA-DC43	capital	af	Ixopo	27249	2571673	af/27249.json	sitelink of Q827279: capital (P36) of Q549746	stored	cited
@@ -6595,7 +6595,7 @@ ZAF	capital	xh	E-Pitoli	4113	39839	xh/4113.json	sitelink of Q3926: capital (P36)
 ZAF	capital	xh	EBloemfontein	4131	33695	xh/4131.json	sitelink of Q37701: capital (P36) of Q258	stored	
 ZAF	capital	zu	IBloemfontein	3768	132202	zu/3768.json	sitelink of Q37701: capital (P36) of Q258	stored	cited
 ZAF	capital	zu	IKapa	1718	131952	zu/1718.json	sitelink of Q5465: capital (P36) of Q258	stored	
-ZAF	capital	zu	IPitoli	3197	131954	zu/3197.json	sitelink of Q3926: capital (P36) of Q258	stored	
+ZAF	capital	zu	IPitoli	3197	131954	zu/3197.json	sitelink of Q3926: capital (P36) of Q258	stored	cited
 ZM-01	capital	en	Mongu	2428754	1377768815	en/2428754.json	sitelink of Q644799: capital (P36) of Q748486	stored	
 ZM-02	capital	en	Kabwe	1929812	1390721997	en/1929812.json	sitelink of Q216902: capital (P36) of Q190718	stored	
 ZM-03	capital	en	Chipata	1312956	1377154369	en/1312956.json	sitelink of Q856151: capital (P36) of Q823810	stored	cited

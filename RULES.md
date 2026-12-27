@@ -1802,6 +1802,10 @@ a threshold worked out when the map is drawn.**
     letter is written so (`eThekwini Metropolitan Municipality`); a card with no sourced form in its province's
     languages takes its English name as its native name; Limpopo's districts take the titles of the Northern Sotho
     Wikipedia; `otherLanguages` is the province card's.
+    A native name comes from an official document where one writes it. One found only joined to "and", "at" or "under"
+    is given in its plain form. An uncited name in an English article is taken only where its type word is the one
+    official documents use. The type word opening a native name takes a capital (`UMasipala weSithili wase-Amathole`)
+    (ruled 2026-12-27 by Jens Nordmark (@nordmarj)).
   - South African capitals (ruled 2026-12-22 by Jens Nordmark (@nordmarj)): a seat renamed by law whose English article
     keeps the old title gives the official name as its native name (Mafikeng, `Mahikeng`); a Zulu half is written as
     the Zulu page writes it (`ITheku`); Cape Town's native name is `Kaapstad / iKapa`.
@@ -1828,6 +1832,9 @@ a threshold worked out when the map is drawn.**
       source makes that language official there; the region's own law counts for all its units. In Xinjiang that
       language is Uyghur, and a prefecture's own language goes to `otherLanguages`, which otherwise follows the
       province's card. A seat whose name no source gives in the minority language is written in Chinese alone.
+      A regulation under which the organs may use the two languages together or separately, with both scripts on seals and
+      name plates, makes the language official (Diqing's Tibetan). A language official in speech only, or used beside
+      Chinese as an addition, goes to `otherLanguages` (Dali's Bai) (ruled 2026-12-27 by Jens Nordmark (@nordmarj)).
 - <a id="repairs"></a>**Repairs are keyed on the defect, never on a region.** Each is guarded by a point from an
   independent source, and stops applying once the dataset is fixed. Examples:
   - Malta's MT-61/MT-63 swapped in geoBoundaries.
@@ -2219,8 +2226,10 @@ card's is.
     abbreviations.
   - A local issue that the cards write under its parent currency takes no code of its own. Jersey's pound is
     written under Pound sterling; its unofficial code goes in the parent's note.
-- **`symbol` is the first sign the currency's article lists**, the others in `#why`; where none is official, it is
-  the first abbreviation. The back shows the sign with the code, `$ (USD)`.
+- **`symbol` is the first sign the currency's article lists**, the others in `#why`; the one the article names as the
+  sign goes before an abbreviation listed ahead of it (`₺`, not `TL`). Where none is official, it is the first
+  abbreviation, unless that is the code itself (the South Sudanese pound's `SSP`; ruled 2026-12-27 by Jens Nordmark
+  (@nordmarj)). The back shows the sign with the code, `$ (USD)`.
   - Where the article gives the sign only as a picture, the first text form it gives is written (`руб` for the
     Belarusian ruble).
   - Where common fonts lack the character (the Saudi riyal's, the Omani rial's, the Maldivian rufiyaa's and the Kyrgyz
