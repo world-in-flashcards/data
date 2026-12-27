@@ -1733,6 +1733,10 @@ a threshold worked out when the map is drawn.**
     (@nordmarj)): on the main map, in the detail panel and on the tap card's map. The edge of a gap is heavy
     too where the gap is a first-level unit of its own, such as the Brussels-Capital Region;
     `second_level_gaps.tsv` lists those gaps. There is still no tint of the parent unit.
+  - A country so large that its units are specks on its whole map has the tier's map cards drawn in a few fixed
+    parts, each of whole first-level units (ruled 2026-12-26 and 2026-12-27 by Jens Nordmark (@nordmarj)): China in
+    seven, Italy in its five statistical areas, the Philippines and Morocco in four each. `second_level_parts.tsv`
+    lists them. A part's map shows all its units' land, and the tap card keeps the whole country.
   - Where a new card's name collides with another card's, the derived qualifiers stand: `Luxembourg (Belgium)`
     beside `Luxembourg (country)`, `Limburg (Belgium)` beside `Limburg (Netherlands)`.
   - Bosnia and Herzegovina's tier is the ten cantons of the Federation (ruled 2026-12-14 by Jens Nordmark

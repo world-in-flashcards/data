@@ -1,0 +1,82 @@
+region	country	part	frame
+CN-AH	CHN	east	main
+CN-BJ	CHN	north	main
+CN-CQ	CHN	southwest	main
+CN-FJ	CHN	east	main
+CN-GD	CHN	south	main
+CN-GS	CHN	west	main
+CN-GX	CHN	south	main
+CN-GZ	CHN	southwest	main
+CN-HA	CHN	central	main
+CN-HB	CHN	central	main
+CN-HE	CHN	north	main
+CN-HI	CHN	south	main
+CN-HL	CHN	northeast	main
+CN-HN	CHN	central	main
+CN-JL	CHN	northeast	main
+CN-JS	CHN	east	main
+CN-JX	CHN	east	main
+CN-LN	CHN	northeast	main
+CN-NM	CHN	north	main
+CN-NX	CHN	west	main
+CN-QH	CHN	west	main
+CN-SC	CHN	southwest	main
+CN-SD	CHN	east	main
+CN-SH	CHN	east	main
+CN-SN	CHN	west	main
+CN-SX	CHN	north	main
+CN-TJ	CHN	north	main
+CN-XJ	CHN	west	main
+CN-XZ	CHN	west	main
+CN-YN	CHN	southwest	main
+CN-ZJ	CHN	east	main
+IT-21	ITA	northwest	main
+IT-23	ITA	northwest	main
+IT-25	ITA	northwest	main
+IT-32	ITA	northeast	main
+IT-34	ITA	northeast	main
+IT-36	ITA	northeast	main
+IT-42	ITA	northwest	main
+IT-45	ITA	northeast	main
+IT-52	ITA	centre	main
+IT-55	ITA	centre	main
+IT-57	ITA	centre	main
+IT-62	ITA	centre	main
+IT-65	ITA	south	main
+IT-67	ITA	south	main
+IT-72	ITA	south	main
+IT-75	ITA	south	main
+IT-77	ITA	south	main
+IT-78	ITA	south	main
+IT-82	ITA	islands	whole
+IT-88	ITA	islands	whole
+MA-01	MAR	north	main
+MA-02	MAR	north	main
+MA-03	MAR	north	main
+MA-04	MAR	centre	main
+MA-05	MAR	centre	main
+MA-06	MAR	centre	main
+MA-07	MAR	south	main
+MA-08	MAR	south	main
+MA-09	MAR	south	main
+MA-10	MAR	far south	main
+MA-11	MAR	far south	main
+MA-12	MAR	far south	main
+PH-00	PHL	northern luzon	main
+PH-01	PHL	northern luzon	main
+PH-02	PHL	northern luzon	main
+PH-03	PHL	northern luzon	main
+PH-05	PHL	southern luzon	main
+PH-06	PHL	visayas	main
+PH-07	PHL	visayas	main
+PH-08	PHL	visayas	main
+PH-09	PHL	mindanao	whole
+PH-10	PHL	mindanao	whole
+PH-11	PHL	mindanao	whole
+PH-12	PHL	mindanao	whole
+PH-13	PHL	mindanao	whole
+PH-14	PHL	mindanao	whole
+PH-15	PHL	northern luzon	main
+PH-18	PHL	visayas	main
+PH-40	PHL	southern luzon	main
+PH-41	PHL	southern luzon	main

@@ -64,6 +64,7 @@ edited by hand), **generated** (written by a generator tool from the project's o
 | `level0_units.tsv` | decided | the country-level cards with no ISO code or no plain dataset row: the Antarctic claims, the de facto states, Rockall, Null Island and the rest, each with the dataset unit it is drawn from and a point it must cover |
 | `second_level_units.tsv` | decided | the second-level subdivisions that get cards of their own (the provinces, cantons, districts and departments of the countries RULES.md names under the second level): each card's code, the dataset and level that draw it, the dataset's unit, the first-level card it lies in, its category and a point it must cover |
 | `second_level_gaps.tsv` | decided | the gaps on a second level's maps: first-level units of their own (the Brussels-Capital Region) and ground no unit of the tier holds (the Philippines' independent cities), each with the country, the first-level card or `-`, the dataset, level and unit or units, and a point inside it |
+| `second_level_parts.tsv` | decided | the parts a big country's second-level maps are drawn in (China's Northeast, Italy's islands): each first-level card, its country, its part, and whether the part's map is framed on its main landmass or on all of it |
 | `claimant_units.tsv` | decided | the subdivision cards a claimant state draws over ground another state's card holds, each with how its ground is drawn |
 | `reorganised_units.tsv` | decided | units a reorganisation created that no dataset draws yet, carved or cut from the units that do |
 | `held_ground.tsv` | decided | ground drawn as one card's though its dataset files it elsewhere or nowhere: disputed areas that are whole cards, exclaves, land a release dropped |
@@ -83,7 +84,7 @@ edited by hand), **generated** (written by a generator tool from the project's o
 | `subdivision_land.tsv`, `subdivision_trim.tsv` | decided | countries whose subdivisions are cut to Natural Earth's land, or to the country card's own outline |
 | `subdivision_water.tsv` | decided | subdivision cards drawn less a lagoon or bay their dataset draws as land |
 | `subdivision_overture_land.tsv` | decided | atoll countries whose units are their region's whole area cut to Overture's land |
-| `added_lakes.tsv` | decided | lakes Natural Earth omits, added from Overture, and the cards that draw them |
+| `added_lakes.tsv` | decided | lakes Natural Earth omits, added from Overture, and the cards that draw them; `CHN-l2`, `ITA-l2`, `MAR-l2` and `PHL-l2`, here and in `disputed_cards.tsv`, are the whole-country maps the second-level tap cards use |
 | `question_map_lists.tsv` | decided | the maps and cards each rule of the tap-the-region card's question maps applies to, as a measurement found them: maps whose slivers are dropped, rings left off or kept, dashed outlines, specks and their marks, cards drawn as their own region, a host's ground under a card |
 | `excluded_lakes.tsv` | decided | water the lake rule would add that is not a lake - sea bays, river channels, marshes - each by its Overture id |
 | `panel_water.tsv`, `panel_zoom.tsv` | decided | detail panels drawn with Overture's water, or with a closer zoom and Overture's coast (a floor for every card too small to read with no useful panel, and Overture's reefs for the atolls) |
