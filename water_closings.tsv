@@ -1,0 +1,37 @@
+code	water	kind	name	points	source	by
+Q152058	Denmark Strait	limit	Kangerlussuaq Fjord, Cape Brewster, the north tip of the Westfjords, Bjargtangar	68.04739 -32.01536; 69.2 -34; 71 -26; 70.15372 -22.05566; 66.4695 -22.93414; 65.6 -21.5; 65.50112 -24.52997	wiki:en:26699693@1378932508 (Blosseville Coast): `between Kangerlussuaq Fjord in the SW and Cape Brewster`; no source states the closing lines, 434 and 412 km; the points on land (69.2 -34, 71 -26, 65.6 -21.5) only carry the polygon inland	an agent, 2026-12-26
+Q152058	Denmark Strait	inside		67.2 -27	a point in open water	an agent, 2026-12-26
+Q152058	Denmark Strait	width		8	inlets narrower than this, in km, are left out of the strait	an agent, 2026-12-26
+Q1323629	Gulf St Vincent	box		-35.9 137.2; -34.0 138.8	the ground looked at; no limit of the water	an agent, 2026-12-26
+Q1323629	Gulf St Vincent	inside		-34.9 138.2	a point in open water	an agent, 2026-12-26
+Q1323629	Gulf St Vincent	line	Troubridge Point - Cape Jervis	-35.16798 137.67683; -35.60434 138.09344	wiki:en:1251836@1392977572 (Gulf St Vincent): `To the south it is defined by a line from [[Troubridge Point]] on Yorke Peninsula to [[Cape Jervis]] on Fleurieu Peninsula`	an agent, 2026-12-26
+Q217487	Shark Bay	box		-26.9 112.7; -24.2 114.5	the ground looked at; no limit of the water	an agent, 2026-12-26
+Q217487	Shark Bay	inside		-25.2 113.5	a point in open water	an agent, 2026-12-26
+Q217487	Shark Bay	line	South Passage	-26.16192 113.21618; -26.17484 113.21215	no source states it; the shortest line across a gap its western islands leave	an agent, 2026-12-26
+Q217487	Shark Bay	line	Naturaliste Channel	-25.49691 113.02243; -25.27262 113.07644	no source states it; the shortest line across a gap its western islands leave	an agent, 2026-12-26
+Q217487	Shark Bay	line	between Dorre and Bernier	-24.99155 113.119; -24.98639 113.12023	no source states it; the shortest line across a gap its western islands leave	an agent, 2026-12-26
+Q217487	Shark Bay	line	Geographe Channel	-24.75465 113.16102; -24.53821 113.44522	no source states it; the shortest line across a gap its western islands leave	an agent, 2026-12-26
+Q225004	Boknafjord	box		58.7 5.0; 59.75 6.95	the ground looked at; no limit of the water	an agent, 2026-12-26
+Q225004	Boknafjord	inside		59.13 5.55	a point in open water	an agent, 2026-12-26
+Q225004	Boknafjord	line	the south tip of Karmøy - Tungeneset	59.13959 5.24693; 59.03668 5.58254	wiki:no:63895@23994521 (Boknafjorden): `har innløp mellom Karmøy i nord og Tungeneset helt nord på Jæren i sør`	an agent, 2026-12-26
+Q225004	Boknafjord	line	Karmsundet, at Karmsund Bridge	59.37526 5.29428; 59.37568 5.29723	no source states it; the strait's narrowest place	an agent, 2026-12-26
+Q1503116	Geographe Bay	box		-33.75 114.95; -33.2 115.75	the ground looked at; no limit of the water	an agent, 2026-12-28
+Q1503116	Geographe Bay	inside		-33.6 115.3	a point in open water	an agent, 2026-12-28
+Q1503116	Geographe Bay	line	the north tip of Cape Naturaliste - the point at Bunbury	-33.5297 115.0079; -33.3342 115.6264	wiki:en:4000592@1328371471 (Geographe Bay): `extending from [[Cape Naturaliste]] past the towns of`, `ending near the city of [[Bunbury, Western Australia|Bunbury]]`	an agent, 2026-12-28
+Q2656096	St Helena Bay	box		-33.0 17.7; -32.4 18.5	the ground looked at; no limit of the water	an agent, 2026-12-28
+Q2656096	St Helena Bay	inside		-32.72 18.05	a point in open water	an agent, 2026-12-28
+Q2656096	St Helena Bay	line	Cape St Martin - Shelley Point - Dwarskersbos	-32.7142 17.9211; -32.7004 17.9674; -32.6948 18.2291	South African History Online (web:b0e1d8017b88e49e): `stretching from Dwarskersbos in the North past Shelley Point Peninsula, to Cape St Martin in the West`	an agent, 2026-12-28
+Q208054	La Pérouse Strait	box		45.0 141.3; 46.4 142.9	the ground looked at; no limit of the water	an agent, 2026-12-28
+Q208054	La Pérouse Strait	inside		45.7 142.0	a point in open water	an agent, 2026-12-28
+Q208054	La Pérouse Strait	line	Cape Noshappu - Cape Crillon	45.4498 141.6453; 45.9124 142.06	no source states it; the two capes that face each other west of the strait's narrowest part; IHO S-23, 3rd edition 1953 (web:1342ed929a24f3f6) draws one line, Soni Misaki to Nishi Notoro Misaki, inside this outline	an agent, 2026-12-28
+Q208054	La Pérouse Strait	line	Cape Crillon - Kamen Opasnosti - the coast of Hokkaido due south of the rock	45.9195 142.085; 45.8 142.23; 45.2829 142.2263	no source states it; the cape, the rock in the strait and the coast behind it	an agent, 2026-12-28
+Q193260	Yucatán Channel	box		20.6 -87.7; 22.7 -83.9	the ground looked at; no limit of the water	an agent, 2026-12-28
+Q193260	Yucatán Channel	inside		21.55 -85.9	a point in open water	an agent, 2026-12-28
+Q193260	Yucatán Channel	line	the mainland behind Cape Catoche - Cape Catoche - Cape San Antonio	21.56 -87.1; 21.6051 -87.103; 21.8625 -84.9521	IHO S-23, 3rd edition 1953 (web:1342ed929a24f3f6), the Gulf of Mexico's limit: `A line joining Cape Catoche Light (21°37' N, 87°04' W) with the Light on Cape San Antonio in Cuba`	an agent, 2026-12-28
+Q193260	Yucatán Channel	line	Punta Cancún - Cape Corrientes	21.1375 -86.7405; 21.755 -84.5112	no source states it; the next capes south on each shore	an agent, 2026-12-28
+Q908741	Luzon Strait	box		18.0 119.8; 22.6 122.9	the ground looked at; no limit of the water	an agent, 2026-12-28
+Q908741	Luzon Strait	inside		20.0 121.2	a point in open water	an agent, 2026-12-28
+Q908741	Luzon Strait	line	Cape Bojeador, Luzon - Cape Eluanbi, Taiwan	18.489 120.5619; 21.8969 120.857	no source states it; Luzon's north-western cape to Taiwan's southern one	an agent, 2026-12-28
+Q908741	Luzon Strait	line	Luzon, by San Vicente - Cape Engaño, on Palaui Island - Balintang Island - Mavulis (Y'Ami) - Cape Eluanbi, Taiwan	18.49 122.165; 18.5929 122.1407; 19.9607 122.163; 21.1154 121.9579; 21.8969 120.857	IHO S-23, 3rd edition 1953 (web:1342ed929a24f3f6): `along a line joining this cape with the East point of Balintang Island (20° N) and to the East point of Y'Ami Island (21°05' N) thence to Garan Bi, the Southern point of Taiwan (Formosa)`	an agent, 2026-12-28
+Q1500709	Volgograd Reservoir	limit	from the dam at Balakovo to the dam at Volgograd	48.83 44.6; 48.8 44.75; 50.0 48.2; 52.02 47.73; 52.09 47.7; 52.4 45.5; 50.0 44.0	the two dams as Overture's base water and OpenStreetMap show them; the Volga's own polygon runs past both	an agent, 2026-12-28
+Q22072012	Ilha Solteira Reservoir	limit	from the Ilha Solteira dam up to the dams of São Simão and Água Vermelha	-20.36 -51.42; -20.41 -51.36; -20.8 -50.6; -19.9 -50.36; -19.84 -50.34; -19.03 -50.47; -19.0 -50.52; -19.6 -51.8; -20.1 -51.8	the three dams as Overture's base water and OpenStreetMap show them; the flooded Paranaíba and Grande are drawn as rivers	an agent, 2026-12-28

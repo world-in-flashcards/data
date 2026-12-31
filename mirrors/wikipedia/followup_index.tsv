@@ -635,7 +635,7 @@ BO-P	capital	es	Potosí	129544	176339487	es/129544.json	sitelink of Q35045: capi
 BO-P	capital	qu	Putusi	3020	669682	qu/3020.json	sitelink of Q35045: capital (P36) of Q238079	stored	
 BO-S	capital	en	Santa Cruz de la Sierra	673987	1390137512	en/673987.json	sitelink of Q170688: capital (P36) of Q235106	stored	cited
 BO-S	capital	es	Santa Cruz de la Sierra	78923	176360761	es/78923.json	sitelink of Q170688: capital (P36) of Q235106	stored	
-BO-S	capital	gn	Santa Kru Sierra pegua	8118	135051	gn/8118.json	sitelink of Q170688: capital (P36) of Q235106	stored	
+BO-S	capital	gn	Santa Kru Sierra pegua	8118	135051	gn/8118.json	sitelink of Q170688: capital (P36) of Q235106	stored	cited
 BO-T	capital	en	Tarija	1677953	1376951681	en/1677953.json	sitelink of Q35004: capital (P36) of Q233933	stored	
 BO-T	capital	es	Tarija	227749	175214946	es/227749.json	sitelink of Q35004: capital (P36) of Q233933	stored	
 BOL	capital	qu	Chuqiyapu	3016	679068	qu/3016.json	sitelink of Q1491: capital (P36) of Q750	stored	
@@ -2194,7 +2194,7 @@ GB-NIR	capital	en	Belfast	5046	1390495540	en/5046.json	sitelink of Q10686: capit
 GB-NIR	capital	ga	Béal Feirste	2515	1330510	ga/2515.json	sitelink of Q10686: capital (P36) of Q26	stored	
 GB-SCT	capital	en	Edinburgh	9602	1390764723	en/9602.json	sitelink of Q23436: capital (P36) of Q22	stored	cited
 GB-SCT	capital	gd	Dùn Èideann	989	582058	gd/989.json	sitelink of Q23436: capital (P36) of Q22	stored	
-GB-SCT	capital	sco	Edinburgh	7	901757	sco/7.json	sitelink of Q23436: capital (P36) of Q22	stored	
+GB-SCT	capital	sco	Edinburgh	7	901757	sco/7.json	sitelink of Q23436: capital (P36) of Q22	stored	cited
 GB-WLS	capital	cy	Caerdydd	1465	15324491	cy/1465.json	sitelink of Q10690: capital (P36) of Q25	stored	
 GB-WLS	capital	en	Cardiff	5882	1390081875	en/5882.json	sitelink of Q10690: capital (P36) of Q25	stored	cited
 GD-01	capital	en	Grenville, Grenada	9159881	1390132595	en/9159881.json	sitelink of Q3116519: capital (P36) of Q977183	stored	
@@ -2735,7 +2735,7 @@ IN-LA	capital	hi	लेह	12350	5898103	hi/12350.json	sitelink of Q230818: capi
 IN-LD	capital	en	Kavaratti	1396589	1388017436	en/1396589.json	sitelink of Q271287: capital (P36) of Q26927	stored	cited
 IN-LD	capital	ml	കവരത്തി	25493	4650853	ml/25493.json	sitelink of Q271287: capital (P36) of Q26927	stored	cited
 IN-MH	capital	en	Mumbai	19189	1389203681	en/19189.json	sitelink of Q1156: capital (P36) of Q1191	stored	cited
-IN-MH	capital	en	Nagpur	460979	1388691897	en/460979.json	sitelink of Q1513: capital (P36) of Q1191	stored	
+IN-MH	capital	en	Nagpur	460979	1388691897	en/460979.json	sitelink of Q1513: capital (P36) of Q1191	stored	cited
 IN-MH	capital	mr	नागपूर	3860	2748155	mr/3860.json	sitelink of Q1513: capital (P36) of Q1191	stored	cited
 IN-MH	capital	mr	मुंबई	867	2732792	mr/867.json	sitelink of Q1156: capital (P36) of Q1191	stored	cited
 IN-ML	capital	en	Shillong	793166	1387550198	en/793166.json	sitelink of Q207752: capital (P36) of Q1195	stored	cited
@@ -4001,7 +4001,7 @@ ML-8	capital	en	Kidal	1463133	1380302226	en/1463133.json	sitelink of Q650100: ca
 ML-8	capital	fr	Kidal	160635	242100287	fr/160635.json	sitelink of Q650100: capital (P36) of Q338988	stored	cited
 ML-9	capital	en	Ménaka	21218495	1390655819	en/21218495.json	sitelink of Q855986: capital (P36) of Q3455550	stored	cited
 ML-9	capital	fr	Ménaka	1151928	240474440	fr/1151928.json	sitelink of Q855986: capital (P36) of Q3455550	stored	cited
-MM-01	capital	en	Sagaing	2116404	1376738376	en/2116404.json	sitelink of Q1018173: capital (P36) of Q847289	stored	
+MM-01	capital	en	Sagaing	2116404	1376738376	en/2116404.json	sitelink of Q1018173: capital (P36) of Q847289	stored	cited
 MM-01	capital	my	စစ်ကိုင်းမြို့	3654	1048890	my/3654.json	sitelink of Q1018173: capital (P36) of Q847289	stored	cited
 MM-02	capital	en	Bago, Myanmar	2118244	1387512741	en/2118244.json	sitelink of Q800122: capital (P36) of Q800124	stored	cited
 MM-02	capital	my	ပဲခူးမြို့	3133	1065480	my/3133.json	sitelink of Q800122: capital (P36) of Q800124	stored	
@@ -4471,12 +4471,12 @@ NO-56	capital	no	Vadsø (tettsted)	1505068	26022341	no/1505068.json	sitelink of 
 NP-P1	capital	en	Biratnagar	1200136	1390129182	en/1200136.json	sitelink of Q8247: capital (P36) of Q25104008	stored	cited
 NP-P1	capital	ne	विराटनगर महानगरपालिका	3756	1398890	ne/3756.json	sitelink of Q8247: capital (P36) of Q25104008	stored	cited
 NP-P3	capital	en	Hetauda	6949522	1390470063	en/6949522.json	sitelink of Q11285: capital (P36) of Q25104015	stored	cited
-NP-P3	capital	ne	हेटौँडा उपमहानगरपालिका	6365	1395589	ne/6365.json	sitelink of Q11285: capital (P36) of Q25104015	stored	
+NP-P3	capital	ne	हेटौँडा उपमहानगरपालिका	6365	1395589	ne/6365.json	sitelink of Q11285: capital (P36) of Q25104015	stored	cited
 NP-P4	capital	en	Pokhara	1037033	1389223531	en/1037033.json	sitelink of Q6640: capital (P36) of Q25104016	stored	cited
 NP-P4	capital	ne	पोखरा महानगरपालिका	6403	1396895	ne/6403.json	sitelink of Q6640: capital (P36) of Q25104016	stored	cited
 NP-P5	capital	en	Deukhuri	65510742	1379470563	en/65510742.json	sitelink of Q13182340: capital (P36) of Q25104014	stored	cited
 NP-P5	capital	ne	देउखुरी	6656	1349827	ne/6656.json	sitelink of Q13182340: capital (P36) of Q25104014	stored	
-NP-P6	capital	en	Birendranagar	10913281	1388524010	en/10913281.json	sitelink of Q865146: capital (P36) of Q25104017	stored	
+NP-P6	capital	en	Birendranagar	10913281	1388524010	en/10913281.json	sitelink of Q865146: capital (P36) of Q25104017	stored	cited
 NP-P6	capital	ne	वीरेन्द्रनगर नगरपालिका	6376	1396862	ne/6376.json	sitelink of Q865146: capital (P36) of Q25104017	stored	cited
 NP-P7	capital	en	Godawari, Kailali	19923646	1379318983	en/19923646.json	sitelink of Q7238339: capital (P36) of Q25104019	stored	cited
 NP-P7	capital	ne	गोदावरी नगरपालिका, कैलाली	67907	1396187	ne/67907.json	sitelink of Q7238339: capital (P36) of Q25104019	stored	
@@ -4601,15 +4601,15 @@ PE-MOQ	capital	en	Moquegua	1300118	1376841049	en/1300118.json	sitelink of Q10003
 PE-MOQ	capital	es	Moquegua	283445	176667584	es/283445.json	sitelink of Q1000346: capital (P36) of Q208182	stored	cited
 PE-PAS	capital	en	Cerro de Pasco	933944	1380356322	en/933944.json	sitelink of Q674320: capital (P36) of Q211208	stored	cited
 PE-PAS	capital	es	Cerro de Pasco	84394	175243347	es/84394.json	sitelink of Q674320: capital (P36) of Q211208	stored	cited
-PE-PIU	capital	en	Piura	614034	1390526203	en/614034.json	sitelink of Q223966: capital (P36) of Q208183	stored	
+PE-PIU	capital	en	Piura	614034	1390526203	en/614034.json	sitelink of Q223966: capital (P36) of Q208183	stored	cited
 PE-PIU	capital	es	Piura	655223	175853908	es/655223.json	sitelink of Q223966: capital (P36) of Q208183	stored	cited
-PE-PUN	capital	en	Puno	614053	1380164148	en/614053.json	sitelink of Q232842: capital (P36) of Q205104	stored	
+PE-PUN	capital	en	Puno	614053	1380164148	en/614053.json	sitelink of Q232842: capital (P36) of Q205104	stored	cited
 PE-PUN	capital	es	Puno	84392	176588323	es/84392.json	sitelink of Q232842: capital (P36) of Q205104	stored	cited
 PE-SAM	capital	en	Moyobamba	469032	1376860143	en/469032.json	sitelink of Q285672: capital (P36) of Q211793	stored	cited
 PE-SAM	capital	es	Moyobamba	105487	176676023	es/105487.json	sitelink of Q285672: capital (P36) of Q211793	stored	cited
 PE-TAC	capital	en	Tacna	614096	1376943669	en/614096.json	sitelink of Q272795: capital (P36) of Q207413	stored	cited
 PE-TAC	capital	es	Tacna	53973	175615490	es/53973.json	sitelink of Q272795: capital (P36) of Q207413	stored	cited
-PE-TUM	capital	en	Tumbes, Peru	1488932	1377130455	en/1488932.json	sitelink of Q827640: capital (P36) of Q209597	stored	
+PE-TUM	capital	en	Tumbes, Peru	1488932	1377130455	en/1488932.json	sitelink of Q827640: capital (P36) of Q209597	stored	cited
 PE-TUM	capital	es	Tumbes	85682	176631425	es/85682.json	sitelink of Q827640: capital (P36) of Q209597	stored	cited
 PE-UCA	capital	en	Pucallpa	1376159	1381566158	en/1376159.json	sitelink of Q217071: capital (P36) of Q207424	stored	cited
 PE-UCA	capital	es	Pucallpa	3584574	176408498	es/3584574.json	sitelink of Q217071: capital (P36) of Q207424	stored	cited
@@ -4830,13 +4830,13 @@ PW-350	capital	en	Kloulklubed	20973067	1379269106	en/20973067.json	sitelink of Q
 PW-370	capital	en	Dongosaru	21555253	1103084320	en/21555253.json	sitelink of Q2868400: capital (P36) of Q866699	stored	cited
 PY-1	capital	en	Concepción, Paraguay	1042086	1389723966	en/1042086.json	sitelink of Q840962: capital (P36) of Q741009	stored	cited
 PY-1	capital	es	Concepción (Paraguay)	370626	175468211	es/370626.json	sitelink of Q840962: capital (P36) of Q741009	stored	
-PY-1	capital	gn	Konsepsiõ (Paraguái)	2670	136913	gn/2670.json	sitelink of Q840962: capital (P36) of Q741009	reused	
+PY-1	capital	gn	Konsepsiõ (Paraguái)	2670	136913	gn/2670.json	sitelink of Q840962: capital (P36) of Q741009	reused	cited
 PY-10	capital	en	Ciudad del Este	297076	1385571047	en/297076.json	sitelink of Q192235: capital (P36) of Q682654	stored	cited
 PY-10	capital	es	Ciudad del Este	99043	176188959	es/99043.json	sitelink of Q192235: capital (P36) of Q682654	stored	
 PY-10	capital	gn	Ciudad del Este	2654	138595	gn/2654.json	sitelink of Q192235: capital (P36) of Q682654	stored	
 PY-11	capital	en	Areguá	2227066	1384623240	en/2227066.json	sitelink of Q135975: capital (P36) of Q372461	stored	
 PY-11	capital	es	Areguá	882443	173390462	es/882443.json	sitelink of Q135975: capital (P36) of Q372461	stored	
-PY-11	capital	gn	Aregua	2669	138102	gn/2669.json	sitelink of Q135975: capital (P36) of Q372461	reused	
+PY-11	capital	gn	Aregua	2669	138102	gn/2669.json	sitelink of Q135975: capital (P36) of Q372461	reused	cited
 PY-12	capital	en	Pilar, Paraguay	2227092	1384876800	en/2227092.json	sitelink of Q135970: capital (P36) of Q755115	stored	cited
 PY-12	capital	es	Pilar (Paraguay)	482592	176024030	es/482592.json	sitelink of Q135970: capital (P36) of Q755115	stored	
 PY-12	capital	gn	Pilar	2709	138327	gn/2709.json	sitelink of Q135970: capital (P36) of Q755115	reused	
@@ -4854,31 +4854,31 @@ PY-16	capital	es	Fuerte Olimpo	482611	176516783	es/482611.json	sitelink of Q1364
 PY-16	capital	gn	Fuerte Olimpo	2665	138303	gn/2665.json	sitelink of Q136498: capital (P36) of Q682642	reused	
 PY-19	capital	en	Filadelfia, Paraguay	1042104	1387150660	en/1042104.json	sitelink of Q733744: capital (P36) of Q741017	stored	cited
 PY-19	capital	es	Filadelfia (Paraguay)	427403	176396812	es/427403.json	sitelink of Q733744: capital (P36) of Q741017	stored	
-PY-19	capital	gn	Filadélfia	2666	136868	gn/2666.json	sitelink of Q733744: capital (P36) of Q741017	reused	
+PY-19	capital	gn	Filadélfia	2666	136868	gn/2666.json	sitelink of Q733744: capital (P36) of Q741017	reused	cited
 PY-2	capital	en	San Pedro de Ycuamandiyú	2227108	1384617431	en/2227108.json	sitelink of Q135993: capital (P36) of Q526176	stored	cited
 PY-2	capital	es	San Pedro de Ycuamandiyú	1850519	172232044	es/1850519.json	sitelink of Q135993: capital (P36) of Q526176	stored	
-PY-2	capital	gn	Ykuamandyju	2712	138346	gn/2712.json	sitelink of Q135993: capital (P36) of Q526176	reused	
+PY-2	capital	gn	Ykuamandyju	2712	138346	gn/2712.json	sitelink of Q135993: capital (P36) of Q526176	reused	cited
 PY-3	capital	en	Caacupé	2227072	1384622075	en/2227072.json	sitelink of Q135959: capital (P36) of Q755121	stored	cited
 PY-3	capital	es	Caacupé	386376	175004927	es/386376.json	sitelink of Q135959: capital (P36) of Q755121	stored	cited
-PY-3	capital	gn	Ka'akupe	2380	138598	gn/2380.json	sitelink of Q135959: capital (P36) of Q755121	stored	
+PY-3	capital	gn	Ka'akupe	2380	138598	gn/2380.json	sitelink of Q135959: capital (P36) of Q755121	stored	cited
 PY-4	capital	en	Villarrica, Paraguay	768597	1384119229	en/768597.json	sitelink of Q288685: capital (P36) of Q755116	stored	cited
 PY-4	capital	es	Villarrica (Paraguay)	730669	176126640	es/730669.json	sitelink of Q288685: capital (P36) of Q755116	stored	cited
-PY-4	capital	gn	Villarrika	2671	136878	gn/2671.json	sitelink of Q288685: capital (P36) of Q755116	reused	
+PY-4	capital	gn	Villarrika	2671	136878	gn/2671.json	sitelink of Q288685: capital (P36) of Q755116	reused	cited
 PY-5	capital	en	Coronel Oviedo	2227042	1375652853	en/2227042.json	sitelink of Q935504: capital (P36) of Q880399	stored	cited
 PY-5	capital	es	Coronel Oviedo	306423	175538598	es/306423.json	sitelink of Q935504: capital (P36) of Q880399	stored	
 PY-5	capital	gn	Coronel Oviedo	2667	136849	gn/2667.json	sitelink of Q935504: capital (P36) of Q880399	reused	
 PY-6	capital	en	Caazapá	2227051	1384622371	en/2227051.json	sitelink of Q135939: capital (P36) of Q881839	stored	cited
 PY-6	capital	es	Caazapá	1013311	176402174	es/1013311.json	sitelink of Q135939: capital (P36) of Q881839	stored	cited
-PY-6	capital	gn	Ka'asapa	2378	138312	gn/2378.json	sitelink of Q135939: capital (P36) of Q881839	reused	
+PY-6	capital	gn	Ka'asapa	2378	138312	gn/2378.json	sitelink of Q135939: capital (P36) of Q881839	reused	cited
 PY-7	capital	en	Encarnación, Paraguay	2227076	1390223532	en/2227076.json	sitelink of Q47138: capital (P36) of Q222564	stored	cited
 PY-7	capital	es	Encarnación (Paraguay)	250558	176403014	es/250558.json	sitelink of Q47138: capital (P36) of Q222564	stored	
-PY-7	capital	gn	Enkarnasiõ	2672	136769	gn/2672.json	sitelink of Q47138: capital (P36) of Q222564	reused	
+PY-7	capital	gn	Enkarnasiõ	2672	136769	gn/2672.json	sitelink of Q47138: capital (P36) of Q222564	reused	cited
 PY-8	capital	en	San Juan Bautista, Paraguay	2227083	1390659962	en/2227083.json	sitelink of Q530895: capital (P36) of Q591194	stored	cited
 PY-8	capital	es	San Juan Bautista (Paraguay)	1013323	176401945	es/1013323.json	sitelink of Q530895: capital (P36) of Q591194	stored	
-PY-8	capital	gn	San Huã Vautísta	2673	136922	gn/2673.json	sitelink of Q530895: capital (P36) of Q591194	reused	
+PY-8	capital	gn	San Huã Vautísta	2673	136922	gn/2673.json	sitelink of Q530895: capital (P36) of Q591194	reused	cited
 PY-9	capital	en	Paraguarí	2227098	1382146378	en/2227098.json	sitelink of Q917103: capital (P36) of Q240014	stored	cited
 PY-9	capital	es	Paraguarí	1235155	175957938	es/1235155.json	sitelink of Q917103: capital (P36) of Q240014	stored	cited
-PY-9	capital	gn	Paraguari	2710	138608	gn/2710.json	sitelink of Q917103: capital (P36) of Q240014	stored	
+PY-9	capital	gn	Paraguari	2710	138608	gn/2710.json	sitelink of Q917103: capital (P36) of Q240014	stored	cited
 PYF	capital	en	Papeete	488952	1390425727	en/488952.json	sitelink of Q130800: capital (P36) of Q30971	stored	
 PYF	capital	fr	Papeete	116084	241084611	fr/116084.json	sitelink of Q130800: capital (P36) of Q30971	stored	cited
 PYF.4_1	capital	en	Uturoa	4659458	1387779987	en/4659458.json	sitelink of Q2119874: capital (P36) of Q1999082	stored	cited
@@ -5209,7 +5209,7 @@ RU-YEV	capital	en	Birobidzhan	70291	1378433926	en/70291.json	sitelink of Q7769: 
 RU-YEV	capital	ru	Биробиджан	4057	156030718	ru/4057.json	sitelink of Q7769: capital (P36) of Q7730	stored	cited
 RU-ZAB	capital	en	Chita, Zabaykalsky Krai	512666	1390642086	en/512666.json	sitelink of Q53139: capital (P36) of Q6838	stored	cited
 RU-ZAB	capital	ru	Чита	25242	156119966	ru/25242.json	sitelink of Q53139: capital (P36) of Q6838	stored	cited
-RW-02	capital	en	Rwamagana	2558617	1377552373	en/2558617.json	sitelink of Q246139: capital (P36) of Q853152	stored	
+RW-02	capital	en	Rwamagana	2558617	1377552373	en/2558617.json	sitelink of Q246139: capital (P36) of Q853152	stored	cited
 RW-02	capital	fr	Rwamagana	5821276	236960405	fr/5821276.json	sitelink of Q246139: capital (P36) of Q853152	stored	
 RW-02	capital	rw	Rwamagana	18527	149551	rw/18527.json	sitelink of Q246139: capital (P36) of Q853152	stored	
 RW-03	capital	en	Byumba	2421503	1379469110	en/2421503.json	sitelink of Q391747: capital (P36) of Q845807	stored	cited
@@ -5218,7 +5218,7 @@ RW-03	capital	rw	Byumba	23852	143963	rw/23852.json	sitelink of Q391747: capital 
 RW-04	capital	en	Kibuye, Rwanda	1863591	1378278353	en/1863591.json	sitelink of Q617032: capital (P36) of Q737354	stored	
 RW-04	capital	fr	Kibuye	339445	236959941	fr/339445.json	sitelink of Q617032: capital (P36) of Q737354	stored	
 RW-04	capital	rw	Kibuye, Rwanda	20299	152700	rw/20299.json	sitelink of Q617032: capital (P36) of Q737354	stored	cited
-RW-05	capital	en	Nyanza, Rwanda	1404511	1386052688	en/1404511.json	sitelink of Q528679: capital (P36) of Q853162	stored	
+RW-05	capital	en	Nyanza, Rwanda	1404511	1386052688	en/1404511.json	sitelink of Q528679: capital (P36) of Q853162	stored	cited
 RW-05	capital	fr	Nyanza	339558	241250756	fr/339558.json	sitelink of Q528679: capital (P36) of Q853162	stored	
 RW-05	capital	rw	Nyanza, Rwanda	17005	140561	rw/17005.json	sitelink of Q528679: capital (P36) of Q853162	stored	
 SA-01 SAU	capital	ar	الرياض	5127	78253941	ar/5127.json	sitelink of Q3692: capital (P36) of Q1249255 | sitelink of Q3692: capital (P36) of Q851	stored	cited
@@ -5498,7 +5498,7 @@ SV-US	capital	es	Usulután	2769012	174763970	es/2769012.json	sitelink of Q101809
 SVN	capital	en	Ljubljana	42374	1390520042	en/42374.json	sitelink of Q437: capital (P36) of Q215	stored	cited
 SVN	capital	sl	Ljubljana	3539	6800482	sl/3539.json	sitelink of Q437: capital (P36) of Q215	stored	cited
 SWZ	capital	en	Lobamba	2302232	1381939751	en/2302232.json	sitelink of Q101418: capital (P36) of Q1050	stored	
-SWZ	capital	ss	Lobamba	2120	33101	ss/2120.json	sitelink of Q101418: capital (P36) of Q1050	stored	
+SWZ	capital	ss	Lobamba	2120	33101	ss/2120.json	sitelink of Q101418: capital (P36) of Q1050	stored	cited
 SWZ SZ-HH	capital	en	Mbabane	57049	1389374246	en/57049.json	sitelink of Q3904: capital (P36) of Q1050 | sitelink of Q3904: capital (P36) of Q735570	stored	cited
 SWZ SZ-HH	capital	ss	Embabane	2117	42516	ss/2117.json	sitelink of Q3904: capital (P36) of Q1050 | sitelink of Q3904: capital (P36) of Q735570	stored	cited
 SXM	capital	en	Philipsburg, Sint Maarten	5570801	1390059205	en/5570801.json	sitelink of Q30958: capital (P36) of Q26273	stored	cited
@@ -6040,9 +6040,9 @@ TW-PIF	capital	zh	屏東市	128206	95911707	zh/128206.json	sitelink of Q713377: 
 TW-TAO	capital	en	Taoyuan District	394282	1390072509	en/394282.json	sitelink of Q715975: capital (P36) of Q115256	stored	
 TW-TAO	capital	zh	桃園區	4430670	95933154	zh/4430670.json	sitelink of Q715975: capital (P36) of Q115256	stored	
 TW-TNN	capital	en	Anping District	1446458	1373526476	en/1446458.json	sitelink of Q703607: capital (P36) of Q140631	stored	
-TW-TNN	capital	en	Xinying District	1423339	1379174319	en/1423339.json	sitelink of Q701497: capital (P36) of Q140631	stored	
-TW-TNN	capital	zh	安平區	75161	95155748	zh/75161.json	sitelink of Q703607: capital (P36) of Q140631	stored	
-TW-TNN	capital	zh	新營區	58573	95992708	zh/58573.json	sitelink of Q701497: capital (P36) of Q140631	stored	
+TW-TNN	capital	en	Xinying District	1423339	1379174319	en/1423339.json	sitelink of Q701497: capital (P36) of Q140631	stored	cited
+TW-TNN	capital	zh	安平區	75161	95155748	zh/75161.json	sitelink of Q703607: capital (P36) of Q140631	stored	cited
+TW-TNN	capital	zh	新營區	58573	95992708	zh/58573.json	sitelink of Q701497: capital (P36) of Q140631	stored	cited
 TW-TPE	capital	en	Xinyi District, Taipei	676239	1378285327	en/676239.json	sitelink of Q271151: capital (P36) of Q1867	stored	
 TW-TPE	capital	zh	信義區 (臺北市)	727	95569391	zh/727.json	sitelink of Q271151: capital (P36) of Q1867	stored	
 TW-TTT	capital	en	Taitung City	945660	1384626900	en/945660.json	sitelink of Q713381: capital (P36) of Q249904	stored	cited
@@ -9136,7 +9136,7 @@ KOR	flag-gallery	en	List of South Korean flags	7028955	1389914855	en/7028955.jso
 KOS	flag-gallery	en	Armorial of Kosovo	74076032	1381010392	en/74076032.json	linked from en:Emblem of Kosovo; linked from en:Flag of Kosovo; a section heading names subdivisions (`Municipal`) and the title `Kosovo`; neither title nor lead does	stored	
 KOS	flag-gallery	en	List of flags of Kosovo	15840236	1383990232	en/15840236.json	linked from en:Emblem of Kosovo; linked from en:Flag of Kosovo; a section heading names subdivisions (`Municipal flags`) and the title `Kosovo`; neither title nor lead does | linked from en:Flag of Kosovo; a section heading names subdivisions (`Municipal flags`) and the title `Kosovo`; neither title nor lead does	stored	
 LBN	flag-gallery	en	List of Lebanese flags	76232583	1382339574	en/76232583.json	linked from en:Flag of Lebanon; a section heading names subdivisions (`Municipality and district flags`) and the title `Lebanese`; neither title nor lead does	stored	
-LKA	flag-gallery	en	List of Sri Lankan flags	15323406	1387968263	en/15323406.json	linked from en:Flag of Sri Lanka; a section heading names subdivisions (`Provincial flags`) and the title `SRI`; neither title nor lead does	stored	
+LKA	flag-gallery	en	List of Sri Lankan flags	15323406	1387968263	en/15323406.json	linked from en:Flag of Sri Lanka; a section heading names subdivisions (`Provincial flags`) and the title `SRI`; neither title nor lead does	stored	cited
 LTU	flag-gallery	en	Armorial of Lithuania	73365218	1390280345	en/73365218.json	linked from en:Coat of arms of Lithuania; its lead names subdivisions (`regions`) and the title `Lithuania`	stored	
 LTU	flag-gallery	en	List of flags of Lithuania	11570854	1364054995	en/11570854.json	linked from en:Flag of Lithuania; reached through `Flags of the counties of Lithuania`; a section heading names subdivisions (`Administrative divisions`) and the title `Lithuania`; neither title nor lead does | linked from en:Flag of Lithuania; a section heading names subdivisions (`Administrative divisions`) and the title `Lithuania`; neither title nor lead does	stored	cited
 LVA	flag-gallery	en	Armorial of Latvia	73366122	1360103097	en/73366122.json	linked from en:Coat of arms of Latvia; its lead names subdivisions (`municipalities`) and the title `Latvia`	stored	
@@ -9530,7 +9530,7 @@ FRA	iso3166-2	en	ISO 3166-2:FR	290075	1385932814	en/290075.json	ISO 3166-2 entry
 FRO	iso3166-2	en	ISO 3166-2:FO	22486037	1143592335	en/22486037.json	ISO 3166-2 entry for FO, FRO's alpha-2 in the register; Wikidata files its item Q1654754 as one (P31 Q17305522 or P361 Q133153)	stored	
 FSM	iso3166-2	en	ISO 3166-2:FM	17419627	1280247984	en/17419627.json	ISO 3166-2 entry for FM, FSM's alpha-2 in the register; Wikidata files its item Q1148652 as one (P31 Q17305522 or P361 Q133153)	stored	
 GAB	iso3166-2	en	ISO 3166-2:GA	17418728	1385932998	en/17418728.json	ISO 3166-2 entry for GA, GAB's alpha-2 in the register; Wikidata files its item Q1340779 as one (P31 Q17305522 or P361 Q133153)	stored	
-GBR	iso3166-2	en	ISO 3166-2:GB	251237	1385913368	en/251237.json	ISO 3166-2 entry for GB, GBR's alpha-2 in the register; Wikidata files its item Q27818 as one (P31 Q17305522 or P361 Q133153)	stored	
+GBR	iso3166-2	en	ISO 3166-2:GB	251237	1385913368	en/251237.json	ISO 3166-2 entry for GB, GBR's alpha-2 in the register; Wikidata files its item Q27818 as one (P31 Q17305522 or P361 Q133153)	stored	cited
 GEO	iso3166-2	en	ISO 3166-2:GE	223439	1385934399	en/223439.json	ISO 3166-2 entry for GE, GEO's alpha-2 in the register; Wikidata files its item Q20834 as one (P31 Q17305522 or P361 Q133153)	stored	
 GGY	iso3166-2	en	ISO 3166-2:GG	10749823	1300620191	en/10749823.json	ISO 3166-2 entry for GG, GGY's alpha-2 in the register; Wikidata files its item Q1209200 as one (P31 Q17305522 or P361 Q133153)	stored	
 GHA	iso3166-2	en	ISO 3166-2:GH	3185618	1186143626	en/3185618.json	ISO 3166-2 entry for GH, GHA's alpha-2 in the register; Wikidata files its item Q1547887 as one (P31 Q17305522 or P361 Q133153)	stored	
@@ -9572,7 +9572,7 @@ KEN	iso3166-2	en	ISO 3166-2:KE	17418976	1385932574	en/17418976.json	ISO 3166-2 e
 KGZ	iso3166-2	en	ISO 3166-2:KG	225928	1385935025	en/225928.json	ISO 3166-2 entry for KG, KGZ's alpha-2 in the register; Wikidata files its item Q1430507 as one (P31 Q17305522 or P361 Q133153)	stored	cited
 KHM	iso3166-2	en	ISO 3166-2:KH	225995	1385932201	en/225995.json	ISO 3166-2 entry for KH, KHM's alpha-2 in the register; Wikidata files its item Q645122 as one (P31 Q17305522 or P361 Q133153)	stored	
 KIR	iso3166-2	en	ISO 3166-2:KI	4839355	1280250255	en/4839355.json	ISO 3166-2 entry for KI, KIR's alpha-2 in the register; Wikidata files its item Q1148264 as one (P31 Q17305522 or P361 Q133153)	reused	
-KNA	iso3166-2	en	ISO 3166-2:KN	10749908	1385911450	en/10749908.json	ISO 3166-2 entry for KN, KNA's alpha-2 in the register; Wikidata files its item Q20980 as one (P31 Q17305522 or P361 Q133153)	stored	
+KNA	iso3166-2	en	ISO 3166-2:KN	10749908	1385911450	en/10749908.json	ISO 3166-2 entry for KN, KNA's alpha-2 in the register; Wikidata files its item Q20980 as one (P31 Q17305522 or P361 Q133153)	stored	cited
 KOR	iso3166-2	en	ISO 3166-2:KR	345739	1385935048	en/345739.json	ISO 3166-2 entry for KR, KOR's alpha-2 in the register; Wikidata files its item Q496163 as one (P31 Q17305522 or P361 Q133153)	stored	
 KWT	iso3166-2	en	ISO 3166-2:KW	998042	1385933016	en/998042.json	ISO 3166-2 entry for KW, KWT's alpha-2 in the register; Wikidata files its item Q1477406 as one (P31 Q17305522 or P361 Q133153)	stored	cited
 LAO	iso3166-2	en	ISO 3166-2:LA	226014	1385934187	en/226014.json	ISO 3166-2 entry for LA, LAO's alpha-2 in the register; Wikidata files its item Q1430496 as one (P31 Q17305522 or P361 Q133153)	stored	
@@ -9668,7 +9668,7 @@ SYC	iso3166-2	en	ISO 3166-2:SC	10750934	1385906074	en/10750934.json	ISO 3166-2 e
 SYR	iso3166-2	en	ISO 3166-2:SY	17429946	1385934452	en/17429946.json	ISO 3166-2 entry for SY, SYR's alpha-2 in the register; Wikidata files its item Q953564 as one (P31 Q17305522 or P361 Q133153)	stored	cited
 TCA	iso3166-2	en	ISO 3166-2:TC	20806565	1192074742	en/20806565.json	ISO 3166-2 entry for TC, TCA's alpha-2 in the register; Wikidata files its item Q1654803 as one (P31 Q17305522 or P361 Q133153)	stored	
 TCD	iso3166-2	en	ISO 3166-2:TD	10751064	1385932659	en/10751064.json	ISO 3166-2 entry for TD, TCD's alpha-2 in the register; Wikidata files its item Q937986 as one (P31 Q17305522 or P361 Q133153)	stored	
-TGO	iso3166-2	en	ISO 3166-2:TG	17429982	1385934486	en/17429982.json	ISO 3166-2 entry for TG, TGO's alpha-2 in the register; Wikidata files its item Q1075922 as one (P31 Q17305522 or P361 Q133153)	stored	
+TGO	iso3166-2	en	ISO 3166-2:TG	17429982	1385934486	en/17429982.json	ISO 3166-2 entry for TG, TGO's alpha-2 in the register; Wikidata files its item Q1075922 as one (P31 Q17305522 or P361 Q133153)	stored	cited
 THA	iso3166-2	en	ISO 3166-2:TH	249472	1386226560	en/249472.json	ISO 3166-2 entry for TH, THA's alpha-2 in the register; Wikidata files its item Q1156567 as one (P31 Q17305522 or P361 Q133153)	stored	
 TJK	iso3166-2	en	ISO 3166-2:TJ	226036	1385936049	en/226036.json	ISO 3166-2 entry for TJ, TJK's alpha-2 in the register; Wikidata files its item Q1349839 as one (P31 Q17305522 or P361 Q133153)	stored	
 TKL	iso3166-2	en	ISO 3166-2:TK	25131617	1305913035	en/25131617.json	ISO 3166-2 entry for TK, TKL's alpha-2 in the register; Wikidata files its item Q1377529 as one (P31 Q17305522 or P361 Q133153)	stored	
@@ -10635,7 +10635,7 @@ NOR	subdivision-list	nn	Fylkeskommune	20152	3525934	nn/20152.json	sitelink of Q1
 NOR	subdivision-list	no	Norges fylker	4068	25797927	no/4068.json	sitelink of Q192299: Q192299, the P31 type of NOR's regions, names Q20 (P17/P1001)	stored	
 NPL	subdivision-list	en	List of Nepalese provinces by Human Development Index	60421996	1376835194	en/60421996.json	linked from en:Nepal	stored	
 NPL	subdivision-list	en	List of Nepalese provinces by population	68297496	1348922464	en/68297496.json	linked from en:Nepal	stored	
-NPL	subdivision-list	en	List of districts of Nepal	2918695	1383061717	en/2918695.json	linked from en:Nepal	stored	
+NPL	subdivision-list	en	List of districts of Nepal	2918695	1383061717	en/2918695.json	linked from en:Nepal	stored	cited
 NPL	subdivision-list	en	List of provinces of Nepal	48289600	1388940023	en/48289600.json	linked from en:Nepal; redirects to `Provinces of Nepal`	stored	
 NPL	subdivision-list	en	Provinces of Nepal	48289600	1388940023	en/48289600.json	sitelink of Q22049119: Q22049119, the P31 type of NPL's regions, names Q837 (P17/P1001) | linked from en:Nepal	stored	
 NPL	subdivision-list	ne	नेपालका प्रदेशहरू	84820	1387011	ne/84820.json	sitelink of Q22049119: Q22049119, the P31 type of NPL's regions, names Q837 (P17/P1001)	stored	
@@ -10729,7 +10729,7 @@ RUS	subdivision-list	ru	Область (Россия)	17574	155571214	ru/17574.j
 RUS	subdivision-list	ru	Республика (Россия)	17576	155446559	ru/17576.json	sitelink of Q41162: Q41162, the P31 type of RUS's regions, names Q159 (P17/P1001)	stored	
 RUS	subdivision-list	ru	Столицы России	257458	155593787	ru/257458.json	sitelink of Q4442912: Q4442912, the P31 type of RUS's regions, names Q159 (P17/P1001)	stored	
 RUS	subdivision-list	ru	Субъекты Российской Федерации	1042	156291823	ru/1042.json	sitelink of Q43263: Q43263, the P31 type of RUS's regions, names Q159 (P17/P1001)	stored	
-RWA	subdivision-list	en	Districts of Rwanda	4916764	1364110136	en/4916764.json	linked from en:Rwanda	stored	
+RWA	subdivision-list	en	Districts of Rwanda	4916764	1364110136	en/4916764.json	linked from en:Rwanda	stored	cited
 RWA	subdivision-list	en	Provinces of Rwanda	690174	1379953342	en/690174.json	sitelink of Q871217: Q871217, the P31 type of RWA's regions, names Q1037 (P17/P1001) | linked from en:Rwanda	stored	cited
 RWA	subdivision-list	en	Subdivisions of Rwanda	24794497	1367786983	en/24794497.json	linked from en:Rwanda	stored	
 RWA	subdivision-list	fr	Provinces du Rwanda	784366	240774162	fr/784366.json	sitelink of Q871217: Q871217, the P31 type of RWA's regions, names Q1037 (P17/P1001)	stored	

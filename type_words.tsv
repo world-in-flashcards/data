@@ -44,3 +44,10 @@ CHN	市	the Chinese for a city, the last character of the Chinese name of every 
 CHN	自治州	the Chinese for an autonomous prefecture, ending the Chinese name of every autonomous prefecture (`延边朝鲜族自治州`), as Overture 2026-09-23.1 names the counties that draw them (their primary names, read 2026-12-23), before any name in a minority script; added 2026-12-23
 CHN	地区	the Chinese for a prefecture, ending the Chinese name of each of the seven prefectures (`阿克苏地区`, `阿里地区`), as Overture 2026-09-23.1 names the counties that draw them (their primary names, read 2026-12-23), before any name in a minority script; added 2026-12-23
 CHN	盟	the Chinese for a league, ending the Chinese name of each of Inner Mongolia's three leagues (`锡林郭勒盟`), as Overture 2026-09-23.1 names the counties that draw them (their primary names, read 2026-12-23), before any name in a minority script; added 2026-12-23
+LKA	மாகாணம்	the Tamil for a province, as the nine provinces' cards write it (மேல் மாகாணம்); recordings of the name say it with or without the word; added 2026-12-29
+LKA	පළාත	the Sinhala for a province, as the nine provinces' cards write it (බස්නාහිර පළාත); added 2026-12-29
+RWA	Akarere ka	the Kinyarwanda for a district with the particle that follows it, the first words of every district article's title on the Kinyarwanda Wikipedia (`Akarere ka Gasabo`); added 2026-12-29
+NPL	जिल्ला	the Nepali for a district, the last word of every district article's title on the Nepali Wikipedia (`ताप्लेजुङ जिल्ला`); added 2026-12-29
+NPL	प्रदेश	the Nepali for a province, the last word of the native name of each of the seven province cards (`कोशी प्रदेश`); added 2026-12-29
+GBR	Bwrdeistref Sirol	the Welsh for a county borough, the first words of the county boroughs' names in the Welsh Wikipedia (`Bwrdeistref Sirol Wrecsam`); added 2026-12-29
+GBR	County	the English type word in front of a name (`County Durham`): the 1 name of the United Kingdom's cards it reaches; Ireland's 26 counties have it in front too and are not touched, since the row is the United Kingdom's; added 2026-12-29

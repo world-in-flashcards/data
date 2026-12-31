@@ -449,6 +449,34 @@ IT-VT	ITA	Q16318	en	Province of Viterbo	1448604	1387792092	en/1448604.json	engli
 IT-VT	ITA	Q16318	it	Provincia di Viterbo	3328	153643157	it/3328.json	native:Italian=it (parent row language)	cited
 IT-VV	ITA	Q16315	en	Province of Vibo Valentia	1417994	1383400571	en/1417994.json	english	cited
 IT-VV	ITA	Q16315	it	Provincia di Vibo Valentia	9277	153586420	it/9277.json	native:Italian=it (parent row language)	cited
+KN-N	KNA	Q207794	en	Nevis	21503	1392799582	en/21503.json	english + native:English=en (country row language)	cited
+LK-1	LKA	Q856686	en	Western Province, Sri Lanka	262187	1389906348	en/262187.json	english	cited
+LK-1	LKA	Q856686	si	බස්නාහිර පළාත, ශ්‍රී ලංකාව	26466	735398	si/26466.json	native:Sinhala=si (country row language)	cited
+LK-1	LKA	Q856686	ta	மேல் மாகாணம், இலங்கை	1664	3625869	ta/1664.json	native:Tamil=ta (country row language)	cited
+LK-2	LKA	Q190716	en	Central Province, Sri Lanka	23065238	1386921959	en/23065238.json	english	cited
+LK-2	LKA	Q190716	si	මධ්‍යම පළාත, ශ්‍රී ලංකාව	44101	735373	si/44101.json	native:Sinhala=si (country row language)	cited
+LK-2	LKA	Q190716	ta	மத்திய மாகாணம், இலங்கை	1667	3891333	ta/1667.json	native:Tamil=ta (country row language)	cited
+LK-3	LKA	Q876308	en	Southern Province, Sri Lanka	672395	1386922183	en/672395.json	english	cited
+LK-3	LKA	Q876308	si	දකුණු පළාත, ශ්‍රී ලංකාව	3896	739329	si/3896.json	native:Sinhala=si (country row language)	cited
+LK-3	LKA	Q876308	ta	தென் மாகாணம், இலங்கை	1669	4602226	ta/1669.json	native:Tamil=ta (country row language)	cited
+LK-4	LKA	Q598745	en	Northern Province, Sri Lanka	23777640	1391349306	en/23777640.json	english	cited
+LK-4	LKA	Q598745	si	උතුරු පළාත, ශ්‍රී ලංකාව	9513	755495	si/9513.json	native:Sinhala=si (country row language)	cited
+LK-4	LKA	Q598745	ta	வட மாகாணம், இலங்கை	1639	4442621	ta/1639.json	native:Tamil=ta (country row language)	cited
+LK-5	LKA	Q1046126	en	Eastern Province, Sri Lanka	2312526	1391349394	en/2312526.json	english	cited
+LK-5	LKA	Q1046126	si	නැගෙනහිර පළාත, ශ්‍රී ලංකාව	33205	735376	si/33205.json	native:Sinhala=si (country row language)	cited
+LK-5	LKA	Q1046126	ta	கிழக்கு மாகாணம், இலங்கை	1640	3827730	ta/1640.json	native:Tamil=ta (country row language)	cited
+LK-6	LKA	Q876339	en	North Western Province, Sri Lanka	2312540	1386921856	en/2312540.json	english	cited
+LK-6	LKA	Q876339	si	වයඹ පළාත, ශ්‍රී ලංකාව	2737	735382	si/2737.json	native:Sinhala=si (country row language)	cited
+LK-6	LKA	Q876339	ta	வடமேல் மாகாணம், இலங்கை	1670	4102763	ta/1670.json	native:Tamil=ta (country row language)	cited
+LK-7	LKA	Q1057124	en	North Central Province, Sri Lanka	2312548	1386921748	en/2312548.json	english	cited
+LK-7	LKA	Q1057124	si	උතුරු මැද පළාත, ශ්‍රී ලංකාව	5745	735379	si/5745.json	native:Sinhala=si (country row language)	cited
+LK-7	LKA	Q1057124	ta	வடமத்திய மாகாணம், இலங்கை	1668	3891336	ta/1668.json	native:Tamil=ta (country row language)	cited
+LK-8	LKA	Q876293	en	Uva Province	1361067	1389017618	en/1361067.json	english	cited
+LK-8	LKA	Q876293	si	ඌව පළාත	23015	764427	si/23015.json	native:Sinhala=si (country row language)	cited
+LK-8	LKA	Q876293	ta	ஊவா மாகாணம்	1672	4226681	ta/1672.json	native:Tamil=ta (country row language)	cited
+LK-9	LKA	Q853272	en	Sabaragamuwa Province	1340452	1386922094	en/1340452.json	english	cited
+LK-9	LKA	Q853272	si	සබරගමුව පළාත	8852	788628	si/8852.json	native:Sinhala=si (country row language)	cited
+LK-9	LKA	Q853272	ta	சப்ரகமுவா மாகாணம்	1671	4584687	ta/1671.json	native:Tamil=ta (country row language)	cited
 MA-AGD	MAR	Q389976	ar	عمالة أكادير إداوتنان	51303	73657447	ar/51303.json	native:Arabic=ar (parent row language)	cited
 MA-AGD	MAR	Q389976	en	Agadir-Ida Ou Tanane Prefecture	81169882	1390297736	en/81169882.json	english	cited
 MA-AOU	MAR	Q972665	ar	إقليم أوسرد	51849	77864660	ar/51849.json	native:Arabic=ar (parent row language)	cited
@@ -757,13 +785,27 @@ PH-ZMB	PHL	Q13895	en	Zambales	255626	1390656365	en/255626.json	english + native:
 PH-ZMB	PHL	Q13895	tl	Zambales	10600	2209779	tl/10600.json	native:Filipino=tl (parent row language)	cited
 PH-ZSI	PHL	Q13902	en	Zamboanga Sibugay	260803	1379919283	en/260803.json	english + native:English=en (parent row language)	cited
 PH-ZSI	PHL	Q13902	tl	Zamboanga Sibugay	2215	2205582	tl/2215.json	native:Filipino=tl (parent row language)	cited
-Q100166	GBR	Q100166	en	Orkney	22645	1390765258	en/22645.json	english + native:English=en (parent row language)	
+Q100166	GBR	Q100166	en	Orkney	22645	1390765258	en/22645.json	english + native:English=en (parent row language)	cited
 Q100166	GBR	Q100166	gd	Arcaibh	1824	572841	gd/1824.json	native:Scottish Gaelic=gd (parent row language)	
-Q100166	GBR	Q100166	sco	Orkney	2464	864244	sco/2464.json	native:Scots=sco (parent row language)	
+Q100166	GBR	Q100166	sco	Orkney	2464	864244	sco/2464.json	native:Scots=sco (parent row language)	cited
 Q104182151	ITA	Q104182151	en	Province of Gorizia	1418169	1377105644	en/1418169.json	english	cited
 Q104182151	ITA	Q104182151	it	Ente di decentramento regionale di Gorizia	8968661	153493730	it/8968661.json	native:Italian=it (parent row language)	cited
 Q104182212	ITA	Q104182212	en	Province of Udine	1418185	1377106052	en/1418185.json	english	cited
 Q104182212	ITA	Q104182212	it	Ente di decentramento regionale di Udine	8968412	153494060	it/8968412.json	native:Italian=it (parent row language)	cited
+Q10547	DEU	Q10547	de	Unterfranken	10410	272638513	de/10410.json	native:German=de (parent row language)	cited
+Q10547	DEU	Q10547	en	Lower Franconia	173671	1384985677	en/173671.json	english	cited
+Q10551	DEU	Q10551	de	Mittelfranken	21922	267120803	de/21922.json	native:German=de (parent row language)	cited
+Q10551	DEU	Q10551	en	Middle Franconia	173674	1378574284	en/173674.json	english	cited
+Q10554	DEU	Q10554	de	Oberfranken	3760	270849646	de/3760.json	native:German=de (parent row language)	cited
+Q10554	DEU	Q10554	en	Upper Franconia	173672	1378246428	en/173672.json	english	cited
+Q10555	DEU	Q10555	de	Oberpfalz	3814	270333566	de/3814.json	native:German=de (parent row language)	cited
+Q10555	DEU	Q10555	en	Upper Palatinate	190155	1378246506	en/190155.json	english	cited
+Q10557	DEU	Q10557	de	Schwaben (Bayern)	3322406	272818363	de/3322406.json	native:German=de (parent row language)	cited
+Q10557	DEU	Q10557	en	Swabia (Bavaria)	53213	1378473661	en/53213.json	english	cited
+Q10559	DEU	Q10559	de	Niederbayern	27011	271957971	de/27011.json	native:German=de (parent row language)	cited
+Q10559	DEU	Q10559	en	Lower Bavaria	190144	1378740840	en/190144.json	english	cited
+Q10562	DEU	Q10562	de	Oberbayern	15597	272154856	de/15597.json	native:German=de (parent row language)	cited
+Q10562	DEU	Q10562	en	Upper Bavaria	190061	1379218857	en/190061.json	english	cited
 Q1063649	GRC	Q1063649	el	Περιφερειακή Ενότητα Ηλείας	7983	11548331	el/7983.json	native:Greek=el (country row language)	
 Q1063649	GRC	Q1063649	en	Elis	321948	1383454020	en/321948.json	english	
 Q10690	GBR	Q10690	cy	Caerdydd	1465	15324491	cy/1465.json	native:Welsh=cy (parent row language)	
@@ -780,12 +822,12 @@ Q106997185	ITA	Q106997185	en	Metropolitan City of Sassari	80385744	1379583205	en
 Q106997185	ITA	Q106997185	it	Città metropolitana di Sassari	8944193	153494796	it/8944193.json	native:Italian=it (parent row language)	cited
 Q1080115	GRC	Q1080115	el	Περιφερειακή Ενότητα Καστοριάς	8203	11916823	el/8203.json	native:Greek=el (country row language)	
 Q1080115	GRC	Q1080115	en	Kastoria (regional unit)	2322074	1375808013	en/2322074.json	english	
-Q109128	GBR	Q109128	cy	Gwynedd	1544	14781713	cy/1544.json	native:Welsh=cy (parent row language)	
-Q109128	GBR	Q109128	en	Gwynedd	52508	1388037215	en/52508.json	english + native:English=en (parent row language)	
-Q1108338	NPL	Q1108338	en	Lalitpur District, Nepal	2919246	1381162391	en/2919246.json	english	
-Q1108338	NPL	Q1108338	ne	ललितपुर जिल्ला	1842	1392908	ne/1842.json	native:Nepali=ne (parent row language)	
+Q109128	GBR	Q109128	cy	Gwynedd	1544	14781713	cy/1544.json	native:Welsh=cy (parent row language)	cited
+Q109128	GBR	Q109128	en	Gwynedd	52508	1388037215	en/52508.json	english + native:English=en (parent row language)	cited
+Q1108338	NPL	Q1108338	en	Lalitpur District, Nepal	2919246	1381162391	en/2919246.json	english	cited
+Q1108338	NPL	Q1108338	ne	ललितपुर जिल्ला	1842	1392908	ne/1842.json	native:Nepali=ne (parent row language)	cited
 Q11294004	GBR	Q11294004	cy	Casnewydd (prif ardal)	3200	15347995	cy/3200.json	native:Welsh=cy (parent row language)	
-Q11294004	GBR	Q11294004	en	Newport, Wales	338052	1386680445	en/338052.json	english + native:English=en (parent row language)	
+Q11294004	GBR	Q11294004	en	Newport, Wales	338052	1386680445	en/338052.json	english + native:English=en (parent row language)	cited
 Q11723827	GRC	Q11723827	el	Περιφερειακή Ενότητα Ευρυτανίας	12420	11670035	el/12420.json	native:Greek=el (country row language)	
 Q11723827	GRC	Q11723827	en	Evrytania	461051	1375884663	en/461051.json	english	
 Q11723836	GRC	Q11723836	el	Περιφερειακή Ενότητα Λακωνίας	5613	11916828	el/5613.json	native:Greek=el (country row language)	
@@ -800,28 +842,28 @@ Q11723845	GRC	Q11723845	el	Περιφερειακή Ενότητα Σύρου	37
 Q11723847	GRC	Q11723847	el	Περιφερειακή Ενότητα Θάσου	193173	11671384	el/193173.json	native:Greek=el (country row language)	
 Q123709	GBR	Q123709	en	Dundee	8828	1389337497	en/8828.json	english + native:English=en (parent row language)	cited
 Q123709	GBR	Q123709	gd	Dùn Dèagh	3469	582953	gd/3469.json	native:Scottish Gaelic=gd (parent row language)	
-Q123709	GBR	Q123709	sco	Dundee	11	845374	sco/11.json	native:Scots=sco (parent row language)	
+Q123709	GBR	Q123709	sco	Dundee	11	845374	sco/11.json	native:Scots=sco (parent row language)	cited
 Q1239974	GRC	Q1239974	el	Περιφερειακή Ενότητα Ικαρίας	261164	11543246	el/261164.json	native:Greek=el (country row language)	
 Q1239974	GRC	Q1239974	en	Ikaria (regional unit)	31071520	1381603577	en/31071520.json	english	
 Q1242904	GRC	Q1242904	el	Περιφερειακή Ενότητα Κω	376007	11602922	el/376007.json	native:Greek=el (country row language)	
 Q1242904	GRC	Q1242904	en	Kos (regional unit)	31089505	1375809864	en/31089505.json	english	
 Q1248071	GRC	Q1248071	el	Νομός Λευκάδας	19120	11612127	el/19120.json	native:Greek=el (country row language)	
 Q1248071	GRC	Q1248071	en	Lefkada (regional unit)	2445715	1375811266	en/2445715.json	english	
-Q126514	GBR	Q126514	en	Dumfries and Galloway	141265	1390550148	en/141265.json	english + native:English=en (parent row language)	
+Q126514	GBR	Q126514	en	Dumfries and Galloway	141265	1390550148	en/141265.json	english + native:English=en (parent row language)	cited
 Q126514	GBR	Q126514	gd	Comhairle Dhùn Phris is Ghall-Ghàidhealaibh	9301	569620	gd/9301.json	native:Scottish Gaelic=gd (parent row language)	
 Q126514	GBR	Q126514	sco	Dumfries an Gallowa	6325	926014	sco/6325.json	native:Scots=sco (parent row language)	
 Q12760042	GRC	Q12760042	el	Περιφερειακή Ενότητα Θεσπρωτίας	191343	9948188	el/191343.json	native:Greek=el (country row language)	
 Q12760042	GRC	Q12760042	en	Thesprotia	461196	1378417423	en/461196.json	english	
 Q12875777	GRC	Q12875777	el	Περιφερειακή Ενότητα Τήνου	191638	11605046	el/191638.json	native:Greek=el (country row language)	
-Q15213714	GBR	Q15213714	en	Derry City and Strabane	27979276	1374302917	en/27979276.json	english + native:English=en (parent row language)	
-Q15262186	GBR	Q15262186	en	Newry, Mourne and Down	24282854	1375924625	en/24282854.json	english + native:English=en (parent row language)	
+Q15213714	GBR	Q15213714	en	Derry City and Strabane	27979276	1374302917	en/27979276.json	english + native:English=en (parent row language)	cited
+Q15262186	GBR	Q15262186	en	Newry, Mourne and Down	24282854	1375924625	en/24282854.json	english + native:English=en (parent row language)	cited
 Q1541945	GRC	Q1541945	el	Περιφερειακή Ενότητα Ρόδου	376012	11602927	el/376012.json	native:Greek=el (country row language)	
 Q1541945	GRC	Q1541945	en	Rhodes (regional unit)	31089599	1375874735	en/31089599.json	english	
 Q1541953	GRC	Q1541953	el	Περιφερειακή Ενότητα Καλύμνου	376004	11602920	el/376004.json	native:Greek=el (country row language)	
 Q1541953	GRC	Q1541953	en	Kalymnos (regional unit)	31080414	1375884930	en/31080414.json	english	
 Q1542407	GRC	Q1542407	el	Περιφερειακή Ενότητα Ζακύνθου	18937	11912537	el/18937.json	native:Greek=el (country row language)	
-Q156150	GBR	Q156150	cy	Powys	1561	14781750	cy/1561.json	native:Welsh=cy (parent row language)	
-Q156150	GBR	Q156150	en	Powys	143738	1390164076	en/143738.json	english + native:English=en (parent row language)	
+Q156150	GBR	Q156150	cy	Powys	1561	14781750	cy/1561.json	native:Welsh=cy (parent row language)	cited
+Q156150	GBR	Q156150	en	Powys	143738	1390164076	en/143738.json	english + native:English=en (parent row language)	cited
 Q1598248	GRC	Q1598248	el	Περιφερειακή Ενότητα Σποράδων	380207	10449475	el/380207.json	native:Greek=el (country row language)	
 Q1598248	GRC	Q1598248	en	Sporades	370152	1375877172	en/370152.json	english	
 Q16207	ITA	Q16207	en	Province of Medio Campidano	1489458	1381283821	en/1489458.json	english	cited
@@ -834,13 +876,15 @@ Q16303761	GRC	Q16303761	el	Ιθάκη	19470	11888629	el/19470.json	native:Greek=
 Q16303761	GRC	Q16303761	en	Ithaca (regional unit)	73275043	1375806390	en/73275043.json	english	
 Q16332718	GRC	Q16332718	el	Περιφερειακή Ενότητα Χίου	191630	11543288	el/191630.json	native:Greek=el (country row language)	
 Q16332718	GRC	Q16332718	en	Chios (regional unit)	2445730	1375796378	en/2445730.json	english	
+Q1636779	ASM	Q1636779	en	Rose Atoll	2195024	1379771870	en/2195024.json	english + native:English=en (country row language)	cited
+Q1636779	ASM	Q1636779	sm	Rose Motu	7800	42812	sm/7800.json	native:Samoan=sm (country row language)	cited
 Q16525480	CIV	Q16525480	en	Agnéby-Tiassa	48703762	1384665804	en/48703762.json	english	cited
 Q16525480	CIV	Q16525480	fr	Agnéby-Tiassa	7076499	241076387	fr/7076499.json	native:French=fr (parent row language)	cited
 Q16643482	CIV	Q16643482	en	Indénié-Djuablin	44165792	1379123706	en/44165792.json	english	cited
 Q16643482	CIV	Q16643482	fr	Indénié-Djuablin	7114192	239526422	fr/7114192.json	native:French=fr (parent row language)	cited
 Q1673142	SLE	Q1673142	en	Western Area Urban District	7447447	1378377638	en/7447447.json	english + native:English=en (parent row language)	
-Q168159	GBR	Q168159	cy	Ynys Môn	1539	14890363	cy/1539.json	native:Welsh=cy (parent row language)	
-Q168159	GBR	Q168159	en	Anglesey	18932156	1389049717	en/18932156.json	english + native:English=en (parent row language)	
+Q168159	GBR	Q168159	cy	Ynys Môn	1539	14890363	cy/1539.json	native:Welsh=cy (parent row language)	cited
+Q168159	GBR	Q168159	en	Anglesey	18932156	1389049717	en/18932156.json	english + native:English=en (parent row language)	cited
 Q170054	GRC	Q170054	el	Περιφερειακή Ενότητα Αρκαδίας	7986	11916396	el/7986.json	native:Greek=el (country row language)	
 Q170054	GRC	Q170054	en	Arcadia (regional unit)	58227	1376506028	en/58227.json	english	
 Q1721443	SLE	Q1721443	en	Kailahun District	7413818	1389353205	en/7413818.json	english + native:English=en (parent row language)	
@@ -899,7 +943,7 @@ Q18564295	GRC	Q18564295	el	Περιφερειακή Ενότητα Χαλκιδ�
 Q18564295	GRC	Q18564295	en	Chalkidiki	461152	1390184531	en/461152.json	english	
 Q1884468	GRC	Q1884468	el	Περιφερειακή Ενότητα Μαγνησίας	209412	11604191	el/209412.json	native:Greek=el (country row language)	
 Q1884468	GRC	Q1884468	en	Magnesia (regional unit)	310751	1380367985	en/310751.json	english	
-Q189912	GBR	Q189912	en	Aberdeenshire	857	1389405442	en/857.json	english + native:English=en (parent row language)	
+Q189912	GBR	Q189912	en	Aberdeenshire	857	1389405442	en/857.json	english + native:English=en (parent row language)	cited
 Q189912	GBR	Q189912	gd	Comhairle Siorrachd Obar Dheathain	9289	571739	gd/9289.json	native:Scottish Gaelic=gd (parent row language)	
 Q189912	GBR	Q189912	sco	Aiberdeenshire	16605	897534	sco/16605.json	native:Scots=sco (parent row language)	
 Q191897	GRC	Q191897	el	Περιφερειακή Ενότητα Αργολίδας	7985	11916811	el/7985.json	native:Greek=el (country row language)	
@@ -927,19 +971,22 @@ Q19896760	GRC	Q19896760	el	Περιφερειακή Ενότητα Έβρου	16
 Q19896760	GRC	Q19896760	en	Evros (regional unit)	461063	1380316178	en/461063.json	english	
 Q19896769	GRC	Q19896769	el	Περιφερειακή Ενότητα Ηρακλείου	20486	11484745	el/20486.json	native:Greek=el (country row language)	
 Q19896769	GRC	Q19896769	en	Heraklion (regional unit)	2326722	1375800818	en/2326722.json	english	
-Q201149	GBR	Q201149	en	Fife	81890	1389404858	en/81890.json	english + native:English=en (parent row language)	
+Q2005905	RWA	Q2005905	en	Nyamasheke District	12544721	1392520584	en/12544721.json	english + native:English=en (parent row language)	cited
+Q2005905	RWA	Q2005905	fr	District de Nyamasheke	3500318	236959531	fr/3500318.json	native:French=fr (parent row language)	cited
+Q2005905	RWA	Q2005905	rw	Akarere ka Nyamasheke	8431	148569	rw/8431.json	native:Kinyarwanda=rw (parent row language)	cited
+Q201149	GBR	Q201149	en	Fife	81890	1389404858	en/81890.json	english + native:English=en (parent row language)	cited
 Q201149	GBR	Q201149	gd	Comhairle Fhìobha	9285	573035	gd/9285.json	native:Scottish Gaelic=gd (parent row language)	
 Q201149	GBR	Q201149	sco	Fife	998	860383	sco/998.json	native:Scots=sco (parent row language)	
-Q202174	GBR	Q202174	en	Argyll and Bute	143030	1389370767	en/143030.json	english + native:English=en (parent row language)	
+Q202174	GBR	Q202174	en	Argyll and Bute	143030	1389370767	en/143030.json	english + native:English=en (parent row language)	cited
 Q202174	GBR	Q202174	gd	Comhairle Earra-Ghàidheal agus Bhòid	9295	576030	gd/9295.json	native:Scottish Gaelic=gd (parent row language)	
-Q202174	GBR	Q202174	sco	Argyll an Bute	6320	847457	sco/6320.json	native:Scots=sco (parent row language)	
-Q202177	GBR	Q202177	en	Angus, Scotland	2573	1389405017	en/2573.json	english + native:English=en (parent row language)	
+Q202174	GBR	Q202174	sco	Argyll an Bute	6320	847457	sco/6320.json	native:Scots=sco (parent row language)	cited
+Q202177	GBR	Q202177	en	Angus, Scotland	2573	1389405017	en/2573.json	english + native:English=en (parent row language)	cited
 Q202177	GBR	Q202177	gd	Comhairle Aonghais	9288	578626	gd/9288.json	native:Scottish Gaelic=gd (parent row language)	
 Q202177	GBR	Q202177	sco	Angus	6314	914808	sco/6314.json	native:Scots=sco (parent row language)	
 Q202624	GRC	Q202624	el	Περιφερειακή Ενότητα Αιτωλοακαρνανίας	10377	11916809	el/10377.json	native:Greek=el (country row language)	
 Q202624	GRC	Q202624	en	Aetolia-Acarnania	461025	1381564319	en/461025.json	english	
 Q2030876	SLE	Q2030876	en	Western Area Rural District	7447380	1389359269	en/7447380.json	english + native:English=en (parent row language)	
-Q204940	GBR	Q204940	en	West Lothian	143525	1390530789	en/143525.json	english + native:English=en (parent row language)	
+Q204940	GBR	Q204940	en	West Lothian	143525	1390530789	en/143525.json	english + native:English=en (parent row language)	cited
 Q204940	GBR	Q204940	gd	Comhairle Lodainn an Iar	9280	543917	gd/9280.json	native:Scottish Gaelic=gd (parent row language)	
 Q204940	GBR	Q204940	sco	Wast Lowden	6309	919367	sco/6309.json	native:Scots=sco (parent row language)	
 Q20641894	CIV	Q20641894	en	Cavally Region	48703876	1378952142	en/48703876.json	english	cited
@@ -974,21 +1021,21 @@ Q2068509	SEN	Q2068509	en	Kaffrine department	9703778	1377397882	en/9703778.json	
 Q2068509	SEN	Q2068509	fr	Département de Kaffrine	1324709	236260582	fr/1324709.json	native:French=fr (parent row language)	
 Q2068560	SEN	Q2068560	en	Birkilane department	21846764	1377118173	en/21846764.json	english	
 Q2068560	SEN	Q2068560	fr	Département de Birkelane	4094336	212786939	fr/4094336.json	native:French=fr (parent row language)	
-Q206926	GBR	Q206926	en	North Ayrshire	143039	1388741696	en/143039.json	english + native:English=en (parent row language)	
+Q206926	GBR	Q206926	en	North Ayrshire	143039	1388741696	en/143039.json	english + native:English=en (parent row language)	cited
 Q206926	GBR	Q206926	gd	Comhairle Siorrachd Àir a Tuath	9299	583200	gd/9299.json	native:Scottish Gaelic=gd (parent row language)	
-Q206926	GBR	Q206926	sco	North Ayrshire	3833	842432	sco/3833.json	native:Scots=sco (parent row language)	
-Q206934	GBR	Q206934	en	Midlothian	141945	1376767577	en/141945.json	english + native:English=en (parent row language)	
+Q206926	GBR	Q206926	sco	North Ayrshire	3833	842432	sco/3833.json	native:Scots=sco (parent row language)	cited
+Q206934	GBR	Q206934	en	Midlothian	141945	1376767577	en/141945.json	english + native:English=en (parent row language)	cited
 Q206934	GBR	Q206934	gd	Comhairle Lodainn Mheadhanaich	9282	521099	gd/9282.json	native:Scottish Gaelic=gd (parent row language)	
-Q206934	GBR	Q206934	sco	Midlowden	6310	842430	sco/6310.json	native:Scots=sco (parent row language)	
-Q207111	GBR	Q207111	en	North Lanarkshire	143521	1376937853	en/143521.json	english + native:English=en (parent row language)	
+Q206934	GBR	Q206934	sco	Midlowden	6310	842430	sco/6310.json	native:Scots=sco (parent row language)	cited
+Q207111	GBR	Q207111	en	North Lanarkshire	143521	1376937853	en/143521.json	english + native:English=en (parent row language)	cited
 Q207111	GBR	Q207111	gd	Comhairle Siorrachd Lannraig a Tuath	9278	540713	gd/9278.json	native:Scottish Gaelic=gd (parent row language)	
 Q207111	GBR	Q207111	sco	North Lanrikshire	19056	842433	sco/19056.json	native:Scots=sco (parent row language)	
 Q207176	GBR	Q207176	cy	Sir Fynwy	1578	14781702	cy/1578.json	native:Welsh=cy (parent row language)	
-Q207176	GBR	Q207176	en	Monmouthshire	358580	1390324178	en/358580.json	english + native:English=en (parent row language)	
-Q207257	GBR	Q207257	en	East Lothian	106386	1389405010	en/106386.json	english + native:English=en (parent row language)	
+Q207176	GBR	Q207176	en	Monmouthshire	358580	1390324178	en/358580.json	english + native:English=en (parent row language)	cited
+Q207257	GBR	Q207257	en	East Lothian	106386	1389405010	en/106386.json	english + native:English=en (parent row language)	cited
 Q207257	GBR	Q207257	gd	Comhairle Lodainn an Ear	9283	547332	gd/9283.json	native:Scottish Gaelic=gd (parent row language)	
-Q207257	GBR	Q207257	sco	East Lowden	6311	860376	sco/6311.json	native:Scots=sco (parent row language)	
-Q207268	GBR	Q207268	en	Clackmannanshire	52281	1389405006	en/52281.json	english + native:English=en (parent row language)	
+Q207257	GBR	Q207257	sco	East Lowden	6311	860376	sco/6311.json	native:Scots=sco (parent row language)	cited
+Q207268	GBR	Q207268	en	Clackmannanshire	52281	1389405006	en/52281.json	english + native:English=en (parent row language)	cited
 Q207268	GBR	Q207268	gd	Comhairle Siorrachd Chlach Mhanann	9284	556406	gd/9284.json	native:Scottish Gaelic=gd (parent row language)	
 Q207268	GBR	Q207268	sco	Clackmannanshire	6312	842418	sco/6312.json	native:Scots=sco (parent row language)	
 Q20743904	CIV	Q20743904	en	Nawa Region	48703393	1378950972	en/48703393.json	english	cited
@@ -1001,20 +1048,20 @@ Q2075487	SEN	Q2075487	en	Goudiry department	21847135	1382529342	en/21847135.json
 Q2075487	SEN	Q2075487	fr	Département de Goudiry	4095507	205439544	fr/4095507.json	native:French=fr (parent row language)	
 Q207554	GRC	Q207554	el	Περιφερειακή Ενότητα Φθιώτιδας	12638	11490322	el/12638.json	native:Greek=el (country row language)	
 Q207554	GRC	Q207554	en	Phthiotis	461105	1375871291	en/461105.json	english	
-Q207679	GBR	Q207679	en	Perth and Kinross	143548	1377363895	en/143548.json	english + native:English=en (parent row language)	
+Q207679	GBR	Q207679	en	Perth and Kinross	143548	1377363895	en/143548.json	english + native:English=en (parent row language)	cited
 Q207679	GBR	Q207679	gd	Comhairle Pheairt is Cheann Rois	9296	562863	gd/9296.json	native:Scottish Gaelic=gd (parent row language)	
-Q207679	GBR	Q207679	sco	Perth an Kinross	6321	806901	sco/6321.json	native:Scots=sco (parent row language)	
+Q207679	GBR	Q207679	sco	Perth an Kinross	6321	806901	sco/6321.json	native:Scots=sco (parent row language)	cited
 Q207840	GRC	Q207840	el	Περιφερειακή Ενότητα Ημαθίας	191561	11755433	el/191561.json	native:Greek=el (country row language)	
 Q207840	GRC	Q207840	en	Imathia	461136	1375806053	en/461136.json	english	
-Q208121	GBR	Q208121	en	West Dunbartonshire	143036	1384064544	en/143036.json	english + native:English=en (parent row language)	
+Q208121	GBR	Q208121	en	West Dunbartonshire	143036	1384064544	en/143036.json	english + native:English=en (parent row language)	cited
 Q208121	GBR	Q208121	gd	Comhairle Siorrachd Dhùn Breatann an Iar	9276	556662	gd/9276.json	native:Scottish Gaelic=gd (parent row language)	
-Q208121	GBR	Q208121	sco	West Dunbartonshire	6305	842442	sco/6305.json	native:Scots=sco (parent row language)	
+Q208121	GBR	Q208121	sco	West Dunbartonshire	6305	842442	sco/6305.json	native:Scots=sco (parent row language)	cited
 Q2082655	SEN	Q2082655	en	Médina Yoro Foulah department	21847045	1377778473	en/21847045.json	english	
 Q2082655	SEN	Q2082655	fr	Département de Médina Yoro Foulah	4095498	212787252	fr/4095498.json	native:French=fr (parent row language)	
-Q208271	GBR	Q208271	en	Inverclyde	143060	1389405012	en/143060.json	english + native:English=en (parent row language)	
+Q208271	GBR	Q208271	en	Inverclyde	143060	1389405012	en/143060.json	english + native:English=en (parent row language)	cited
 Q208271	GBR	Q208271	gd	Comhairle Inbhir Chluaidh	9273	583764	gd/9273.json	native:Scottish Gaelic=gd (parent row language)	
-Q208271	GBR	Q208271	sco	Inverclyde	10740	842429	sco/10740.json	native:Scots=sco (parent row language)	
-Q208279	GBR	Q208279	en	Highland (council area)	142012	1389405005	en/142012.json	english + native:English=en (parent row language)	
+Q208271	GBR	Q208271	sco	Inverclyde	10740	842429	sco/10740.json	native:Scots=sco (parent row language)	cited
+Q208279	GBR	Q208279	en	Highland (council area)	142012	1389405005	en/142012.json	english + native:English=en (parent row language)	cited
 Q208279	GBR	Q208279	gd	Comhairle na Gàidhealtachd	9292	581733	gd/9292.json	native:Scottish Gaelic=gd (parent row language)	
 Q208279	GBR	Q208279	sco	Hieland (cooncil area)	20035	858206	sco/20035.json	native:Scots=sco (parent row language)	
 Q2082914	SEN	Q2082914	en	Kaolack department	9703780	1377805077	en/9703780.json	english	
@@ -1057,13 +1104,13 @@ Q2087689	SEN	Q2087689	en	Oussouye department	9703804	1377334930	en/9703804.json	
 Q2087689	SEN	Q2087689	fr	Département d'Oussouye	760963	238832766	fr/760963.json	native:French=fr (parent row language)	
 Q2087854	SEN	Q2087854	en	Bignona department	9703797	1377117623	en/9703797.json	english	
 Q2087854	SEN	Q2087854	fr	Département de Bignona	760108	222014239	fr/760108.json	native:French=fr (parent row language)	
-Q209131	GBR	Q209131	en	South Ayrshire	143051	1376882483	en/143051.json	english + native:English=en (parent row language)	
+Q209131	GBR	Q209131	en	South Ayrshire	143051	1376882483	en/143051.json	english + native:English=en (parent row language)	cited
 Q209131	GBR	Q209131	gd	Comhairle Siorrachd Àir a Deas	9300	578614	gd/9300.json	native:Scottish Gaelic=gd (parent row language)	
 Q209131	GBR	Q209131	sco	Sooth Ayrshire	6324	842436	sco/6324.json	native:Scots=sco (parent row language)	
-Q209135	GBR	Q209135	en	East Ayrshire	143048	1389405011	en/143048.json	english + native:English=en (parent row language)	
+Q209135	GBR	Q209135	en	East Ayrshire	143048	1389405011	en/143048.json	english + native:English=en (parent row language)	cited
 Q209135	GBR	Q209135	gd	Comhairle Siorrachd Àir an Ear	9298	576413	gd/9298.json	native:Scottish Gaelic=gd (parent row language)	
-Q209135	GBR	Q209135	sco	East Ayrshire	6323	854937	sco/6323.json	native:Scots=sco (parent row language)	
-Q209142	GBR	Q209142	en	South Lanarkshire	143057	1384247158	en/143057.json	english + native:English=en (parent row language)	
+Q209135	GBR	Q209135	sco	East Ayrshire	6323	854937	sco/6323.json	native:Scots=sco (parent row language)	cited
+Q209142	GBR	Q209142	en	South Lanarkshire	143057	1384247158	en/143057.json	english + native:English=en (parent row language)	cited
 Q209142	GBR	Q209142	gd	Comhairle Siorrachd Lannraig a Deas	9302	569623	gd/9302.json	native:Scottish Gaelic=gd (parent row language)	
 Q209142	GBR	Q209142	sco	Sooth Lanrikshire	19059	842437	sco/19059.json	native:Scots=sco (parent row language)	
 Q209385	GRC	Q209385	el	Περιφερειακή Ενότητα Γρεβενών	7373	11770503	el/7373.json	native:Greek=el (country row language)	
@@ -1084,13 +1131,13 @@ Q21082947	CIV	Q21082947	en	Iffou	48703619	1379121769	en/48703619.json	english	ci
 Q21082947	CIV	Q21082947	fr	Iffou	12720130	238927236	fr/12720130.json	native:French=fr (parent row language)	cited
 Q21084295	CIV	Q21084295	en	Lôh-Djiboua	47939328	1379556874	en/47939328.json	english	cited
 Q21084295	CIV	Q21084295	fr	Lôh-Djiboua	11559826	240084203	fr/11559826.json	native:French=fr (parent row language)	cited
-Q211091	GBR	Q211091	en	Renfrewshire	143523	1388694433	en/143523.json	english + native:English=en (parent row language)	
+Q211091	GBR	Q211091	en	Renfrewshire	143523	1388694433	en/143523.json	english + native:English=en (parent row language)	cited
 Q211091	GBR	Q211091	gd	Comhairle Siorrachd Rinn Friù	9274	544775	gd/9274.json	native:Scottish Gaelic=gd (parent row language)	
 Q211091	GBR	Q211091	sco	Renfrewshire	10741	842434	sco/10741.json	native:Scots=sco (parent row language)	
-Q211106	GBR	Q211106	en	Moray	142932	1390473394	en/142932.json	english + native:English=en (parent row language)	
+Q211106	GBR	Q211106	en	Moray	142932	1390473394	en/142932.json	english + native:English=en (parent row language)	cited
 Q211106	GBR	Q211106	gd	Comhairle Mhoireibh	9291	577783	gd/9291.json	native:Scottish Gaelic=gd (parent row language)	
-Q211106	GBR	Q211106	sco	Moray	6317	842431	sco/6317.json	native:Scots=sco (parent row language)	
-Q211113	GBR	Q211113	en	Scottish Borders	142930	1385311313	en/142930.json	english + native:English=en (parent row language)	
+Q211106	GBR	Q211106	sco	Moray	6317	842431	sco/6317.json	native:Scots=sco (parent row language)	cited
+Q211113	GBR	Q211113	en	Scottish Borders	142930	1385311313	en/142930.json	english + native:English=en (parent row language)	cited
 Q211113	GBR	Q211113	gd	Comhairle Chrìochan na h-Alba	9303	547328	gd/9303.json	native:Scottish Gaelic=gd (parent row language)	
 Q211113	GBR	Q211113	sco	The Mairches	17680	842439	sco/17680.json	native:Scots=sco (parent row language)	
 Q211319	GRC	Q211319	el	Περιφερειακή Ενότητα Σερρών	6396	11916838	el/6396.json	native:Greek=el (country row language)	
@@ -1099,12 +1146,12 @@ Q211732	GRC	Q211732	el	Περιφερειακή Ενότητα Κοζάνης	74
 Q211732	GRC	Q211732	en	Kozani (regional unit)	2322169	1375810196	en/2322169.json	english	
 Q211878	GRC	Q211878	el	Περιφερειακή Ενότητα Δυτικής Αττικής	398348	11916818	el/398348.json	native:Greek=el (country row language)	
 Q211878	GRC	Q211878	en	West Attica	3834323	1375883564	en/3834323.json	english	
-Q211889	GBR	Q211889	en	East Dunbartonshire	143514	1389405013	en/143514.json	english + native:English=en (parent row language)	
+Q211889	GBR	Q211889	en	East Dunbartonshire	143514	1389405013	en/143514.json	english + native:English=en (parent row language)	cited
 Q211889	GBR	Q211889	gd	Comhairle Siorrachd Dhùn Breatann an Ear	9275	556835	gd/9275.json	native:Scottish Gaelic=gd (parent row language)	
-Q211889	GBR	Q211889	sco	East Dunbartonshire	6306	842423	sco/6306.json	native:Scots=sco (parent row language)	
-Q211925	GBR	Q211925	en	East Renfrewshire	143053	1389405008	en/143053.json	english + native:English=en (parent row language)	
+Q211889	GBR	Q211889	sco	East Dunbartonshire	6306	842423	sco/6306.json	native:Scots=sco (parent row language)	cited
+Q211925	GBR	Q211925	en	East Renfrewshire	143053	1389405008	en/143053.json	english + native:English=en (parent row language)	cited
 Q211925	GBR	Q211925	gd	Comhairle Siorrachd Rinn Friù an Ear	15247	547338	gd/15247.json	native:Scottish Gaelic=gd (parent row language)	
-Q211925	GBR	Q211925	sco	East Renfrewshire	6307	842425	sco/6307.json	native:Scots=sco (parent row language)	
+Q211925	GBR	Q211925	sco	East Renfrewshire	6307	842425	sco/6307.json	native:Scots=sco (parent row language)	cited
 Q211934	GRC	Q211934	el	Περιφερειακή Ενότητα Ανατολικής Αττικής	387158	11916810	el/387158.json	native:Greek=el (country row language)	
 Q211934	GRC	Q211934	en	East Attica	3834275	1375884250	en/3834275.json	english	
 Q212810	GRC	Q212810	el	Περιφερειακή Ενότητα Καρδίτσας	18808	11918638	el/18808.json	native:Greek=el (country row language)	
@@ -1112,22 +1159,22 @@ Q212810	GRC	Q212810	en	Karditsa (regional unit)	461144	1375807550	en/461144.json
 Q212921	GRC	Q212921	el	Περιφερειακή Ενότητα Ιωαννίνων	19418	11895483	el/19418.json	native:Greek=el (country row language)	
 Q212921	GRC	Q212921	en	Ioannina (regional unit)	2304426	1375806125	en/2304426.json	english	
 Q213361	GBR	Q213361	cy	Sir Benfro	1570	14781664	cy/1570.json	native:Welsh=cy (parent row language)	
-Q213361	GBR	Q213361	en	Pembrokeshire	113250	1389932564	en/113250.json	english + native:English=en (parent row language)	
-Q216802	GBR	Q216802	en	Falkirk (council area)	188878	1389405007	en/188878.json	english + native:English=en (parent row language)	
+Q213361	GBR	Q213361	en	Pembrokeshire	113250	1389932564	en/113250.json	english + native:English=en (parent row language)	cited
+Q216802	GBR	Q216802	en	Falkirk (council area)	188878	1389405007	en/188878.json	english + native:English=en (parent row language)	cited
 Q216802	GBR	Q216802	gd	Comhairle na h-Eaglaise Brice	9279	573691	gd/9279.json	native:Scottish Gaelic=gd (parent row language)	
 Q216802	GBR	Q216802	sco	Fawkirk (cooncil area)	19062	842426	sco/19062.json	native:Scots=sco (parent row language)	
 Q21683539	GRC	Q21683539	el	Περιφερειακή Ενότητα Καρπάθου-Ηρωικής Νήσου Κάσου	376005	11602921	el/376005.json	native:Greek=el (country row language)	
 Q21683539	GRC	Q21683539	en	Karpathos-Kasos	31089451	1375807676	en/31089451.json	english	
 Q21693236	GRC	Q21693236	el	Περιφερειακή Ενότητα Κέας-Κύθνου	376006	11803960	el/376006.json	native:Greek=el (country row language)	
 Q21693236	GRC	Q21693236	en	Kea-Kythnos	31089783	1375808682	en/31089783.json	english	
-Q21693433	GBR	Q21693433	en	Bristol	36741	1390289097	en/36741.json	english + native:English=en (parent row language)	
-Q217829	GBR	Q217829	cy	Ceredigion	6257	15064705	cy/6257.json	native:Welsh=cy (parent row language)	
-Q217829	GBR	Q217829	en	Ceredigion	154259	1387859915	en/154259.json	english + native:English=en (parent row language)	
-Q217838	GBR	Q217838	en	Stirling (council area)	443117	1388742734	en/443117.json	english + native:English=en (parent row language)	
+Q21693433	GBR	Q21693433	en	Bristol	36741	1390289097	en/36741.json	english + native:English=en (parent row language)	cited
+Q217829	GBR	Q217829	cy	Ceredigion	6257	15064705	cy/6257.json	native:Welsh=cy (parent row language)	cited
+Q217829	GBR	Q217829	en	Ceredigion	154259	1387859915	en/154259.json	english + native:English=en (parent row language)	cited
+Q217838	GBR	Q217838	en	Stirling (council area)	443117	1388742734	en/443117.json	english + native:English=en (parent row language)	cited
 Q217838	GBR	Q217838	gd	Comhairle Shruighlea	9297	561223	gd/9297.json	native:Scottish Gaelic=gd (parent row language)	
 Q217838	GBR	Q217838	sco	Stirlin (cooncil area)	19039	842438	sco/19039.json	native:Scots=sco (parent row language)	
 Q217840	GBR	Q217840	cy	Sir Gaerfyrddin	1588	14892443	cy/1588.json	native:Welsh=cy (parent row language)	
-Q217840	GBR	Q217840	en	Carmarthenshire	154250	1390686125	en/154250.json	english + native:English=en (parent row language)	
+Q217840	GBR	Q217840	en	Carmarthenshire	154250	1390686125	en/154250.json	english + native:English=en (parent row language)	cited
 Q22080454	CIV	Q22080454	en	Moronou Region	48703631	1379586507	en/48703631.json	english	cited
 Q22080454	CIV	Q22080454	fr	Moronou (région)	8690583	240507344	fr/8690583.json	native:French=fr (parent row language)	cited
 Q22080753	CIV	Q22080753	en	Béré Region	48704067	1378949938	en/48704067.json	english	cited
@@ -1144,59 +1191,92 @@ Q22080932	CIV	Q22080932	en	Poro Region	48703965	1378966411	en/48703965.json	engl
 Q22080932	CIV	Q22080932	fr	Poro (Côte d'Ivoire)	12307849	233140644	fr/12307849.json	native:French=fr (parent row language)	cited
 Q22080959	CIV	Q22080959	en	San-Pédro Region	48703403	1378979122	en/48703403.json	english	cited
 Q22080959	CIV	Q22080959	fr	Région de San-Pédro	13211414	239007779	fr/13211414.json	native:French=fr (parent row language)	cited
-Q2239575	NPL	Q2239575	en	Mustang District	2919303	1390261343	en/2919303.json	english	
-Q2239575	NPL	Q2239575	ne	मुस्ताङ जिल्ला	2758	1389189	ne/2758.json	native:Nepali=ne (parent row language)	
-Q2284812	NPL	Q2284812	en	Bhojpur District, Nepal	2918903	1378740551	en/2918903.json	english	
-Q2284812	NPL	Q2284812	ne	भोजपुर जिल्ला, नेपाल	6316	1342874	ne/6316.json	native:Nepali=ne (parent row language)	
+Q2239575	NPL	Q2239575	en	Mustang District	2919303	1390261343	en/2919303.json	english	cited
+Q2239575	NPL	Q2239575	ne	मुस्ताङ जिल्ला	2758	1389189	ne/2758.json	native:Nepali=ne (parent row language)	cited
+Q2284812	NPL	Q2284812	en	Bhojpur District, Nepal	2918903	1378740551	en/2918903.json	english	cited
+Q2284812	NPL	Q2284812	ne	भोजपुर जिल्ला, नेपाल	6316	1342874	ne/6316.json	native:Nepali=ne (parent row language)	cited
 Q23051	GBR	Q23051	cy	Abertawe	77	15324488	cy/77.json	native:Welsh=cy (parent row language)	
-Q23051	GBR	Q23051	en	Swansea	46394	1390448772	en/46394.json	english + native:English=en (parent row language)	
-Q23064	GBR	Q23064	en	Cheshire	7406	1390164422	en/7406.json	english + native:English=en (country row language)	
-Q23066	GBR	Q23066	en	Cumbria	73021	1385878578	en/73021.json	english + native:English=en (parent row language)	
-Q23077	GBR	Q23077	en	Lancashire	50435	1390330178	en/50435.json	english + native:English=en (country row language)	
-Q23079	GBR	Q23079	en	Northumberland	59769	1378443658	en/59769.json	english + native:English=en (parent row language)	
-Q23080	GBR	Q23080	en	Tyne and Wear	144090	1390475424	en/144090.json	english + native:English=en (country row language)	
-Q23082	GBR	Q23082	en	County Durham	400297	1389922418	en/400297.json	english + native:English=en (country row language)	
-Q23083	GBR	Q23083	en	West Yorkshire	149139	1390256560	en/149139.json	english + native:English=en (country row language)	
-Q23086	GBR	Q23086	en	North Yorkshire	143759	1383049529	en/143759.json	english + native:English=en (country row language)	
-Q23088	GBR	Q23088	en	East Riding of Yorkshire	153612	1385750877	en/153612.json	english + native:English=en (country row language)	
-Q23090	GBR	Q23090	en	Lincolnshire	53295	1390260458	en/53295.json	english + native:English=en (country row language)	
-Q23092	GBR	Q23092	en	Nottinghamshire	68049	1388429032	en/68049.json	english + native:English=en (country row language)	
-Q23095	GBR	Q23095	en	South Yorkshire	92679	1389188892	en/92679.json	english + native:English=en (country row language)	
-Q23098	GBR	Q23098	en	Derbyshire	71070	1388270577	en/71070.json	english + native:English=en (country row language)	
-Q23099	GBR	Q23099	en	Greater Manchester	79819	1390193758	en/79819.json	english + native:English=en (country row language)	
-Q23100	GBR	Q23100	en	Merseyside	151325	1379719702	en/151325.json	english + native:English=en (country row language)	
-Q23103	GBR	Q23103	en	Shropshire	51611	1380609047	en/51611.json	english + native:English=en (country row language)	
-Q23105	GBR	Q23105	en	Staffordshire	58733	1387568799	en/58733.json	english + native:English=en (country row language)	
-Q23106	GBR	Q23106	en	Leicestershire	61153	1387343869	en/61153.json	english + native:English=en (country row language)	
-Q23107	GBR	Q23107	en	Rutland	23571693	1387103184	en/23571693.json	english + native:English=en (parent row language)	
-Q23109	GBR	Q23109	en	Norfolk	37605	1390683697	en/37605.json	english + native:English=en (parent row language)	
-Q23111	GBR	Q23111	en	Suffolk	27886	1390202308	en/27886.json	english + native:English=en (parent row language)	
-Q23112	GBR	Q23112	en	Cambridgeshire	6288	1385811114	en/6288.json	english + native:English=en (country row language)	
-Q23115	GBR	Q23115	en	Northamptonshire	66584	1390394602	en/66584.json	english + native:English=en (country row language)	
-Q23124	GBR	Q23124	en	West Midlands (county)	53112	1389127717	en/53112.json	english + native:English=en (country row language)	
-Q23129	GBR	Q23129	en	Herefordshire	399837	1390163869	en/399837.json	english + native:English=en (parent row language)	
-Q23135	GBR	Q23135	en	Worcestershire	33778	1389697479	en/33778.json	english + native:English=en (parent row language)	
-Q23140	GBR	Q23140	en	Warwickshire	383648	1386686468	en/383648.json	english + native:English=en (parent row language)	
-Q23143	GBR	Q23143	en	Bedfordshire	69769	1390638788	en/69769.json	english + native:English=en (country row language)	
-Q23156	GBR	Q23156	en	Devon	8166	1390720828	en/8166.json	english + native:English=en (country row language)	
-Q23157	GBR	Q23157	en	Somerset	51763	1390204423	en/51763.json	english + native:English=en (country row language)	
-Q23159	GBR	Q23159	en	Dorset	37589	1380033341	en/37589.json	english + native:English=en (country row language)	
-Q23165	GBR	Q23165	en	Gloucestershire	47751	1390164095	en/47751.json	english + native:English=en (country row language)	
-Q23169	GBR	Q23169	en	Oxfordshire	53518	1378848414	en/53518.json	english + native:English=en (parent row language)	
-Q23183	GBR	Q23183	en	Wiltshire	51231	1389700691	en/51231.json	english + native:English=en (country row language)	
-Q23204	GBR	Q23204	en	Hampshire	13861	1389969298	en/13861.json	english + native:English=en (country row language)	
-Q23220	GBR	Q23220	en	Berkshire	64951	1390560606	en/64951.json	english + native:English=en (country row language)	
-Q23229	GBR	Q23229	en	Buckinghamshire	55688	1390641829	en/55688.json	english + native:English=en (country row language)	
-Q23240	GBR	Q23240	en	Essex	40100758	1390786177	en/40100758.json	english + native:English=en (country row language)	
-Q23276	GBR	Q23276	en	Surrey	48189	1389903042	en/48189.json	english + native:English=en (parent row language)	
-Q23287	GBR	Q23287	en	West Sussex	143062	1389576686	en/143062.json	english + native:English=en (parent row language)	
-Q23293	GBR	Q23293	en	East Sussex	67923	1374898671	en/67923.json	english + native:English=en (country row language)	
-Q23298	GBR	Q23298	en	Kent	16766	1390712606	en/16766.json	english + native:English=en (country row language)	
-Q23306	GBR	Q23306	en	Greater London	45367389	1387189997	en/45367389.json	english + native:English=en (country row language)	
-Q23311	GBR	Q23311	en	City of London	6883	1389224510	en/6883.json	english + native:English=en (parent row language)	
+Q23051	GBR	Q23051	en	Swansea	46394	1390448772	en/46394.json	english + native:English=en (parent row language)	cited
+Q23064	GBR	Q23064	en	Cheshire	7406	1390164422	en/7406.json	english + native:English=en (country row language)	cited
+Q23066	GBR	Q23066	en	Cumbria	73021	1385878578	en/73021.json	english + native:English=en (parent row language)	cited
+Q23077	GBR	Q23077	en	Lancashire	50435	1390330178	en/50435.json	english + native:English=en (country row language)	cited
+Q23079	GBR	Q23079	en	Northumberland	59769	1378443658	en/59769.json	english + native:English=en (parent row language)	cited
+Q23080	GBR	Q23080	en	Tyne and Wear	144090	1390475424	en/144090.json	english + native:English=en (country row language)	cited
+Q23082	GBR	Q23082	en	County Durham	400297	1389922418	en/400297.json	english + native:English=en (country row language)	cited
+Q23083	GBR	Q23083	en	West Yorkshire	149139	1390256560	en/149139.json	english + native:English=en (country row language)	cited
+Q23086	GBR	Q23086	en	North Yorkshire	143759	1383049529	en/143759.json	english + native:English=en (country row language)	cited
+Q23088	GBR	Q23088	en	East Riding of Yorkshire	153612	1385750877	en/153612.json	english + native:English=en (country row language)	cited
+Q23090	GBR	Q23090	en	Lincolnshire	53295	1390260458	en/53295.json	english + native:English=en (country row language)	cited
+Q23092	GBR	Q23092	en	Nottinghamshire	68049	1388429032	en/68049.json	english + native:English=en (country row language)	cited
+Q23095	GBR	Q23095	en	South Yorkshire	92679	1389188892	en/92679.json	english + native:English=en (country row language)	cited
+Q23098	GBR	Q23098	en	Derbyshire	71070	1388270577	en/71070.json	english + native:English=en (country row language)	cited
+Q23099	GBR	Q23099	en	Greater Manchester	79819	1390193758	en/79819.json	english + native:English=en (country row language)	cited
+Q23100	GBR	Q23100	en	Merseyside	151325	1379719702	en/151325.json	english + native:English=en (country row language)	cited
+Q23103	GBR	Q23103	en	Shropshire	51611	1380609047	en/51611.json	english + native:English=en (country row language)	cited
+Q23105	GBR	Q23105	en	Staffordshire	58733	1387568799	en/58733.json	english + native:English=en (country row language)	cited
+Q23106	GBR	Q23106	en	Leicestershire	61153	1387343869	en/61153.json	english + native:English=en (country row language)	cited
+Q23107	GBR	Q23107	en	Rutland	23571693	1387103184	en/23571693.json	english + native:English=en (parent row language)	cited
+Q23109	GBR	Q23109	en	Norfolk	37605	1390683697	en/37605.json	english + native:English=en (parent row language)	cited
+Q23111	GBR	Q23111	en	Suffolk	27886	1390202308	en/27886.json	english + native:English=en (parent row language)	cited
+Q23112	GBR	Q23112	en	Cambridgeshire	6288	1385811114	en/6288.json	english + native:English=en (country row language)	cited
+Q23115	GBR	Q23115	en	Northamptonshire	66584	1390394602	en/66584.json	english + native:English=en (country row language)	cited
+Q23124	GBR	Q23124	en	West Midlands (county)	53112	1389127717	en/53112.json	english + native:English=en (country row language)	cited
+Q23129	GBR	Q23129	en	Herefordshire	399837	1390163869	en/399837.json	english + native:English=en (parent row language)	cited
+Q23135	GBR	Q23135	en	Worcestershire	33778	1389697479	en/33778.json	english + native:English=en (parent row language)	cited
+Q23140	GBR	Q23140	en	Warwickshire	383648	1386686468	en/383648.json	english + native:English=en (parent row language)	cited
+Q23143	GBR	Q23143	en	Bedfordshire	69769	1390638788	en/69769.json	english + native:English=en (country row language)	cited
+Q23156	GBR	Q23156	en	Devon	8166	1390720828	en/8166.json	english + native:English=en (country row language)	cited
+Q23157	GBR	Q23157	en	Somerset	51763	1390204423	en/51763.json	english + native:English=en (country row language)	cited
+Q23159	GBR	Q23159	en	Dorset	37589	1380033341	en/37589.json	english + native:English=en (country row language)	cited
+Q23165	GBR	Q23165	en	Gloucestershire	47751	1390164095	en/47751.json	english + native:English=en (country row language)	cited
+Q23169	GBR	Q23169	en	Oxfordshire	53518	1378848414	en/53518.json	english + native:English=en (parent row language)	cited
+Q23183	GBR	Q23183	en	Wiltshire	51231	1389700691	en/51231.json	english + native:English=en (country row language)	cited
+Q23204	GBR	Q23204	en	Hampshire	13861	1389969298	en/13861.json	english + native:English=en (country row language)	cited
+Q23220	GBR	Q23220	en	Berkshire	64951	1390560606	en/64951.json	english + native:English=en (country row language)	cited
+Q23229	GBR	Q23229	en	Buckinghamshire	55688	1390641829	en/55688.json	english + native:English=en (country row language)	cited
+Q23240	GBR	Q23240	en	Essex	40100758	1390786177	en/40100758.json	english + native:English=en (country row language)	cited
+Q23276	GBR	Q23276	en	Surrey	48189	1389903042	en/48189.json	english + native:English=en (parent row language)	cited
+Q23287	GBR	Q23287	en	West Sussex	143062	1389576686	en/143062.json	english + native:English=en (parent row language)	cited
+Q23293	GBR	Q23293	en	East Sussex	67923	1374898671	en/67923.json	english + native:English=en (country row language)	cited
+Q23298	GBR	Q23298	en	Kent	16766	1390712606	en/16766.json	english + native:English=en (country row language)	cited
+Q23306	GBR	Q23306	en	Greater London	45367389	1387189997	en/45367389.json	english + native:English=en (country row language)	cited
+Q23311	GBR	Q23311	en	City of London	6883	1389224510	en/6883.json	english + native:English=en (parent row language)	cited
 Q23436	GBR	Q23436	en	Edinburgh	9602	1390764723	en/9602.json	english + native:English=en (parent row language)	cited
 Q23436	GBR	Q23436	gd	Dùn Èideann	989	582058	gd/989.json	native:Scottish Gaelic=gd (parent row language)	
-Q23436	GBR	Q23436	sco	Edinburgh	7	901757	sco/7.json	native:Scots=sco (parent row language)	
+Q23436	GBR	Q23436	sco	Edinburgh	7	901757	sco/7.json	native:Scots=sco (parent row language)	cited
+Q2360921	RWA	Q2360921	en	Musanze District	12498935	1378108634	en/12498935.json	english + native:English=en (parent row language)	cited
+Q2360921	RWA	Q2360921	fr	District de Musanze	9020011	236959499	fr/9020011.json	native:French=fr (parent row language)	cited
+Q2360921	RWA	Q2360921	rw	Akarere ka Musanze	8409	148562	rw/8409.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2424592	RWA	Q2424592	en	Kamonyi District	12528979	1378253328	en/12528979.json	english + native:English=en (parent row language)	cited
+Q2424592	RWA	Q2424592	fr	District de Kamonyi	12266937	232090363	fr/12266937.json	native:French=fr (parent row language)	cited
+Q2424592	RWA	Q2424592	rw	Akarere ka Kamonyi	8337	148556	rw/8337.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2424625	RWA	Q2424625	en	Rulindo District	12498803	1384483139	en/12498803.json	english + native:English=en (parent row language)	cited
+Q2424625	RWA	Q2424625	fr	District de Rulindo	9172921	242644681	fr/9172921.json	native:French=fr (parent row language)	cited
+Q2424625	RWA	Q2424625	rw	Akarere ka Rulindo	8265	149659	rw/8265.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2424641	RWA	Q2424641	en	Nyarugenge District	12530401	1378124287	en/12530401.json	english + native:English=en (parent row language)	cited
+Q2424641	RWA	Q2424641	fr	District de Nyarugenge	12266942	234863444	fr/12266942.json	native:French=fr (parent row language)	cited
+Q2424641	RWA	Q2424641	rw	Akarere ka Nyarugenge	8408	149678	rw/8408.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2424659	RWA	Q2424659	en	Gasabo District	12530282	1378099631	en/12530282.json	english + native:English=en (parent row language)	cited
+Q2424659	RWA	Q2424659	fr	District de Gasabo	12266941	238747088	fr/12266941.json	native:French=fr (parent row language)	cited
+Q2424659	RWA	Q2424659	rw	Akarere ka Gasabo	8380	148547	rw/8380.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2424675	RWA	Q2424675	en	Ngororero District	12544693	1378113298	en/12544693.json	english + native:English=en (parent row language)	cited
+Q2424675	RWA	Q2424675	fr	District de Ngororero	12266908	236959562	fr/12266908.json	native:French=fr (parent row language)	cited
+Q2424675	RWA	Q2424675	rw	Akarere ka Ngororero	8413	149679	rw/8413.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2424699	RWA	Q2424699	en	Nyabihu District	12544706	1378124175	en/12544706.json	english + native:English=en (parent row language)	cited
+Q2424699	RWA	Q2424699	fr	District de Nyabihu	12266909	236959550	fr/12266909.json	native:French=fr (parent row language)	cited
+Q2424699	RWA	Q2424699	rw	Akarere ka Nyabihu	8417	148565	rw/8417.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2424716	RWA	Q2424716	en	Gisagara District	12528817	1378101097	en/12528817.json	english + native:English=en (parent row language)	cited
+Q2424716	RWA	Q2424716	fr	District de Gisagara	12266934	238091506	fr/12266934.json	native:French=fr (parent row language)	cited
+Q2424716	RWA	Q2424716	rw	Akarere ka Gisagara	8024	149658	rw/8024.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2424726	RWA	Q2424726	en	Kicukiro District	12530372	1384215192	en/12530372.json	english + native:English=en (parent row language)	cited
+Q2424726	RWA	Q2424726	fr	District de Kicukiro	12266940	238230686	fr/12266940.json	native:French=fr (parent row language)	cited
+Q2424726	RWA	Q2424726	rw	Akarere ka Kicukiro	8407	148559	rw/8407.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2424738	RWA	Q2424738	en	Rubavu District	12543994	1393742906	en/12543994.json	english + native:English=en (parent row language)	cited
+Q2424738	RWA	Q2424738	fr	District de Rubavu	10711674	241400622	fr/10711674.json	native:French=fr (parent row language)	cited
+Q2424738	RWA	Q2424738	rw	Akarere ka Rubavu	8465	148573	rw/8465.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2424750	RWA	Q2424750	en	Gicumbi District	12499026	1378100570	en/12499026.json	english + native:English=en (parent row language)	cited
+Q2424750	RWA	Q2424750	fr	District de Gicumbi	12266668	236959501	fr/12266668.json	native:French=fr (parent row language)	cited
+Q2424750	RWA	Q2424750	rw	Akarere ka Gicumbi	8406	148552	rw/8406.json	native:Kinyarwanda=rw (parent row language)	cited
 Q24754296	CIV	Q24754296	en	Gôh	47939329	1378971363	en/47939329.json	english	cited
 Q24754296	CIV	Q24754296	fr	Gôh	1775572	240262144	fr/1775572.json	native:French=fr (parent row language)	cited
 Q24756897	CIV	Q24756897	en	Kabadougou	48703487	1379133733	en/48703487.json	english	cited
@@ -1205,148 +1285,186 @@ Q2495811	GRC	Q2495811	el	Περιφερειακή Ενότητα Αχαΐας	79
 Q2495811	GRC	Q2495811	en	Achaea	83711	1389834284	en/83711.json	english	
 Q255486	SEN	Q255486	en	Pikine department	9703763	1382523879	en/9703763.json	english	
 Q255486	SEN	Q255486	fr	Département de Pikine	1323566	234902643	fr/1323566.json	native:French=fr (parent row language)	
-Q28066	NPL	Q28066	en	Dang District, Nepal	2918923	1390353717	en/2918923.json	english	
-Q28066	NPL	Q28066	ne	दाङ जिल्ला	2765	1394270	ne/2765.json	native:Nepali=ne (parent row language)	
-Q28071	NPL	Q28071	en	Bajura District	2918840	1374974008	en/2918840.json	english	
-Q28071	NPL	Q28071	ne	बाजुरा जिल्ला	2768	1388084	ne/2768.json	native:Nepali=ne (parent row language)	
-Q28074	NPL	Q28074	en	Sarlahi District	2919415	1381144182	en/2919415.json	english	
-Q28074	NPL	Q28074	ne	सर्लाही जिल्ला	4197	1350006	ne/4197.json	native:Nepali=ne (parent row language)	
-Q28076	NPL	Q28076	en	Baitadi District	2918834	1374972161	en/2918834.json	english	
-Q28076	NPL	Q28076	ne	बैतडी जिल्ला	2788	1388334	ne/2788.json	native:Nepali=ne (parent row language)	
-Q28081	NPL	Q28081	en	Dhankuta District	2918942	1382753780	en/2918942.json	english	
-Q28081	NPL	Q28081	ne	धनकुटा जिल्ला	6320	1386561	ne/6320.json	native:Nepali=ne (parent row language)	
-Q28083	NPL	Q28083	en	Morang District	2919282	1388513347	en/2919282.json	english	
-Q28083	NPL	Q28083	ne	मोरङ जिल्ला	2717	1389293	ne/2717.json	native:Nepali=ne (parent row language)	
-Q28088	NPL	Q28088	en	Siraha District	2919438	1381143424	en/2919438.json	english	
-Q28088	NPL	Q28088	ne	सिराहा जिल्ला	2722	1350253	ne/2722.json	native:Nepali=ne (parent row language)	
-Q28094	NPL	Q28094	en	Pyuthan District	2919358	1377114870	en/2919358.json	english	
-Q28094	NPL	Q28094	ne	प्युठान जिल्ला	2782	1387596	ne/2782.json	native:Nepali=ne (parent row language)	
-Q28098	NPL	Q28098	en	Rautahat District	2919385	1381143960	en/2919385.json	english	
-Q28098	NPL	Q28098	ne	रौतहट जिल्ला	2747	1389878	ne/2747.json	native:Nepali=ne (parent row language)	
-Q28102	NPL	Q28102	en	Kalikot District	2919047	1376271352	en/2919047.json	english	
-Q28102	NPL	Q28102	ne	कालिकोट जिल्ला	6565	1368018	ne/6565.json	native:Nepali=ne (parent row language)	
-Q28153	NPL	Q28153	en	Kailali District	2919045	1374448148	en/2919045.json	english	
-Q28153	NPL	Q28153	ne	कैलाली जिल्ला	2762	1384436	ne/2762.json	native:Nepali=ne (parent row language)	
-Q28155	NPL	Q28155	en	Panchthar District	2919342	1390475121	en/2919342.json	english	
-Q28155	NPL	Q28155	ne	पाँचथर जिल्ला	2715	1374522	ne/2715.json	native:Nepali=ne (parent row language)	
-Q28157	NPL	Q28157	en	Sunsari District	2919436	1386054339	en/2919436.json	english	
-Q28157	NPL	Q28157	ne	सुनसरी जिल्ला	4435	1394937	ne/4435.json	native:Nepali=ne (parent row language)	
-Q28160	NPL	Q28160	en	Jhapa District	2919039	1386468801	en/2919039.json	english	
-Q28160	NPL	Q28160	ne	झापा जिल्ला	2714	1392386	ne/2714.json	native:Nepali=ne (parent row language)	
-Q28162	NPL	Q28162	en	Baglung District	2918789	1374969080	en/2918789.json	english	
-Q28162	NPL	Q28162	ne	बागलुङ जिल्ला	7764	1325356	ne/7764.json	native:Nepali=ne (parent row language)	
-Q28174	NPL	Q28174	en	Makwanpur District	2919280	1376597530	en/2919280.json	english	
-Q28174	NPL	Q28174	ne	मकवानपुर जिल्ला	2749	1397490	ne/2749.json	native:Nepali=ne (parent row language)	
-Q28363	NPL	Q28363	en	Solukhumbu District	2919434	1390744576	en/2919434.json	english	
-Q28363	NPL	Q28363	ne	सोलुखुम्बु जिल्ला	2739	1391364	ne/2739.json	native:Nepali=ne (parent row language)	
-Q28421	NPL	Q28421	en	Parbat District	2919346	1377354660	en/2919346.json	english	
-Q28421	NPL	Q28421	ne	पर्वत जिल्ला	2760	1343904	ne/2760.json	native:Nepali=ne (parent row language)	
-Q28426	NPL	Q28426	en	Achham District	2918713	1390511578	en/2918713.json	english	
-Q28426	NPL	Q28426	ne	अछाम जिल्ला	2763	1357465	ne/2763.json	native:Nepali=ne (parent row language)	
-Q28430	NPL	Q28430	en	Nuwakot District	2919311	1389503746	en/2919311.json	english	
-Q28430	NPL	Q28430	ne	नुवाकोट जिल्ला	7709	1355998	ne/7709.json	native:Nepali=ne (parent row language)	
-Q28432	NPL	Q28432	en	Arghakhanchi District	1094584	1374692838	en/1094584.json	english	
-Q28432	NPL	Q28432	ne	अर्घाखाँची जिल्ला	2687	1357523	ne/2687.json	native:Nepali=ne (parent row language)	
-Q28434	NPL	Q28434	en	Manang District, Nepal	2919286	1376405065	en/2919286.json	english	
-Q28434	NPL	Q28434	ne	मनाङ जिल्ला	2755	1388792	ne/2755.json	native:Nepali=ne (parent row language)	
-Q28436	NPL	Q28436	en	Kaski District	2919060	1390253528	en/2919060.json	english	
-Q28436	NPL	Q28436	ne	कास्की जिल्ला	2772	1384246	ne/2772.json	native:Nepali=ne (parent row language)	
-Q28438	NPL	Q28438	en	Rupandehi District	2919391	1390315166	en/2919391.json	english	
-Q28438	NPL	Q28438	ne	रुपन्देही जिल्ला	2770	1389789	ne/2770.json	native:Nepali=ne (parent row language)	
-Q28440	NPL	Q28440	en	Palpa District	2919321	1386332462	en/2919321.json	english	
-Q28440	NPL	Q28440	ne	पाल्पा जिल्ला	1832	1387417	ne/1832.json	native:Nepali=ne (parent row language)	
-Q28443	NPL	Q28443	en	Dailekh District	2918910	1389165925	en/2918910.json	english	
-Q28443	NPL	Q28443	ne	दैलेख जिल्ला	2775	1394281	ne/2775.json	native:Nepali=ne (parent row language)	
-Q28445	NPL	Q28445	en	Sindhupalchowk District	2919428	1388069939	en/2919428.json	english	
-Q28445	NPL	Q28445	ne	सिन्धुपाल्चोक जिल्ला	6572	1391047	ne/6572.json	native:Nepali=ne (parent row language)	
-Q28446	NPL	Q28446	en	Tanahun District	2919447	1389164973	en/2919447.json	english	
-Q28446	NPL	Q28446	ne	तनहुँ जिल्ला	2779	1385981	ne/2779.json	native:Nepali=ne (parent row language)	
-Q28447	NPL	Q28447	en	Banke District	2918846	1373614808	en/2918846.json	english	
-Q28447	NPL	Q28447	ne	बाँके जिल्ला	2774	1394385	ne/2774.json	native:Nepali=ne (parent row language)	
-Q28448	NPL	Q28448	en	Syangja District	2919446	1373621544	en/2919446.json	english	
-Q28448	NPL	Q28448	ne	स्याङ्जा जिल्ला	8221	1391418	ne/8221.json	native:Nepali=ne (parent row language)	
-Q28451	NPL	Q28451	en	Bhaktapur District	2918866	1379697436	en/2918866.json	english	
-Q28451	NPL	Q28451	ne	भक्तपुर जिल्ला	1843	1376600	ne/1843.json	native:Nepali=ne (parent row language)	
-Q28454	NPL	Q28454	en	Dhading District	2918935	1375624668	en/2918935.json	english	
-Q28454	NPL	Q28454	ne	धादिङ जिल्ला	2751	1356044	ne/2751.json	native:Nepali=ne (parent row language)	
-Q28458	NPL	Q28458	en	Bardiya District	2918857	1374983783	en/2918857.json	english	
-Q28458	NPL	Q28458	ne	बर्दिया जिल्ला	2759	1387968	ne/2759.json	native:Nepali=ne (parent row language)	
-Q28476	NPL	Q28476	en	Gorkha District	2918983	1386601310	en/2918983.json	english	
-Q28476	NPL	Q28476	ne	गोरखा जिल्ला	2769	1384901	ne/2769.json	native:Nepali=ne (parent row language)	
-Q28569	NPL	Q28569	en	Kavrepalanchok District	2919224	1376401204	en/2919224.json	english	
-Q28569	NPL	Q28569	ne	काभ्रेपलाञ्चोक जिल्ला	1844	1384180	ne/1844.json	native:Nepali=ne (parent row language)	
-Q28571	NPL	Q28571	en	Salyan District, Nepal	2919394	1378908631	en/2919394.json	english	
-Q28571	NPL	Q28571	ne	सल्यान जिल्ला	2784	1392529	ne/2784.json	native:Nepali=ne (parent row language)	
-Q28572	NPL	Q28572	en	Gulmi District	2918985	1375960537	en/2918985.json	english	
-Q28572	NPL	Q28572	ne	गुल्मी जिल्ला	2757	1398894	ne/2757.json	native:Nepali=ne (parent row language)	
-Q28574	NPL	Q28574	en	Kapilvastu District	2919205	1376395618	en/2919205.json	english	
-Q28574	NPL	Q28574	ne	कपिलवस्तु जिल्ला	6569	1324880	ne/6569.json	native:Nepali=ne (parent row language)	
-Q28582	NPL	Q28582	en	Udayapur District	2919453	1382047275	en/2919453.json	english	
-Q28582	NPL	Q28582	ne	उदयपुर जिल्ला	2737	1383685	ne/2737.json	native:Nepali=ne (parent row language)	
-Q28583	NPL	Q28583	en	Chitwan District	2918879	1390348698	en/2918879.json	english	
-Q28583	NPL	Q28583	ne	चितवन जिल्ला	2040	1385131	ne/2040.json	native:Nepali=ne (parent row language)	
-Q28585	NPL	Q28585	en	Tehrathum District	2919451	1390114361	en/2919451.json	english	
-Q28585	NPL	Q28585	ne	तेह्रथुम जिल्ला	2719	1332719	ne/2719.json	native:Nepali=ne (parent row language)	
-Q28586	NPL	Q28586	en	Sindhuli District	2919410	1379200554	en/2919410.json	english	
-Q28586	NPL	Q28586	ne	सिन्धुली जिल्ला	2744	1393321	ne/2744.json	native:Nepali=ne (parent row language)	
+Q2632783	RWA	Q2632783	en	Nyamagabe District	12529232	1387402625	en/12529232.json	english + native:English=en (parent row language)	cited
+Q2632783	RWA	Q2632783	fr	District de Nyamagabe	12266932	232090453	fr/12266932.json	native:French=fr (parent row language)	cited
+Q2632783	RWA	Q2632783	rw	Akarere ka Nyamagabe	8411	148568	rw/8411.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2632789	RWA	Q2632789	en	Muhanga District	12529169	1378100304	en/12529169.json	english + native:English=en (parent row language)	cited
+Q2632789	RWA	Q2632789	fr	District de Muhanga	9173132	240546499	fr/9173132.json	native:French=fr (parent row language)	cited
+Q2632789	RWA	Q2632789	rw	Akarere ka Muhanga	3275	148561	rw/3275.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2632798	RWA	Q2632798	en	Nyaruguru District	12529983	1378124296	en/12529983.json	english + native:English=en (parent row language)	cited
+Q2632798	RWA	Q2632798	fr	District de Nyaruguru	9346642	232090406	fr/9346642.json	native:French=fr (parent row language)	cited
+Q2632798	RWA	Q2632798	rw	Akarere ka Nyaruguru	8412	149662	rw/8412.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2632806	RWA	Q2632806	en	Ruhango District	12530160	1378589771	en/12530160.json	english + native:English=en (parent row language)	cited
+Q2632806	RWA	Q2632806	fr	District de Ruhango	12266933	242376586	fr/12266933.json	native:French=fr (parent row language)	cited
+Q2632806	RWA	Q2632806	rw	Akarere ka Ruhango	3283	148574	rw/3283.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2632814	RWA	Q2632814	en	Nyagatare District	12496904	1381583555	en/12496904.json	english + native:English=en (parent row language)	cited
+Q2632814	RWA	Q2632814	fr	District de Nyagatare	12266645	236618794	fr/12266645.json	native:French=fr (parent row language)	cited
+Q2632814	RWA	Q2632814	rw	Akarere ka Nyagatare	3277	148567	rw/3277.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2632821	RWA	Q2632821	en	Nyanza District	12529923	1378124274	en/12529923.json	english + native:English=en (parent row language)	cited
+Q2632821	RWA	Q2632821	fr	District de Nyanza	12266936	242376587	fr/12266936.json	native:French=fr (parent row language)	cited
+Q2632821	RWA	Q2632821	rw	Akarere ka Nyanza	3264	148570	rw/3264.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2632827	RWA	Q2632827	en	Huye District	12528947	1376115258	en/12528947.json	english + native:English=en (parent row language)	cited
+Q2632827	RWA	Q2632827	fr	District de Huye	10447585	232090386	fr/10447585.json	native:French=fr (parent row language)	cited
+Q2632827	RWA	Q2632827	rw	Akarere ka Huye	3263	149671	rw/3263.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2724023	RWA	Q2724023	en	Rutsiro District	12544822	1378591033	en/12544822.json	english + native:English=en (parent row language)	cited
+Q2724023	RWA	Q2724023	fr	District de Rutsiro	12266906	236959568	fr/12266906.json	native:French=fr (parent row language)	cited
+Q2724023	RWA	Q2724023	rw	Akarere ka Rutsiro	3261	148577	rw/3261.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2724035	RWA	Q2724035	en	Ngoma District	3934668	1378113293	en/3934668.json	english + native:English=en (parent row language)	cited
+Q2724035	RWA	Q2724035	fr	District de Ngoma	12266646	234863418	fr/12266646.json	native:French=fr (parent row language)	cited
+Q2724035	RWA	Q2724035	rw	Akarere ka Ngoma	3276	149656	rw/3276.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2724046	RWA	Q2724046	en	Gatsibo District	19049068	1378099702	en/19049068.json	english + native:English=en (parent row language)	cited
+Q2724046	RWA	Q2724046	fr	District de Gatsibo	9172987	234862970	fr/9172987.json	native:French=fr (parent row language)	cited
+Q2724046	RWA	Q2724046	rw	Akarere ka Gatsibo	3269	148551	rw/3269.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2724056	RWA	Q2724056	en	Bugesera District	3934534	1382740286	en/3934534.json	english + native:English=en (parent row language)	cited
+Q2724056	RWA	Q2724056	fr	District de Bugesera	1376071	241687856	fr/1376071.json	native:French=fr (parent row language)	cited
+Q2724056	RWA	Q2724056	rw	Akarere ka Bugesera	8387	150227	rw/8387.json	native:Kinyarwanda=rw (parent row language)	cited
+Q2724063	RWA	Q2724063	en	Burera District	12499164	1377953578	en/12499164.json	english + native:English=en (parent row language)	cited
+Q2724063	RWA	Q2724063	fr	District de Burera	12266665	236959500	fr/12266665.json	native:French=fr (parent row language)	cited
+Q2724063	RWA	Q2724063	rw	Akarere ka Burera	3418	148549	rw/3418.json	native:Kinyarwanda=rw (parent row language)	cited
+Q28066	NPL	Q28066	en	Dang District, Nepal	2918923	1390353717	en/2918923.json	english	cited
+Q28066	NPL	Q28066	ne	दाङ जिल्ला	2765	1394270	ne/2765.json	native:Nepali=ne (parent row language)	cited
+Q28071	NPL	Q28071	en	Bajura District	2918840	1374974008	en/2918840.json	english	cited
+Q28071	NPL	Q28071	ne	बाजुरा जिल्ला	2768	1388084	ne/2768.json	native:Nepali=ne (parent row language)	cited
+Q28074	NPL	Q28074	en	Sarlahi District	2919415	1381144182	en/2919415.json	english	cited
+Q28074	NPL	Q28074	ne	सर्लाही जिल्ला	4197	1350006	ne/4197.json	native:Nepali=ne (parent row language)	cited
+Q28076	NPL	Q28076	en	Baitadi District	2918834	1374972161	en/2918834.json	english	cited
+Q28076	NPL	Q28076	ne	बैतडी जिल्ला	2788	1388334	ne/2788.json	native:Nepali=ne (parent row language)	cited
+Q28081	NPL	Q28081	en	Dhankuta District	2918942	1382753780	en/2918942.json	english	cited
+Q28081	NPL	Q28081	ne	धनकुटा जिल्ला	6320	1386561	ne/6320.json	native:Nepali=ne (parent row language)	cited
+Q28083	NPL	Q28083	en	Morang District	2919282	1388513347	en/2919282.json	english	cited
+Q28083	NPL	Q28083	ne	मोरङ जिल्ला	2717	1389293	ne/2717.json	native:Nepali=ne (parent row language)	cited
+Q28088	NPL	Q28088	en	Siraha District	2919438	1381143424	en/2919438.json	english	cited
+Q28088	NPL	Q28088	ne	सिराहा जिल्ला	2722	1350253	ne/2722.json	native:Nepali=ne (parent row language)	cited
+Q28094	NPL	Q28094	en	Pyuthan District	2919358	1377114870	en/2919358.json	english	cited
+Q28094	NPL	Q28094	ne	प्युठान जिल्ला	2782	1387596	ne/2782.json	native:Nepali=ne (parent row language)	cited
+Q28098	NPL	Q28098	en	Rautahat District	2919385	1381143960	en/2919385.json	english	cited
+Q28098	NPL	Q28098	ne	रौतहट जिल्ला	2747	1389878	ne/2747.json	native:Nepali=ne (parent row language)	cited
+Q28102	NPL	Q28102	en	Kalikot District	2919047	1376271352	en/2919047.json	english	cited
+Q28102	NPL	Q28102	ne	कालिकोट जिल्ला	6565	1368018	ne/6565.json	native:Nepali=ne (parent row language)	cited
+Q28153	NPL	Q28153	en	Kailali District	2919045	1374448148	en/2919045.json	english	cited
+Q28153	NPL	Q28153	ne	कैलाली जिल्ला	2762	1384436	ne/2762.json	native:Nepali=ne (parent row language)	cited
+Q28155	NPL	Q28155	en	Panchthar District	2919342	1390475121	en/2919342.json	english	cited
+Q28155	NPL	Q28155	ne	पाँचथर जिल्ला	2715	1374522	ne/2715.json	native:Nepali=ne (parent row language)	cited
+Q28157	NPL	Q28157	en	Sunsari District	2919436	1386054339	en/2919436.json	english	cited
+Q28157	NPL	Q28157	ne	सुनसरी जिल्ला	4435	1394937	ne/4435.json	native:Nepali=ne (parent row language)	cited
+Q28160	NPL	Q28160	en	Jhapa District	2919039	1386468801	en/2919039.json	english	cited
+Q28160	NPL	Q28160	ne	झापा जिल्ला	2714	1392386	ne/2714.json	native:Nepali=ne (parent row language)	cited
+Q28162	NPL	Q28162	en	Baglung District	2918789	1374969080	en/2918789.json	english	cited
+Q28162	NPL	Q28162	ne	बागलुङ जिल्ला	7764	1325356	ne/7764.json	native:Nepali=ne (parent row language)	cited
+Q28174	NPL	Q28174	en	Makwanpur District	2919280	1376597530	en/2919280.json	english	cited
+Q28174	NPL	Q28174	ne	मकवानपुर जिल्ला	2749	1397490	ne/2749.json	native:Nepali=ne (parent row language)	cited
+Q28221946	CYN	Q28221946	en	Lefke District	52701874	1321278249	en/52701874.json	english	cited
+Q28221946	CYN	Q28221946	tr	Lefke (ilçe)	2192101	32896945	tr/2192101.json	native:Turkish=tr (country row language)	cited
+Q28363	NPL	Q28363	en	Solukhumbu District	2919434	1390744576	en/2919434.json	english	cited
+Q28363	NPL	Q28363	ne	सोलुखुम्बु जिल्ला	2739	1391364	ne/2739.json	native:Nepali=ne (parent row language)	cited
+Q28421	NPL	Q28421	en	Parbat District	2919346	1377354660	en/2919346.json	english	cited
+Q28421	NPL	Q28421	ne	पर्वत जिल्ला	2760	1343904	ne/2760.json	native:Nepali=ne (parent row language)	cited
+Q28426	NPL	Q28426	en	Achham District	2918713	1390511578	en/2918713.json	english	cited
+Q28426	NPL	Q28426	ne	अछाम जिल्ला	2763	1357465	ne/2763.json	native:Nepali=ne (parent row language)	cited
+Q28430	NPL	Q28430	en	Nuwakot District	2919311	1389503746	en/2919311.json	english	cited
+Q28430	NPL	Q28430	ne	नुवाकोट जिल्ला	7709	1355998	ne/7709.json	native:Nepali=ne (parent row language)	cited
+Q28432	NPL	Q28432	en	Arghakhanchi District	1094584	1374692838	en/1094584.json	english	cited
+Q28432	NPL	Q28432	ne	अर्घाखाँची जिल्ला	2687	1357523	ne/2687.json	native:Nepali=ne (parent row language)	cited
+Q28434	NPL	Q28434	en	Manang District, Nepal	2919286	1376405065	en/2919286.json	english	cited
+Q28434	NPL	Q28434	ne	मनाङ जिल्ला	2755	1388792	ne/2755.json	native:Nepali=ne (parent row language)	cited
+Q28436	NPL	Q28436	en	Kaski District	2919060	1390253528	en/2919060.json	english	cited
+Q28436	NPL	Q28436	ne	कास्की जिल्ला	2772	1384246	ne/2772.json	native:Nepali=ne (parent row language)	cited
+Q28438	NPL	Q28438	en	Rupandehi District	2919391	1390315166	en/2919391.json	english	cited
+Q28438	NPL	Q28438	ne	रुपन्देही जिल्ला	2770	1389789	ne/2770.json	native:Nepali=ne (parent row language)	cited
+Q28440	NPL	Q28440	en	Palpa District	2919321	1386332462	en/2919321.json	english	cited
+Q28440	NPL	Q28440	ne	पाल्पा जिल्ला	1832	1387417	ne/1832.json	native:Nepali=ne (parent row language)	cited
+Q28443	NPL	Q28443	en	Dailekh District	2918910	1389165925	en/2918910.json	english	cited
+Q28443	NPL	Q28443	ne	दैलेख जिल्ला	2775	1394281	ne/2775.json	native:Nepali=ne (parent row language)	cited
+Q28445	NPL	Q28445	en	Sindhupalchowk District	2919428	1388069939	en/2919428.json	english	cited
+Q28445	NPL	Q28445	ne	सिन्धुपाल्चोक जिल्ला	6572	1391047	ne/6572.json	native:Nepali=ne (parent row language)	cited
+Q28446	NPL	Q28446	en	Tanahun District	2919447	1389164973	en/2919447.json	english	cited
+Q28446	NPL	Q28446	ne	तनहुँ जिल्ला	2779	1385981	ne/2779.json	native:Nepali=ne (parent row language)	cited
+Q28447	NPL	Q28447	en	Banke District	2918846	1373614808	en/2918846.json	english	cited
+Q28447	NPL	Q28447	ne	बाँके जिल्ला	2774	1394385	ne/2774.json	native:Nepali=ne (parent row language)	cited
+Q28448	NPL	Q28448	en	Syangja District	2919446	1373621544	en/2919446.json	english	cited
+Q28448	NPL	Q28448	ne	स्याङ्जा जिल्ला	8221	1391418	ne/8221.json	native:Nepali=ne (parent row language)	cited
+Q28451	NPL	Q28451	en	Bhaktapur District	2918866	1379697436	en/2918866.json	english	cited
+Q28451	NPL	Q28451	ne	भक्तपुर जिल्ला	1843	1376600	ne/1843.json	native:Nepali=ne (parent row language)	cited
+Q28454	NPL	Q28454	en	Dhading District	2918935	1375624668	en/2918935.json	english	cited
+Q28454	NPL	Q28454	ne	धादिङ जिल्ला	2751	1356044	ne/2751.json	native:Nepali=ne (parent row language)	cited
+Q28458	NPL	Q28458	en	Bardiya District	2918857	1374983783	en/2918857.json	english	cited
+Q28458	NPL	Q28458	ne	बर्दिया जिल्ला	2759	1387968	ne/2759.json	native:Nepali=ne (parent row language)	cited
+Q28476	NPL	Q28476	en	Gorkha District	2918983	1386601310	en/2918983.json	english	cited
+Q28476	NPL	Q28476	ne	गोरखा जिल्ला	2769	1384901	ne/2769.json	native:Nepali=ne (parent row language)	cited
+Q28569	NPL	Q28569	en	Kavrepalanchok District	2919224	1376401204	en/2919224.json	english	cited
+Q28569	NPL	Q28569	ne	काभ्रेपलाञ्चोक जिल्ला	1844	1384180	ne/1844.json	native:Nepali=ne (parent row language)	cited
+Q28571	NPL	Q28571	en	Salyan District, Nepal	2919394	1378908631	en/2919394.json	english	cited
+Q28571	NPL	Q28571	ne	सल्यान जिल्ला	2784	1392529	ne/2784.json	native:Nepali=ne (parent row language)	cited
+Q28572	NPL	Q28572	en	Gulmi District	2918985	1375960537	en/2918985.json	english	cited
+Q28572	NPL	Q28572	ne	गुल्मी जिल्ला	2757	1398894	ne/2757.json	native:Nepali=ne (parent row language)	cited
+Q28574	NPL	Q28574	en	Kapilvastu District	2919205	1376395618	en/2919205.json	english	cited
+Q28574	NPL	Q28574	ne	कपिलवस्तु जिल्ला	6569	1324880	ne/6569.json	native:Nepali=ne (parent row language)	cited
+Q28582	NPL	Q28582	en	Udayapur District	2919453	1382047275	en/2919453.json	english	cited
+Q28582	NPL	Q28582	ne	उदयपुर जिल्ला	2737	1383685	ne/2737.json	native:Nepali=ne (parent row language)	cited
+Q28583	NPL	Q28583	en	Chitwan District	2918879	1390348698	en/2918879.json	english	cited
+Q28583	NPL	Q28583	ne	चितवन जिल्ला	2040	1385131	ne/2040.json	native:Nepali=ne (parent row language)	cited
+Q28585	NPL	Q28585	en	Tehrathum District	2919451	1390114361	en/2919451.json	english	cited
+Q28585	NPL	Q28585	ne	तेह्रथुम जिल्ला	2719	1332719	ne/2719.json	native:Nepali=ne (parent row language)	cited
+Q28586	NPL	Q28586	en	Sindhuli District	2919410	1379200554	en/2919410.json	english	cited
+Q28586	NPL	Q28586	ne	सिन्धुली जिल्ला	2744	1393321	ne/2744.json	native:Nepali=ne (parent row language)	cited
 Q28588	NPL	Q28588	en	Nawalparasi District	2919309	1376922788	en/2919309.json	english	
 Q28588	NPL	Q28588	ne	नवलपरासी जिल्ला	2706	1386746	ne/2706.json	native:Nepali=ne (parent row language)	
-Q28589	NPL	Q28589	en	Surkhet District	2919444	1389817647	en/2919444.json	english	
-Q28589	NPL	Q28589	ne	सुर्खेत जिल्ला	2766	1391236	ne/2766.json	native:Nepali=ne (parent row language)	
-Q28590	NPL	Q28590	en	Taplejung District	2919449	1390479022	en/2919449.json	english	
-Q28590	NPL	Q28590	ne	ताप्लेजुङ जिल्ला	6102	1398821	ne/6102.json	native:Nepali=ne (parent row language)	
-Q28592	NPL	Q28592	en	Bajhang District	2918837	1374973475	en/2918837.json	english	
-Q28592	NPL	Q28592	ne	बझाङ जिल्ला	2787	1387877	ne/2787.json	native:Nepali=ne (parent row language)	
-Q28593	NPL	Q28593	en	Mugu District	2919299	1376862695	en/2919299.json	english	
-Q28593	NPL	Q28593	ne	मुगु जिल्ला	6566	1351717	ne/6566.json	native:Nepali=ne (parent row language)	
-Q28594	NPL	Q28594	en	Dadeldhura District	2918884	1375726299	en/2918884.json	english	
-Q28594	NPL	Q28594	ne	डडेल्धुरा जिल्ला	2591	1385844	ne/2591.json	native:Nepali=ne (parent row language)	
-Q28596	NPL	Q28596	en	Sankhuwasabha District	2919400	1388980568	en/2919400.json	english	
-Q28596	NPL	Q28596	ne	सङ्खुवासभा जिल्ला	2740	1332720	ne/2740.json	native:Nepali=ne (parent row language)	
-Q28597	NPL	Q28597	en	Rolpa District	2919382	1382842644	en/2919382.json	english	
-Q28597	NPL	Q28597	ne	रोल्पा जिल्ला	2783	1394535	ne/2783.json	native:Nepali=ne (parent row language)	
-Q28599	NPL	Q28599	en	Khotang District	2919226	1374179214	en/2919226.json	english	
-Q28599	NPL	Q28599	ne	खोटाङ जिल्ला	2738	1350240	ne/2738.json	native:Nepali=ne (parent row language)	
-Q28600	NPL	Q28600	en	Doti District	2918969	1389069861	en/2918969.json	english	
-Q28600	NPL	Q28600	ne	डोटी जिल्ला	2767	1385930	ne/2767.json	native:Nepali=ne (parent row language)	
-Q28601	NPL	Q28601	en	Darchula District	2918931	1386757116	en/2918931.json	english	
-Q28601	NPL	Q28601	ne	दार्चुला जिल्ला	2789	1357347	ne/2789.json	native:Nepali=ne (parent row language)	
-Q28605	NPL	Q28605	en	Rasuwa District	2919378	1375623817	en/2919378.json	english	
-Q28605	NPL	Q28605	ne	रसुवा जिल्ला	2750	1380267	ne/2750.json	native:Nepali=ne (parent row language)	
-Q28608	NPL	Q28608	en	Bara District	2918852	1370298289	en/2918852.json	english	
-Q28608	NPL	Q28608	ne	बारा जिल्ला	7867	1370703	ne/7867.json	native:Nepali=ne (parent row language)	
-Q28610	NPL	Q28610	en	Dolpa District	2918959	1386768438	en/2918959.json	english	
-Q28610	NPL	Q28610	ne	डोल्पा जिल्ला	2785	1385942	ne/2785.json	native:Nepali=ne (parent row language)	
-Q28611	NPL	Q28611	en	Ramechhap District	2919360	1378972740	en/2919360.json	english	
-Q28611	NPL	Q28611	ne	रामेछाप जिल्ला	2745	1365981	ne/2745.json	native:Nepali=ne (parent row language)	
-Q28613	NPL	Q28613	en	Saptari District	2919404	1386873952	en/2919404.json	english	
-Q28613	NPL	Q28613	ne	सप्तरी जिल्ला	2721	1375863	ne/2721.json	native:Nepali=ne (parent row language)	
-Q28618	NPL	Q28618	en	Mahottari District	2919277	1386437680	en/2919277.json	english	
-Q28618	NPL	Q28618	ne	महोत्तरी जिल्ला	2742	1329927	ne/2742.json	native:Nepali=ne (parent row language)	
-Q28619	NPL	Q28619	en	Jumla District	2919044	1389838850	en/2919044.json	english	
-Q28619	NPL	Q28619	ne	जुम्ला जिल्ला	2786	1385529	ne/2786.json	native:Nepali=ne (parent row language)	
-Q28621	NPL	Q28621	en	Dolakha District	2918956	1378765837	en/2918956.json	english	
-Q28621	NPL	Q28621	ne	दोलखा जिल्ला	2746	1376609	ne/2746.json	native:Nepali=ne (parent row language)	
-Q28623	NPL	Q28623	en	Humla District	2918989	1389368356	en/2918989.json	english	
-Q28623	NPL	Q28623	ne	हुम्ला जिल्ला	2778	1338489	ne/2778.json	native:Nepali=ne (parent row language)	
-Q28624	NPL	Q28624	en	Myagdi District	2919305	1373619084	en/2919305.json	english	
-Q28624	NPL	Q28624	ne	म्याग्दी जिल्ला	2781	1325355	ne/2781.json	native:Nepali=ne (parent row language)	
-Q28625	NPL	Q28625	en	Parsa District	2919351	1383719114	en/2919351.json	english	
-Q28625	NPL	Q28625	ne	पर्सा जिल्ला	2748	1325261	ne/2748.json	native:Nepali=ne (parent row language)	
+Q28589	NPL	Q28589	en	Surkhet District	2919444	1389817647	en/2919444.json	english	cited
+Q28589	NPL	Q28589	ne	सुर्खेत जिल्ला	2766	1391236	ne/2766.json	native:Nepali=ne (parent row language)	cited
+Q28590	NPL	Q28590	en	Taplejung District	2919449	1390479022	en/2919449.json	english	cited
+Q28590	NPL	Q28590	ne	ताप्लेजुङ जिल्ला	6102	1398821	ne/6102.json	native:Nepali=ne (parent row language)	cited
+Q28592	NPL	Q28592	en	Bajhang District	2918837	1374973475	en/2918837.json	english	cited
+Q28592	NPL	Q28592	ne	बझाङ जिल्ला	2787	1387877	ne/2787.json	native:Nepali=ne (parent row language)	cited
+Q28593	NPL	Q28593	en	Mugu District	2919299	1376862695	en/2919299.json	english	cited
+Q28593	NPL	Q28593	ne	मुगु जिल्ला	6566	1351717	ne/6566.json	native:Nepali=ne (parent row language)	cited
+Q28594	NPL	Q28594	en	Dadeldhura District	2918884	1375726299	en/2918884.json	english	cited
+Q28594	NPL	Q28594	ne	डडेल्धुरा जिल्ला	2591	1385844	ne/2591.json	native:Nepali=ne (parent row language)	cited
+Q28596	NPL	Q28596	en	Sankhuwasabha District	2919400	1388980568	en/2919400.json	english	cited
+Q28596	NPL	Q28596	ne	सङ्खुवासभा जिल्ला	2740	1332720	ne/2740.json	native:Nepali=ne (parent row language)	cited
+Q28597	NPL	Q28597	en	Rolpa District	2919382	1382842644	en/2919382.json	english	cited
+Q28597	NPL	Q28597	ne	रोल्पा जिल्ला	2783	1394535	ne/2783.json	native:Nepali=ne (parent row language)	cited
+Q28599	NPL	Q28599	en	Khotang District	2919226	1374179214	en/2919226.json	english	cited
+Q28599	NPL	Q28599	ne	खोटाङ जिल्ला	2738	1350240	ne/2738.json	native:Nepali=ne (parent row language)	cited
+Q28600	NPL	Q28600	en	Doti District	2918969	1389069861	en/2918969.json	english	cited
+Q28600	NPL	Q28600	ne	डोटी जिल्ला	2767	1385930	ne/2767.json	native:Nepali=ne (parent row language)	cited
+Q28601	NPL	Q28601	en	Darchula District	2918931	1386757116	en/2918931.json	english	cited
+Q28601	NPL	Q28601	ne	दार्चुला जिल्ला	2789	1357347	ne/2789.json	native:Nepali=ne (parent row language)	cited
+Q28605	NPL	Q28605	en	Rasuwa District	2919378	1375623817	en/2919378.json	english	cited
+Q28605	NPL	Q28605	ne	रसुवा जिल्ला	2750	1380267	ne/2750.json	native:Nepali=ne (parent row language)	cited
+Q28608	NPL	Q28608	en	Bara District	2918852	1370298289	en/2918852.json	english	cited
+Q28608	NPL	Q28608	ne	बारा जिल्ला	7867	1370703	ne/7867.json	native:Nepali=ne (parent row language)	cited
+Q28610	NPL	Q28610	en	Dolpa District	2918959	1386768438	en/2918959.json	english	cited
+Q28610	NPL	Q28610	ne	डोल्पा जिल्ला	2785	1385942	ne/2785.json	native:Nepali=ne (parent row language)	cited
+Q28611	NPL	Q28611	en	Ramechhap District	2919360	1378972740	en/2919360.json	english	cited
+Q28611	NPL	Q28611	ne	रामेछाप जिल्ला	2745	1365981	ne/2745.json	native:Nepali=ne (parent row language)	cited
+Q28613	NPL	Q28613	en	Saptari District	2919404	1386873952	en/2919404.json	english	cited
+Q28613	NPL	Q28613	ne	सप्तरी जिल्ला	2721	1375863	ne/2721.json	native:Nepali=ne (parent row language)	cited
+Q28618	NPL	Q28618	en	Mahottari District	2919277	1386437680	en/2919277.json	english	cited
+Q28618	NPL	Q28618	ne	महोत्तरी जिल्ला	2742	1329927	ne/2742.json	native:Nepali=ne (parent row language)	cited
+Q28619	NPL	Q28619	en	Jumla District	2919044	1389838850	en/2919044.json	english	cited
+Q28619	NPL	Q28619	ne	जुम्ला जिल्ला	2786	1385529	ne/2786.json	native:Nepali=ne (parent row language)	cited
+Q28621	NPL	Q28621	en	Dolakha District	2918956	1378765837	en/2918956.json	english	cited
+Q28621	NPL	Q28621	ne	दोलखा जिल्ला	2746	1376609	ne/2746.json	native:Nepali=ne (parent row language)	cited
+Q28623	NPL	Q28623	en	Humla District	2918989	1389368356	en/2918989.json	english	cited
+Q28623	NPL	Q28623	ne	हुम्ला जिल्ला	2778	1338489	ne/2778.json	native:Nepali=ne (parent row language)	cited
+Q28624	NPL	Q28624	en	Myagdi District	2919305	1373619084	en/2919305.json	english	cited
+Q28624	NPL	Q28624	ne	म्याग्दी जिल्ला	2781	1325355	ne/2781.json	native:Nepali=ne (parent row language)	cited
+Q28625	NPL	Q28625	en	Parsa District	2919351	1383719114	en/2919351.json	english	cited
+Q28625	NPL	Q28625	ne	पर्सा जिल्ला	2748	1325261	ne/2748.json	native:Nepali=ne (parent row language)	cited
 Q2879161	CIV	Q2879161	en	Bagoué	48703945	1378926985	en/48703945.json	english	cited
 Q2879161	CIV	Q2879161	fr	Bagoué (Côte d'Ivoire)	15570058	240450115	fr/15570058.json	native:French=fr (parent row language)	cited
-Q28981	NPL	Q28981	en	Kanchanpur District	2919052	1379137158	en/2919052.json	english	
-Q28981	NPL	Q28981	ne	कञ्चनपुर जिल्ला	2793	1383997	ne/2793.json	native:Nepali=ne (parent row language)	
-Q29016	NPL	Q29016	en	Ilam District	2919031	1376237504	en/2919031.json	english	
-Q29016	NPL	Q29016	ne	इलाम जिल्ला	4436	1373016	ne/4436.json	native:Nepali=ne (parent row language)	
-Q29026	NPL	Q29026	en	Okhaldhunga District	2919313	1390744562	en/2919313.json	english	
-Q29026	NPL	Q29026	ne	ओखलढुङ्गा जिल्ला	2658	1394151	ne/2658.json	native:Nepali=ne (parent row language)	
-Q29036	NPL	Q29036	en	Dhanusha District	2918947	1390212032	en/2918947.json	english	
-Q29036	NPL	Q29036	ne	धनुषा जिल्ला	2741	1331924	ne/2741.json	native:Nepali=ne (parent row language)	
-Q29275	NPL	Q29275	en	Lamjung District	2919234	1386332241	en/2919234.json	english	
-Q29275	NPL	Q29275	ne	लमजुङ जिल्ला	2780	1389937	ne/2780.json	native:Nepali=ne (parent row language)	
-Q29430	NPL	Q29430	en	Jajarkot District	2919032	1378846780	en/2919032.json	english	
-Q29430	NPL	Q29430	ne	जाजरकोट जिल्ला	2776	1397492	ne/2776.json	native:Nepali=ne (parent row language)	
+Q28981	NPL	Q28981	en	Kanchanpur District	2919052	1379137158	en/2919052.json	english	cited
+Q28981	NPL	Q28981	ne	कञ्चनपुर जिल्ला	2793	1383997	ne/2793.json	native:Nepali=ne (parent row language)	cited
+Q29016	NPL	Q29016	en	Ilam District	2919031	1376237504	en/2919031.json	english	cited
+Q29016	NPL	Q29016	ne	इलाम जिल्ला	4436	1373016	ne/4436.json	native:Nepali=ne (parent row language)	cited
+Q29026	NPL	Q29026	en	Okhaldhunga District	2919313	1390744562	en/2919313.json	english	cited
+Q29026	NPL	Q29026	ne	ओखलढुङ्गा जिल्ला	2658	1394151	ne/2658.json	native:Nepali=ne (parent row language)	cited
+Q29036	NPL	Q29036	en	Dhanusha District	2918947	1390212032	en/2918947.json	english	cited
+Q29036	NPL	Q29036	ne	धनुषा जिल्ला	2741	1331924	ne/2741.json	native:Nepali=ne (parent row language)	cited
+Q29275	NPL	Q29275	en	Lamjung District	2919234	1386332241	en/2919234.json	english	cited
+Q29275	NPL	Q29275	ne	लमजुङ जिल्ला	2780	1389937	ne/2780.json	native:Nepali=ne (parent row language)	cited
+Q29430	NPL	Q29430	en	Jajarkot District	2919032	1378846780	en/2919032.json	english	cited
+Q29430	NPL	Q29430	ne	जाजरकोट जिल्ला	2776	1397492	ne/2776.json	native:Nepali=ne (parent row language)	cited
 Q3044632	SEN	Q3044632	en	Dagana department, Senegal	3419313	1382528655	en/3419313.json	english	
 Q3044632	SEN	Q3044632	fr	Département de Dagana	1324750	213520524	fr/1324750.json	native:French=fr (parent row language)	
 Q3075118	CIV	Q3075118	en	Folon Region	48703463	1378966531	en/48703463.json	english	cited
@@ -1354,32 +1472,38 @@ Q3075118	CIV	Q3075118	fr	Folon (Côte d'Ivoire)	490188	238853126	fr/490188.json	
 Q3195628	SEN	Q3195628	en	Keur Massar department	70928281	1382523969	en/70928281.json	english	
 Q3195628	SEN	Q3195628	fr	Département de Keur Massar	15718284	234902621	fr/15718284.json	native:French=fr (country row language)	
 Q3306663	GBR	Q3306663	cy	Merthyr Tudful (prif ardal)	1605	14781719	cy/1605.json	native:Welsh=cy (parent row language)	
-Q3306663	GBR	Q3306663	en	Merthyr Tydfil County Borough	39656905	1381181574	en/39656905.json	english + native:English=en (parent row language)	
-Q3410	GBR	Q3410	en	Hertfordshire	13986	1390002336	en/13986.json	english + native:English=en (parent row language)	
+Q3306663	GBR	Q3306663	en	Merthyr Tydfil County Borough	39656905	1381181574	en/39656905.json	english + native:English=en (parent row language)	cited
+Q3410	GBR	Q3410	en	Hertfordshire	13986	1390002336	en/13986.json	english + native:English=en (parent row language)	cited
 Q36405	GBR	Q36405	en	Aberdeen	1627	1389404921	en/1627.json	english + native:English=en (parent row language)	cited
 Q36405	GBR	Q36405	gd	Obar Dheathain	8959	580973	gd/8959.json	native:Scottish Gaelic=gd (parent row language)	
 Q36405	GBR	Q36405	sco	Aiberdeen	2469	925812	sco/2469.json	native:Scots=sco (parent row language)	
-Q4093	GBR	Q4093	en	Glasgow	68736	1390770985	en/68736.json	english + native:English=en (parent row language)	
+Q4093	GBR	Q4093	en	Glasgow	68736	1390770985	en/68736.json	english + native:English=en (parent row language)	cited
 Q4093	GBR	Q4093	gd	Glaschu	950	580983	gd/950.json	native:Scottish Gaelic=gd (parent row language)	
 Q4093	GBR	Q4093	sco	Glesga	9	928476	sco/9.json	native:Scots=sco (parent row language)	
+Q426211	RWA	Q426211	en	Kayonza District	12497078	1378260519	en/12497078.json	english + native:English=en (parent row language)	cited
+Q426211	RWA	Q426211	fr	District de Kayonza	12266642	234863138	fr/12266642.json	native:French=fr (parent row language)	cited
+Q426211	RWA	Q426211	rw	Akarere ka Kayonza	8389	149660	rw/8389.json	native:Kinyarwanda=rw (parent row language)	cited
 Q429338	SEN	Q429338	en	Bakel department	9703725	1382529228	en/9703725.json	english	
 Q429338	SEN	Q429338	fr	Département de Bakel	1325494	230054004	fr/1325494.json	native:French=fr (parent row language)	
+Q429825	RWA	Q429825	en	Karongi	12544386	1378255683	en/12544386.json	english + native:English=en (parent row language)	cited
+Q429825	RWA	Q429825	fr	District de Karongi	10447572	236959574	fr/10447572.json	native:French=fr (parent row language)	cited
+Q429825	RWA	Q429825	rw	Akarere ka Karongi	3272	148557	rw/3272.json	native:Kinyarwanda=rw (parent row language)	cited
 Q43371085	SLE	Q43371085	en	Karene District	59494165	1389353309	en/59494165.json	english + native:English=en (parent row language)	
-Q47134	GBR	Q47134	en	Shetland	28916	1390767831	en/28916.json	english + native:English=en (parent row language)	
-Q47134	GBR	Q47134	gd	Sealtainn	3775	512200	gd/3775.json	native:Scottish Gaelic=gd (parent row language)	
-Q47134	GBR	Q47134	sco	Shetland	6328	895530	sco/6328.json	native:Scots=sco (parent row language)	
-Q4777347	GBR	Q4777347	en	Antrim and Newtownabbey	19481794	1373994048	en/19481794.json	english + native:English=en (parent row language)	
-Q4792580	GBR	Q4792580	en	Armagh City, Banbridge and Craigavon	24282858	1374260383	en/24282858.json	english + native:English=en (parent row language)	
-Q5054638	GBR	Q5054638	en	Causeway Coast and Glens	24282829	1380571973	en/24282829.json	english + native:English=en (parent row language)	
+Q47134	GBR	Q47134	en	Shetland	28916	1390767831	en/28916.json	english + native:English=en (parent row language)	cited
+Q47134	GBR	Q47134	gd	Sealtainn	3775	512200	gd/3775.json	native:Scottish Gaelic=gd (parent row language)	cited
+Q47134	GBR	Q47134	sco	Shetland	6328	895530	sco/6328.json	native:Scots=sco (parent row language)	cited
+Q4777347	GBR	Q4777347	en	Antrim and Newtownabbey	19481794	1373994048	en/19481794.json	english + native:English=en (parent row language)	cited
+Q4792580	GBR	Q4792580	en	Armagh City, Banbridge and Craigavon	24282858	1374260383	en/24282858.json	english + native:English=en (parent row language)	cited
+Q5054638	GBR	Q5054638	en	Causeway Coast and Glens	24282829	1380571973	en/24282829.json	english + native:English=en (parent row language)	cited
 Q505610	GBR	Q505610	cy	Sir y Fflint	1573	14781696	cy/1573.json	native:Welsh=cy (parent row language)	
-Q505610	GBR	Q505610	en	Flintshire	359139	1390163649	en/359139.json	english + native:English=en (parent row language)	
-Q50822475	NPL	Q50822475	en	Nawalpur District	56902118	1389331787	en/56902118.json	english	
-Q50822475	NPL	Q50822475	ne	नवलपरासी (बर्दघाट सुस्ता पूर्व) जिल्ला	94421	1386743	ne/94421.json	native:Nepali=ne (parent row language)	
-Q51844688	NPL	Q51844688	en	Eastern Rukum District	57068422	1378557640	en/57068422.json	english	
-Q51844688	NPL	Q51844688	ne	पूर्वी रुकुम जिल्ला	95618	1395358	ne/95618.json	native:Nepali=ne (parent row language)	
-Q53018063	NPL	Q53018063	en	Western Rukum District	57123734	1373622367	en/57123734.json	english	
-Q53018063	NPL	Q53018063	ne	पश्चिम रुकुम जिल्ला	125047	1395283	ne/125047.json	native:Nepali=ne (parent row language)	
-Q5444365	GBR	Q5444365	en	Fermanagh and Omagh	24282838	1389390250	en/24282838.json	english + native:English=en (parent row language)	
+Q505610	GBR	Q505610	en	Flintshire	359139	1390163649	en/359139.json	english + native:English=en (parent row language)	cited
+Q50822475	NPL	Q50822475	en	Nawalpur District	56902118	1389331787	en/56902118.json	english	cited
+Q50822475	NPL	Q50822475	ne	नवलपरासी (बर्दघाट सुस्ता पूर्व) जिल्ला	94421	1386743	ne/94421.json	native:Nepali=ne (parent row language)	cited
+Q51844688	NPL	Q51844688	en	Eastern Rukum District	57068422	1378557640	en/57068422.json	english	cited
+Q51844688	NPL	Q51844688	ne	पूर्वी रुकुम जिल्ला	95618	1395358	ne/95618.json	native:Nepali=ne (parent row language)	cited
+Q53018063	NPL	Q53018063	en	Western Rukum District	57123734	1373622367	en/57123734.json	english	cited
+Q53018063	NPL	Q53018063	ne	पश्चिम रुकुम जिल्ला	125047	1395283	ne/125047.json	native:Nepali=ne (parent row language)	cited
+Q5444365	GBR	Q5444365	en	Fermanagh and Omagh	24282838	1389390250	en/24282838.json	english + native:English=en (parent row language)	cited
 Q546132	GRC	Q546132	el	Περιφερειακή Ενότητα Νάξου	376010	11602925	el/376010.json	native:Greek=el (country row language)	
 Q546132	GRC	Q546132	en	Naxos (regional unit)	31090298	1375867362	en/31090298.json	english	
 Q55886952	SLE	Q55886952	en	Falaba District	57997417	1389359762	en/57997417.json	english + native:English=en (country row language)	
@@ -1389,36 +1513,39 @@ Q59095	CHN	Q59095	en	Zhuhai	268031	1391164137	en/268031.json	english	cited
 Q59095	CHN	Q59095	zh	珠海市	13445	96076934	zh/13445.json	native:Mandarin Chinese=zh (parent row language)	cited
 Q59223	CHN	Q59223	en	Zhongshan	250145	1391164114	en/250145.json	english	cited
 Q59223	CHN	Q59223	zh	中山市	71687	96077100	zh/71687.json	native:Mandarin Chinese=zh (parent row language)	cited
-Q596885	GBR	Q596885	cy	Blaenau Gwent	1460	14781728	cy/1460.json	native:Welsh=cy (parent row language)	
-Q596885	GBR	Q596885	en	Blaenau Gwent	351035	1383749156	en/351035.json	english + native:English=en (parent row language)	
+Q596210	RWA	Q596210	en	Kirehe District	3934944	1378283898	en/3934944.json	english + native:English=en (parent row language)	cited
+Q596210	RWA	Q596210	fr	District de Kirehe	12266647	237579638	fr/12266647.json	native:French=fr (parent row language)	cited
+Q596210	RWA	Q596210	rw	Akarere ka Kirehe	8341	148560	rw/8341.json	native:Kinyarwanda=rw (parent row language)	cited
+Q596885	GBR	Q596885	cy	Blaenau Gwent	1460	14781728	cy/1460.json	native:Welsh=cy (parent row language)	cited
+Q596885	GBR	Q596885	en	Blaenau Gwent	351035	1383749156	en/351035.json	english + native:English=en (parent row language)	cited
 Q597538	SLE	Q597538	en	Moyamba District	2175874	1389355766	en/2175874.json	english + native:English=en (parent row language)	
 Q631048	GRC	Q631048	el	Περιφερειακή Ενότητα Νήσων Αττικής	291995	11916831	el/291995.json	native:Greek=el (country row language)	
 Q631048	GRC	Q631048	en	Islands (regional unit)	30724483	1375806282	en/30724483.json	english	
-Q643919	GBR	Q643919	cy	Torfaen	1598	15666326	cy/1598.json	native:Welsh=cy (parent row language)	
-Q643919	GBR	Q643919	en	Torfaen	351026	1386185694	en/351026.json	english + native:English=en (parent row language)	
+Q643919	GBR	Q643919	cy	Torfaen	1598	15666326	cy/1598.json	native:Welsh=cy (parent row language)	cited
+Q643919	GBR	Q643919	en	Torfaen	351026	1386185694	en/351026.json	english + native:English=en (parent row language)	cited
 Q649484	GRC	Q649484	el	Περιφερειακή Ενότητα Πέλλας	16409	11921014	el/16409.json	native:Greek=el (country row language)	
 Q649484	GRC	Q649484	en	Pella (regional unit)	132019	1375870601	en/132019.json	english	
 Q650682	GBR	Q650682	cy	Sir Ddinbych	1590	15585743	cy/1590.json	native:Welsh=cy (parent row language)	
-Q650682	GBR	Q650682	en	Denbighshire	359126	1389026834	en/359126.json	english + native:English=en (parent row language)	
+Q650682	GBR	Q650682	en	Denbighshire	359126	1389026834	en/359126.json	english + native:English=en (parent row language)	cited
 Q655612	GRC	Q655612	el	Περιφερειακή Ενότητα Λήμνου	227488	11559572	el/227488.json	native:Greek=el (country row language)	
 Q655612	GRC	Q655612	en	Lemnos (regional unit)	31077552	1375811495	en/31077552.json	english	
-Q6558667	GBR	Q6558667	en	Lisburn and Castlereagh	19481842	1388750609	en/19481842.json	english + native:English=en (parent row language)	
+Q6558667	GBR	Q6558667	en	Lisburn and Castlereagh	19481842	1388750609	en/19481842.json	english + native:English=en (parent row language)	cited
 Q6558667	GBR	Q6558667	ga	Comhairle Cathrach Lios na gCearrbhach agus an Chaisleáin Riabhaigh	112797	1311871	ga/112797.json	native:Irish=ga (parent row language)	
 Q669210	GRC	Q669210	el	Περιφερειακή Ενότητα Πάρου	376011	11602926	el/376011.json	native:Greek=el (country row language)	
 Q669210	GRC	Q669210	en	Paros (regional unit)	31090411	1375870327	en/31090411.json	english	
 Q670126	GRC	Q670126	el	Περιφερειακή Ενότητα Ευβοίας	12150	11838370	el/12150.json	native:Greek=el (country row language)	
 Q670126	GRC	Q670126	en	Euboea (regional unit)	2445644	1375884614	en/2445644.json	english	
-Q6840825	GBR	Q6840825	en	Mid Ulster (district)	24282832	1375924117	en/24282832.json	english + native:English=en (parent row language)	
-Q6841059	GBR	Q6841059	en	Mid and East Antrim	24282828	1375923696	en/24282828.json	english + native:English=en (parent row language)	
+Q6840825	GBR	Q6840825	en	Mid Ulster (district)	24282832	1375924117	en/24282832.json	english + native:English=en (parent row language)	cited
+Q6841059	GBR	Q6841059	en	Mid and East Antrim	24282828	1375923696	en/24282828.json	english + native:English=en (parent row language)	cited
 Q697126	GBR	Q697126	cy	Pen-y-bont ar Ogwr (prif ardal)	2825	14781734	cy/2825.json	native:Welsh=cy (parent row language)	
-Q697126	GBR	Q697126	en	Bridgend County Borough	654573	1369086616	en/654573.json	english + native:English=en (parent row language)	
-Q7055155	GBR	Q7055155	en	Ards and North Down	27979017	1373965069	en/27979017.json	english + native:English=en (parent row language)	
+Q697126	GBR	Q697126	en	Bridgend County Borough	654573	1369086616	en/654573.json	english + native:English=en (parent row language)	cited
+Q7055155	GBR	Q7055155	en	Ards and North Down	27979017	1373965069	en/27979017.json	english + native:English=en (parent row language)	cited
 Q737908	GRC	Q737908	el	Περιφερειακή Ενότητα Μήλου	376008	11602923	el/376008.json	native:Greek=el (country row language)	
 Q737908	GRC	Q737908	en	Milos (regional unit)	31089888	1375866508	en/31089888.json	english	
 Q748065	GBR	Q748065	cy	Bwrdeistref Sirol Caerffili	1560	14781739	cy/1560.json	native:Welsh=cy (parent row language)	
-Q748065	GBR	Q748065	en	Caerphilly County Borough	654592	1389951805	en/654592.json	english + native:English=en (parent row language)	
+Q748065	GBR	Q748065	en	Caerphilly County Borough	654592	1389951805	en/654592.json	english + native:English=en (parent row language)	cited
 Q748078	GBR	Q748078	cy	Castell-nedd Port Talbot	2128	14781679	cy/2128.json	native:Welsh=cy (parent row language)	
-Q748078	GBR	Q748078	en	Neath Port Talbot	351001	1369200022	en/351001.json	english + native:English=en (parent row language)	
+Q748078	GBR	Q748078	en	Neath Port Talbot	351001	1369200022	en/351001.json	english + native:English=en (parent row language)	cited
 Q755165	GRC	Q755165	el	Περιφερειακή Ενότητα Βορείου Τομέα Αθηνών	205884	11943992	el/205884.json	native:Greek=el (country row language)	
 Q755165	GRC	Q755165	en	North Athens	30724414	1375868674	en/30724414.json	english	
 Q755168	GRC	Q755168	el	Περιφερειακή Ενότητα Νοτίου Τομέα Αθηνών	291979	11770830	el/291979.json	native:Greek=el (country row language)	
@@ -1431,17 +1558,23 @@ Q763524	GRC	Q763524	el	Περιφερειακή Ενότητα Θήρας	376003
 Q763524	GRC	Q763524	en	Thira (regional unit)	31090499	1375878379	en/31090499.json	english	
 Q7780449	GRC	Q7780449	el	Περιφερειακή Ενότητα Πρέβεζας	17528	11916836	el/17528.json	native:Greek=el (country row language)	
 Q7780449	GRC	Q7780449	en	Preveza (regional unit)	2322220	1375872638	en/2322220.json	english	
-Q797472	NPL	Q797472	en	Kathmandu District	2919212	1390274628	en/2919212.json	english	
-Q797472	NPL	Q797472	ne	काठमाडौँ जिल्ला	1846	1366308	ne/1846.json	native:Nepali=ne (parent row language)	
+Q781590	RWA	Q781590	en	Rusizi District	12544784	1378590480	en/12544784.json	english + native:English=en (parent row language)	cited
+Q781590	RWA	Q781590	fr	District de Rusizi	12266903	236959536	fr/12266903.json	native:French=fr (parent row language)	cited
+Q781590	RWA	Q781590	rw	Akarere ka Rusizi	8418	149663	rw/8418.json	native:Kinyarwanda=rw (parent row language)	cited
+Q781985	RWA	Q781985	en	Gakenke District	12499061	1378098984	en/12499061.json	english + native:English=en (parent row language)	cited
+Q781985	RWA	Q781985	fr	District de Gakenke	12266671	239239396	fr/12266671.json	native:French=fr (parent row language)	cited
+Q781985	RWA	Q781985	rw	Akarere ka Gakenke	7449	149676	rw/7449.json	native:Kinyarwanda=rw (parent row language)	cited
+Q797472	NPL	Q797472	en	Kathmandu District	2919212	1390274628	en/2919212.json	english	cited
+Q797472	NPL	Q797472	ne	काठमाडौँ जिल्ला	1846	1366308	ne/1846.json	native:Nepali=ne (parent row language)	cited
 Q799800	CIV	Q799800	en	Bafing Region	2373041	1378926946	en/2373041.json	english	cited
 Q799800	CIV	Q799800	fr	Bafing (Côte d'Ivoire)	2496776	241409697	fr/2496776.json	native:French=fr (parent row language)	cited
-Q80967	GBR	Q80967	en	Outer Hebrides	40410	1390650646	en/40410.json	english + native:English=en (parent row language)	
+Q80967	GBR	Q80967	en	Outer Hebrides	40410	1390650646	en/40410.json	english + native:English=en (parent row language)	cited
 Q80967	GBR	Q80967	gd	Na h-Eileanan Siar	1285	540350	gd/1285.json	native:Scottish Gaelic=gd (parent row language)	
 Q80967	GBR	Q80967	sco	The Waster Isles	7238	905558	sco/7238.json	native:Scots=sco (parent row language)	
 Q817960	GBR	Q817960	cy	Rhondda Cynon Taf	1581	14666775	cy/1581.json	native:Welsh=cy (parent row language)	
-Q817960	GBR	Q817960	en	Rhondda Cynon Taf	351004	1390455409	en/351004.json	english + native:English=en (parent row language)	
+Q817960	GBR	Q817960	en	Rhondda Cynon Taf	351004	1390455409	en/351004.json	english + native:English=en (parent row language)	cited
 Q817971	GBR	Q817971	cy	Conwy (prif ardal)	2589	14781731	cy/2589.json	native:Welsh=cy (parent row language)	
-Q817971	GBR	Q817971	en	Conwy County Borough	353258	1374536003	en/353258.json	english + native:English=en (parent row language)	
+Q817971	GBR	Q817971	en	Conwy County Borough	353258	1374536003	en/353258.json	english + native:English=en (parent row language)	cited
 Q8257871	GRC	Q8257871	el	Περιφερειακή Ενότητα Βοιωτίας	16674	11916816	el/16674.json	native:Greek=el (country row language)	
 Q8257871	GRC	Q8257871	en	Boeotia	79607	1386921949	en/79607.json	english	
 Q839083	CIV	Q839083	en	Marahoué	2373178	1379580615	en/2373178.json	english	cited
@@ -1451,9 +1584,9 @@ Q842235	GRC	Q842235	en	Corfu (regional unit)	2445711	1375796697	en/2445711.json	
 Q842495	CIV	Q842495	en	Sud-Comoé	2373331	1379141401	en/2373331.json	english	cited
 Q842495	CIV	Q842495	fr	Sud-Comoé	2496757	238959505	fr/2496757.json	native:French=fr (parent row language)	cited
 Q843868	GBR	Q843868	cy	Bwrdeistref Sirol Wrecsam	1597	14338497	cy/1597.json	native:Welsh=cy (parent row language)	
-Q843868	GBR	Q843868	en	Wrexham County Borough	654560	1385761054	en/654560.json	english + native:English=en (parent row language)	
+Q843868	GBR	Q843868	en	Wrexham County Borough	654560	1385761054	en/654560.json	english + native:English=en (parent row language)	cited
 Q844784	GBR	Q844784	cy	Bro Morgannwg	1550	15923832	cy/1550.json	native:Welsh=cy (parent row language)	
-Q844784	GBR	Q844784	en	Vale of Glamorgan	52519	1390204060	en/52519.json	english + native:English=en (parent row language)	
+Q844784	GBR	Q844784	en	Vale of Glamorgan	52519	1390204060	en/52519.json	english + native:English=en (parent row language)	cited
 Q845709	CIV	Q845709	en	Haut-Sassandra	2373221	1378975411	en/2373221.json	english	cited
 Q845709	CIV	Q845709	fr	Haut-Sassandra	2496771	238919384	fr/2496771.json	native:French=fr (parent row language)	cited
 Q846056	CIV	Q846056	en	Worodougou	2373368	1379650139	en/2373368.json	english	cited
@@ -1463,6 +1596,9 @@ Q858250	CHN	Q858250	zh	格尔木市	118692	96050744	zh/118692.json	native:Mandar
 Q887317	SLE	Q887317	en	Bo District	2175811	1389349463	en/2175811.json	english + native:English=en (parent row language)	
 Q891767	SLE	Q891767	en	Bombali District	2961771	1373622812	en/2961771.json	english + native:English=en (parent row language)	
 Q892889	SLE	Q892889	en	Bonthe District	3353958	1373622818	en/3353958.json	english + native:English=en (parent row language)	
+Q921255	RWA	Q921255	en	Rwamagana District	12497315	1383573280	en/12497315.json	english + native:English=en (parent row language)	cited
+Q921255	RWA	Q921255	fr	District de Rwamagana	12266644	239189410	fr/12266644.json	native:French=fr (parent row language)	cited
+Q921255	RWA	Q921255	rw	Akarere ka Rwamagana	8398	149661	rw/8398.json	native:Kinyarwanda=rw (parent row language)	cited
 Q927464	SLE	Q927464	en	Pujehun District	2175768	1389357006	en/2175768.json	english + native:English=en (parent row language)	
 Q929723	SEN	Q929723	en	Koungheul department	13131198	1379297856	en/13131198.json	english	
 Q929723	SEN	Q929723	fr	Département de Koungheul	1602156	241558102	fr/1602156.json	native:French=fr (parent row language)	
@@ -1472,6 +1608,8 @@ Q942594	SEN	Q942594	en	Saraya department	21846984	1377571165	en/21846984.json	en
 Q942594	SEN	Q942594	fr	Département de Saraya	4095492	224184706	fr/4095492.json	native:French=fr (parent row language)	
 Q957409	SEN	Q957409	en	Guédiawaye department	9703756	1382523789	en/9703756.json	english	
 Q957409	SEN	Q957409	fr	Guédiawaye (département)	1235070	226736306	fr/1235070.json	native:French=fr (parent row language)	
-Q9679	GBR	Q9679	en	Isle of Wight	15102	1388606048	en/15102.json	english + native:English=en (parent row language)	
+Q9679	GBR	Q9679	en	Isle of Wight	15102	1388606048	en/15102.json	english + native:English=en (parent row language)	cited
 Q984788	CHN	Q984788	en	Haidong	5046987	1373583854	en/5046987.json	english	cited
 Q984788	CHN	Q984788	zh	海东市	36853	96078420	zh/36853.json	native:Mandarin Chinese=zh (parent row language)	cited
+SD-ABY	SDN	Q336494	ar	منطقة أبيي	947434	77085011	ar/947434.json	native:Arabic=ar (country row language)	cited
+SD-ABY	SDN	Q336494	en	Abyei	13885196	1392798148	en/13885196.json	english + native:English=en (country row language)	cited

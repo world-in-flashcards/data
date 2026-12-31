@@ -38,8 +38,9 @@ that one card is in that card's `#why`.
 18. [Continents and tags](#tags)
 19. [Sources and citing](#sources)
 20. [The Currency notes](#currency-notes)
-21. [Index of rule names](#index-of-rule-names)
-22. [Index by date](#index-by-date)
+21. [The Physical Feature notes](#feature-notes)
+22. [Index of rule names](#index-of-rule-names)
+23. [Index by date](#index-by-date)
 
 ---
 
@@ -162,7 +163,9 @@ that one card is in that card's `#why`.
   card's identity. Madagascar's 24
   regions, which no register codes, take `MG-<n>`, n the number of the region's OCHA COD-AB P-code, matched to
   the drawn region by geometry (2026-09-16). China's prefecture-level units take `CN-` and the first four digits of
-  the national division code, `CN-4403` for Shenzhen (ruled 2026-12-23 by Jens Nordmark (@nordmarj)).
+  the national division code, `CN-4403` for Shenzhen (ruled 2026-12-23 by Jens Nordmark (@nordmarj)). The 33
+  ceremonial counties of England that no ISO code matches in area take `GB-C` and three letters, which no card shows
+  (ruled 2026-12-30 by Jens Nordmark (@nordmarj)).
 - **A ruled code wins over the agreed key** (ruled 2026-09-30 and 2026-10-21 by Jens Nordmark (@nordmarj)).
   Bonaire, Saba and Sint Eustatius show `BQ-BO`, `BQ-SA` and `BQ-SE`; Svalbard shows `NO-21`. A unit whose
   ground a repair redrew keeps the register's code (`BS-SW`, `GN-K`, `GN-N`, `KW-KU`).
@@ -172,8 +175,8 @@ that one card is in that card's `#why`.
 
 Ruled 2026-10-20 by Jens Nordmark (@nordmarj).
 
-- `entities.tsv` gives every card an **opaque project key** (`T000001`, …; `P` is reserved for physical
-  features), its current code, its **note GUID**, and its status (`live` or `defunct`). A key is never
+- `entities.tsv` gives every card an **opaque project key** (`T000001`, … for a region, `C` for a currency, `P` for a
+  physical feature), its current code, its **note GUID**, and its status (`live` or `defunct`). A key is never
   reused.
 - **The GUID is frozen.** It is the value that the old derivation gave for the code on the day the key was
   minted, and it is never recomputed. Anki uses it to update a note instead of duplicating it. A card with no
@@ -201,7 +204,8 @@ continues. The old unit is compared with today's units:
 <a id="fields"></a>
 ## 4. The note fields
 
-One note type, `Region (World in Flashcards)`. **New fields are appended, never inserted**, because Anki stores
+These are the fields of the note type `Region (World in Flashcards)`; [currencies](#currency-notes) and [physical
+features](#feature-notes) have note types of their own. **New fields are appended, never inserted**, because Anki stores
 a note's values as a positional list. **A card exists only where its source field is filled**, so a note with
 only a map and a name gives one card.
 
@@ -260,6 +264,10 @@ Ruled 2026-09-30 by Jens Nordmark (@nordmarj); refined 2026-10-01.
   Ailuk Atoll and Kili Island (ruled 2026-12-25 by Jens Nordmark (@nordmarj)).
 - A released name follows its article when the article is renamed: Laâyoune's two articles became `Laayoune
   Province` and `Laayoune-Sakia El Hamra`, and the cards followed (ruled 2026-12-16 by Jens Nordmark (@nordmarj)).
+- **A title shown to be a slip is corrected**, the reason in `#why`: `Santa Cruz de Succhabamba` and `Acobamba`, whose
+  articles write Succhubamba and Acobomba (ruled 2026-12-29 by Jens Nordmark (@nordmarj)).
+- A title that only spells out the kind of body is shortened to the name: `Alsace`, not European Collectivity of
+  Alsace (ruled 2026-12-31 by Jens Nordmark (@nordmarj)).
 - **The Gambia ruling** (2026-10-03, by Jens Nordmark (@nordmarj)): for the Gambia, the country's constitution
   and law outrank the title. The card is `North Bank Region` (the Local Government Act's name), not `North Bank
   Division` or `Kerewan`; the old name and the council go in `note`.
@@ -338,7 +346,9 @@ Ruled 2026-10-01 by Jens Nordmark (@nordmarj).
 
 Ruled 2026-09-14 by Jens Nordmark (@nordmarj). Montenegro's native names are written in **Latin script**: the
 country card (`Crna Gora`), the capitals, and the municipalities (`Opština Bar`). The same ruling drops `市` from
-Chinese capitals' native names and `시` from North Korean ones; Taiwan keeps `市`, matching its English `City`.
+Chinese capitals' native names and `시` from North Korean ones; Taiwan keeps `市`, matching its English `City`. Japanese
+and South Korean capitals drop the word for city too: `大阪`, not `大阪市` (ruled 2026-12-28 by Jens Nordmark
+(@nordmarj)).
 
 <a id="local-language-name"></a>
 #### Subdivisions use the language the country card uses
@@ -367,6 +377,16 @@ English, `placeOri` is the English name, with its type word included: Ghana's `O
 - <a id="baikonur-ruling"></a>**The Baikonur ruling** (2026-09-21, by Jens Nordmark (@nordmarj)): a leased
   complex on another state's ground is named in the lessee's language, then the lessor's: `Космодром Байконур /
   Байқоңыр ғарыш айлағы`.
+- **Peru** (ruled 2026-12-29 by Jens Nordmark (@nordmarj)): a native article title that stands alone against the
+  official form and the other sources gives way: `Provincia de Antonio Raymondi`, `Provincia de Huanca Sancos`.
+- **Nepal** (ruled 2026-12-29 by Jens Nordmark (@nordmarj)): a district's native name follows its Nepali article
+  title, or the district offices' form where every office read agrees against the title (Eastern Rukum, Western Rukum,
+  Kalikot).
+- **The United Kingdom** (ruled 2026-12-29 by Jens Nordmark (@nordmarj)): a Scottish council area's Scots name is the
+  one its English article gives. Six districts of Northern Ireland take their Irish names from the Local Government
+  Boundaries Commissioner's provisional recommendations of 27 July 2021; no Irish name is built by grammar.
+- **American Samoa's atolls** carry their own names, each in its source's language: Rose Atoll `Motu O Manu` in
+  Samoan, Swains Island `Olohega` in Tokelauan (ruled 2026-12-29 and 2026-12-30 by Jens Nordmark (@nordmarj)).
 
 <a id="qualifiers"></a>
 ### Qualifiers
@@ -527,6 +547,10 @@ Ruled 2026-10-03 by Jens Nordmark (@nordmarj).
   by Jens Nordmark (@nordmarj)). In North Macedonia, Albanian goes first in `language` wherever it is the
   largest mother tongue, and a plurality is enough. The municipalities' other languages are read from the 2021
   census's mother-tongue figures, with a 5% bar. The country card is `Macedonian / Albanian`.
+- **North Macedonia's co-official languages** (ruled 2026-12-28 by Jens Nordmark (@nordmarj)). A mother tongue of 20%
+  or more is official in its municipality by law, and joins `language`, `placeOri` and `capitalOri` where a source
+  gives the name in it. Macedonian comes first unless the other language is the largest. Without a sourced name it
+  goes to `otherLanguages`.
 - **Kazakhstan's region capitals are written in Kazakh and Russian**, as their `placeOri` is (ruled 2026-10-28
   by Jens Nordmark (@nordmarj)).
 - **Jersey follows the Guernsey pattern**: `English / Jèrriais`, with French in `otherLanguages`.
@@ -575,6 +599,9 @@ Ruled 2026-09-26 by Jens Nordmark (@nordmarj); narrowed 2026-10-01.
   - **A province's official languages carry to its districts** where the province uses them throughout
     (Vojvodina's districts).
   - **A policy document is not a law** (Nigeria's French, named in its National Policy on Education).
+  - **A law that only protects or promotes a language counts, for now** (ruled 2026-12-28 by Jens Nordmark
+    (@nordmarj)): 12 cards in Spain, 8 in Italy and Jeju rest on such a law, and Campania takes Neapolitan.
+    Provisional.
   - **A national recognition stays on the country card.** Only official status carries to the regions; a
     language a national law recognises without making it official (Panama's indigenous languages, Spain's and
     Brazil's sign languages) is shown on the country card alone.
@@ -590,6 +617,9 @@ Ruled 2026-09-26 by Jens Nordmark (@nordmarj); narrowed 2026-10-01.
     Verdean Creole, Nui's Gilbertese). "Predominant" does not.
   - **Where no census ranks the official languages, the legal order stands** (Amapá, Zimbabwe).
   - **A census share of languages used, where several could be named, is not a native figure** (Morocco, 2014).
+- **A second-level card's `otherLanguages` follows its first-level card's** in Nepal, Italy, China, South Africa and
+  Peru (ruled between 2026-12-14 and 2026-12-29 by Jens Nordmark (@nordmarj)). A language that has a status in the
+  unit itself is added, and one that the card's `language` names is left out.
 
 <a id="none-found-convention"></a>
 ### The none-found convention
@@ -628,6 +658,10 @@ Ruled 2026-09-18 by Jens Nordmark (@nordmarj).
   French-administration convention*). Otherwise the English word is used.
   - <a id="rayon-ruling"></a>**The rayon ruling** (2026-09-18) is an example: English titles every Azerbaijani
     unit `… District`, so the category is `district`.
+- **A sub-provincial city of China is a `prefecture-level city`**, as the other cities of its tier; the rank above it
+  is left out (ruled 2026-12-28 by Jens Nordmark (@nordmarj)).
+- **Rose Atoll and Swains Island are each an `atoll`**, not a `district` of American Samoa (ruled 2026-12-29 by Jens
+  Nordmark (@nordmarj)).
 - **A specific category is corrected only on evidence that it is wrong** (ruled 2026-09-30 by Jens Nordmark
   (@nordmarj)): the term is not current, not used in English, or names a different tier. Where unsure, a
   question is raised.
@@ -637,7 +671,8 @@ Ruled 2026-09-18 by Jens Nordmark (@nordmarj).
 
 Ruled 2026-09-18 by Jens Nordmark (@nordmarj). A term that names a council (`island council`, `town council`)
 names the body, not the place it governs. The exception is where English names the unit by its council. The test
-is whether English uses the word for the place.
+is whether English uses the word for the place. Trinidad and Tobago's regions are therefore `region`, not `regional
+corporation`: the corporation governs the region (ruled 2026-12-28 by Jens Nordmark (@nordmarj)).
 
 <a id="rule-7"></a>
 ### A city that is its own first-level unit
@@ -660,7 +695,8 @@ that type**. Otherwise it is a `city`. It never takes its own name as its type.
   *the level-0 category rule*): the status phrase without the sovereign's name (ruled
   2026-09-20 by Jens Nordmark (@nordmarj)). The overlap between the two fields is accepted.
 - **A status names the parent state wherever one exists**: `Crown Dependency of the British Crown` (ruled
-  2026-09-20 by Jens Nordmark (@nordmarj)).
+  2026-09-20 by Jens Nordmark (@nordmarj)). England's ceremonial counties name England: `ceremonial county of England`
+  (ruled 2026-12-29 by Jens Nordmark (@nordmarj)).
 - Where no sovereign is asserted, `status` repeats the category: Western Sahara is a `disputed territory`;
   Somaliland and Northern Cyprus are `self-declared state`s; Bir Tawil is an `unclaimed territory` (ruled
   2026-09-20 by Jens Nordmark (@nordmarj)).
@@ -695,6 +731,12 @@ Ruled 2026-09-15, with the later rulings marked.
   prefecture, a prefecture or a league takes its seat, read from a source (ruled 2026-12-23 and 2026-12-24 by Jens
   Nordmark (@nordmarj)).
 - **Western Sahara: Laayoune. The West Bank: Ramallah.**
+- **A seat that is a town inside a municipality of another name is the town**, the municipality named in `note`:
+  Martadi, Taulihawa (ruled 2026-12-15 and 2026-12-30 by Jens Nordmark (@nordmarj)).
+- Saipan's capital is San Jose, the village of its Mayor's Office, not Capitol Hill, the Commonwealth's seat;
+  `capitalOri` has the office's own name for it, `Oleai` (ruled 2026-12-28 by Jens Nordmark (@nordmarj)).
+- England's ceremonial counties have no capital. The note names the county town where a source does (ruled 2026-12-29
+  by Jens Nordmark (@nordmarj)).
 - <a id="no-seat-in-law"></a>**No seat in law, no capital** (ruled 2026-10-01 and 2026-10-13 by Jens Nordmark
   (@nordmarj); also called *the Iceland ruling*). Where no settlement holds a seat in law and the unit has no
   office of its own, the capital is `-`. Examples: Iceland's eight regions, Antigua's parishes.
@@ -710,7 +752,12 @@ Ruled 2026-09-15, with the later rulings marked.
   The other seat goes in `note`. Three city halls make a split capital (`Gwangju / Muan / Suncheon`).
   **Jerusalem Governorate** is the exception: its capital is Jerusalem, the official seat, though its offices
   sit in al-Ram (ruled 2026-11-16 by Jens Nordmark (@nordmarj)).
-- **A split capital lists every city**, ` / `-separated, in `capitalEng`, `capitalOri` and `capitalCoord`.
+- **Where a government sits in two places and no law names a seat**, the capital is the city the sources name, with
+  the Governor's office, and `note` names the other place: Kandy (Pallekele), Jaffna (Kaithady) (ruled 2026-12-29 by
+  Jens Nordmark (@nordmarj)).
+- **A split capital lists every city**, ` / `-separated, in `capitalEng`, `capitalOri` and `capitalCoord`, on every
+  card that has one: Sri Lanka `Sri Jayawardenepura Kotte / Colombo`, Eswatini `Mbabane / Lobamba` (ruled 2026-12-28
+  by Jens Nordmark (@nordmarj)).
 
 <a id="capital-names"></a>
 ### The capital's names
@@ -736,7 +783,9 @@ Ruled 2026-09-15, with the later rulings marked.
   dzongkhag's name without `རྫོང་ཁག`; Dagana takes the official `དར་དཀར་ན་`. This is an exception to the
   city-government-form rule. A town with a government of its own (a thromde) is not covered.
 - **Algeria's `capitalOri` takes what the sources give** (2026-09-15). It is Arabic only where no source names
-  the town in Tamazight, and a half is never copied from the province's name.
+  the town in Tamazight, and a half is never copied from the province's name. Overture's Tamazight name is taken where
+  its spelling agrees with the province's; where it differs, only on a second source (ruled 2026-12-28 by Jens Nordmark
+  (@nordmarj)).
 
 <a id="capital-sources"></a>
 ### Choosing a capital from the sources
@@ -784,6 +833,12 @@ Ruled 2026-10-19 by Jens Nordmark (@nordmarj). `capital_points.tsv` holds R1's c
 - **A capital that no source reaches through a join is placed by hand from the GeoNames dump** (ruled 2026-12-19 by
   Jens Nordmark (@nordmarj); Navua), and so is one whose GeoNames point the join missed (ruled 2026-12-25; George and
   Hung Hom).
+- **Where GeoNames lies about 5 km or more from two other sources that agree, Overture's point is written by hand**
+  (ruled 2026-12-29 by Jens Nordmark (@nordmarj); Nyamata).
+- <a id="satellite-points"></a>**A satellite picture may settle which source's point stands in the town** (ruled
+  2026-12-29 by Jens Nordmark (@nordmarj)). It chooses between points that sources give and never makes one, for it
+  shows a town and not its name. The row's `#why` names the picture (Copernicus Sentinel-2, 10 m), its date and
+  address, and what is seen at each point.
 - **A question is answered by writing the `capitalCoord` cell.** A row whose `#why` names a person is never
   overwritten.
 - A capital point is joined to its source by exact title or id, never by a search. A disambiguation page, or a
@@ -931,6 +986,11 @@ Ruled 2026-11-17 by Jens Nordmark (@nordmarj).
 - **A place named by a common word takes that word's IPA** (Vingt-Cinq).
 - **A join that mixes `/…/` with `[…]` is written in brackets.** Slashes are used only where every part is in
   slashes.
+- **One sound is written one way**, `#why` keeping the source's own form: `w` for a source's `[w̝]` (ruled 2026-12-29
+  by Jens Nordmark (@nordmarj)); on the cards of Peru's provinces `tʃ` without a tie bar, and `aj` and `aw` for the
+  diphthongs (ruled 2026-12-30 by Jens Nordmark (@nordmarj)).
+- **A form that Wiktionary marks "orthographical" is not taken** (Kathmandu; ruled 2026-12-29 by Jens Nordmark
+  (@nordmarj)).
 
 <a id="ipa-by-rule"></a>
 ### IPA derived by rule
@@ -1009,6 +1069,7 @@ native name, chosen in `audio.tsv`.
     `盟` need not be spoken, and a city's capital plays the city's own recording. A file that names no language counts
     only where its description says it is Mandarin and it is plainly the place (Guyuan, Luohe). Qingdao takes the native
     speaker's recording over a non-native one. Gannan's capital `合作` refuses a recording of the word "cooperation".
+  - The Commons series `ES-pe - <name>` counts for Peru's cards only (ruled 2026-12-29 by Jens Nordmark (@nordmarj)).
 - **Refused**: a recording over 10 s, one with no MP3 transcode, and four recordings in the wrong language.
 - **Order of choice**:
   1. tied to the item before spelling-only;
@@ -1040,6 +1101,12 @@ rules of the native table apply, with these differences:
 - **Where the native field already plays the same file, or says the same English name in another recording,
   the English field stays empty.** One button, not two.
 - An MP3 original counts as its own transcode.
+- **A file whose page names another place or word, or leaves open which is meant, is refused**: `En-us-Man` (ruled
+  2026-12-19), `En-us-Worcester` for South Africa's Worcester and `En-uk-Aberdeen` for Hong Kong's Aberdeen (ruled
+  2026-12-22), and `Munster` for Münster, since it is the Irish province too (ruled 2026-12-31, all by Jens Nordmark
+  (@nordmarj)).
+- Cornwall, Essex, Merseyside and County Durham play the speaker from southern England, not an American one (ruled
+  2026-12-29 by Jens Nordmark (@nordmarj)).
 - The Voice of America Pronunciation Guide's public-domain MP3s are a source, each credited to its entry page.
 
 <a id="currency-audio"></a>
@@ -1147,8 +1214,9 @@ registry assigns to the unit itself.**
   `+1`.
 - **The rulings of 2026-12-06** (by Jens Nordmark (@nordmarj)), after the whole column was measured against the ITU
   list:
-  - **A code the ITU reserves for the unit by name counts as its own**: Palestine `+970` (the list's code 970,
-    "Reserved for the Palestinian Authority").
+  - **A code the ITU reserves for the unit by name counts as its own, where it is in use**: Palestine `+970` (the
+    list's code 970, "Reserved for the Palestinian Authority"). The Vatican is `+39`, which it uses, and not `+379`,
+    which is only reserved for it (narrowed 2026-12-28 by Jens Nordmark (@nordmarj)).
   - **The other integrated plans keep the bare code**: Russia and Kazakhstan `+7`, Curaçao and the Caribbean
     Netherlands `+599`, Norfolk Island and the Australian Antarctic Territory `+672`. Only the NANP members take
     their area codes; a subdivision's range of its own (Bonaire `+599 7`) is unchanged.
@@ -1244,7 +1312,10 @@ Ruled 2026-09-26 by Jens Nordmark (@nordmarj).
     behind "Show country" (ruled the same day).
   - A qualifier takes the country inside it: `Cartago (province, Costa Rica)`.
 - <a id="capital-city-caption"></a>**A shared emblem never names the answer** (ruled 2026-11-29 by Jens Nordmark (@nordmarj)): where the other holder is the
-  card's own capital, the caption reads `Also used by its capital city`, not `Also used by the city of X`.
+  card's own capital, the caption reads `Also used by its capital city`, not `Also used by the city of X`. Where a
+  department and one of its provinces share a name and a picture, the captions read `Also flown by one of its provinces`
+  and `Also flown by its department`, with `borne` for an emblem (ruled 2026-12-30 by Jens Nordmark (@nordmarj);
+  Arequipa, Cusco, Huánuco).
 - <a id="namesake-capitals"></a>**The capital caption (`descCapital`) tells the same city from a namesake by
   distance** (ruled 2026-11-29 by Jens Nordmark (@nordmarj)):
   - another card of the same level whose capital lies within 15 km of this one's `capitalCoord` has the same city:
@@ -1388,10 +1459,12 @@ geosiwk's maintainer notes there were dropped (2026-11-15).
   field is no unit's flag. Auckland's and Waikato's council logos on white are examples (2026-10-28).
   A council's arms on white are not a brand mark: where a source shows them flown as the council's flag, they are
   its flag, the name masked; South Africa's Buffalo City, Nelson Mandela Bay, Xhariep and iLembe are examples
-  (ruled 2026-12-22 by Jens Nordmark (@nordmarj)).
+  (ruled 2026-12-22 by Jens Nordmark (@nordmarj)). The flags of Argyll and Bute and of Monmouthshire are composed so
+  (ruled 2026-12-29 by Jens Nordmark (@nordmarj)).
 - <a id="generic-logo-ruling"></a>**The generic-logo ruling** (2026-10-13, by Jens Nordmark (@nordmarj)). A
   generic logo that every unit of a country shares, differing only in the name (the national arms with the
-  province's name), is not the unit's emblem. A town's own arms are not covered by this ruling.
+  province's name), is not the unit's emblem. A town's own arms are not covered by this ruling. Rwanda's 30 districts
+  have no emblem for this reason (ruled 2026-12-29 by Jens Nordmark (@nordmarj)).
 - <a id="coextensive-capital-ruling"></a>**The coextensive-capital ruling** (2026-09-17, by Jens Nordmark
   (@nordmarj)). A region coextensive with its capital takes the capital's insignia: Banaadir is Mogadishu, and
   Mariehamn's sub-region is the town. Whether the two coincide is settled from the ground.
@@ -1403,9 +1476,27 @@ geosiwk's maintainer notes there were dropped (2026-11-15).
 - <a id="capital-rule"></a>**Otherwise the capital's file is not the region's** (*the capital rule*). A file
   the region's own Wikidata item names counts as the region's. So does a filename carrying the unit type or
   the region's name. Sofia Province is still refused its city's flag.
+- <a id="peru-pictures"></a>**Peru's provinces and departments** (ruled 2026-12-29 by Jens Nordmark (@nordmarj)). By
+  Ley 27972, art. 3, the provincial municipality governs the province and its capital's own district, so a picture
+  filed under the capital's name is the province's own. A department shows its capital city's picture only where the
+  regional government uses it as its own (Cusco). A picture the two share is used on both cards.
+- <a id="england-pictures"></a>**England's ceremonial counties** (ruled 2026-12-29 by Jens Nordmark (@nordmarj)). A
+  county has no council of its own, so it shows a flag or emblem only where that is official for the county or in
+  established use for it.
+  - The registered flag of the historic county of the same name is shown, its meaning saying whose it is.
+  - Greater Manchester's and Tyne and Wear's flags are unofficial, and their meanings say so.
+  - A council's arms are not the county's. East and West Sussex and North, South and West Yorkshire do not show the
+    flag of historic Sussex or Yorkshire.
+- **A Welsh council's card may show its county's registered flag** where the county has the council's name and nearly
+  its land, the meaning saying whose it is: Anglesey, Pembrokeshire (ruled 2026-12-29 by Jens Nordmark (@nordmarj)).
 - <a id="portugal-ruling"></a><a id="official-flags-kept"></a>**If official, it is kept** (ruled 2026-11-17 by
   Jens Nordmark (@nordmarj): "if official we keep them"; also cited as *the Portugal ruling*).
   - **An officially adopted flag or emblem is kept**, even where it is a curiosity flown nowhere.
+  - **A flag flown at official events though never formally approved is shown**: Lanzarote's and Fuerteventura's.
+    Easter Island's flag and Alsace's banner are shown too, and their meanings say what is known of their adoption
+    (ruled 2026-12-31 by Jens Nordmark (@nordmarj)).
+  - The flags of the Canary Islands' islands show the arms, but for Tenerife's, which officially leaves them out
+    (ruled 2026-12-31 by Jens Nordmark (@nordmarj)).
   - **A flag that no source shows officially adopted, and that is flown nowhere, is not the unit's.** This
     covers a hypothetical design and a compiler's drawing. An example is a Jersey parish banner that FOTW calls
     "not confirmed by photographic evidence" (2026-10-19).
@@ -1455,7 +1546,8 @@ geosiwk's maintainer notes there were dropped (2026-11-15).
     https://www.fotw.info/".
   - **The 5% limit in FOTW's terms counts the images the deck ships**, not the images stored.
   - **A FOTW drawing ranks above an unfree file.**
-  - **An emblem cut out of a FOTW flag drawing counts from 140 px.** It is presentation, not alteration.
+  - **An emblem cut out of a FOTW flag drawing counts from 140 px**, measured on its longer side. It is presentation,
+    not alteration. It may be cut without the flag's field round it (both ruled 2026-12-19 by Jens Nordmark (@nordmarj)).
   - **A contributor's own drawing counts**, even where it was drawn from a photo posted on social media. A
     picture that another source only "located", "sent" or "posted" is not a contributor's.
   - **A picture FOTW calls "not confirmed by photographic evidence" is not used.**
@@ -1486,6 +1578,7 @@ non-commercially.**
   A picture with no route is dropped, but only after the whole set has been measured.
 - **Rulings of 2026-10-21 (Jens Nordmark (@nordmarj))**:
   - **A Commons licence tag is taken as stated**, unless a deletion request is open.
+  - **A file that is free only in the United States is not used** (ruled 2026-12-22 by Jens Nordmark (@nordmarj)).
   - **A FOTW drawing is a free file**, and so is an emblem cut out of one.
   - **Laws that free a country's official symbols**:
     - Nigeria's Copyright Act 2022 s. 3(c) frees the States' seals and arms and the FCT emblem, but not the
@@ -1502,6 +1595,11 @@ non-commercially.**
   - **Licence and credit**: hand-written SVG under CC0, credited "drawn by World in Flashcards Map Renderer".
     Each carries a recipe: the design source and its cite, the colours, the simplifications and the lettering.
   - **A simplification is fine; a changed shape is not.**
+  - **A redraw must be simple enough not to look like a copy** (ruled 2026-12-19 by Jens Nordmark (@nordmarj)). A
+    design as such is not protected, but a near-identical drawing of a modern original is no route to a shareable
+    picture by itself.
+  - **A free picture replaces a redraw only where it shows the emblem in use**: not an older version, other colours or
+    a coarse likeness (ruled 2026-12-19 by Jens Nordmark (@nordmarj)).
   - **Names are left out.** Mottos are kept, as paths.
   - **Initials drawn as the device are design.**
   - **A scene with figures, or a photo collage, gets one draft.** It is dropped if the draft is poor. **An
@@ -1510,6 +1608,8 @@ non-commercially.**
 - **Every non-FOTW picture's credit names its licence and our changes** (ruled 2026-11-15 by Jens Nordmark
   (@nordmarj)): `[CC BY-SA 4.0; changes: keyline added, name masked on the question]`.
 - **A picture's credit reaches the note's `source`.**
+- **A picture or recording whose page names no author is credited to its uploader, and says so**: `uploaded by
+  <uploader>; no author stated` (ruled 2026-12-28 by Jens Nordmark (@nordmarj)).
 
 <a id="no-image"></a>
 ### A region with no flag or emblem of its own
@@ -1539,6 +1639,8 @@ non-commercially.**
 - <a id="emblem-is-flags-charge"></a>**An emblem that exists only as the central charge of the flag the card
   draws is left empty, decided** (ruled 2026-10-18 by Jens Nordmark (@nordmarj)). It is not repeated. **So is an
   emblem that is the flag itself in a frame** (Sri Lanka's LK-43, ruled 2026-11-29 by Jens Nordmark (@nordmarj)).
+  Arms that stand on the flag and also exist as a drawing of their own are kept as the emblem (Peru's provinces, ruled
+  2026-12-29 by Jens Nordmark (@nordmarj)).
 - **A role whose only picture a ruling dropped is decided**, and its reason names the ruling. A flag whose only
   device is a dropped logo goes with it.
 - **Country blocks** (each by Jens Nordmark (@nordmarj)). The tier is written per row; these set the pattern:
@@ -1617,6 +1719,10 @@ Ruled 2026-09-26 by Jens Nordmark (@nordmarj).
 - <a id="type-phrase-never-masked"></a>**A type phrase is never masked** (ruled 2026-11-15 by Jens Nordmark
   (@nordmarj)): `ESTADO DE`, `GOBIERNO REGIONAL DE`, `REGIONE`. This holds even where `placeOri` carries the
   phrase, because every sibling's picture shares it.
+  - One exception: **a type phrase that names the only unit of its kind is masked like the name**, as Honiara's
+    `NATIONAL CAPITAL` (ruled 2026-11-19 by Jens Nordmark (@nordmarj)).
+  - **On the card of an area within a country the type phrase stays**, though it is the only one in its country:
+    Nevis's `ISLAND ADMINISTRATION` (ruled 2026-12-29 by Jens Nordmark (@nordmarj)).
 
 <a id="what-counts-as-the-name"></a>
 ### What counts as the name
@@ -1693,7 +1799,13 @@ a threshold worked out when the map is drawn.**
   - **Single cards ruled** (each by Jens Nordmark (@nordmarj)): the Caribbean Netherlands takes GADM, Hong Kong
     the World Bank, Turkmenistan keeps Natural Earth (2026-09-27); Armenia keeps COD-AB, the island rule not
     applied to it, fill following the ground (2026-10-11); the Republic of the Congo takes the World Bank's
-    outline (2026-10-27).
+    outline (2026-10-27); Fiji takes Overture's and Spain geoBoundaries', Natural Earth lying 1 to 3 km off Fiji's main
+    islands and drawing Ceuta at twice its size (2026-12-28).
+  - **A country's outline gains the islands that only its units have** (ruled 2026-12-28 by Jens Nordmark
+    (@nordmarj)): the Marshall Islands, Kiribati, Seychelles, the Solomon Islands and Taiwan, listed in
+    `outline_island_countries.tsv`.
+  - **On its neighbours' maps a country is drawn from its own card's outline** where that touches no other country,
+    for the countries `neighbour_outlines.tsv` lists (2026-12-28).
 - **Where a country's card and its subdivisions come from different datasets, their edges are left as drawn**
   (ruled 2026-11-16, accepted 2026-11-17 by Jens Nordmark (@nordmarj)).
 - **Reorganised units** (each ruled by Jens Nordmark (@nordmarj)):
@@ -1702,6 +1814,7 @@ a threshold worked out when the map is drawn.**
     the laws list them (2026-10-20).
   - Guinea: Siguiri and Beyla carved out of GADM's prefectures (2026-10-20). Beyla takes Kouankan (2026-10-21).
   - Oman: from Overture (2026-10-20).
+  - Bosnia and Herzegovina: its two entities, the Brčko District and the ten cantons, from Overture (2026-12-28).
   - Kiribati: from Overture (2026-11-11).
   - Malta: from Overture, Mġarr gaining its card (2026-11-16).
   - Palestine: its 16 governorates (2026-11-16).
@@ -1719,15 +1832,50 @@ a threshold worked out when the map is drawn.**
 - <a id="other-area"></a>**A governed unit off the tier a country is drawn at takes a third level, "an area
   within a country"** (ruled 2026-11-16 by Jens Nordmark (@nordmarj)). The West Bank and Gaza are examples. It
   is drawn without the subdivisions inside it, as a country card is.
+  - Abyei is an area card whose status and note name both claims, Sudan's and South Sudan's. It is filed under
+    Sudan, on whose map it lies, and its ground is filled as far as the dashed line
+    drawn for the claim. Nevis, which has a legislature and an administration of its own, is an area card
+    beside its five parish cards (ruled 2026-12-29 by Jens Nordmark (@nordmarj)).
+  - Germany's regional bodies above its districts are area cards, all on one map of the whole country, so that its
+    second level is left to the districts (ruled 2026-12-31 by Jens Nordmark (@nordmarj)): Bavaria's seven districts
+    (*Bezirke*), the Palatinate, Westphalia-Lippe and the Rhineland, each drawn from the rural districts and cities it
+    holds. The Rhineland's note says that it is only the north of the historical one.
+  - Area cards that lie together in one part of a country are drawn on a map of that part, and their tap cards ask
+    there, among the areas on it: England's 48 ceremonial counties, on one map of England (ruled 2026-12-29 by Jens
+    Nordmark (@nordmarj)). `other_area_parts.tsv` lists the parts.
+  - Spain's eleven islands with a council of their own (seven *cabildos*, four *consells*) are area cards beside the
+    provinces they lie in: the seven Canary Islands ask on one map, the four Balearic Islands on another (ruled
+    2026-12-31 by Jens Nordmark (@nordmarj)).
+  - An area card has a tap card only where other area cards share its map, since a card must offer a wrong answer.
+    Easter Island, the Val d'Aran and Alsace have none, for nothing like them lies beside them (ruled 2026-12-31 by
+    Jens Nordmark (@nordmarj)).
+  - Easter Island's map shows the main island, and its note names Salas y Gómez (ruled 2026-12-31 by Jens Nordmark
+    (@nordmarj)).
+  - Such a card's category is the term the law uses for the unit: `island`, `special territory`, `singular territorial
+    entity`, `european collectivity`, `higher communal association` (ruled 2026-12-31 by Jens Nordmark (@nordmarj)).
+  - <a id="area-card-grey"></a>On the maps of areas that are joined from smaller units, the rest of the country is
+    grey, so that it does not look like one more answer (ruled 2026-12-31 by Jens Nordmark (@nordmarj)). A strip that
+    no unit holds, between two datasets' outlines, is grey where it touches the rest of the country or another
+    country, and has the country's own colour where it touches only the area cards and the sea (ruled 2026-12-31 by
+    Jens Nordmark (@nordmarj)).
 - <a id="second-level"></a>**A country whose second tier is region-like gets cards for that tier too, a fourth
   level, "a second-level subdivision"** (ruled 2026-12-08 by Jens Nordmark (@nordmarj)). Region-like means a
   statutory tier with a government or an identity of its own, under a first tier of a few large regions.
   Belgium's ten provinces are the first.
+  - Seventeen countries have such cards, 1,309 in all: Bangladesh 64, Belgium 10, Bosnia and Herzegovina 10, China
+    332, Côte d'Ivoire 31, Fiji 14, France 96, Italy 109, Morocco 75, Nepal 77, Peru 194, the Philippines 82, Rwanda
+    30, South Africa 52, Spain 43, Sri Lanka 25 and the United Kingdom 65.
   - `second_level_units.tsv` lists the tier's cards, one row each: the card's ISO 3166-2 code, the dataset and
     level that draw it, and the first-level card it lies in.
   - The first-level cards stay beside the new ones.
   - Ground that no unit of the tier holds is a grey gap on the tier's maps, and a tap on it is a miss. The
     Brussels-Capital Region belongs to no province, so it stays a first-level card only.
+  - A strip that no unit holds only because two datasets' outlines differ is no such gap: it is drawn in the country's
+    own colour (ruled 2026-12-28 by Jens Nordmark (@nordmarj)). The strip of Greater Lomé towards Ghana is drawn so
+    too (ruled 2026-12-29 by Jens Nordmark (@nordmarj)).
+  - A second-tier unit that is a first-level card under another code gets no second card, judged by ground and never
+    by name; it is a gap with a heavy edge (ruled 2026-12-09 by Jens Nordmark (@nordmarj)). Madrid's province is an
+    example.
   - Where every unit of the tier lies in one first-level unit, the tier's maps draw the borders between
     first-level units heavier, at three times the weight of the tier's own (ruled 2026-12-09 by Jens Nordmark
     (@nordmarj)): on the main map, in the detail panel and on the tap card's map. The edge of a gap is heavy
@@ -1735,10 +1883,18 @@ a threshold worked out when the map is drawn.**
     `second_level_gaps.tsv` lists those gaps. There is still no tint of the parent unit.
   - A country so large that its units are specks on its whole map has the tier's map cards drawn in a few fixed
     parts, each of whole first-level units (ruled 2026-12-26 and 2026-12-27 by Jens Nordmark (@nordmarj)): China in
-    seven, Italy in its five statistical areas, the Philippines and Morocco in four each. `second_level_parts.tsv`
-    lists them. A part's map shows all its units' land, and the tap card keeps the whole country.
+    seven, Italy in its five statistical areas, the Philippines and Morocco in four each. Peru is drawn in four, north,
+    centre, south and east, and the United Kingdom by constituent country (ruled 2026-12-29 by Jens Nordmark
+    (@nordmarj)). `second_level_parts.tsv` lists the parts. A part's map shows all its units' land, and the tap card
+    keeps the whole country.
   - Where a new card's name collides with another card's, the derived qualifiers stand: `Luxembourg (Belgium)`
     beside `Luxembourg (country)`, `Limburg (Belgium)` beside `Limburg (Netherlands)`.
+  - France's tier is its 96 metropolitan departments (ruled 2026-12-09 by Jens Nordmark (@nordmarj)). Paris is a
+    `collectivity with special status`, keyed `FR-75C`. Rhône is one card, the Lyon Metropolis included. Corse-du-Sud,
+    Haute-Corse, Bas-Rhin and Haut-Rhin have no council of their own, and their notes say so.
+  - Spain's tier is the 43 provinces that are not a whole autonomous community (ruled 2026-12-09 by Jens Nordmark
+    (@nordmarj)). The seven communities of a single province, Ceuta and Melilla are grey gaps with a heavy edge. A
+    bilingual province's name is written in each language's own form, the region's language first.
   - Bosnia and Herzegovina's tier is the ten cantons of the Federation (ruled 2026-12-14 by Jens Nordmark
     (@nordmarj)). They are keyed `BA-01` to `BA-10`, the codes ISO 3166-2 gave them from 2007 to 2015, whose numbers
     are the cantons' official ones. Republika Srpska and the Brčko District hold no canton and are grey gaps.
@@ -1815,11 +1971,25 @@ a threshold worked out when the map is drawn.**
     provisional letters (`NU-AN`), no source giving a code. Monaco's wards are planning areas with no council and
     get no cards. Alofi North and Alofi South take their English names as native names, no source writing Niuean ones,
     and Islands District's capital is Central, where its District Office sits, with a note (ruled 2026-12-22 by Jens Nordmark (@nordmarj)).
+  - Fiji's tier is its 14 provinces, each with a provincial council, which its note says is the iTaukei's; Rotuma,
+    outside the provinces, is a gap (ruled 2026-12-15 by Jens Nordmark (@nordmarj)).
   - A Fijian province's capital is the town of its provincial council's office, named only where two sources agree
     (ruled 2026-12-18 by Jens Nordmark (@nordmarj)); where the office stands in a village beside a town, the card
     names it by the place the sources name it by, Lomanikoro for Rewa and Savusavu for Cakaudrove (ruled 2026-12-21
     by Jens Nordmark (@nordmarj)). Ba, Bua and Namosi have none until two sources agree. A capital's Hindi half is
     taken only from the capital's own Hindi Wikipedia page (ruled 2026-12-21 by Jens Nordmark (@nordmarj)).
+  - Sri Lanka's first level is its nine provinces, each with a provincial council, and its 25 districts are the
+    second; ISO 3166-2 codes both (ruled 2026-12-29 by Jens Nordmark (@nordmarj)). A province is drawn as
+    its districts taken as one, so the two levels share every line.
+  - Nepal's tier is its 77 districts, on one map, and Rwanda's its 30 districts (both ruled 2026-12-29 by Jens
+    Nordmark (@nordmarj)).
+  - Peru's tier is its 194 provinces, each with an elected council (ruled 2026-12-29 by Jens Nordmark (@nordmarj)).
+    The Province of Lima and Callao are first-level cards already and are gaps. The provinces and the first-level
+    cards are both drawn from Overture, with the coastal islands it leaves out. Ferreñafe takes COD-AB's line. The
+    part of Lake Titicaca that Overture draws as land of Anapia District is water, its islands kept.
+  - The United Kingdom's tier is the 65 councils of Scotland, Wales and Northern Ireland (ruled 2026-12-29 by Jens
+    Nordmark (@nordmarj)). England's councils are being reorganised and get no cards; its ceremonial counties are
+    [area cards](#other-area).
   - China's tier is its prefecture-level units: 292 prefecture-level cities, 30 autonomous prefectures, 7
     prefectures and 3 leagues, drawn from Overture (ruled 2026-12-23 by Jens Nordmark (@nordmarj)). Sansha has no
     card, its ground being the Paracel Islands, Spratly Islands and Scarborough Shoal cards; Hainan's note names it.
@@ -1835,6 +2005,12 @@ a threshold worked out when the map is drawn.**
       A regulation under which the organs may use the two languages together or separately, with both scripts on seals and
       name plates, makes the language official (Diqing's Tibetan). A language official in speech only, or used beside
       Chinese as an addition, goes to `otherLanguages` (Dali's Bai) (ruled 2026-12-27 by Jens Nordmark (@nordmarj)).
+- <a id="unit-no-dataset"></a>**A first-level unit that no dataset draws at its level is drawn from the units that
+  make it up** (ruled 2026-12-29 by Jens Nordmark (@nordmarj)). Lefke District, separate from Güzelyurt since
+  2016, is Overture's municipality of Lefke with the Erenköy exclave, and Güzelyurt is what is left. Greater Lomé
+  is the prefectures of Golfe and Agoè-Nyivé, and the Maritime Region is drawn without them; its note says that
+  ISO 3166-2 lists five regions. Rose Atoll, which the US Census Bureau counts beside American Samoa's districts, has a
+  card as Swains Island has.
 - <a id="repairs"></a>**Repairs are keyed on the defect, never on a region.** Each is guarded by a point from an
   independent source, and stops applying once the dataset is fixed. Examples:
   - Malta's MT-61/MT-63 swapped in geoBoundaries.
@@ -1847,6 +2023,8 @@ a threshold worked out when the map is drawn.**
   - Tanggula, Golmud's exclave, moved back from Nagqu to Haixi (2026-12-23).
   - Thirteen Chinese units cut to their province's ground, since Overture draws harbour and estuary water into them
     (2026-12-23).
+  - Placencia Caye moved to Stann Creek, and the islet off Praia to Praia (2026-12-28).
+  - 42 km² that GADM leaves out of Rwanda given back, to provinces and districts alike (2026-12-29).
 - <a id="repair-undoes-defect"></a>**A repair undoes only its defect** (2026-09-07): a truncated name is extended
   to its full form as the dataset spells it, a misspelt type word corrected and nothing else, a separator made
   the column's own. Where another authority spells the name differently, that is a naming decision for
@@ -1893,17 +2071,26 @@ a threshold worked out when the map is drawn.**
   `added_lakes.tsv` lists each lake, chosen by geometry and kind, never by name. A named exception is
   excluded; Monaco's Baie de Saint-Laurent, Caño Tiburones and Timor-Leste's braided river bed are examples
   (2026-10-22, 2026-10-27, 2026-11-12). Rows added by a person cite their own ruling.
+  A lake's shape is no exception (2026-12-25), but the Wan'an Reservoir, joined to its rivers in one polygon, is
+  left out by name; the Étang de Thau and the Étang de Leucate are added by name (both ruled 2026-12-28 by
+  Jens Nordmark (@nordmarj)).
 - **An added lake is drawn by the ordinary lake rule on every card whose canvas shows it.**
 - **An added lake replaces Natural Earth's copy of it** (ruled 2026-11-08 by Jens Nordmark (@nordmarj)). This
   applies to a Natural Earth lake that lies at least 25% inside the added one. Where the replaced lake lies in two
   countries, each takes the part inside its own outline (Shuifeng Reservoir, between China and North Korea; ruled
   2026-12-24 by Jens Nordmark (@nordmarj)).
+- **Two of Overture's outlines that share at least 90% of their joint ground are one lake** (ruled 2026-12-30 by Jens
+  Nordmark (@nordmarj); Rutland Water, Lake Cohoha).
 - **A border that crosses a lake is drawn like any other border** (2026-11-08).
 - **Overture's water replaces Natural Earth's lakes in the detail panel of the cards `panel_water.tsv` lists**
   (ruled 2026-09-26 by Jens Nordmark (@nordmarj)).
 - <a id="subdivision-water"></a>**A subdivision loses the water its country's card tints**, only for the cards
   `subdivision_water.tsv` lists (ruled 2026-09-27 by Jens Nordmark (@nordmarj)). A row below the default size
-  floor names its own ruling.
+  floor names its own ruling. A sea loch that its dataset draws as land and its country's card as sea is cut the same way:
+  Strangford Lough and three in Scotland (ruled 2026-12-29 by Jens Nordmark (@nordmarj)).
+  The water is the sea zone as well as internal waters. The Marano, Grado and two Po delta lagoons and the
+  lower Yangtze are cut, below the floor where need be; the Qiantang stays land (ruled 2026-12-28 by Jens Nordmark
+  (@nordmarj)).
 - **Sea zones**:
   - <a id="internal-waters-rule"></a>**Internal waters are tinted like the zone** (2026-09-25; *the
     internal-waters rule*).
@@ -1925,6 +2112,9 @@ a threshold worked out when the map is drawn.**
     Islands, Easter Island, Trindade, the Prince Edward Islands, Macquarie Island, Oecusse, and the Serrana and
     Quitasueño banks (ruled 2026-12-27 by Jens Nordmark (@nordmarj)). Their tint is unchanged; a card that tints one
     draws its outline with the tint. `zone_border_maps.tsv` lists the maps they add a line to.
+  - **The coast that the sea-zone file draws of its own is not shown** (ruled 2026-12-28 by Jens Nordmark
+    (@nordmarj)): it stood as pale specks and edges along the shore. The maritime borders and the outlines of real
+    reefs stay. `zone_coast_maps.tsv` lists the maps, and `zone_reefs.tsv` the reefs.
 - **A contested or joint sea is tinted on the card that holds it**, as on land (ruled 2026-11-12 by Jens
   Nordmark (@nordmarj)). `disputed_seas.tsv` names each zone's holder. Where no one state holds it (the South
   China Sea), no card tints it.
@@ -1959,7 +2149,13 @@ Ruled 2026-10-13 by Jens Nordmark (@nordmarj). **Natural Earth's Antarctic ice s
   (@nordmarj); the cards `frame_growth_cards.tsv` lists). A canvas grows until land fills 5% of it. On the listed
   cards the card's own region counts toward that 5%, not only the land around it, so the cards of one frame share
   one canvas: GD-01 at 68 km instead of 445, Fiji's divisions at 673 km instead of 6,000.
-- `outlying_cards.tsv` lists the cards these rules change.
+- `outlying_cards.tsv` lists the cards the rules on outlying parts change.
+- **A country's own regions have the country's colour on every card that shows them**, one framed on itself included
+  (ruled 2026-12-28 by Jens Nordmark (@nordmarj); the cards `own_region_cards.tsv` lists).
+- <a id="pale-rim"></a>**A card's own pale rim is left out** (ruled 2026-12-31 by Jens Nordmark (@nordmarj)). Where
+  the country's outline is a coarser copy of the card's own coast, the strip between the two showed as a pale rim
+  round the island. It is not drawn on the cards that the column `rim` of `gap_ground_cards.tsv` lists: the countries
+  of the widest rims, and England's ceremonial counties. Other coasts keep theirs.
 
 <a id="panels"></a>
 ### Locator, detail panel and frames
@@ -1980,14 +2176,16 @@ Ruled 2026-10-13 by Jens Nordmark (@nordmarj). **Natural Earth's Antarctic ice s
   - A detail frame reaching past the main map is cut at its edge, for the cards `frame_clip_cards.tsv` lists
     (2026-11-12).
 - <a id="part-rings"></a>**Small parts the main map's mark leaves out are ringed** (ruled 2026-11-29 by Jens
-  Nordmark (@nordmarj); the cards `part_ring_cards.tsv` lists, 80 cards measured over the world).
+  Nordmark (@nordmarj); the cards `part_ring_cards.tsv` lists).
   - The region's land is grouped, parts within 60 px of each other in one group.
   - A group too small to read whose centre neither the drawn detail frame nor the card's ring covers gets a ring
     of its own, sized and capped as the card's ring: Fernando de Noronha on Brazil, the Tuamotus on French
     Polynesia.
   - The rings are drawn over the map, never into its base.
-  - A ring the main map's edge cuts is left as drawn: Kastellorizo's on the South Aegean (ruled 2026-12-17 by Jens
-    Nordmark (@nordmarj)).
+  - A ring is whole and stands apart from the others, or is not drawn (ruled 2026-12-28 by Jens Nordmark (@nordmarj);
+    this replaces the ruling of 2026-12-17 that left a ring cut by the map's edge). One that the edge would cut, or
+    that crosses another, is moved, tightened or split in at most four. Where none of these fits, the part goes
+    unringed: Ulleungdo, Tokelau, the Kermadec Islands.
 - **Natural Earth's Pacific Groupings are not drawn** (2026-11-01).
 - <a id="panel-rings"></a>**The detail panel's rings** (ruled 2026-10-17 by Jens Nordmark (@nordmarj); the
   cards `panel_ring_cards.tsv` lists):
@@ -2102,7 +2300,8 @@ Ruled 2026-10-29 by Jens Nordmark (@nordmarj).
   Taiwan, the de facto states).
 - **A subdivision takes its country's placement, unless it lies on another continent.** Those subdivisions are
   listed in `m49_subdivisions.tsv`: Asian Russia (`asia::northern-asia`, a project region), Hawaii, Indonesia's
-  Papua provinces, Sinai, Turkey's European provinces, the Canaries, Ceuta, Melilla and San Andrés.
+  Papua provinces, Sinai, Turkey's European provinces, the Canaries, Ceuta, Melilla, San Andrés and Easter Island
+  (Polynesia; ruled 2026-12-31 by Jens Nordmark (@nordmarj)).
 - **No second regional scheme is added** (the Sahel, the Levant).
 
 <a id="tag-rules"></a>
@@ -2164,7 +2363,9 @@ Each ruled by Jens Nordmark (@nordmarj). Tags are derived from the code, never h
   Jens Nordmark (@nordmarj)): geoBoundaries per country file, as its catalogue gives the file's source and
   licence (a file whose terms are unread is not used); the World Bank and OCHA COD-AB with theirs. A map drawn
   from OpenStreetMap-derived data shows "Contains data from OpenStreetMap (ODbL)" under the map, never behind a
-  click. The share-alike maps (Austria's and Greenland's subdivisions) are kept and said to be CC BY-SA.
+  click. The share-alike maps (Austria's and Greenland's subdivisions) are kept and said to be CC BY-SA. A card that
+  draws a line of a sea zone names the Flanders Marine Institute in its `source` (ruled 2026-12-30 by Jens Nordmark
+  (@nordmarj)).
 - <a id="gadm-credit"></a>**GADM is credited by a plain attribution, "GADM 4.1, https://gadm.org/"** (ruled
   2026-11-22 by Jens Nordmark (@nordmarj)); Austria's subdivisions credit the Government of Austria, CC BY-SA 2.0.
 - **GeoNames is evidence and coordinates, never an authority** (2026-10-18). It is joined on its own Wikidata
@@ -2297,15 +2498,68 @@ card's is.
 ### The deck
 
 - **In `World in Flashcards::Currencies`**, a subdeck of the world deck under its own pinned id. On AnkiWeb it is a
-  fourth part of its own, *World in Flashcards: Currencies*.
+  part of its own, *World in Flashcards: Currencies*.
 - **The currencies most places use come first** (the euro, the United States dollar), then the rest.
 - **Tags**: each place's continent tag ([tags](#tags)), and the currency's kind:
   `WiF::currency-type::national`, `union`, `unofficial-code` or `no-code`.
 
 ---
 
+<a id="feature-notes"></a>
+## 21. The Physical Feature notes
+
+Ruled 2026-12-25 to 2026-12-28 by Jens Nordmark (@nordmarj). These are the rules for `physical_features.tsv`, one row
+per feature; so far every one is a body of water. Where a rule here says nothing, a value is written and cited as a
+Region card's is.
+
+<a id="feature-identity"></a>
+### Which features, and their identity
+
+- **Seas**: the five oceans, the seas of IHO publication S-23, and the further ones Natural Earth labels first. A
+  well-known strait comes in where an outline is at hand.
+- **Lakes**: every one of at least 1,000 km², reservoirs, lagoons and salt lakes included. The cited area decides, not
+  an outline's.
+  - A dry or shrunken lake stays, with a note. A salt pan counts where its extent is steady.
+- **A feature is an entity of its own**, keyed `P000001`... in `entities.tsv`, its GUID frozen when the key was minted
+  ([entity keys](#entity-keys)). Its `code` is its Wikidata item, or its key where it has none.
+- **Natural features and built ones have a note type each.**
+
+<a id="feature-names"></a>
+### The names
+
+- **`placeEng` is the English Wikipedia article title.** A disputed name follows it too, with the other names in `note`.
+  Two waters of one name show their country in brackets.
+- **`placeOri` is given only for a water within one country**, in the language of the subdivision it lies in, where it
+  lies in one.
+- **`category` is the name's own word** (`gulf`, `strait`, `sound`), and plain `sea` for every sea. A lake keeps its
+  specific kind: `reservoir`, `salt lake`, `lagoon`.
+
+<a id="feature-values"></a>
+### Where it is, and its facts
+
+- **`countries` lists every card on the shore**, the largest share first, as codes.
+- **`partOf` is the smallest feature that holds 90% of its area.** The ocean is the one the article names; where it names
+  none, the measured share decides. The Mediterranean and the Baltic belong to the Atlantic, the South China Sea and the
+  Indonesian seas to the Pacific.
+- **A sea's `area` is measured on the outline drawn; every other fact is cited.** No area is given for a sea whose
+  outline is only a label's shape. A lake whose size varies shows its article's area, with the range in `note`.
+- `depth` is the greatest depth. `elevation` is for lakes, `length` for straits. `flowsInto` is the river, lake or sea a
+  lake drains to.
+
+<a id="feature-outlines"></a>
+### Outlines and maps
+
+- **The outline comes from the dataset nearest the water's cited limits**, named in `geomSource` and `geomId`. A lake is
+  drawn from Natural Earth unless HydroLAKES and Overture agree with each other and not with it.
+- **A water that no dataset outlines well is closed by hand**, the lines and their sources in `water_closings.tsv`.
+- **The map gives context**: the water fills about half the longer side, and the map is at least 3,000 km wide.
+- **Two cards, both of the map**: name the highlighted water, and tap the named one. A tap in a smaller sea inside the
+  one asked is right; the reverse is wrong.
+
+---
+
 <a id="index-of-rule-names"></a>
-## 21. Index of rule names
+## 22. Index of rule names
 
 The names that cells use for a rule, and where the rule is.
 
@@ -2465,7 +2719,7 @@ The names that cells use for a rule, and where the rule is.
 | the working-language ruling | [Working languages](#working-language-ruling) |
 
 <a id="index-by-date"></a>
-## 22. Index by date
+## 23. Index by date
 
 A cell may name a rule by its date alone ("the ruling of 2026-10-13"). Where one day holds several rulings, the
 field the cell is about tells you which one applies.
@@ -2481,6 +2735,7 @@ field the cell is about tells you which one applies.
 | 2026-09-18 | [specific term](#specific-term-rule), [local form](#local-form-ruling), [rayon](#rayon-ruling); [Cook Islands](#cook-islands-ruling); [status](#status), [Sevastopol](#sevastopol-ruling); `category` editable |
 | 2026-09-20 | [Western Sahara](#western-sahara-ruling); [country card's category and status](#status); Mexico City's qualifier; [seeds](#seed) |
 | 2026-09-21 | [Baikonur](#baikonur-ruling); Baikonur and Guantánamo drawn |
+| 2026-09-25 | [internal waters](#internal-waters-rule) |
 | 2026-09-26 | [region's own language](#region-language-rule); [`otherLanguages`](#other-languages); [whole name](#whole-name-rule); [N'Djamena](#nDjamena-convention); [captions and near-duplicates](#captions); [note](#note-field); [`mem`](#mem); [name-only](#name-only-rule); [what counts as the name](#what-counts-as-the-name); [script refinement](#latin-legibility-ruling); [Japanese emblems](#japanese-emblem-ruling); [Sri Lanka, New Zealand, Marshall Islands](#single-name-rulings); localised qualifiers; [panel water](#water); [level-0 outlines](#closest-area-rule); [the outline holds](#outline-holds); [FOTW joins](#fotw-joins) |
 | 2026-09-27 | [no government, no flag](#no-government-no-flag); [layer order](#layers); [lake rule](#lake-rule); [subdivision water](#subdivision-water); FOTW page over seed; Turkish governorship logos; level-0 replacement criteria; [dropped-seed rule](#dropped-seed-rule); [island rule](#island-rule) |
 | 2026-09-28 | [low-resolution scroll](#low-resolution-scroll); [masking-script rule](#masking-scripts) |
@@ -2504,6 +2759,7 @@ field the cell is about tells you which one applies.
 | 2026-10-21 | [ISO codes for cards](#codes), [Svalbard's code](#svalbard-code); licence details; FOTW terms; PCGN; Beyla; new units' no-image |
 | 2026-10-22 | [geometry rule](#geometry-rule); [held ground](#held-ground); the 2022 oblasts; Algeria, Tok Pisin, Somali; [disputed areas from Overture's parts](#overture-parts) |
 | 2026-10-23 | [our own redraws](#redraws) |
+| 2026-10-27 | the Republic of the Congo's outline; ground a new release of Overture leaves in no region given back |
 | 2026-10-28 | North Macedonia; Kazakhstan's capitals; Botswana; Saint-Barthélemy; Haa Dhaalu |
 | 2026-10-29 | [M49 and tags](#tags); capital dot colour |
 | 2026-11-01 | [native audio](#audio-rule); [panel frames](#panel-frames); APIs and robots.txt |
@@ -2515,7 +2771,7 @@ field the cell is about tells you which one applies.
 | 2026-11-15 | [type phrase never masked](#type-phrase-never-masked); [quote trimming](#quote-trim); licence credits; [map credits](#map-credits) |
 | 2026-11-16 | [third level](#other-area); Malta; Palestine's governorates; Uganda; [line weight](#line-weight); Jerusalem capital; no local-tier tag |
 | 2026-11-17 | [`#why` content-only](#dash-sentinel); [if official, it is kept](#portugal-ruling); [Ghana convention confirmed](#ghana-convention); [IPA rulings](#ipa-2026-11-17); Palestine's governorates' flags and emblems; edges between datasets accepted |
-| 2026-11-19 | [Null Island](#null-island) |
+| 2026-11-19 | [Null Island](#null-island); [the only type phrase of its kind masked](#type-phrase-never-masked) |
 | 2026-11-22 | [capital qualifier](#capital-qualifier-rule); [Indian English](#indian-english-ruling); [language names](#language-name-rule); [Siachen](#siachen-ruling); [Abkhazia](#abkhazia-ruling); [GADM's attribution](#gadm-credit) |
 | 2026-11-29 | [currency names](#currency-name); [composed captions](#composed-captions); [its capital city](#capital-city-caption); [namesake capitals](#namesake-capitals); notes end with a full stop; long names, mottos and initials masked; framed flag as emblem; typed native qualifiers stripped; [part rings](#part-rings); [frame growth](#frame-growth); panel zoom on the largest part; Jan Mayen shows NO-22 |
 | 2026-12-01 | [picture meanings](#picture-meanings): where they show, one field per slot, official first, countries first |
@@ -2525,18 +2781,26 @@ field the cell is about tells you which one applies.
 | 2026-12-05 | [Internet domain cards](#cctld): two card types appended to the Region note type, both ways, the usual place answer, in ::Regions, with the next release and its import steps |
 | 2026-12-06 | [Internet domain cards](#cctld): no note on the `place -> domain` back; [currency](#currency-name): two codes of one cell never share a name (Venezuela); [the currency card](#currency), `place -> currency`, one way; [currency recordings](#currency-audio), each button beside its own currency; [calling codes](#calling-code): a reservation by name counts (+970), bare codes outside the NANP, an ITU note naming the unit counts; [the calling code cards](#calling-code-cards), both ways, a shared code naming the other places |
 | 2026-12-08 | [second level](#second-level): cards for a region-like second tier, Belgium's provinces first; the fourth level's tag and captions; the region tag; the grey gap; first-level borders drawn like the tier's own; the qualifiers kept |
-| 2026-12-09 | [second level](#second-level): first-level borders drawn heavier on the tier's maps where the tier nests, replacing the rule of 2026-12-08 |
+| 2026-12-09 | [second level](#second-level): first-level borders drawn heavier on the tier's maps where the tier nests, replacing the rule of 2026-12-08; France's departments and Spain's provinces; a unit that is a first-level card gets no second |
+| 2026-12-10 | [a Latin form that is not almost the modern name](#what-counts-as-the-name) kept |
+| 2026-12-11 | [a unit's official number](#what-counts-as-the-name) masked |
 | 2026-12-14 | [second level](#second-level): Bosnia and Herzegovina's ten cantons; the two-form native names; the symbols in use |
-| 2026-12-15 | [second level](#second-level): Italy's provinces, the Philippines' provinces, Bangladesh's districts, Morocco's provinces and prefectures; several capitals named; independent cities as grey gaps; the gonfalone as a second flag; Wikipedia's list of current flags as a compiler's listing |
+| 2026-12-15 | [second level](#second-level): Italy's provinces, the Philippines' provinces, Bangladesh's districts, Morocco's provinces and prefectures; several capitals named; independent cities as grey gaps; the gonfalone as a second flag; Wikipedia's list of current flags as a compiler's listing; Fiji's provinces; [a seat that is a town in another municipality](#capital-conventions) |
 | 2026-12-15 | [second level](#second-level): Côte d'Ivoire's regions |
 | 2026-12-16 | [second level](#second-level): the notes of Western Sahara provinces split by the wall; Laayoune spelt as its articles now are |
-| 2026-12-17 | [second level](#second-level): a Moroccan card's language where only its capital has a Tifinagh half; the Philippine provinces' native names from their Tagalog articles; [part rings](#part-rings) cut by the map's edge; [a currency's name origin](#currency-origin); [a country-level card's currency from its own article](#currency-own-article), currencies without a code, Tristan da Cunha's sterling |
+| 2026-12-17 | [second level](#second-level): a Moroccan card's language where only its capital has a Tifinagh half; the Philippine provinces' native names from their Tagalog articles; [part rings](#part-rings) cut by the map's edge (replaced 2026-12-28); [a currency's name origin](#currency-origin); [a country-level card's currency from its own article](#currency-own-article), currencies without a code, Tristan da Cunha's sterling |
 | 2026-12-18 | [second level](#second-level): a Fijian province's capital, named where two sources agree |
-| 2026-12-19 | [licences](#licence-ruling): the provincial seals Cambodia sets by official order read as free; the Turkish governorships' logos redrawn where FOTW has no drawing of the logo in use |
+| 2026-12-19 | [licences](#licence-ruling): the provincial seals Cambodia sets by official order read as free; the Turkish governorships' logos redrawn where FOTW has no drawing of the logo in use; [our own redraws](#redraws) simple enough not to look like a copy; the 140 px floor on the longer side; `En-us-Man` refused |
 | 2026-12-19 | [the sea tint left off](#tint-background) where it would be a background colour |
 | 2026-12-19 | [recordings](#audio-rule): French titles joined whatever their case, one recording for a shared capital; [one IPA for a shared capital](#same-capital-ipa); [second level](#second-level): the type word in an Ivorian region's native name |
 | 2026-12-21 | [second level](#second-level): South Africa's district and metropolitan municipalities; Hong Kong's districts and Niue's villages; a Fijian council office named by its town; a capital's Hindi half from its own Hindi page; [recordings](#audio-rule): the `Zgh` series; [capital points](#r1): one point for a shared capital |
-| 2026-12-22 | [the Currency notes](#currency-notes): one note per currency, its names, code, sign, issuer and dates, three subunit slots, its cards and its deck; [an established unofficial code](#unofficial-code) counts (the Transnistrian ruble's PRB); [recordings](#audio-rule): `Yue-` titles are Cantonese; [second level](#second-level): South Africa's names and capitals, Alofi's two villages, Islands District's capital |
+| 2026-12-22 | [the Currency notes](#currency-notes): one note per currency, its names, code, sign, issuer and dates, three subunit slots, its cards and its deck; [an established unofficial code](#unofficial-code) counts (the Transnistrian ruble's PRB); [recordings](#audio-rule): `Yue-` titles are Cantonese; [second level](#second-level): South Africa's names and capitals, Alofi's two villages, Islands District's capital; files free only in the United States not used; arms on white as a flag; two English recordings refused |
 | 2026-12-23 | [second level](#second-level): China's prefecture-level units, their codes, outlines, languages, capitals and pictures; China's provinces drawn from Overture |
 | 2026-12-24 | [second level](#second-level): two second-level units of one name and type; the Chinese cities' capital points and recordings; the claims drawn on Tibet's prefecture-level cards; [a replaced lake in two countries](#lake-rule) |
-| 2026-12-25 | [the Currency notes](#currency-notes): signs compared with case and dots aside, no English half in a subunit's native form, never-issued subunits, dates the sources leave open; [IPA](#whole-name-rule): one IPA of a bilingual name labelled, two variants kept, a card's own language first; [recordings](#audio-rule): the Jyutping join; [capital points](#r1) by hand from GeoNames; ["the" before a District Municipality](#namesake-capitals); the Marshall Islands' [short names](#title-rule); Manx and Canadian French [IPA](#ipa-2026-11-17); [numbers, initials and near-Latin names masked](#what-counts-as-the-name); translated [quotes](#sources) |
+| 2026-12-25 | [the Currency notes](#currency-notes): signs compared with case and dots aside, no English half in a subunit's native form, never-issued subunits, dates the sources leave open; [IPA](#whole-name-rule): one IPA of a bilingual name labelled, two variants kept, a card's own language first; [recordings](#audio-rule): the Jyutping join; [capital points](#r1) by hand from GeoNames; ["the" before a District Municipality](#namesake-capitals); the Marshall Islands' [short names](#title-rule); Manx and Canadian French [IPA](#ipa-2026-11-17); [numbers, initials and near-Latin names masked](#what-counts-as-the-name); translated [quotes](#sources); [the Physical Feature notes](#feature-notes): which waters, their names and their facts |
+| 2026-12-26 | [the Physical Feature notes](#feature-outlines): the map's context, waters closed by hand; [second level](#second-level): China's maps in parts |
+| 2026-12-27 | [second level](#second-level): the maps of Italy, the Philippines and Morocco in parts, South African native names, minority languages made official by a regulation; [every sea zone's border](#zone-borders) |
+| 2026-12-28 | [the Physical Feature notes](#feature-notes): a note type each for natural and built features, better lake outlines, a tap in a smaller sea; [split capitals](#seat-rule) list every city, [Japanese and South Korean capitals](#montenegro-ruling), Saipan, [Algeria's Tamazight halves](#capital-names); [laws that protect a language](#recognition-rulings), [North Macedonia](#country-language-rulings); sub-provincial cities, [Trinidad and Tobago](#cook-islands-ruling); [`+379`](#calling-code); authors not stated; maps: Fiji's and Spain's [outlines](#closest-area-rule), islands added, [part rings](#part-rings) whole, strips between datasets, the zones' own coast, [lagoons](#subdivision-water) |
+| 2026-12-29 | [third level](#other-area): Abyei and Nevis; [second level](#second-level): Sri Lanka's provinces above its districts; [units no dataset draws](#unit-no-dataset): Lefke District, Greater Lomé, Rose Atoll; Nepal's, Rwanda's and Peru's tiers and the United Kingdom's councils; England's ceremonial counties as area cards; [their pictures](#england-pictures), [Peru's](#peru-pictures); slips in titles, names in Peru, Nepal, Scotland and Northern Ireland; [governments in two places](#seat-rule); [satellite pictures](#satellite-points); sea lochs; the type phrase on [area cards](#type-phrase-never-masked) |
+| 2026-12-30 | England's provisional [codes](#provisional-codes); [captions](#capital-city-caption) between a department and its province; [one lake drawn twice](#lake-rule); [the sea lines' credit](#map-credits); Swains Island's name; [IPA](#ipa-2026-11-17) on Peru's cards |
+| 2026-12-31 | [third level](#other-area): Germany's ten regional bodies, Spain's eleven islands, Easter Island, the Val d'Aran and Alsace, their categories and their tap cards; [the rest of the country in grey](#area-card-grey); [the pale rim](#pale-rim); [flags in use without an act](#portugal-ruling); [recordings](#english-audio-rule): `Munster` refused for Münster |
