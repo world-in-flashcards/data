@@ -333,33 +333,33 @@ MU-MO MU-PW MU-RR	reader	fr	Saint-Pierre (Maurice)	6300650	230009525	fr/6300650.
 MU-PL	reader	fr	La Tour Koenig	9543190	239841246	fr/9543190.json	French running text 'district de Port-Louis', for placeOri's type word	stored		
 XRK	reader	en	Rockall	25655	1375999982	en/25655.json	Rockall: name, status, disputes, IPA	stored		cited
 MLI	reader	nqo	ߡߊ߬ߟߌ߬ߓߊ	273	12315	nqo/273.json	Mali's name in Bambara written in N'Ko, as the N'Ko Wikipedia writes it: the N'Ko half of MLI placeOri	stored		cited
-CY-06	reader	en	Kyrenia	151756	1377319454	en/151756.json	capital Kyrenia: Greek and Turkish names and IPA (the capital ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-CY-04	reader	en	Paralimni	2507729	1377990128	en/2507729.json	capital Paralimni: native names and IPA (the capital ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
+CY-06	reader	en	Kyrenia	151756	1377319454	en/151756.json	capital Kyrenia: Greek and Turkish names and IPA (the capital ruled 2026-10-04)	stored		cited
+CY-04	reader	en	Paralimni	2507729	1377990128	en/2507729.json	capital Paralimni: native names and IPA (the capital ruled 2026-10-04)	stored		cited
 SY-QU	reader	en	Madinat al-Salam (Syria)	43203439	1374535362	en/43203439.json	capital Madinat al-Salam: English spelling, Arabic name, IPA (the capital ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
 KR-JG	reader	en	Gwangju	323128	1378167601	en/323128.json	capital Gwangju: IPA (the capital ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-GGY.13_1	reader	en	The Village, Sark	83175782	1365405643	en/83175782.json	capital The Village: Sercquiais name and IPA (the capital ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-CY-04	reader	el	Παραλίμνι	131575	11659083	el/131575.json	capital Paralimni: Greek name and IPA (the capital ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-IN-AP	reader	ur	آندھرا پردیش	14756	9682153	ur/14756.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-IN-AP	reader	ur	امراوتی	121525	6778191	ur/121525.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		
-IN-TS	reader	ur	تلنگانہ	120131	12086939	ur/120131.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-IN-TS	reader	ur	حیدرآباد، دکن	59036	12091839	ur/59036.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-IN-BR	reader	ur	بہار (بھارت)	12701	9565742	ur/12701.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-IN-BR	reader	ur	پٹنہ	28747	11643894	ur/28747.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-IN-UP	reader	ur	اتر پردیش	307142	12078234	ur/307142.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-IN-UP	reader	ur	لکھنؤ	5196	10783710	ur/5196.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-IN-HP	reader	sa	हिमाचलप्रदेशराज्यम्	1015	490630	sa/1015.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-IN-HP	reader	sa	शिमला	1291	486436	sa/1291.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-IN-UK	reader	sa	उत्तराखण्डराज्यम्	10571	492056	sa/10571.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-IN-UK	reader	sa	देहरादून	1292	466775	sa/1292.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-IN-HR	reader	pa	ਹਰਿਆਣਾ	3227	748695	pa/3227.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-IN-DL	reader	pa	ਦਿੱਲੀ	2291	845487	pa/2291.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-IN-DL	reader	pa	ਨਵੀਂ ਦਿੱਲੀ	14738	752021	pa/14738.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-IN-DH	reader	gu	દાદરા અને નગર હવેલી અને દમણ અને દીવ	126831	905615	gu/126831.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-IN-DH	reader	gu	દમણ	5068	832637	gu/5068.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-IN-GA	reader	mr	गोवा	2935	2598207	mr/2935.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-IN-GA	reader	mr	पणजी	6027	2687177	mr/6027.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
-IN-SK	reader	en	Sikkimese Bhutia language	3502115	1366869103	en/3502115.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored	Sikkimese language	cited
-IN-LA	reader	en	Ladakhi language	807667	1366459491	en/807667.json	the second official language's name (ruled 2026-10-04 by Jens Nordmark (@nordmarj))	stored		cited
+GGY.13_1	reader	en	The Village, Sark	83175782	1365405643	en/83175782.json	capital The Village: Sercquiais name and IPA (the capital ruled 2026-10-04)	stored		cited
+CY-04	reader	el	Παραλίμνι	131575	11659083	el/131575.json	capital Paralimni: Greek name and IPA (the capital ruled 2026-10-04)	stored		cited
+IN-AP	reader	ur	آندھرا پردیش	14756	9682153	ur/14756.json	the second official language's name (rule of 2026-10-04)	stored		cited
+IN-AP	reader	ur	امراوتی	121525	6778191	ur/121525.json	the second official language's name (rule of 2026-10-04)	stored		
+IN-TS	reader	ur	تلنگانہ	120131	12086939	ur/120131.json	the second official language's name (rule of 2026-10-04)	stored		cited
+IN-TS	reader	ur	حیدرآباد، دکن	59036	12091839	ur/59036.json	the second official language's name (rule of 2026-10-04)	stored		cited
+IN-BR	reader	ur	بہار (بھارت)	12701	9565742	ur/12701.json	the second official language's name (rule of 2026-10-04)	stored		cited
+IN-BR	reader	ur	پٹنہ	28747	11643894	ur/28747.json	the second official language's name (rule of 2026-10-04)	stored		cited
+IN-UP	reader	ur	اتر پردیش	307142	12078234	ur/307142.json	the second official language's name (rule of 2026-10-04)	stored		cited
+IN-UP	reader	ur	لکھنؤ	5196	10783710	ur/5196.json	the second official language's name (rule of 2026-10-04)	stored		cited
+IN-HP	reader	sa	हिमाचलप्रदेशराज्यम्	1015	490630	sa/1015.json	the second official language's name (rule of 2026-10-04)	stored		cited
+IN-HP	reader	sa	शिमला	1291	486436	sa/1291.json	the second official language's name (rule of 2026-10-04)	stored		cited
+IN-UK	reader	sa	उत्तराखण्डराज्यम्	10571	492056	sa/10571.json	the second official language's name (rule of 2026-10-04)	stored		cited
+IN-UK	reader	sa	देहरादून	1292	466775	sa/1292.json	the second official language's name (rule of 2026-10-04)	stored		cited
+IN-HR	reader	pa	ਹਰਿਆਣਾ	3227	748695	pa/3227.json	the second official language's name (rule of 2026-10-04)	stored		cited
+IN-DL	reader	pa	ਦਿੱਲੀ	2291	845487	pa/2291.json	the second official language's name (rule of 2026-10-04)	stored		cited
+IN-DL	reader	pa	ਨਵੀਂ ਦਿੱਲੀ	14738	752021	pa/14738.json	the second official language's name (rule of 2026-10-04)	stored		cited
+IN-DH	reader	gu	દાદરા અને નગર હવેલી અને દમણ અને દીવ	126831	905615	gu/126831.json	the second official language's name (rule of 2026-10-04)	stored		cited
+IN-DH	reader	gu	દમણ	5068	832637	gu/5068.json	the second official language's name (rule of 2026-10-04)	stored		cited
+IN-GA	reader	mr	गोवा	2935	2598207	mr/2935.json	the second official language's name (rule of 2026-10-04)	stored		cited
+IN-GA	reader	mr	पणजी	6027	2687177	mr/6027.json	the second official language's name (rule of 2026-10-04)	stored		cited
+IN-SK	reader	en	Sikkimese Bhutia language	3502115	1366869103	en/3502115.json	the second official language's name (rule of 2026-10-04)	stored	Sikkimese language	cited
+IN-LA	reader	en	Ladakhi language	807667	1366459491	en/807667.json	the second official language's name (rule of 2026-10-04)	stored		cited
 SO-WO	reader	en	Maroodi Jeex	185129	1376413357	en/185129.json	the unit's English article: name, capital, category, and whether GADM's Woqooyi Galbeed is its ground	stored		cited
 MV-27	reader	dv	ވިލިނގިލި (ގއ. އަތޮޅު)	4477	131315	dv/4477.json	the Dhivehi article on the island Villingili: its spelling	stored		cited
 MLI	reader	fr	Langues au Mali	288913	239518957	fr/288913.json	regional language shares from the 2009 census, for the order of Mali's regions' otherLanguages	stored		
@@ -513,13 +513,13 @@ PW-370	reader	en	Sonsorolese	3198513	1327817724	en/3198513.json	which language t
 PG-NIK PG-SHM	reader	tpi	Niu Ailan	1693	88796	tpi/1693.json	the Tok Pisin official name of the province with its type word	stored		cited
 PG-NIK PG-SHM	reader	tpi	Sauten Hailans	1711	77697	tpi/1711.json	the Tok Pisin official name of the province with its type word	stored		
 PFA	reader	en	Woody Island (South China Sea)	665488	1364950439	en/665488.json	the Chinese name of Woody Island, the Paracels' seat under Chinese administration (ruled 2026-10-13 by Jens Nordmark (@nordmarj): capital Woody Island / 永兴岛)	stored		cited
-CHN	reader	en	Zhuang languages	371591	1376547949	en/371591.json	speaker numbers to order China's autonomous-area official languages in CHN otherLanguages (ruled 2026-10-13 by Jens Nordmark (@nordmarj))	stored		cited
-CHN	reader	en	Uyghur language	341860	1374227212	en/341860.json	speaker numbers to order China's autonomous-area official languages in CHN otherLanguages (ruled 2026-10-13 by Jens Nordmark (@nordmarj))	stored		cited
-CHN	reader	en	Lhasa Tibetan	5451939	1378166503	en/5451939.json	speaker numbers to order China's autonomous-area official languages in CHN otherLanguages (ruled 2026-10-13 by Jens Nordmark (@nordmarj))	stored		
-CHN	reader	en	Mongolian language	154909	1379976324	en/154909.json	speaker numbers to order China's autonomous-area official languages in CHN otherLanguages (ruled 2026-10-13 by Jens Nordmark (@nordmarj))	stored		cited
-CHN	reader	en	Nuosu language	807529	1367532591	en/807529.json	speaker numbers to order China's autonomous-area official languages in CHN otherLanguages (ruled 2026-10-13 by Jens Nordmark (@nordmarj))	stored		cited
-CHN	reader	en	Kazakh language	71833	1380008170	en/71833.json	speaker numbers to order China's autonomous-area official languages in CHN otherLanguages (ruled 2026-10-13 by Jens Nordmark (@nordmarj))	stored		cited
-PH-00	reader	en	Metropolitan Manila Development Authority	3116750	1373186974	en/3116750.json	the MMDA's seal, Metro Manila's emblem: an appointed administration's mark where it is the unit's only government (ruled 2026-10-13 by Jens Nordmark (@nordmarj))	stored		cited
+CHN	reader	en	Zhuang languages	371591	1376547949	en/371591.json	speaker numbers to order China's autonomous-area official languages in CHN otherLanguages (rule of 2026-10-13)	stored		cited
+CHN	reader	en	Uyghur language	341860	1374227212	en/341860.json	speaker numbers to order China's autonomous-area official languages in CHN otherLanguages (rule of 2026-10-13)	stored		cited
+CHN	reader	en	Lhasa Tibetan	5451939	1378166503	en/5451939.json	speaker numbers to order China's autonomous-area official languages in CHN otherLanguages (rule of 2026-10-13)	stored		
+CHN	reader	en	Mongolian language	154909	1379976324	en/154909.json	speaker numbers to order China's autonomous-area official languages in CHN otherLanguages (rule of 2026-10-13)	stored		cited
+CHN	reader	en	Nuosu language	807529	1367532591	en/807529.json	speaker numbers to order China's autonomous-area official languages in CHN otherLanguages (rule of 2026-10-13)	stored		cited
+CHN	reader	en	Kazakh language	71833	1380008170	en/71833.json	speaker numbers to order China's autonomous-area official languages in CHN otherLanguages (rule of 2026-10-13)	stored		cited
+PH-00	reader	en	Metropolitan Manila Development Authority	3116750	1373186974	en/3116750.json	the MMDA's seal, Metro Manila's emblem: an appointed administration's mark where it is the unit's only government (rule of 2026-10-13)	stored		cited
 SJM.1_1	reader	en	Jan Mayen	15673	1374574303	en/15673.json	who governs Jan Mayen, for its emblem	stored		cited
 ZA-KZN	reader	af	KwaZulu-Natal	172	2888198	af/172.json	the Afrikaans name of KwaZulu-Natal, for placeOri (ruled 2026-10-13 by Jens Nordmark (@nordmarj): Zulu / Afrikaans)	stored		cited
 ZA-KZN	reader	af	Pietermaritzburg	258	2974359	af/258.json	the Afrikaans name of Pietermaritzburg, for capitalOri (ruled 2026-10-13 by Jens Nordmark (@nordmarj): Zulu / Afrikaans)	stored		cited
@@ -5160,10 +5160,10 @@ Q625412	reader	ru	Хантайское водохранилище	2083379	153362
 Q1154914	reader	ru	Хунцзэху	2133353	152298251	ru/2133353.json	the water's area article, read for its native name in the physical features table	stored		
 Q2065167	reader	ru	Вилюйское водохранилище	2177197	149214767	ru/2177197.json	the water's Russian article, read for its native name in the physical features table	stored		cited
 Q4089907	reader	ru	Богучанское водохранилище	3366826	156061670	ru/3366826.json	the water's area article, read for its native name in the physical features table	stored		cited
-Q2656096	reader	af	St. Helenabaai	54820	3408412	af/54820.json	the water's Afrikaans article, read for its native name in the physical features table	stored		
+Q2656096	reader	af	St. Helenabaai	54820	3408412	af/54820.json	the water's Afrikaans article, read for its native name in the physical features table	stored		cited
 Q1143935	reader	sw	Rukwa (ziwa)	3131	1578619	sw/3131.json	the water's Swahili article, read for its native name in the physical features table	stored		cited
 Q124978	reader	sw	Ziwa Kyoga	34617	1146722	sw/34617.json	the water's Swahili article, read for its native name in the physical features table	stored		cited
-Q1457581	reader	pt	Usina Hidrelétrica de Três Marias	1309516	73330769	pt/1309516.json	the water's Portuguese article, read for its native name in the physical features table	stored		
+Q1457581	reader	pt	Usina Hidrelétrica de Três Marias	1309516	73330769	pt/1309516.json	the water's Portuguese article, read for its native name in the physical features table	stored		cited
 Q1973182	reader	de	Ust-Ilimsker Stausee	1368141	210273800	de/1368141.json	the water's area article, read for its native name in the physical features table	stored		
 Q779468	reader	de	Wotkinsker Stausee	4411539	215357489	de/4411539.json	the water's area article, read for its native name in the physical features table	stored		
 Q21886613	reader	de	Lake Moore	6387788	269297135	de/6387788.json	the water's area article, read for its native name in the physical features table	stored		cited
@@ -8349,3 +8349,82 @@ LK-9	reader	ta	சப்ரகமுவா மாகாணம்	1671	4584687	ta
 LK-8	reader	ta	ஊவா மாகாணம்	1672	4226681	ta/1672.json	cited in the tables	stored		cited
 	reader	zh	中华人民共和国国内飞地列表	1631123	94317326	zh/1631123@94317326.json	cited in the tables	stored		cited
 	reader	zh	和布克赛尔蒙古自治县	234177	94527863	zh/234177@94527863.json	cited in the tables	stored		cited
+BH-17	reader	en	Al Qurayyah, Bahrain	37496483	1378922615	en/37496483.json	where the governorate's office stands	stored		
+	reader	en	Dead Sea	8530	1386586880	en/8530.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Balaton	18233	1366151847	en/18233.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Mono Lake	46795	1392991430	en/46795.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Teletskoye	59531	1380762171	en/59531.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Zurich	59568	1393820114	en/59568.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Sea of Galilee	69310	1386910275	en/69310.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Constance	76273	1393802813	en/76273.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Vostok	97905	1390647707	en/97905.json	the water's own article, read for the physical features table	stored		
+	reader	en	Crater Lake	106285	1390643141	en/106285.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Taupō	132647	1393827506	en/132647.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Tahoe	140899	1389894495	en/140899.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Geneva	168985	1393804506	en/168985.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Lucerne	208150	1393823967	en/208150.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Venetian Lagoon	228722	1391416389	en/228722.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Laguna de Bay	248709	1393972753	en/248709.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Garda	249192	1373153465	en/249192.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Como	250437	1392559343	en/250437.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Loch Lomond	265748	1383186778	en/265748.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Neuchâtel	313044	1393850561	en/313044.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Biwa	345505	1391416955	en/345505.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Natron	366603	1391417093	en/366603.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lough Neagh	428732	1391417324	en/428732.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Salton Sea	440359	1392070786	en/440359.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Naivasha	511868	1366234002	en/511868.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Songkhla Lake	641265	1366769470	en/641265.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Maggiore	708615	1393811119	en/708615.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Atitlán	978938	1393853104	en/978938.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Chiemsee	989218	1391439898	en/989218.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Ilmen	996108	1377037836	en/996108.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Mjøsa	1039207	1393809961	en/1039207.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Neusiedl	1069516	1391419359	en/1069516.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Iseo	1104786	1377564247	en/1104786.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Chilika Lake	1142842	1393810260	en/1142842.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Ohrid	1187716	1391419720	en/1187716.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Manasarovar	1197312	1391419747	en/1197312.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Inle Lake	1425194	1391420228	en/1425194.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Bolsena	1532537	1366161705	en/1532537.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Sambhar Salt Lake	1660083	1393853940	en/1660083.json	the water's own article, read for the physical features table	stored		
+	reader	en	Vembanad	1722586	1391420794	en/1722586.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Trasimeno	1769174	1389064562	en/1769174.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Prespa	1790314	1391420986	en/1790314.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Murray (Papua New Guinea)	1851556	1393936351	en/1851556.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Pangong Tso	1901839	1387735829	en/1901839.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Starnberg	2109541	1391421596	en/2109541.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Võrtsjärv	2216651	1380451661	en/2216651.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Nahuel Huapi Lake	2511937	1387035948	en/2511937.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Assal (Djibouti)	2625126	1389042188	en/2625126.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Kara Strait	3282625	1330245698	en/3282625.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Hammar	4783667	1393939151	en/4783667.json	the water's own article, read for the physical features table	stored	Hammar Lake	cited
+	reader	en	Lake Matano	8175209	1366231660	en/8175209.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Lake Skadar	11555569	1391427133	en/11555569.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Bakhtegan Lake	13699743	1393903426	en/13699743.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Loch Ness	20556836	1391574536	en/20556836.json	the water's own article, read for the physical features table	stored		cited
+	reader	en	Hammar	23929267	1342178526	en/23929267.json	the water's own article, read for the physical features table	stored		
+	reader	en	Vistula Lagoon	33597172	1385044361	en/33597172.json	the water's own article, read for the physical features table	stored		cited
+Q6383	reader	hu	Balaton	3455	29610644	hu/3455.json	the water's name in its own language	stored		cited
+Q208926	reader	sco	Loch Lomond	17550	914129	sco/17550.json	the water's name in its own language	stored		cited
+Q49650	reader	sco	Loch Ness	20461	926186	sco/20461.json	the water's name in its own language	stored		cited
+Q1365115	reader	sw	Ziwa Naivasha	31892	1577782	sw/31892.json	the water's name in its own language	stored		cited
+Q131615	reader	de	Starnberger See	30250	269856932	de/30250.json	the water's name in its own language	stored		cited
+Q4138	reader	de	Chiemsee	80280	270815730	de/80280.json	the water's name in its own language	stored		cited
+Q212209	reader	no	Mjøsa	13329	26059482	no/13329.json	the water's name in its own language	stored		cited
+Q2047322	reader	or	ଚିଲିକା ହ୍ରଦ	7183	538298	or/7183.json	the water's name in its own language	stored		cited
+Q233627	reader	zh	瑪旁雍錯	244375	95323711	zh/244375.json	the water's name in its own language	stored		cited
+Q233627	reader	bo	མ་ཕམ་གཡུ་མཚོ།	23899	143427	bo/23899.json	the water's name in its own language	stored		
+Q1141317	reader	hi	साम्भर झील	64155	6347932	hi/64155.json	the water's name in its own language	stored		
+Q2641899	reader	ml	വേമ്പനാട്ട് കായൽ	7346	4688217	ml/7346.json	the water's name in its own language	stored		cited
+Q383841	reader	fa	دریاچه بختگان	157670	42994058	fa/157670.json	the water's name in its own language	stored		
+Q2668029	reader	ar	بحيرة الحمار	9552315	78762509	ar/9552315.json	the water's name in its own language	stored		
+Q76925	reader	it	Laguna di Venezia	292144	153149301	it/292144.json	the water's name in its own language	stored		
+Q81239	reader	fr	Lac Assal	1332738	242440425	fr/1332738.json	the water's name in its own language	stored		
+Q654010	reader	gu	ખંભાતનો અખાત	16629	794131	gu/16629.json	the water's name in its own language	stored		cited
+Q18624357	reader	pt	Usina Hidrelétrica de Furnas	297685	73330730	pt/297685.json	the water's name in its own language	stored	Represa de Furnas	cited
+Q383841	reader	en	Tashk Lake	68588807	1394009015	en/68588807.json	the water's name in its own language	stored	Lake Tashk	
+P000284	reader	pt	Barragem de Cahora Bassa	83140	73000333	pt/83140.json	the water's name in its own language	stored		cited
+P000306	reader	pt	Usina Hidrelétrica Engenheiro Sérgio Motta	810257	73330617	pt/810257.json	the water's name in its own language	stored		cited
+NP-327	reader	enwiktionary	काठमाडौँ	7736553	85001124	enwiktionary/7736553@85001124.json	cited in the tables	stored		cited
+HN-IB	reader	en	Swan Islands, Honduras	1997012	1378530210	en/1997012.json	which department the Swan Islands belong to	stored		cited

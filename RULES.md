@@ -696,7 +696,9 @@ that type**. Otherwise it is a `city`. It never takes its own name as its type.
   2026-09-20 by Jens Nordmark (@nordmarj)). The overlap between the two fields is accepted.
 - **A status names the parent state wherever one exists**: `Crown Dependency of the British Crown` (ruled
   2026-09-20 by Jens Nordmark (@nordmarj)). England's ceremonial counties name England: `ceremonial county of England`
-  (ruled 2026-12-29 by Jens Nordmark (@nordmarj)).
+  (ruled 2026-12-29 by Jens Nordmark (@nordmarj)). The council areas of Scotland, the counties and county boroughs of Wales
+  and the districts of Northern Ireland name their nation in the same way: `council area of Scotland` (ruled 2026-12-31 by
+  Jens Nordmark (@nordmarj)).
 - Where no sovereign is asserted, `status` repeats the category: Western Sahara is a `disputed territory`;
   Somaliland and Northern Cyprus are `self-declared state`s; Bir Tawil is an `unclaimed territory` (ruled
   2026-09-20 by Jens Nordmark (@nordmarj)).
@@ -1800,10 +1802,11 @@ a threshold worked out when the map is drawn.**
     the World Bank, Turkmenistan keeps Natural Earth (2026-09-27); Armenia keeps COD-AB, the island rule not
     applied to it, fill following the ground (2026-10-11); the Republic of the Congo takes the World Bank's
     outline (2026-10-27); Fiji takes Overture's and Spain geoBoundaries', Natural Earth lying 1 to 3 km off Fiji's main
-    islands and drawing Ceuta at twice its size (2026-12-28).
+    islands and drawing Ceuta at twice its size (2026-12-28); Saint Kitts and Nevis takes geoBoundaries', the coast that
+    fits its parishes, which Overture draws (2027-01-01).
   - **A country's outline gains the islands that only its units have** (ruled 2026-12-28 by Jens Nordmark
-    (@nordmarj)): the Marshall Islands, Kiribati, Seychelles, the Solomon Islands and Taiwan, listed in
-    `outline_island_countries.tsv`.
+    (@nordmarj)): the Marshall Islands, Kiribati, Seychelles, the Solomon Islands, Taiwan and, since 2027-01-01, Papua
+    New Guinea, listed in `outline_island_countries.tsv`.
   - **On its neighbours' maps a country is drawn from its own card's outline** where that touches no other country,
     for the countries `neighbour_outlines.tsv` lists (2026-12-28).
 - **Where a country's card and its subdivisions come from different datasets, their edges are left as drawn**
@@ -2025,6 +2028,7 @@ a threshold worked out when the map is drawn.**
     (2026-12-23).
   - Placencia Caye moved to Stann Creek, and the islet off Praia to Praia (2026-12-28).
   - 42 km² that GADM leaves out of Rwanda given back, to provinces and districts alike (2026-12-29).
+  - The Swan Islands, which GADM files in Gracias a Dios, moved to the Bay Islands (2027-01-01).
 - <a id="repair-undoes-defect"></a>**A repair undoes only its defect** (2026-09-07): a truncated name is extended
   to its full form as the dataset spells it, a misspelt type word corrected and nothing else, a separator made
   the column's own. Where another authority spells the name differently, that is a naming decision for
@@ -2162,6 +2166,8 @@ Ruled 2026-10-13 by Jens Nordmark (@nordmarj). **Natural Earth's Antarctic ice s
 
 - **Every card is offered both panels** (ruled 2026-10-16 by Jens Nordmark (@nordmarj)).
   - **The locator is drawn on every card**, in a neutral style.
+  - A tap card whose own map has no locator borrows the one on its country's other tap cards (ruled 2027-01-01 by Jens
+    Nordmark (@nordmarj)).
   - **The detail panel is offered to a region under 10,000 px² of visible land.** It is not drawn where it would
     not show the region closer than the map does.
   - **Empty detail panels are kept.**
@@ -2508,9 +2514,9 @@ card's is.
 <a id="feature-notes"></a>
 ## 21. The Physical Feature notes
 
-Ruled 2026-12-25 to 2026-12-28 by Jens Nordmark (@nordmarj). These are the rules for `physical_features.tsv`, one row
-per feature; so far every one is a body of water. Where a rule here says nothing, a value is written and cited as a
-Region card's is.
+Ruled 2026-12-25 to 2026-12-28 and 2027-01-01 by Jens Nordmark (@nordmarj). These are the rules for
+`physical_features.tsv`, one row per feature; so far every one is a body of water. Where a rule here says nothing, a
+value is written and cited as a Region card's is.
 
 <a id="feature-identity"></a>
 ### Which features, and their identity
@@ -2518,7 +2524,9 @@ Region card's is.
 - **Seas**: the five oceans, the seas of IHO publication S-23, and the further ones Natural Earth labels first. A
   well-known strait comes in where an outline is at hand.
 - **Lakes**: every one of at least 1,000 km², reservoirs, lagoons and salt lakes included. The cited area decides, not
-  an outline's.
+  an outline's; where the source gives a range, its upper figure (2027-01-01).
+  - Smaller lakes come in from a chosen list of widely known ones, such as Lake Geneva, the Dead Sea and Loch Ness
+    (2027-01-01).
   - A dry or shrunken lake stays, with a note. A salt pan counts where its extent is steady.
 - **A feature is an entity of its own**, keyed `P000001`... in `entities.tsv`, its GUID frozen when the key was minted
   ([entity keys](#entity-keys)). Its `code` is its Wikidata item, or its key where it has none.
@@ -2530,7 +2538,8 @@ Region card's is.
 - **`placeEng` is the English Wikipedia article title.** A disputed name follows it too, with the other names in `note`.
   Two waters of one name show their country in brackets.
 - **`placeOri` is given only for a water within one country**, in the language of the subdivision it lies in, where it
-  lies in one.
+  lies in one. Where English is official there and only the English name has a source, that name is the native name too
+  (2027-01-01).
 - **`category` is the name's own word** (`gulf`, `strait`, `sound`), and plain `sea` for every sea. A lake keeps its
   specific kind: `reservoir`, `salt lake`, `lagoon`.
 
@@ -2538,9 +2547,11 @@ Region card's is.
 ### Where it is, and its facts
 
 - **`countries` lists every card on the shore**, the largest share first, as codes.
-- **`partOf` is the smallest feature that holds 90% of its area.** The ocean is the one the article names; where it names
-  none, the measured share decides. The Mediterranean and the Baltic belong to the Atlantic, the South China Sea and the
-  Indonesian seas to the Pacific.
+- **`partOf` is the smallest feature that holds 90% of its area.** A gulf, bay or strait that its article puts in a sea
+  is part of that sea, though less of it or none lies inside the sea's outline (2027-01-01). The ocean is the one the
+  article names; where it names none, the measured share decides. The Mediterranean and the Baltic belong to the
+  Atlantic, the South China Sea and the Indonesian seas to the Pacific; but the Strait of Malacca and the Savu Sea
+  belong to the Indian Ocean, where their articles put them (2027-01-01).
 - **A sea's `area` is measured on the outline drawn; every other fact is cited.** No area is given for a sea whose
   outline is only a label's shape. A lake whose size varies shows its article's area, with the range in `note`.
 - `depth` is the greatest depth. `elevation` is for lakes, `length` for straits. `flowsInto` is the river, lake or sea a

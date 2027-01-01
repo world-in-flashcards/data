@@ -75,7 +75,7 @@ edited by hand), **generated** (written by a generator tool from the project's o
 | `geometry_repairs.tsv` | decided | defects in GADM, geoBoundaries, Overture and Natural Earth geometry and how each is mended - ground filed under the wrong unit, swapped rows, missing islands - each guarded by points from another source |
 | `text_repairs.tsv` | decided | defects in GADM's text - names cut at 32 characters, misspelt type words, native names joined without a separator - and which half of a two-script native name is kept |
 | `dataset_types.tsv` | decided | the category a dataset's type word, or a country's whole dataset, gives its units |
-| `source_terms.tsv` | reference | the source and licence each geoBoundaries country file states, and GADM's exception for Austria |
+| `source_terms.tsv` | reference | the source and licence each geoBoundaries country file states, also where Overture took the file whole, and GADM's exception for Austria |
 | `level0_rulings.tsv` | decided | which dataset draws a country card's own outline where a person ruled it, the cards whose sources split along a sovereignty line, and why no source passes the outline tests for some cards |
 
 **How the maps are drawn**

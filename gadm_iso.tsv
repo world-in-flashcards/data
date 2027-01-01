@@ -134,9 +134,9 @@ BJ-MO	BEN.9_1	agreed	the geometry crosswalk: agreed key BJ-MO from geoBoundaries
 BJ-OU	BEN.10_1	agreed	the geometry crosswalk: agreed key BJ-OU from geoBoundaries, Natural Earth and Overture
 BJ-PL	BEN.11_1	agreed	the geometry crosswalk: agreed key BJ-PL from geoBoundaries, Natural Earth and Overture
 BJ-ZO	BEN.12_1	agreed	the geometry crosswalk: agreed key BJ-ZO from geoBoundaries, Natural Earth and Overture
-BQ-BO	BES.1_1	ruled	unitcodes.RULED_CODES: ruled 2026-09-30 by Jens Nordmark (@nordmarj): the code under BQ, the country code the card sits under, not NL-BQ1
-BQ-SA	BES.2_1	ruled	unitcodes.RULED_CODES: ruled 2026-09-30 by Jens Nordmark (@nordmarj): the code under BQ, the country code the card sits under, not NL-BQ2
-BQ-SE	BES.3_1	ruled	unitcodes.RULED_CODES: ruled 2026-09-30 by Jens Nordmark (@nordmarj): the code under BQ, the country code the card sits under, not NL-BQ3
+BQ-BO	BES.1_1	ruled	unitcodes.RULED_CODES: ruled 2026-09-30: the code under BQ, the country code the card sits under, not NL-BQ1
+BQ-SA	BES.2_1	ruled	unitcodes.RULED_CODES: ruled 2026-09-30: the code under BQ, the country code the card sits under, not NL-BQ2
+BQ-SE	BES.3_1	ruled	unitcodes.RULED_CODES: ruled 2026-09-30: the code under BQ, the country code the card sits under, not NL-BQ3
 BD-A	BGD.1_1	agreed	the geometry crosswalk: agreed key BD-A from geoBoundaries, Natural Earth and Overture
 BD-B	BGD.2_1	agreed	the geometry crosswalk: agreed key BD-B from geoBoundaries, Natural Earth and Overture
 BD-C	BGD.3_1	agreed	agreed key BD-C from geoBoundaries and Overture, matched on geometry
@@ -976,20 +976,6 @@ KH-6	KHM.6_1	agreed	the geometry crosswalk: agreed key KH-6 from geoBoundaries, 
 KH-7	KHM.7_1	agreed	the geometry crosswalk: agreed key KH-7 from geoBoundaries, Natural Earth and Overture
 KH-8	KHM.8_1	agreed	the geometry crosswalk: agreed key KH-8 from geoBoundaries, Natural Earth and Overture
 KH-9	KHM.9_1	agreed	the geometry crosswalk: agreed key KH-9 from geoBoundaries, Natural Earth and Overture
-KN-01	KNA.1_1	agreed	geometry crosswalk: agreed key KN-01 from gb ne
-KN-02	KNA.2_1	agreed	geometry crosswalk: agreed key KN-02 from gb ne
-KN-03	KNA.3_1	agreed	geometry crosswalk: agreed key KN-03 from gb ne
-KN-04	KNA.4_1	agreed	geometry crosswalk: agreed key KN-04 from gb ne
-KN-05	KNA.5_1	agreed	geometry crosswalk: agreed key KN-05 from gb ne
-KN-06	KNA.6_1	agreed	geometry crosswalk: agreed key KN-06 from gb ne
-KN-07	KNA.7_1	agreed	geometry crosswalk: agreed key KN-07 from gb ne
-KN-08	KNA.8_1	agreed	geometry crosswalk: agreed key KN-08 from gb ne
-KN-09	KNA.9_1	agreed	geometry crosswalk: agreed key KN-09 from gb ne
-KN-10	KNA.10_1	confirmed	the geometry crosswalk's confirmed keys: one-source gb key KN-10, confirmed by a reading
-KN-11	KNA.11_1	agreed	geometry crosswalk: agreed key KN-11 from gb ne
-KN-12	KNA.12_1	agreed	geometry crosswalk: agreed key KN-12 from gb ne
-KN-13	KNA.13_1	confirmed	the geometry crosswalk's confirmed keys: one-source gb key KN-13, confirmed by a reading
-KN-15	KNA.14_1	confirmed	the geometry crosswalk's confirmed keys: one-source gb key KN-15, confirmed by a reading
 KW-AH	KWT.1_1	agreed	the geometry crosswalk: agreed key KW-AH from geoBoundaries, Natural Earth and Overture
 KW-FA	KWT.2_1	confirmed	the crosswalk's one-source Natural Earth key KW-FA, confirmed by a reading of the sources
 KW-HA	KWT.5_1	confirmed	the crosswalk's one-source Natural Earth key KW-HA, confirmed by a reading of the sources
