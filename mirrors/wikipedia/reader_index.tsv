@@ -8428,3 +8428,12 @@ P000284	reader	pt	Barragem de Cahora Bassa	83140	73000333	pt/83140.json	the wate
 P000306	reader	pt	Usina Hidrelétrica Engenheiro Sérgio Motta	810257	73330617	pt/810257.json	the water's name in its own language	stored		cited
 NP-327	reader	enwiktionary	काठमाडौँ	7736553	85001124	enwiktionary/7736553@85001124.json	cited in the tables	stored		cited
 HN-IB	reader	en	Swan Islands, Honduras	1997012	1378530210	en/1997012.json	which department the Swan Islands belong to	stored		cited
+BIH	reader	en	Demographics of Bosnia and Herzegovina	3605	1392229867	en/3605.json	mother tongues by speakers and the languages declared under the European Charter	stored	Languages of Bosnia and Herzegovina	
+HUN	reader	en	Demographics of Hungary	13426	1392592714	en/13426.json	mother tongues by speakers, national	stored		
+ROU	reader	en	Demographics of Romania	25638	1392534373	en/25638.json	mother tongues by speakers, national	stored		
+UKR	reader	uk	Європейська хартія регіональних або міноритарних мов	126648	48913402	uk/126648.json	the languages Ukraine applies the European Charter for Regional or Minority Languages to, after the later laws	stored	Європейська хартія регіональних мов або мов меншин	
+UKR	reader	en	Language policy in Ukraine	35928472	1373497063	en/35928472.json	the languages Ukraine applies the European Charter for Regional or Minority Languages to, after the later laws	stored	Legislation on languages in Ukraine	cited
+UKR	reader	uk	Мови в Україні	172696	49206120	uk/172696.json	the languages Ukraine applies the European Charter for Regional or Minority Languages to, after the later laws	stored	Мови України	
+HUN	reader	hu	Magyarország nemzetiségei	15625	29595315	hu/15625.json	mother tongues by speakers	stored		
+ARM	reader	en	Suret language	1352105	1393508594	en/1352105.json	the title the article on the language bears	stored	Assyrian Neo-Aramaic	cited
+ARM	reader	en	Kurmanji	1618414	1393459487	en/1618414.json	whether Yezidi is a language apart from Kurdish	stored	Yezidi language	cited
