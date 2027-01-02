@@ -229,7 +229,7 @@ KI-L	reader	en	Line Islands	17728	1368702012	en/17728.json	Gilbertese name of th
 KI-L	reader	en	Ministry of Line and Phoenix Islands Development	64693250	1302828365	en/64693250.json	Gilbertese name of the Line Islands	stored		cited
 MDA.4_1	reader	ru	Перепись населения Приднестровской Молдавской Республики (2015)	6382764	146687183	ru/6382764.json	PMR 2015 census: native language in Bender	stored		
 ESH.2_1	reader	ar	إقليم السمارة	51822	72408859	ar/51822.json	the Arabic article on Es Semara Province: the official native form with its type word	stored		cited
-BF-58	reader	fr	Sîrba	1640516	225871152	fr/1640516.json	the 2025 region's own article	stored	Sirba	cited
+BF-58	reader	fr	Sîrba	1640516	225871152	fr/1640516.json	the 2025 region's own article	stored	Sirba	
 BF-59	reader	fr	Soum	1130793	229668301	fr/1130793.json	the 2025 region's own article	stored		cited
 BF-61	reader	fr	Sourou (province)	588414	230837087	fr/588414.json	the 2025 region's own article	stored	Sourou	cited
 MKD.9_1	reader	en	Butel Municipality	10015986	1345401843	en/10015986.json	the mirror holds no page for Butel; its English title, seat, languages and pictures	stored		cited
@@ -1566,7 +1566,7 @@ CN-HI	reader	enwiktionary	海口	2234842	91979752	enwiktionary/2234842.json	cite
 CV-SD CV-SF CV-SM CV-SS CV-TS	reader	enwiktionary	São	227055	90398023	enwiktionary/227055.json	cited in the tables	stored		cited
 MZ-G	reader	enwiktionary	Gaza	228276	93651825	enwiktionary/228276.json	cited in the tables	stored		cited
 XQU	reader	enwiktionary	Australian	22891	93515469	enwiktionary/22891.json	cited in the tables	stored		cited
-BE-BRU	reader	enwiktionary	Brussel	230614	92060330	enwiktionary/230614.json	cited in the tables	stored		cited
+BE-BRU	reader	enwiktionary	Brussel	230614	92060330	enwiktionary/230614.json	cited in the tables	stored		
 BZ-BZ	reader	enwiktionary	Belize	2314	93627918	enwiktionary/2314.json	cited in the tables	stored		cited
 TR-36	reader	enwiktionary	Kars	2329108	93470510	enwiktionary/2329108.json	cited in the tables	stored		cited
 DM-05	reader	enwiktionary	Portsmouth	236918	92525120	enwiktionary/236918.json	cited in the tables	stored		cited
@@ -1601,7 +1601,7 @@ BS-WG	reader	enwiktionary	mile	29621	93738817	enwiktionary/29621.json	cited in t
 GT-17	reader	enwiktionary	Flores	3031686	92764451	enwiktionary/3031686.json	cited in the tables	stored		cited
 LU-GR	reader	enwiktionary	Gréiwemaacher	3057249	91847586	enwiktionary/3057249.json	cited in the tables	stored		cited
 LU-VD	reader	enwiktionary	Veianen	3057251	91847687	enwiktionary/3057251.json	cited in the tables	stored		cited
-IMN.13_2	reader	enwiktionary	Crosby	3080600	92281340	enwiktionary/3080600.json	cited in the tables	stored		cited
+IMN.13_2	reader	enwiktionary	Crosby	3080600	92281340	enwiktionary/3080600.json	cited in the tables	stored		
 LV-106	reader	enwiktionary	Ventspils	3083328	88633489	enwiktionary/3083328.json	cited in the tables	stored		cited
 BMU.11_1	reader	enwiktionary	Warwick	308986	92477084	enwiktionary/308986.json	cited in the tables	stored		cited
 BMU.1_1	reader	enwiktionary	Devonshire	309301	87954296	enwiktionary/309301.json	cited in the tables	stored		cited
@@ -1752,7 +1752,7 @@ FJ-W	reader	enwiktionary	पश्चिमी	5356749	60137210	enwiktionary/535
 NCL.3_1 RW-05	reader	enwiktionary	Sud	5415434	91325410	enwiktionary/5415434.json	cited in the tables	stored		cited
 AUS.4_1 CYM.7_1 CYM.8_1 KN-06 USG	reader	enwiktionary	bay	54627	93679401	enwiktionary/54627.json	cited in the tables	stored		cited
 CU-05	reader	enwiktionary	Santa Clara	549305	92044044	enwiktionary/549305.json	cited in the tables	stored		cited
-FRO.3_1	reader	enwiktionary	Sandoy	549369	87779508	enwiktionary/549369.json	cited in the tables	stored		cited
+FRO.3_1	reader	enwiktionary	Sandoy	549369	87779508	enwiktionary/549369.json	cited in the tables	stored		
 FRO.5_1	reader	enwiktionary	Suðuroy	549373	90616565	enwiktionary/549373.json	cited in the tables	stored		cited
 FRO.1_1	reader	enwiktionary	Eysturoy	549375	87779543	enwiktionary/549375.json	cited in the tables	stored		cited
 FRO.4_1	reader	enwiktionary	Streymoy	549378	87779555	enwiktionary/549378.json	cited in the tables	stored		cited
@@ -1989,12 +1989,12 @@ MV-12	reader	enwiktionary	މުލަކަތޮޅު	8827146	87897516	enwiktionary/882
 MV-14	reader	enwiktionary	ނިލަންދެއަތޮޅު އުތުރުބުރި	8827152	87897525	enwiktionary/8827152.json	cited in the tables	stored		cited
 MV-17	reader	enwiktionary	ނިލަންދެއަތޮޅު ދެކުނުބުރި	8827159	87897534	enwiktionary/8827159.json	cited in the tables	stored		cited
 MV-08	reader	enwiktionary	ކޮޅުމަޑުލު	8827161	87897541	enwiktionary/8827161.json	cited in the tables	stored		cited
-MV-05	reader	enwiktionary	ހައްދުންމަތި	8827164	92287781	enwiktionary/8827164.json	cited in the tables	stored		cited
+MV-05	reader	enwiktionary	ހައްދުންމަތި	8827164	92287781	enwiktionary/8827164.json	cited in the tables	stored		
 TR-18	reader	enwiktionary	Çankırı	8837571	93470233	enwiktionary/8837571.json	cited in the tables	stored		cited
 TR-32	reader	enwiktionary	Isparta	8837575	93470220	enwiktionary/8837575.json	cited in the tables	stored		cited
 TR-77	reader	enwiktionary	Yalova	8837591	93470301	enwiktionary/8837591.json	cited in the tables	stored		cited
 ATF.1_1	reader	enwiktionary	Alfred	88437	93645535	enwiktionary/88437.json	cited in the tables	stored		cited
-BE-BRU	reader	enwiktionary	hoofdstad	88574	87156230	enwiktionary/88574.json	cited in the tables	stored		cited
+BE-BRU	reader	enwiktionary	hoofdstad	88574	87156230	enwiktionary/88574.json	cited in the tables	stored		
 NG-KO	reader	enwiktionary	Kogi	8900741	90508613	enwiktionary/8900741.json	cited in the tables	stored		cited
 MN-073	reader	enwiktionary	Архангай	8920262	92444627	enwiktionary/8920262.json	cited in the tables	stored		cited
 TR-12	reader	enwiktionary	Bingöl	8945489	93470597	enwiktionary/8945489.json	cited in the tables	stored		cited
@@ -2236,7 +2236,7 @@ MW-MZ	reader	ny	Mzimba	3022	17369	ny/3022.json	cited in the tables	stored		cited
 MW-MH	reader	ny	Machinga	3033	51934	ny/3033.json	cited in the tables	stored		cited
 MW-PH	reader	ny	Phalombe	3036	15716	ny/3036.json	cited in the tables	stored		cited
 MW-NE	reader	ny	Neno	3040	50727	ny/3040.json	cited in the tables	stored		cited
-TL-OE	reader	pt	Oe-Cusse Ambeno	106408	71221218	pt/106408.json	cited in the tables	stored		cited
+TL-OE	reader	pt	Oe-Cusse Ambeno	106408	71221218	pt/106408.json	cited in the tables	stored		
 	reader	pt	Cova Lima (município)	159862	71444716	pt/159862.json	cited in the tables	stored		cited
 TL-LA	reader	pt	Lautém (município)	159870	71444785	pt/159870.json	cited in the tables	stored		cited
 TL-LI	reader	pt	Liquiçá	159872	70873992	pt/159872.json	cited in the tables	stored		cited
@@ -2283,7 +2283,7 @@ ME-18	reader	sr	Општина Шавник	35736	30585116	sr/35736.json	cited i
 ME-20	reader	sr	Општина Улцињ	37961	30329113	sr/37961.json	cited in the tables	stored		cited
 ME-24	reader	sr	Општина Тузи	618327	30966967	sr/618327.json	cited in the tables	stored		cited
 ME-23	reader	sr	Општина Петњица	738208	30955877	sr/738208.json	cited in the tables	stored		cited
-ME-22	reader	sr	Општина Гусиње	919435	30955823	sr/919435.json	cited in the tables	stored		cited
+ME-22	reader	sr	Општина Гусиње	919435	30955823	sr/919435.json	cited in the tables	stored		
 KM-A	reader	sw	Mutsamudu	207968	1433212	sw/207968.json	cited in the tables	stored		cited
 TL-BA	reader	tet	Baukau	1412	70680	tet/1412.json	cited in the tables	stored		cited
 TL-DI	reader	tet	Dili (munisípiu)	1443	66295	tet/1443.json	cited in the tables	stored		cited
@@ -2292,7 +2292,7 @@ TL-LI	reader	tet	Likisá (munisípiu)	1448	66058	tet/1448.json	cited in the tabl
 TL-LA	reader	tet	Lautein (munisípiu)	1449	64734	tet/1449.json	cited in the tables	stored		cited
 TL-VI	reader	tet	Vikeke (munisípiu)	1475	60162	tet/1475.json	cited in the tables	stored		cited
 TL-AN	reader	tet	Ainaru (munisípiu)	1479	63196	tet/1479.json	cited in the tables	stored		cited
-TL-AL	reader	tet	Aileu (munisípiu)	1480	69569	tet/1480.json	cited in the tables	stored		cited
+TL-AL	reader	tet	Aileu (munisípiu)	1480	69569	tet/1480.json	cited in the tables	stored		
 TL-BA	reader	tet	Baukau (munisípiu)	1488	63223	tet/1488.json	cited in the tables	stored		cited
 TL-ER	reader	tet	Ermera (munisípiu)	1491	67293	tet/1491.json	cited in the tables	stored		cited
 TL-CO	reader	tet	Kovalima	1493	63238	tet/1493.json	cited in the tables	stored		cited
@@ -2578,7 +2578,7 @@ NPL	reader	en	Manma	16210915	1378542801	en/16210915.json	the seat of the distric
 NPL	reader	ne	मान्म	28058	1374667	ne/28058.json	the seat of the district NP-664 as its infobox links it, for capitalEng and capitalOri	stored		cited
 NPL	reader	en	Gamgadhi	18348788	1377779662	en/18348788.json	the seat of the district NP-665 as its infobox links it, for capitalEng and capitalOri	stored		cited
 NPL	reader	ne	गमगढी	8845	1319482	ne/8845.json	the seat of the district NP-665 as its infobox links it, for capitalEng and capitalOri	stored		cited
-NPL	reader	ne	सिमीकोट	15494	1374019	ne/15494.json	the seat of the district NP-666 as its infobox links it, for capitalEng and capitalOri	stored	सिमिकोट	cited
+NPL	reader	ne	सिमीकोट	15494	1374019	ne/15494.json	the seat of the district NP-666 as its infobox links it, for capitalEng and capitalOri	stored	सिमिकोट	
 NPL	reader	en	Chainpur, Bajhang	19059431	1375465304	en/19059431.json	the seat of the district NP-767 as its infobox links it, for capitalEng and capitalOri	stored	Chainpur, Seti	cited
 NPL	reader	ne	चैनपुर, बझाङ	26110	1378083	ne/26110.json	the seat of the district NP-767 as its infobox links it, for capitalEng and capitalOri	stored		cited
 NPL	reader	en	Martadi	19061494	1381364579	en/19061494.json	the seat of the district NP-768 as its infobox links it, for capitalEng and capitalOri	stored		cited
@@ -2730,7 +2730,7 @@ BD-40	reader	bnwiktionary	নারায়ণগঞ্জ জেলা	12235	1
 BD-32	reader	bnwiktionary	লালমনিরহাট জেলা	12259	88100	bnwiktionary/12259@88100.json	cited in the tables	stored		cited
 BD-37	reader	bnwiktionary	মাগুরা	12627	133397	bnwiktionary/12627@133397.json	cited in the tables	stored		cited
 BD-25	reader	bnwiktionary	ঝালকাঠি	170561	513952	bnwiktionary/170561@513952.json	cited in the tables	stored		cited
-BD-02	reader	bnwiktionary	বরগুনা	170562	513954	bnwiktionary/170562@513954.json	cited in the tables	stored		cited
+BD-02	reader	bnwiktionary	বরগুনা	170562	513954	bnwiktionary/170562@513954.json	cited in the tables	stored		
 BD-19	reader	bnwiktionary	গাইবান্ধা	170591	514030	bnwiktionary/170591@514030.json	cited in the tables	stored		cited
 BD-16	reader	bnwiktionary	ফেনী	170592	514031	bnwiktionary/170592@514031.json	cited in the tables	stored		cited
 BD-42	reader	bnwiktionary	নরসিংদী	170593	514033	bnwiktionary/170593@514033.json	cited in the tables	stored		cited
@@ -2738,7 +2738,7 @@ BD-12	reader	bnwiktionary	চুয়াডাঙ্গা	170594	514035	bnwikt
 BD-41	reader	bnwiktionary	নেত্রকোণা	170595	514039	bnwiktionary/170595@514039.json	cited in the tables	stored		cited
 BD-46	reader	bnwiktionary	নীলফামারী	170596	514043	bnwiktionary/170596@514043.json	cited in the tables	stored		cited
 BD-61	reader	bnwiktionary	সুনামগঞ্জ	170603	514051	bnwiktionary/170603@514051.json	cited in the tables	stored		cited
-BD-20	reader	bnwiktionary	হবিগঞ্জ	170604	514052	bnwiktionary/170604@514052.json	cited in the tables	stored		cited
+BD-20	reader	bnwiktionary	হবিগঞ্জ	170604	514052	bnwiktionary/170604@514052.json	cited in the tables	stored		
 BD-29	reader	bnwiktionary	খাগড়াছড়ি	170605	514054	bnwiktionary/170605@514054.json	cited in the tables	stored		cited
 BD-51	reader	bnwiktionary	পটুয়াখালী	170606	514055	bnwiktionary/170606@514055.json	cited in the tables	stored		cited
 BD-45	reader	bnwiktionary	চাঁপাইনবাবগঞ্জ	170607	514056	bnwiktionary/170607@514056.json	cited in the tables	stored		cited
@@ -2750,7 +2750,7 @@ BD-17 BD-26 BD-39 BD-45 BD-57 BD-59 BD-61 BD-62	reader	bnwiktionary	কিশো
 BD-18	reader	bnwiktionary	গাজীপুর	170613	514064	bnwiktionary/170613@514064.json	cited in the tables	stored		cited
 BD-17	reader	bnwiktionary	গোপালগঞ্জ	170614	514065	bnwiktionary/170614@514065.json	cited in the tables	stored		cited
 BD-09	reader	bnwiktionary	চাঁদপুর	170615	514066	bnwiktionary/170615@514066.json	cited in the tables	stored		cited
-BD-63	reader	bnwiktionary	টাঙ্গাইল	170616	514067	bnwiktionary/170616@514067.json	cited in the tables	stored		cited
+BD-63	reader	bnwiktionary	টাঙ্গাইল	170616	514067	bnwiktionary/170616@514067.json	cited in the tables	stored		
 BD-44	reader	bnwiktionary	নাটোর	170617	514068	bnwiktionary/170617@514068.json	cited in the tables	stored		cited
 BD-43	reader	bnwiktionary	নড়াইল	170618	514069	bnwiktionary/170618@514069.json	cited in the tables	stored		cited
 BD-17 BD-39 BD-45 BD-50 BD-57 BD-59 BD-61 BD-62	reader	bnwiktionary	পিরোজপুর	170619	514071	bnwiktionary/170619@514071.json	cited in the tables	stored		cited
@@ -3086,7 +3086,7 @@ MA-LAA	reader	enwiktionary	العيون	1822144	93321941	enwiktionary/1822144@93
 IT-VS	reader	enwiktionary	medio	184522	96368371	enwiktionary/184522@96368371.json	cited in the tables	stored		cited
 MA-TET	reader	enwiktionary	تطوان	1868659	91984755	enwiktionary/1868659.json	cited in the tables	stored		cited
 BD-13	reader	enwiktionary	ঢাকা	2109556	92194756	enwiktionary/2109556@92194756.json	cited in the tables	stored		cited
-BD-02	reader	enwiktionary	বরগুনা জেলা	2231698	87689578	enwiktionary/2231698@87689578.json	cited in the tables	stored		cited
+BD-02	reader	enwiktionary	বরগুনা জেলা	2231698	87689578	enwiktionary/2231698@87689578.json	cited in the tables	stored		
 BD-61	reader	enwiktionary	সুনামগঞ্জ জেলা	2231717	87689623	enwiktionary/2231717@87689623.json	cited in the tables	stored		cited
 BD-57	reader	enwiktionary	শেরপুর জেলা	2231727	87689672	enwiktionary/2231727@87689672.json	cited in the tables	stored		cited
 BD-40	reader	enwiktionary	নারায়ণগঞ্জ জেলা	2231739	87689736	enwiktionary/2231739@87689736.json	cited in the tables	stored		cited
@@ -3215,7 +3215,7 @@ PH-MDR	reader	enwiktionary	Oriental Mindoro	6889450	87939448	enwiktionary/688945
 PH-MDC	reader	enwiktionary	Occidental Mindoro	6889451	87939459	enwiktionary/6889451@87939459.json	cited in the tables	stored		cited
 PH-NUV	reader	enwiktionary	Nueva Vizcaya	6889463	91711765	enwiktionary/6889463@91711765.json	cited in the tables	stored		cited
 PH-COM	reader	enwiktionary	Nabunturan	6901563	95990211	enwiktionary/6901563@95990211.json	cited in the tables	stored		cited
-PH-NER	reader	enwiktionary	Dumaguete	6942305	88129883	enwiktionary/6942305@88129883.json	cited in the tables	stored		cited
+PH-NER	reader	enwiktionary	Dumaguete	6942305	88129883	enwiktionary/6942305@88129883.json	cited in the tables	stored		
 MA-FAH	reader	enwiktionary	أنجرة	6977457	96226179	enwiktionary/6977457@96226179.json	cited in the tables	stored		cited
 PH-LAN	reader	enwiktionary	Tubod	7330347	95990448	enwiktionary/7330347@95990448.json	cited in the tables	stored		cited
 PH-ILS	reader	enwiktionary	Vigan	7410849	88643273	enwiktionary/7410849@88643273.json	cited in the tables	stored		cited
@@ -3264,7 +3264,7 @@ PH-BUL	reader	enwiktionary	Malolos	8846501	85416572	enwiktionary/8846501@8541657
 BD-47	reader	enwiktionary	নোয়াখালী	9187253	87727926	enwiktionary/9187253@87727926.json	cited in the tables	stored		cited
 BD-03	reader	enwiktionary	বগুড়া	9228662	88222873	enwiktionary/9228662@88222873.json	cited in the tables	stored		cited
 MA-OUD	reader	enwiktionary	وادي	923866	96298373	enwiktionary/923866@96298373.json	cited in the tables	stored		cited
-PH-CAG	reader	enwiktionary	Tuguegarao	9244628	96026053	enwiktionary/9244628@96026053.json	cited in the tables	stored		cited
+PH-CAG	reader	enwiktionary	Tuguegarao	9244628	96026053	enwiktionary/9244628@96026053.json	cited in the tables	stored		
 BD-04	reader	enwiktionary	ব্রাহ্মণবাড়িয়া	9246887	93555161	enwiktionary/9246887@93555161.json	cited in the tables	stored		cited
 BD-28	reader	enwiktionary	কুড়িগ্রাম	9252935	87750474	enwiktionary/9252935@87750474.json	cited in the tables	stored		cited
 BD-05	reader	enwiktionary	বাগেরহাট	9257046	93602058	enwiktionary/9257046@93602058.json	cited in the tables	stored		cited
@@ -3837,8 +3837,8 @@ ISO4217:NZD	reader	en	Cook Islands dollar	3490434	1392762917	en/3490434.json	a l
 	reader	enwiktionary	chon	1492297	95715391	enwiktionary/1492297@95715391.json	cited in the tables	stored		cited
 	reader	enwiktionary	თეთრი	1563800	87845964	enwiktionary/1563800@87845964.json	cited in the tables	stored		cited
 	reader	enwiktionary	kuruş	1568193	87848745	enwiktionary/1568193@87848745.json	cited in the tables	stored		cited
-	reader	enwiktionary	xu	177718	95453301	enwiktionary/177718@95453301.json	cited in the tables	stored		cited
-	reader	enwiktionary	мөнгө	1817671	92280707	enwiktionary/1817671@92280707.json	cited in the tables	stored		cited
+	reader	enwiktionary	xu	177718	95453301	enwiktionary/177718@95453301.json	cited in the tables	stored		
+	reader	enwiktionary	мөнгө	1817671	92280707	enwiktionary/1817671@92280707.json	cited in the tables	stored		
 	reader	enwiktionary	毫	18525	96054784	enwiktionary/18525@96054784.json	cited in the tables	stored		cited
 	reader	enwiktionary	centavo	1974	91635123	enwiktionary/1974@91635123.json	cited in the tables	stored		cited
 	reader	enwiktionary	ngwee	241149	89248861	enwiktionary/241149@89248861.json	cited in the tables	stored		cited
@@ -3872,7 +3872,7 @@ ISO4217:NZD	reader	en	Cook Islands dollar	3490434	1392762917	en/3490434.json	a l
 	reader	enwiktionary	pya	681268	93558821	enwiktionary/681268@93558821.json	cited in the tables	stored		cited
 	reader	enwiktionary	paisa	681270	96081057	enwiktionary/681270@96081057.json	cited in the tables	stored		
 	reader	enwiktionary	grosz	681279	95538690	enwiktionary/681279@95538690.json	cited in the tables	stored		cited
-	reader	enwiktionary	qindarkë	681285	84865227	enwiktionary/681285@84865227.json	cited in the tables	stored		cited
+	reader	enwiktionary	qindarkë	681285	84865227	enwiktionary/681285@84865227.json	cited in the tables	stored		
 	reader	enwiktionary	qəpik	7678156	93612911	enwiktionary/7678156@93612911.json	cited in the tables	stored		cited
 	reader	enwiktionary	haléř	788840	92249550	enwiktionary/788840@92249550.json	cited in the tables	stored		cited
 	reader	enwiktionary	копійка	8121633	91996663	enwiktionary/8121633@91996663.json	cited in the tables	stored		cited
@@ -4878,7 +4878,7 @@ CO-SUC	reader	es	Escudo de Sucre (Colombia)	3680102	175118048	es/3680102.json	na
 MX-TAB	reader	es	Escudo de Tabasco	259772	176532304	es/259772.json	named by its address in regions.tsv	stored		
 MX-VER	reader	es	Escudo de Veracruz	6118698	166582003	es/6118698.json	named by its address in regions.tsv	stored		
 MX-ZAC	reader	es	Escudo de Zacatecas	273881	171777710	es/273881.json	named by its address in regions.tsv	stored		
-SV-PA	reader	es	Escudo de Zacatecoluca	9884618	176555225	es/9884618.json	named by its address in regions.tsv	stored		
+SV-PA	reader	es	Escudo de Zacatecoluca	9884618	176555225	es/9884618.json	named by its address in regions.tsv	stored		cited
 PE-ARE	reader	es	Escudo de armas de Arequipa	335965	157247169	es/335965.json	named by its address in regions.tsv	stored		
 VE-L	reader	es	Escudo de armas del estado Mérida	664614	137818315		redirects to Escudo de armas del estado Mérida (Venezuela); named by its address in regions.tsv	stored		
 VE-U	reader	es	Escudo de armas del estado Yaracuy	1688437	171423743	es/1688437.json	named by its address in regions.tsv	stored		
@@ -7827,7 +7827,7 @@ ESP	reader	es	Fuerteventura	38202	176470167	es/38202.json	read for the twelve is
 ESP	reader	es	La Palma	6469	176742110	es/6469.json	read for the twelve island cards: names, seat, symbols	stored		cited
 ESP	reader	es	La Gomera	30906	176191341	es/30906.json	read for the twelve island cards: names, seat, symbols	stored		cited
 ESP	reader	es	El Hierro	36170	176935991	es/36170.json	read for the twelve island cards: names, seat, symbols	stored		cited
-ESP	reader	es	Mallorca	40783	176253084	es/40783.json	read for the twelve island cards: names, seat, symbols	stored		cited
+ESP	reader	es	Mallorca	40783	176253084	es/40783.json	read for the twelve island cards: names, seat, symbols	stored		
 ESP	reader	es	Menorca	40785	176962374	es/40785.json	read for the twelve island cards: names, seat, symbols	stored		cited
 ESP	reader	es	Ibiza	31687	176832394	es/31687.json	read for the twelve island cards: names, seat, symbols	stored		cited
 ESP	reader	es	Formentera	31566	176412714	es/31566.json	read for the twelve island cards: names, seat, symbols	stored		
@@ -8325,7 +8325,7 @@ GB-MLN	reader	sco	Midlowden	6310	842430	sco/6310.json	cited in the tables	stored
 GB-ELN	reader	sco	East Lowden	6311	860376	sco/6311.json	cited in the tables	stored		cited
 GB-MRY	reader	sco	Moray	6317	842431	sco/6317.json	cited in the tables	stored		cited
 GB-AGB	reader	sco	Argyll an Bute	6320	847457	sco/6320.json	cited in the tables	stored		cited
-GB-PKN	reader	sco	Perth an Kinross	6321	806901	sco/6321.json	cited in the tables	stored		cited
+GB-PKN	reader	sco	Perth an Kinross	6321	806901	sco/6321.json	cited in the tables	stored		
 GB-EAY	reader	sco	East Ayrshire	6323	854937	sco/6323.json	cited in the tables	stored		cited
 GB-ZET	reader	sco	Shetland	6328	895530	sco/6328.json	cited in the tables	stored		cited
 LK-8	reader	si	ඌව පළාත	23015	764427	si/23015.json	cited in the tables	stored		cited

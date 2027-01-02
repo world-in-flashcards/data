@@ -1050,7 +1050,7 @@ Q207554	GRC	Q207554	el	Περιφερειακή Ενότητα Φθιώτιδα�
 Q207554	GRC	Q207554	en	Phthiotis	461105	1375871291	en/461105.json	english	
 Q207679	GBR	Q207679	en	Perth and Kinross	143548	1377363895	en/143548.json	english + native:English=en (parent row language)	cited
 Q207679	GBR	Q207679	gd	Comhairle Pheairt is Cheann Rois	9296	562863	gd/9296.json	native:Scottish Gaelic=gd (parent row language)	
-Q207679	GBR	Q207679	sco	Perth an Kinross	6321	806901	sco/6321.json	native:Scots=sco (parent row language)	cited
+Q207679	GBR	Q207679	sco	Perth an Kinross	6321	806901	sco/6321.json	native:Scots=sco (parent row language)	
 Q207840	GRC	Q207840	el	Περιφερειακή Ενότητα Ημαθίας	191561	11755433	el/191561.json	native:Greek=el (country row language)	
 Q207840	GRC	Q207840	en	Imathia	461136	1375806053	en/461136.json	english	
 Q208121	GBR	Q208121	en	West Dunbartonshire	143036	1384064544	en/143036.json	english + native:English=en (parent row language)	cited

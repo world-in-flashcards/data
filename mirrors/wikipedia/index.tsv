@@ -74,11 +74,11 @@ AF-KAN	AFG	Q173808	en	Kandahar Province	457241	1383658209	en/457241.json	english
 AF-KAN	AFG	Q173808	fa	ولایت قندهار	12393	44889894	fa/12393.json	native:Dari=fa (row language)	
 AF-KAN	AFG	Q173808	ps	کندهار ولايت	3684	329332	ps/3684.json	native:Pashto=ps (row language)	cited
 AF-KAP	AFG	Q173816	en	Kapisa Province	457244	1387403001	en/457244.json	english	cited
-AF-KAP	AFG	Q173816	fa	ولایت کاپیسا	6163	44926882	fa/6163.json	native:Dari=fa (row language)	cited
+AF-KAP	AFG	Q173816	fa	ولایت کاپیسا	6163	44926882	fa/6163.json	native:Dari=fa (row language)	
 AF-KAP	AFG	Q173816	ps	کاپیسا	1603	346629	ps/1603.json	native:Pashto=ps (row language)	cited
 AF-KDZ	AFG	Q186418	en	Kunduz Province	410742	1383132027	en/410742.json	english	cited
 AF-KDZ	AFG	Q186418	fa	ولایت قندوز	35124	45166218	fa/35124.json	native:Dari=fa (row language)	
-AF-KDZ	AFG	Q186418	ps	قندوز ولايت	3683	369021	ps/3683.json	native:Pashto=ps (row language)	cited
+AF-KDZ	AFG	Q186418	ps	قندوز ولايت	3683	369021	ps/3683.json	native:Pashto=ps (row language)	
 AF-KHO	AFG	Q185752	en	Khost Province	457249	1379264881	en/457249.json	english	cited
 AF-KHO	AFG	Q185752	fa	ولایت خوست	57304	44811925	fa/57304.json	native:Dari=fa (row language)	cited
 AF-KHO	AFG	Q185752	ps	خوست ولايت	5008	364836	ps/5008.json	native:Pashto=ps (row language)	cited
@@ -89,13 +89,13 @@ AF-LAG	AFG	Q185442	en	Laghman Province	457257	1378192073	en/457257.json	english	
 AF-LAG	AFG	Q185442	fa	ولایت لغمان	9435	44406526	fa/9435.json	native:Dari=fa (row language)	cited
 AF-LAG	AFG	Q185442	ps	لغمان ولايت	3682	341211	ps/3682.json	native:Pashto=ps (row language)	cited
 AF-LOG	AFG	Q6667298	en	Logar Province	457259	1378378265	en/457259.json	english	cited
-AF-LOG	AFG	Q6667298	fa	ولایت لوگر	57326	45124352	fa/57326.json	native:Dari=fa (row language)	cited
+AF-LOG	AFG	Q6667298	fa	ولایت لوگر	57326	45124352	fa/57326.json	native:Dari=fa (row language)	
 AF-LOG	AFG	Q6667298	ps	لوګر ولایت	4091	371591	ps/4091.json	native:Pashto=ps (row language)	cited
 AF-NAN	AFG	Q178471	en	Nangarhar Province	457263	1388431297	en/457263.json	english	cited
 AF-NAN	AFG	Q178471	fa	ولایت ننگرهار	57327	45124367	fa/57327.json	native:Dari=fa (row language)	cited
 AF-NAN	AFG	Q178471	ps	ننګرهار ولايت	3938	345212	ps/3938.json	native:Pashto=ps (row language)	cited
 AF-NIM	AFG	Q183021	en	Nimruz Province	457266	1373619484	en/457266.json	english	cited
-AF-NIM	AFG	Q183021	fa	ولایت نیمروز	56416	45161416	fa/56416.json	native:Dari=fa (row language)	cited
+AF-NIM	AFG	Q183021	fa	ولایت نیمروز	56416	45161416	fa/56416.json	native:Dari=fa (row language)	
 AF-NIM	AFG	Q183021	ps	نیمروز ولایت	1606	330504	ps/1606.json	native:Pashto=ps (row language)	cited
 AF-NUR	AFG	Q167485	en	Nuristan Province	457267	1381157569	en/457267.json	english	cited
 AF-NUR	AFG	Q167485	fa	ولایت نورستان	57328	44406540	fa/57328.json	native:Dari=fa (row language)	cited
@@ -125,7 +125,7 @@ AF-URU	AFG	Q183028	en	Uruzgan Province	457270	1387967936	en/457270.json	english	
 AF-URU	AFG	Q183028	fa	ولایت اروزگان	57316	44856666	fa/57316.json	native:Dari=fa (row language)	
 AF-URU	AFG	Q183028	ps	اروزګان ولایت	19143	322544	ps/19143.json	native:Pashto=ps (row language)	cited
 AF-WAR	AFG	Q183056	en	Maidan Wardak Province	457292	1376854938	en/457292.json	english	cited
-AF-WAR	AFG	Q183056	fa	ولایت میدان وردک	3074	45167462	fa/3074.json	native:Dari=fa (row language)	cited
+AF-WAR	AFG	Q183056	fa	ولایت میدان وردک	3074	45167462	fa/3074.json	native:Dari=fa (row language)	
 AF-WAR	AFG	Q183056	ps	وردګ ولايت	4969	363968	ps/4969.json	native:Pashto=ps (row language)	cited
 AF-ZAB	AFG	Q139126	en	Zabul Province	362239	1387990388	en/362239.json	english	cited
 AF-ZAB	AFG	Q139126	fa	ولایت زابل	57321	44865275	fa/57321.json	native:Dari=fa (row language)	
@@ -2458,7 +2458,7 @@ CZ-72	CZE	Q192536	cs	Zlínský kraj	4290	26064935	cs/4290.json	native:Czech=cs (
 CZ-72	CZE	Q192536	en	Zlín Region	683186	1389461506	en/683186.json	english	cited
 CZ-80	CZE	Q190550	cs	Moravskoslezský kraj	4320	26401879	cs/4320.json	native:Czech=cs (row language)	cited
 CZ-80	CZE	Q190550	en	Moravian-Silesian Region	474710	1376841498	en/474710.json	english	cited
-CZE	CZE	Q213	cs	Česko	466852	26459864	cs/466852.json	native:Czech=cs (row language)	cited
+CZE	CZE	Q213	cs	Česko	466852	26459864	cs/466852.json	native:Czech=cs (row language)	
 CZE	CZE	Q213	en	Czech Republic	5321	1389249116	en/5321.json	english	cited
 DE-BB	DEU	Q1208	de	Brandenburg	64379	272809001	de/64379.json	native:German=de (row language)	cited
 DE-BB	DEU	Q1208	en	Brandenburg	3765	1388903722	en/3765.json	english	cited
@@ -5711,7 +5711,7 @@ ME-20	MNE	Q3305169	sq	Komuna e Ulqinit	38462	3111612	sq/38462.json	native:Albani
 ME-21	MNE	Q3304454	en	Žabljak Municipality	23810285	1379664478	en/23810285.json	english	cited
 ME-21	MNE	Q3304454	sh	Opština Žabljak	1448734	42284133	sh/1448734.json	native:Montenegrin=sh (row language)	cited
 ME-22	MNE	Q16085370	en	Gusinje Municipality	44815258	1375961813	en/44815258.json	english	cited
-ME-22	MNE	Q16085370	sh	Opština Gusinje	1448750	42394499	sh/1448750.json	native:Montenegrin=sh (row language)	cited
+ME-22	MNE	Q16085370	sh	Opština Gusinje	1448750	42394499	sh/1448750.json	native:Montenegrin=sh (row language)	
 ME-23	MNE	Q15630696	en	Petnjica Municipality	43756642	1378963692	en/43756642.json	english	cited
 ME-23	MNE	Q15630696	sh	Opština Petnjica	1448749	42585702	sh/1448749.json	native:Montenegrin=sh (row language)	cited
 ME-24	MNE	Q12750439	en	Tuzi Municipality	59112579	1378243767	en/59112579.json	english	cited
@@ -7909,7 +7909,7 @@ RW-02	RWA	Q853152	fr	Province de l'Est (Rwanda)	1372404	240056247	fr/1372404.jso
 RW-02	RWA	Q853152	rw	Intara y'Iburasirazuba	8967	143654	rw/8967.json	native:Kinyarwanda=rw (row language)	
 RW-03	RWA	Q845807	en	Northern Province, Rwanda	3624617	1374777264	en/3624617.json	english + native:English=en (row language)	cited
 RW-03	RWA	Q845807	fr	Province du Nord (Rwanda)	1372386	241039672	fr/1372386.json	native:French=fr (row language)	
-RW-03	RWA	Q845807	rw	Intara y’Amajyaruguru y’u Rwanda	3409	143656	rw/3409.json	native:Kinyarwanda=rw (row language)	
+RW-03	RWA	Q845807	rw	Intara y’Amajyaruguru y’u Rwanda	3409	143656	rw/3409.json	native:Kinyarwanda=rw (row language)	cited
 RW-04	RWA	Q737354	en	Western Province, Rwanda	3624559	1375490752	en/3624559.json	english + native:English=en (row language)	cited
 RW-04	RWA	Q737354	fr	Province de l'Ouest (Rwanda)	1372359	240056270	fr/1372359.json	native:French=fr (row language)	
 RW-04	RWA	Q737354	rw	Intara y'Uburengerazuba	8466	143655	rw/8466.json	native:Kinyarwanda=rw (row language)	
@@ -8617,7 +8617,7 @@ TJ-RA	TJK	Q633490	ru	Районы республиканского подчин�
 TJ-RA	TJK	Q633490	tg	Ноҳияҳои тобеи ҷумҳурӣ	1536	1494902	tg/1536.json	native:Tajik=tg (row language)	cited
 TJ-SU	TJK	Q241582	en	Sughd Region	3235042	1377709120	en/3235042.json	english	cited
 TJ-SU	TJK	Q241582	ru	Согдийская область	271073	154909833	ru/271073.json	native:Russian=ru (row language)	cited
-TJ-SU	TJK	Q241582	tg	Вилояти Суғд	1535	1493141	tg/1535.json	native:Tajik=tg (row language)	cited
+TJ-SU	TJK	Q241582	tg	Вилояти Суғд	1535	1493141	tg/1535.json	native:Tajik=tg (row language)	
 TJK	TJK	Q863	en	Tajikistan	30108	1390585609	en/30108.json	english	cited
 TJK	TJK	Q863	ru	Таджикистан	3084	156496642	ru/3084.json	native:Russian=ru (row language)	
 TJK	TJK	Q863	tg	Тоҷикистон	1030	1497465	tg/1030.json	native:Tajik=tg (row language)	cited
@@ -9604,19 +9604,19 @@ ZM-10	ZMB	Q6714242	en	Muchinga Province	41429037	1374762235	en/41429037.json	eng
 ZMB	ZMB	Q953	en	Zambia	34415	1388183581	en/34415.json	english + native:English=en (row language)	cited
 ZW-HA	ZWE	Q16928358	en	Harare Province	25544256	1377374402	en/25544256.json	english + native:English=en (row language)	cited
 ZW-MA	ZWE	Q465847	en	Manicaland Province	447916	1382146204	en/447916.json	english + native:English=en (row language)	cited
-ZW-MA	ZWE	Q465847	sn	Dunhu reManicaland	6082	111066	sn/6082.json	native:Shona=sn (row language)	cited
+ZW-MA	ZWE	Q465847	sn	Dunhu reManicaland	6082	111066	sn/6082.json	native:Shona=sn (row language)	
 ZW-MC	ZWE	Q596156	en	Mashonaland Central Province	447918	1377746191	en/447918.json	english + native:English=en (row language)	cited
 ZW-ME	ZWE	Q465853	en	Mashonaland East Province	447920	1377746200	en/447920.json	english + native:English=en (row language)	cited
-ZW-ME	ZWE	Q465853	sn	Dunhu reMashonaland East	19181	111064	sn/19181.json	native:Shona=sn (row language)	cited
+ZW-ME	ZWE	Q465853	sn	Dunhu reMashonaland East	19181	111064	sn/19181.json	native:Shona=sn (row language)	
 ZW-MI	ZWE	Q456556	en	Midlands Province	447940	1377756833	en/447940.json	english + native:English=en (row language)	cited
-ZW-MI	ZWE	Q456556	sn	Dunhu reMidlands	7018	111063	sn/7018.json	native:Shona=sn (row language)	cited
+ZW-MI	ZWE	Q456556	sn	Dunhu reMidlands	7018	111063	sn/7018.json	native:Shona=sn (row language)	
 ZW-MN	ZWE	Q456562	en	Matabeleland North Province	447928	1379652672	en/447928.json	english + native:English=en (row language)	cited
 ZW-MN	ZWE	Q456562	sn	Dunhu reMatabeleland North	19185	111071	sn/19185.json	native:Shona=sn (row language)	cited
 ZW-MS	ZWE	Q498355	en	Matabeleland South Province	447929	1377746907	en/447929.json	english + native:English=en (row language)	cited
-ZW-MS	ZWE	Q498355	sn	Dunhu reMatabeleland South	19187	111072	sn/19187.json	native:Shona=sn (row language)	cited
+ZW-MS	ZWE	Q498355	sn	Dunhu reMatabeleland South	19187	111072	sn/19187.json	native:Shona=sn (row language)	
 ZW-MV	ZWE	Q498351	en	Masvingo Province	447925	1384385804	en/447925.json	english + native:English=en (row language)	cited
-ZW-MV	ZWE	Q498351	sn	Dunhu reMasvingo	7019	111070	sn/7019.json	native:Shona=sn (row language)	cited
+ZW-MV	ZWE	Q498351	sn	Dunhu reMasvingo	7019	111070	sn/7019.json	native:Shona=sn (row language)	
 ZW-MW	ZWE	Q457189	en	Mashonaland West Province	447922	1377746203	en/447922.json	english + native:English=en (row language)	cited
-ZW-MW	ZWE	Q457189	sn	Dunhu reMashonaland West	8916	111065	sn/8916.json	native:Shona=sn (row language)	cited
+ZW-MW	ZWE	Q457189	sn	Dunhu reMashonaland West	8916	111065	sn/8916.json	native:Shona=sn (row language)	
 ZWE	ZWE	Q954	en	Zimbabwe	34399	1390754193	en/34399.json	english + native:English=en (row language)	cited
 ZWE	ZWE	Q954	sn	Zimbabwe	2131	115525	sn/2131.json	native:Shona=sn (row language)	cited
